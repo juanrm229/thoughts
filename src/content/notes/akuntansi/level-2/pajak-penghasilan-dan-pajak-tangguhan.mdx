@@ -1,0 +1,336 @@
+---
+title: "Pajak Penghasilan & Pajak Tangguhan (PSAK 212)"
+icon: 🧾
+subject: akuntansi
+module: akt-2
+order: 19
+part: d
+summary: "Laba akuntansi dan laba kena pajak hampir tidak pernah sama. Catatan ini menjembatani keduanya: beda tetap (koreksi fiskal yang tidak akan berbalik) dan beda temporer (yang akan berbalik), dasar pengenaan pajak aset dan liabilitas, liabilitas dan aset pajak tangguhan dengan metode liabilitas berbasis neraca, syarat pengakuan aset pajak tangguhan dan kompensasi kerugian fiskal lima tahun, perubahan tarif, pajak atas pos penghasilan komprehensif lain, penyajian dan rekonsiliasi tarif efektif, PPh final di luar ruang lingkup, ketidakpastian perlakuan pajak, serta pajak minimum global. Contoh lengkapnya adalah perhitungan pajak PT Kopi Senja Nusantara tahun 2029."
+tags: [menengah, pajak penghasilan, PSAK 212, IAS 12, pajak tangguhan, beda temporer, beda tetap, koreksi fiskal, dasar pengenaan pajak, aset pajak tangguhan, liabilitas pajak tangguhan, kompensasi kerugian, tarif efektif, PPh final, pajak minimum global]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1967, label: 'APB Opinion 11 di Amerika Serikat mewajibkan alokasi pajak antarperiode dengan metode tangguhan' }
+  - { year: 1992, label: 'SFAS 109 beralih ke metode liabilitas berbasis neraca' }
+  - { year: 1996, label: 'IAS 12 direvisi: metode liabilitas berbasis neraca berlaku secara internasional' }
+  - { year: 1997, label: 'PSAK 46 Akuntansi Pajak Penghasilan diterbitkan di Indonesia' }
+  - { year: 2008, label: 'UU PPh mengganti tarif progresif badan dengan tarif tunggal (28%, lalu 25% sejak 2010)' }
+  - { year: 2020, label: 'Tarif PPh badan turun menjadi 22% sebagai respons pandemi; UU HPP 2021 mempertahankannya' }
+  - { year: 2023, label: 'Amandemen IAS 12: pengecualian sementara pajak tangguhan dari pajak minimum global (Pilar Dua OECD)' }
+  - { year: 2024, label: 'Penomoran baru: PSAK 212' }
+sources:
+  - { title: 'PSAK 212 / IAS 12: Pajak Penghasilan', author: 'DSAK IAI / IASB' }
+  - { title: 'UU No. 7 Tahun 1983 tentang Pajak Penghasilan beserta perubahannya, terakhir UU No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan', author: 'Republik Indonesia', note: 'Tarif badan, biaya yang tidak dapat dikurangkan (Pasal 9), kompensasi kerugian (Pasal 6 ayat 2).' }
+  - { title: 'IFRIC 23: Ketidakpastian dalam Perlakuan Pajak Penghasilan', author: 'IASB / DSAK IAI' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab accounting for income taxes.' }
+cards:
+  - q: Apa beda beda tetap dan beda temporer?
+    a: '**Beda tetap**: perbedaan laba akuntansi dan laba fiskal yang **tidak akan berbalik**, misalnya sumbangan yang tidak dapat dikurangkan atau penghasilan yang dikenai PPh final. **Beda temporer**: perbedaan antara nilai tercatat aset atau liabilitas dan **dasar pengenaan pajaknya**, yang akan **berbalik** di masa depan, misalnya beda penyusutan komersial dan fiskal.'
+  - q: Apa itu dasar pengenaan pajak (tax base) sebuah aset?
+    a: 'Jumlah yang akan **dapat dikurangkan** untuk tujuan pajak terhadap manfaat ekonomi kena pajak saat entitas memulihkan nilai tercatat aset itu. Untuk mesin: biaya dikurangi akumulasi penyusutan **fiskal**.'
+  - q: Kapan beda temporer menimbulkan liabilitas pajak tangguhan dan kapan aset pajak tangguhan?
+    a: '**Liabilitas** pajak tangguhan dari beda temporer **kena pajak**: nilai tercatat aset **lebih besar** dari dasar pengenaan pajaknya (atau liabilitas lebih kecil). **Aset** pajak tangguhan dari beda temporer **dapat dikurangkan**: nilai tercatat aset lebih kecil dari dasar pajaknya, atau ada liabilitas (provisi, imbalan kerja) yang baru dapat dikurangkan saat dibayar.'
+  - q: Apa syarat pengakuan aset pajak tangguhan?
+    a: '**Kemungkinan besar** tersedia laba kena pajak di masa depan yang cukup untuk memanfaatkan beda temporer yang dapat dikurangkan atau rugi fiskal. Untuk rugi fiskal, riwayat kerugian berturut-turut adalah bukti kuat yang berlawanan; di Indonesia rugi fiskal hanya dapat dikompensasikan **5 tahun** ke depan.'
+  - q: Tarif mana yang dipakai mengukur pajak tangguhan?
+    a: 'Tarif yang diperkirakan berlaku saat aset dipulihkan atau liabilitas diselesaikan, berdasarkan tarif yang **sudah berlaku atau secara substantif berlaku** pada tanggal pelaporan. Pajak tangguhan **tidak didiskonto**.'
+  - q: Ke mana pajak tangguhan atas surplus revaluasi atau pengukuran kembali imbalan kerja dicatat?
+    a: 'Ke **penghasilan komprehensif lain**, mengikuti pos yang menimbulkannya. Pajak mengikuti transaksinya: laba rugi, penghasilan komprehensif lain, atau langsung ke ekuitas.'
+  - q: Kenapa PPh final tidak termasuk ruang lingkup PSAK 212 di Indonesia?
+    a: 'PPh final dikenakan atas **jumlah bruto** penghasilan, bukan atas laba. Karena tidak dihitung dari laba, ia tidak memenuhi definisi pajak penghasilan menurut standar; bebannya disajikan terpisah dari beban pajak penghasilan dan tidak menimbulkan pajak tangguhan.'
+feynman: Jelaskan kepada pemilik perusahaan kenapa beban pajak di laporan laba rugi Rp270 juta, padahal pajak yang dibayar ke negara untuk tahun yang sama Rp520 juta, dan kenapa selisihnya justru muncul sebagai aset.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membedakan **laba akuntansi** dan **laba kena pajak**, serta **beda tetap** dan **beda temporer**.
+- Menentukan **dasar pengenaan pajak** aset dan liabilitas, lalu menghitung **aset dan liabilitas pajak tangguhan**.
+- Menilai **pengakuan aset pajak tangguhan**, termasuk atas **rugi fiskal**.
+- Mencatat dampak **perubahan tarif** dan pajak atas pos **penghasilan komprehensif lain**.
+- Menyusun jurnal, penyajian, dan **rekonsiliasi tarif pajak efektif**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Perusahaan menyusutkan mesin lebih cepat secara fiskal daripada secara komersial. Tahun ini pajak yang dibayar lebih kecil. Apakah perusahaan benar-benar menghemat pajak?
+2. Sumbangan Rp30 juta tidak boleh dikurangkan secara fiskal. Apakah ini menimbulkan pajak tangguhan?
+3. Perusahaan rintisan rugi tiga tahun berturut-turut. Bolehkah ia mencatat aset pajak tangguhan atas rugi fiskalnya?
+</Callout>
+
+## 📜 Asal-usul: dua buku, satu perusahaan
+
+Sejak pajak penghasilan modern lahir (Inggris 1799 untuk membiayai perang melawan Napoleon, Amerika Serikat 1913, Hindia Belanda dengan *Ordonnantie op de Inkomstenbelasting* dan kemudian *Ordonnantie op de Vennootschapsbelasting* 1925), perusahaan menghadapi kenyataan: **undang-undang pajak tidak mengikuti standar akuntansi**. Pemerintah ingin penerimaan yang pasti dan mudah diperiksa; standar akuntansi ingin laba yang mencerminkan kinerja ekonomi.
+
+Pada 1950–1960-an, Amerika Serikat memberi insentif penyusutan dipercepat. Perusahaan membayar pajak lebih kecil di awal, dan jika beban pajak dicatat sebesar pajak yang dibayar, laba melonjak lalu jatuh di tahun-tahun berikutnya. **APB Opinion 11 (1967)** mewajibkan **alokasi pajak antarperiode**: beban pajak dicatat seolah-olah laba akuntansi yang dikenai pajak, dengan selisihnya ditangguhkan. Metode awalnya berfokus ke laporan laba rugi (**metode tangguhan**). Kemudian **SFAS 109 (1992)** dan **IAS 12 revisi 1996** beralih ke **metode liabilitas berbasis neraca**: yang diukur adalah aset dan liabilitas pajak di masa depan, dan beban pajak adalah akibatnya.
+
+Indonesia mengadopsinya melalui **PSAK 46 (1997)**, tak lama setelah reformasi pajak 1983 menciptakan sistem *self assessment* dan UU PPh yang terus berubah. Tarif badan turun dari progresif (sampai 30%) menjadi tunggal **28%** (2009), **25%** (2010), lalu **22%** sejak 2020. Setiap perubahan tarif memaksa ribuan perusahaan mengukur ulang pajak tangguhannya. Kini standarnya bernomor **PSAK 212**.
+
+## Laba akuntansi vs laba kena pajak
+
+| | Laba akuntansi (komersial) | Laba kena pajak (fiskal) |
+|---|---|---|
+| Aturan | PSAK | UU PPh, peraturan pelaksanaan |
+| Tujuan | Informasi kinerja bagi investor | Penerimaan negara yang pasti |
+| Dokumen | Laporan keuangan | SPT Tahunan PPh badan |
+| Jembatan | **Rekonsiliasi fiskal** (koreksi positif dan negatif) | |
+
+**Koreksi fiskal positif** menambah laba fiskal (beban komersial yang tidak dapat dikurangkan, atau belum); **koreksi negatif** mengurangi (penghasilan yang bukan objek atau sudah dikenai PPh final, atau beban fiskal yang lebih besar).
+
+### Beda tetap
+
+Tidak akan pernah berbalik; **tidak** menimbulkan pajak tangguhan, tetapi membuat tarif efektif berbeda dari tarif berlaku.
+
+| Contoh | Arah koreksi |
+|---|---|
+| Sumbangan yang tidak memenuhi syarat, biaya representasi tanpa daftar nominatif | Positif |
+| Sanksi administrasi pajak (bunga, denda) | Positif |
+| PPh badan itu sendiri (bukan biaya fiskal) | Positif |
+| Penghasilan yang sudah dikenai **PPh final** (bunga deposito, sewa tanah dan bangunan) beserta biaya terkaitnya | Negatif (dan biaya terkait: positif) |
+| Dividen dari perseroan dalam negeri yang memenuhi syarat | Negatif (bukan objek pajak) |
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Sumbangan itu tidak akan pernah dapat dikurangkan, jadi tidak ada pajak yang "ditunda". Dampaknya hanya membuat tarif efektif lebih tinggi dari 22%.
+
+### Beda temporer
+
+Muncul karena **waktu** pengakuan berbeda. Contoh khas di Indonesia:
+
+| Pos | Komersial | Fiskal | Pajak tangguhan |
+|---|---|---|---|
+| Penyusutan | Umur manfaat ekonomis ([[penyusutan-revaluasi-dan-penghentian]]) | Kelompok harta (4, 8, 16, 20 tahun; bangunan 10 atau 20 tahun) | Aset atau liabilitas, tergantung arah |
+| Cadangan kerugian kredit | Diakui saat dibentuk ([[piutang-dan-kerugian-kredit]]) | Dapat dikurangkan saat **dihapusbukukan** sesuai syarat | Aset |
+| Penurunan nilai persediaan ke NRV | Saat terjadi | Saat kerugian **direalisasi** | Aset |
+| Provisi garansi, gugatan | Saat diakui | Saat **dibayar** | Aset |
+| Liabilitas imbalan kerja | Beban aktuaria | Saat **dibayar** atau disetor ke dana pensiun yang disahkan | Aset |
+| Sewa (penyewa) | Penyusutan aset hak guna + bunga | Pembayaran sewa | Aset atau liabilitas |
+| Properti investasi model nilai wajar | Kenaikan nilai diakui | Saat dijual | Liabilitas (jika naik) |
+
+## Dasar pengenaan pajak dan metode liabilitas
+
+**Dasar pengenaan pajak** (*tax base*):
+- **Aset**: jumlah yang dapat dikurangkan secara fiskal di masa depan saat aset dipulihkan. Mesin: biaya − akumulasi penyusutan fiskal.
+- **Liabilitas**: nilai tercatat dikurangi jumlah yang dapat dikurangkan secara fiskal di masa depan. Provisi garansi Rp120 juta yang dapat dikurangkan saat dibayar: dasar pajaknya **0**.
+
+**Beda temporer** = nilai tercatat − dasar pengenaan pajak.
+
+| Situasi | Jenis beda temporer | Hasil |
+|---|---|---|
+| Aset: nilai tercatat **lebih besar dari** dasar pajak | Kena pajak | **Liabilitas** pajak tangguhan |
+| Aset: nilai tercatat **lebih kecil dari** dasar pajak | Dapat dikurangkan | **Aset** pajak tangguhan |
+| Liabilitas: nilai tercatat **lebih besar dari** dasar pajak | Dapat dikurangkan | **Aset** pajak tangguhan |
+| Liabilitas: nilai tercatat **lebih kecil dari** dasar pajak | Kena pajak | **Liabilitas** pajak tangguhan |
+
+**Beban pajak** = pajak kini + (perubahan liabilitas pajak tangguhan − perubahan aset pajak tangguhan), untuk bagian yang diakui di laba rugi.
+
+### Contoh dasar: satu mesin, empat tahun
+
+PT Kopi Senja Nusantara membeli mesin espresso Rp1.200 juta pada awal 2031. Komersial: garis lurus 4 tahun (300 per tahun). Fiskal: **kelompok 1, saldo menurun 50%** (sisa disusutkan sekaligus di tahun terakhir). Laba sebelum pajak komersial Rp1.000 juta setiap tahun, tidak ada beda lain. Tarif 22%.
+
+| | 2031 | 2032 | 2033 | 2034 |
+|---|---|---|---|---|
+| Penyusutan komersial | 300 | 300 | 300 | 300 |
+| Penyusutan fiskal | 600 | 300 | 150 | 150 |
+| Laba kena pajak | 700 | 1.000 | 1.150 | 1.150 |
+| **Pajak kini (22%)** | **154** | **220** | **253** | **253** |
+| Nilai tercatat akhir | 900 | 600 | 300 | 0 |
+| Dasar pengenaan pajak akhir | 600 | 300 | 150 | 0 |
+| Beda temporer kena pajak | 300 | 300 | 150 | 0 |
+| **Liabilitas pajak tangguhan (22%)** | **66** | **66** | **33** | **0** |
+| Beban (manfaat) pajak tangguhan | 66 | 0 | (33) | (33) |
+| **Total beban pajak** | **220** | **220** | **220** | **220** |
+
+<Jurnal date="31 Des 2031" title="Pajak penghasilan 2031 (Rp juta)" rows={[['Beban pajak kini', 154, 0], ['Utang pajak penghasilan', 0, 154], ['Beban pajak tangguhan', 66, 0], ['Liabilitas pajak tangguhan', 0, 66]]} />
+
+Jawaban "Tebak dulu" nomor 1: **tidak** menghemat, hanya **menunda**. Total pajak empat tahun tetap 880 (22% × 4.000). Penyusutan fiskal yang cepat memberi pinjaman tanpa bunga dari negara: pajak 66 yang tidak dibayar pada 2031 akan dibayar pada 2033–2034. Liabilitas pajak tangguhan mencatat "utang" itu, dan beban pajak menjadi 22% setiap tahun, sejalan dengan laba akuntansi.
+
+<Recall q="Kenapa pajak tangguhan tidak didiskonto, padahal liabilitasnya baru dibayar bertahun-tahun lagi?">
+Mendiskonto membutuhkan jadwal rinci kapan setiap beda temporer berbalik, yang sangat rumit dan subjektif untuk ribuan pos. IAS 12 memilih kesederhanaan dan keterbandingan: pajak tangguhan diukur pada jumlah nominal. Ini salah satu kompromi praktis paling sering dikritik dalam standar ini.
+</Recall>
+
+## Aset pajak tangguhan dan rugi fiskal
+
+Aset pajak tangguhan diakui untuk beda temporer yang dapat dikurangkan, rugi fiskal, dan kredit pajak yang belum dimanfaatkan, **sepanjang kemungkinan besar** tersedia laba kena pajak masa depan. Sumber laba kena pajak yang dipertimbangkan:
+1. Pembalikan **liabilitas** pajak tangguhan pada periode yang sama.
+2. Proyeksi laba kena pajak masa depan.
+3. **Peluang perencanaan pajak** yang realistis.
+
+Nilai tercatat aset pajak tangguhan **ditelaah setiap tanggal pelaporan** dan diturunkan jika tidak lagi kemungkinan besar dapat dimanfaatkan; penurunan itu dapat dipulihkan kembali.
+
+**Rugi fiskal di Indonesia** dapat dikompensasikan ke laba fiskal **5 tahun** berikutnya (Pasal 6 ayat 2 UU PPh), tanpa kompensasi ke belakang. Setelah 5 tahun, sisa rugi hangus.
+
+**Contoh.** Entitas anak baru, PT Senja Digital (aplikasi pemesanan), rugi fiskal 2030 **Rp2.000 juta**. Proyeksi manajemen: laba fiskal 2031–2035 total Rp1.200 juta, didukung kontrak layanan dengan induk.
+- Aset pajak tangguhan yang diakui: 22% × **1.200** = **264**, bukan 22% × 2.000 = 440.
+- Sisa rugi fiskal 800 diungkapkan sebagai rugi fiskal yang **tidak diakui** aset pajak tangguhannya, beserta tahun kedaluwarsanya.
+
+Jawaban "Tebak dulu" nomor 3: **hanya jika ada bukti meyakinkan**. PSAK 212 menyatakan riwayat kerugian berturut-turut adalah **bukti kuat** bahwa laba masa depan mungkin tidak tersedia. Entitas harus menunjukkan bukti lain yang meyakinkan, seperti kontrak yang sudah ditandatangani, berakhirnya penyebab kerugian yang tidak berulang, atau liabilitas pajak tangguhan yang cukup.
+
+## Perubahan tarif dan pos di luar laba rugi
+
+**Perubahan tarif.** Pajak tangguhan diukur dengan tarif yang **sudah berlaku atau secara substantif berlaku** pada tanggal pelaporan untuk periode pembalikan. Saat UU berubah, saldo pajak tangguhan diukur ulang; dampaknya ke laba rugi, kecuali bagian yang terkait pos di penghasilan komprehensif lain atau ekuitas.
+
+Contoh: pada akhir 2019, perusahaan memiliki aset pajak tangguhan neto Rp500 juta yang diukur pada 25%. Perppu 1/2020 (Maret 2020) menurunkan tarif menjadi 22% untuk 2020–2021 dan 20% mulai 2022 (yang kemudian dikembalikan ke 22% oleh UU HPP 2021). Pada laporan 31 Desember 2020, aset pajak tangguhan diukur ulang dengan tarif yang berlaku saat masing-masing beda diperkirakan berbalik. Penurunan nilai aset pajak tangguhan menjadi **beban** di laba rugi, sehingga banyak perusahaan melaporkan tarif efektif yang melonjak pada 2020.
+
+**Pajak mengikuti transaksinya.**
+
+| Pos | Pajak tangguhan diakui di |
+|---|---|
+| Surplus revaluasi tanah ([[penyusutan-revaluasi-dan-penghentian]]) | Penghasilan komprehensif lain |
+| Pengukuran kembali imbalan kerja ([[imbalan-kerja]]) | Penghasilan komprehensif lain |
+| Investasi saham FVOCI ([[investasi-instrumen-keuangan]]) | Penghasilan komprehensif lain |
+| Koreksi kesalahan dan perubahan kebijakan retrospektif ([[kebijakan-estimasi-dan-kesalahan]]) | Saldo laba awal |
+| Komponen ekuitas obligasi konversi | Ekuitas |
+
+**Pengecualian pengakuan awal.** Tidak diakui pajak tangguhan atas (1) pengakuan awal **goodwill**, dan (2) pengakuan awal aset atau liabilitas dalam transaksi yang **bukan** kombinasi bisnis, tidak memengaruhi laba akuntansi maupun fiskal, **dan** (sejak amandemen 2021) tidak menimbulkan beda temporer kena pajak dan dapat dikurangkan yang sama besar. Akibat amandemen itu, **sewa** dan **provisi pembongkaran** kini menimbulkan aset dan liabilitas pajak tangguhan secara bruto.
+
+## Contoh lengkap: PT Kopi Senja Nusantara 2029
+
+Angka berikut menjadi dasar jurnal pajak di [[studi-kasus-tutup-buku-tahunan]]. Tarif 22%; untuk penyederhanaan, fasilitas pengurangan tarif (Pasal 31E dan perusahaan terbuka) diabaikan.
+
+### Rekonsiliasi fiskal
+
+| Rp juta | |
+|---|---|
+| **Laba sebelum pajak komersial** | **1.217,07** |
+| *Beda tetap:* | |
+| Pendapatan bunga yang sudah dikenai PPh final | (120,00) |
+| Biaya representasi tanpa daftar nominatif | 85,20 |
+| Sumbangan yang tidak dapat dikurangkan | 30,00 |
+| Sanksi administrasi pajak | 15,00 |
+| *Subtotal beda tetap* | *10,20* |
+| *Beda temporer:* | |
+| Beban kerugian kredit (belum memenuhi syarat penghapusan) | 450,00 |
+| Penurunan nilai persediaan ke NRV | 95,00 |
+| Sewa: penyusutan aset hak guna + bunga (261,68) − pembayaran sewa (240) | 21,68 |
+| Imbalan kerja: beban (575,25) − iuran yang dibayar (300) | 275,25 |
+| Garansi: beban (186) − klaim dibayar (150) | 36,00 |
+| Provisi gugatan | 300,00 |
+| Penyusutan aset tetap: komersial (1.750) − fiskal (1.791,57) | (41,57) |
+| *Subtotal beda temporer* | *1.136,36* |
+| **Laba kena pajak** | **2.363,63** |
+| **Pajak kini 22%** (dibulatkan) | **520,00** |
+| PPh 25 yang sudah dibayar | (450,00) |
+| **PPh 29 kurang bayar** | **70,00** |
+
+### Pajak tangguhan
+
+Beda temporer bersih yang **dapat dikurangkan** bertambah 1.136,36 → aset pajak tangguhan bertambah 22% × 1.136,36 = **250,00** (manfaat pajak tangguhan di laba rugi).
+
+Pengukuran kembali imbalan kerja menghasilkan **keuntungan** 328,25 di penghasilan komprehensif lain. Liabilitas imbalan kerja turun, sehingga beda temporer yang dapat dikurangkan **berkurang** 328,25 → aset pajak tangguhan turun 22% × 328,25 = **72,22**, dicatat di penghasilan komprehensif lain.
+
+| Aset pajak tangguhan | Rp juta |
+|---|---|
+| Saldo 1 Januari 2029 | 400,00 |
+| Dikreditkan ke laba rugi | 250,00 |
+| Dibebankan ke penghasilan komprehensif lain | (72,22) |
+| **Saldo 31 Desember 2029** | **577,78** |
+
+<Jurnal date="31 Des 2029" title="Pajak penghasilan 2029 (Rp juta)" rows={[['Beban pajak kini', 520, 0], ['Pajak dibayar di muka (PPh 25)', 0, 450], ['Utang PPh badan (PPh 29)', 0, 70], ['Aset pajak tangguhan', 250, 0], ['Manfaat pajak tangguhan', 0, 250], ['Pajak terkait penghasilan komprehensif lain', 72.22, 0], ['Aset pajak tangguhan', 0, 72.22]]} />
+
+### Rekonsiliasi tarif efektif (wajib diungkapkan)
+
+| Rp juta | |
+|---|---|
+| Laba sebelum pajak × tarif 22% (1.217,07 × 22%) | 267,76 |
+| Pengaruh pendapatan yang dikenai PPh final (120 × 22%) | (26,40) |
+| Pengaruh beban yang tidak dapat dikurangkan (130,20 × 22%) | 28,64 |
+| **Beban pajak penghasilan** | **270,00** |
+| **Tarif efektif** (270 ÷ 1.217,07) | **22,2%** |
+
+Inilah jawaban pertanyaan Feynman: beban pajak 270 mencerminkan pajak atas **laba akuntansi** tahun ini (ditambah beda tetap). Pajak yang dibayar 520 lebih besar karena beberapa beban (kerugian kredit, gugatan, imbalan kerja) baru boleh dikurangkan secara fiskal di tahun-tahun mendatang. Selisihnya, 250, adalah **pajak yang dibayar di muka** atas pengurangan masa depan itu, sehingga dicatat sebagai **aset**.
+
+## Penyajian dan pengungkapan
+
+- Aset dan liabilitas pajak tangguhan disajikan sebagai **tidak lancar**.
+- **Saling hapus** hanya jika ada hak hukum untuk saling hapus dan pajaknya dipungut otoritas yang sama atas entitas kena pajak yang sama. Aset pajak tangguhan entitas anak **tidak** boleh disalinghapuskan dengan liabilitas pajak tangguhan induk di laporan konsolidasian, karena di Indonesia tidak ada konsolidasi fiskal.
+- Pajak kini dan tangguhan disajikan di kategori **pajak penghasilan** dalam laba rugi format PSAK 118.
+- Diungkapkan: komponen beban pajak, rekonsiliasi tarif efektif, rincian aset dan liabilitas pajak tangguhan per jenis beda temporer, rugi fiskal yang tidak diakui beserta tahun kedaluwarsanya.
+
+### PPh final di luar ruang lingkup
+
+Di Indonesia, banyak penghasilan dikenai **PPh final** atas **jumlah bruto**: sewa tanah dan bangunan (10%), jasa konstruksi, bunga deposito, penjualan saham di bursa, dan PPh final UMKM 0,5% dari omzet. Karena tidak dihitung dari **laba**, PPh final tidak memenuhi definisi pajak penghasilan PSAK 212. Sejak revisi PSAK 46 tahun 2014, bebannya disajikan **terpisah** dari beban pajak penghasilan, dan tidak ada pajak tangguhan atas aset dan liabilitas yang terkait penghasilan final.
+
+### Ketidakpastian perlakuan pajak
+
+Sengketa pajak sangat umum di Indonesia: pemeriksaan menghasilkan surat ketetapan pajak kurang bayar (SKPKB), lalu keberatan, banding ke Pengadilan Pajak, sampai peninjauan kembali di Mahkamah Agung. Menurut **IFRIC 23**, entitas menilai apakah otoritas pajak **kemungkinan besar menerima** perlakuan yang dipilih:
+- Jika ya, pajak diukur sesuai SPT.
+- Jika tidak, ketidakpastian dicerminkan dengan **jumlah paling mungkin** atau **nilai ekspektasian**, mana yang lebih baik memprediksi penyelesaiannya.
+
+Jumlah yang **sudah dibayar** atas SKPKB yang sedang disengketakan dicatat sebagai **aset** (tagihan pajak) jika entitas kemungkinan besar menang; sebaliknya dibebankan. Sengketa yang kemungkinan kalahnya kecil diungkapkan sebagai liabilitas kontinjensi ([[liabilitas-provisi-dan-kontinjensi]]).
+
+### Pajak minimum global
+
+**Pilar Dua OECD** mengenakan pajak minimum efektif **15%** bagi grup multinasional dengan pendapatan konsolidasian minimal EUR750 juta. Indonesia menerapkannya mulai 2025 melalui peraturan menteri keuangan. Amandemen IAS 12 (2023) memberikan **pengecualian sementara**: entitas tidak mengakui pajak tangguhan atas pajak tambahan Pilar Dua, tetapi wajib mengungkapkan eksposurnya. PT KSN masih jauh di bawah ambang ini, tetapi grup multinasional yang beroperasi di Indonesia, terutama yang menikmati *tax holiday*, sangat terdampak.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tax accountant** menyusun rekonsiliasi fiskal setiap kuartal untuk menghitung PPh 25 dan setiap akhir tahun untuk SPT Tahunan, lalu menyerahkan **kertas kerja pajak tangguhan** kepada tim pelaporan.
+- Kertas kerja pajak tangguhan biasanya disusun **per akun neraca**: nilai tercatat, dasar pajak, beda temporer, tarif, dan mutasi ke laba rugi, penghasilan komprehensif lain, atau ekuitas.
+- **Auditor** menguji kecukupan laba fiskal masa depan untuk aset pajak tangguhan, terutama atas rugi fiskal, dan kertas kerja sengketa pajak.
+- Grup besar memiliki **tax controversy team** yang menangani pemeriksaan, keberatan, dan banding, dan berkoordinasi dengan akuntan untuk estimasi IFRIC 23.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mencatat beban pajak **sama dengan pajak yang dibayar**, mengabaikan pajak tangguhan.
+- Mengakui pajak tangguhan atas **beda tetap**.
+- Mengakui aset pajak tangguhan atas **seluruh rugi fiskal** tanpa bukti laba masa depan, atau lupa batas **5 tahun**.
+- Memakai tarif lama setelah perubahan tarif **secara substantif berlaku**.
+- Mencatat pajak tangguhan atas surplus revaluasi atau pengukuran kembali imbalan kerja ke **laba rugi**.
+- **Mendiskonto** pajak tangguhan.
+- Menyalinghapuskan aset pajak tangguhan **antar-entitas** dalam grup.
+- Memasukkan **PPh final** ke beban pajak penghasilan dan menghitung pajak tangguhan atas pos terkait penghasilan final.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan apakah setiap pos berikut beda tetap atau beda temporer, dan jika temporer, apakah menimbulkan aset atau liabilitas pajak tangguhan.
+a. Penyusutan komersial bangunan 20 tahun; fiskal 20 tahun garis lurus.
+b. Provisi gugatan Rp300 juta.
+c. Biaya jamuan tanpa daftar nominatif Rp40 juta.
+d. Kenaikan nilai wajar ruko (properti investasi) Rp250 juta.
+e. Penyusutan fiskal kendaraan (kelompok 2, 8 tahun) lebih lambat dari komersial (5 tahun).
+f. Dividen Rp25 juta dari PT Susu Lembah Tbk.
+
+<Toggle title="Pembahasan tingkat 1">
+- **a.** Tidak ada beda (jika biaya perolehan sama).
+- **b.** Temporer; liabilitas dengan dasar pajak 0 → **aset** pajak tangguhan 66.
+- **c.** Tetap; tidak ada pajak tangguhan.
+- **d.** Temporer kena pajak; nilai tercatat aset di atas dasar pajak → **liabilitas** pajak tangguhan. Catatan: karena penghasilan sewa dan pengalihan properti di Indonesia dikenai PPh final, banyak entitas menyimpulkan tidak ada pajak tangguhan atas properti ini; ini contoh pentingnya memahami ketentuan pajak lokal.
+- **e.** Temporer; nilai tercatat komersial lebih kecil dari dasar pajak → **aset** pajak tangguhan.
+- **f.** Tetap (bukan objek pajak).
+</Toggle>
+
+**Tingkat 2.** PT Roastery Lereng, tarif 22%. Data akhir tahun (Rp juta):
+
+| Pos | Nilai tercatat | Dasar pajak |
+|---|---|---|
+| Aset tetap | 8.000 | 6.500 |
+| Piutang usaha neto (cadangan 300) | 2.700 | 3.000 |
+| Liabilitas imbalan kerja | 1.200 | 0 |
+| Provisi garansi | 200 | 0 |
+
+Saldo awal: liabilitas pajak tangguhan Rp110 juta (neto). Laba kena pajak tahun ini Rp4.000 juta. Pengukuran kembali imbalan kerja tahun ini rugi aktuarial Rp100 juta (di penghasilan komprehensif lain). Hitung pajak tangguhan akhir, beban pajak tangguhan di laba rugi, dan total beban pajak.
+
+<Toggle title="Pembahasan tingkat 2">
+| Pos | Beda temporer | Pajak tangguhan 22% |
+|---|---|---|
+| Aset tetap | 1.500 kena pajak | Liabilitas 330 |
+| Piutang | (300) dapat dikurangkan | Aset 66 |
+| Imbalan kerja | (1.200) dapat dikurangkan | Aset 264 |
+| Garansi | (200) dapat dikurangkan | Aset 44 |
+| **Neto** | | **Aset 44** |
+
+Mutasi: dari liabilitas neto 110 menjadi aset neto 44 → perubahan **154** (manfaat).
+- Bagian penghasilan komprehensif lain: rugi aktuarial 100 menambah liabilitas imbalan kerja → manfaat 22.
+- Bagian laba rugi: 154 − 22 = **132** manfaat pajak tangguhan.
+- Pajak kini 22% × 4.000 = 880. **Beban pajak di laba rugi = 880 − 132 = 748.**
+</Toggle>
+
+**Tingkat 3.** PT Senja Digital (contoh rugi fiskal di atas) ternyata merugi lagi pada 2031 (rugi fiskal Rp500 juta), dan kontrak layanan dengan induk dibatalkan. Proyeksi baru menunjukkan laba fiskal 2032–2035 hanya Rp300 juta. Direktur entitas anak ingin mempertahankan aset pajak tangguhan Rp264 juta "karena aplikasinya pasti laku tahun depan". Hitung aset pajak tangguhan yang seharusnya diakui pada akhir 2031 dan dampaknya ke laba rugi, lalu jelaskan argumenmu kepada direktur.
+
+<Toggle title="Pembahasan tingkat 3">
+- Rugi fiskal tersedia: 2.000 (2030, kedaluwarsa 2035) + 500 (2031, kedaluwarsa 2036) = 2.500.
+- Laba fiskal yang kemungkinan besar tersedia: **300** → aset pajak tangguhan maksimal 22% × 300 = **66**.
+- Penurunan aset pajak tangguhan 264 − 66 = **198**, dibebankan ke laba rugi 2031 sebagai beban pajak tangguhan. Tidak ada manfaat pajak atas rugi 2031 yang diakui.
+
+**Argumen:** PSAK 212 menyatakan riwayat rugi berturut-turut adalah bukti kuat yang berlawanan, sehingga keyakinan "pasti laku" harus didukung bukti yang meyakinkan: kontrak, pesanan, atau tren pengguna yang terverifikasi. Pembatalan kontrak dengan induk justru menghapus bukti terkuat sebelumnya. Mempertahankan aset tanpa dasar melebih-sajikan aset dan laba. Jika proyeksi membaik kelak, aset pajak tangguhan yang belum diakui **dapat diakui kembali** saat bukti tersedia, sebelum rugi fiskal kedaluwarsa.
+</Toggle>
+
+## Benang merah
+
+Pendapatan diakui saat janji dipenuhi dan beban pajak saat laba diakui, bukan saat kas berpindah. Akibatnya laba bisa tinggi sementara kas menipis, atau sebaliknya, seperti pajak 520 yang dibayar padahal bebannya 270. Laporan mana yang menunjukkan dari mana kas sebenarnya datang dan ke mana perginya? Lanjutkan ke [[laporan-arus-kas]].

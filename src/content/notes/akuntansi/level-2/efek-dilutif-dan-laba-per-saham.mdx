@@ -1,0 +1,288 @@
+---
+title: "Efek Dilutif, Pembayaran Berbasis Saham & Laba per Saham"
+icon: ➗
+subject: akuntansi
+module: akt-2
+order: 16
+part: c
+summary: "Laba per saham adalah angka yang paling sering dikutip investor dan menjadi dasar rasio harga terhadap laba. Catatan ini membahas laba per saham dasar (laba yang diatribusikan ke pemegang saham biasa dibagi rata-rata tertimbang saham beredar, termasuk penyesuaian retrospektif untuk pemecahan saham, dividen saham, dan unsur bonus HMETD), laba per saham dilusian (metode saham treasuri untuk opsi, metode jika dikonversi untuk obligasi konversi, urutan dan uji antidilusi), pemisahan obligasi konversi menjadi liabilitas dan ekuitas (PSAK 232), serta dasar pembayaran berbasis saham kepada karyawan (PSAK 102 / IFRS 2)."
+tags: [menengah, laba per saham, PSAK 233, IAS 33, efek dilutif, opsi saham, MESOP, obligasi konversi, PSAK 232, pembayaran berbasis saham, PSAK 102, IFRS 2, HMETD, rights issue, PER]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1934, label: 'Graham dan Dodd mempopulerkan analisis harga terhadap laba dalam Security Analysis' }
+  - { year: 1969, label: 'APB Opinion 15 di Amerika Serikat mewajibkan laba per saham primer dan dilusian penuh' }
+  - { year: 1997, label: 'IAS 33 dan SFAS 128 diterbitkan bersamaan: konsep laba per saham dasar dan dilusian diselaraskan secara global' }
+  - { year: 2004, label: 'IFRS 2 mewajibkan opsi saham karyawan dibebankan pada nilai wajar, setelah perdebatan panjang pasca skandal dot-com' }
+  - { year: 2024, label: 'Penomoran baru: PSAK 233 (laba per saham) dan PSAK 102 (pembayaran berbasis saham)' }
+sources:
+  - { title: 'PSAK 233 / IAS 33: Laba per Saham', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 232 / IAS 32: Instrumen Keuangan: Penyajian', author: 'DSAK IAI / IASB', note: 'Instrumen majemuk.' }
+  - { title: 'PSAK 102 / IFRS 2: Pembayaran Berbasis Saham', author: 'DSAK IAI / IASB' }
+  - { title: 'Security Analysis', author: 'Benjamin Graham & David Dodd', year: 1934 }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab dilutive securities and earnings per share.' }
+cards:
+  - q: Bagaimana rumus laba per saham dasar?
+    a: '(Laba yang diatribusikan kepada pemilik entitas induk − dividen saham preferen yang menjadi hak periode itu) ÷ **rata-rata tertimbang** jumlah saham biasa yang beredar selama periode.'
+  - q: Bagaimana pemecahan saham dan dividen saham diperlakukan dalam rata-rata tertimbang?
+    a: 'Diterapkan **retrospektif** seolah-olah terjadi pada awal periode paling awal yang disajikan, termasuk jika terjadi setelah tanggal neraca tetapi sebelum laporan diotorisasi, karena tidak ada sumber daya baru yang masuk.'
+  - q: Apa itu metode saham treasuri untuk opsi dan waran?
+    a: 'Diasumsikan opsi dieksekusi dan kas hasil eksekusi dipakai **membeli kembali saham pada harga pasar rata-rata**. Tambahan saham = jumlah opsi − (kas hasil eksekusi ÷ harga pasar rata-rata). Opsi hanya dilutif jika harga eksekusi **di bawah** harga pasar rata-rata.'
+  - q: Apa itu metode jika dikonversi untuk obligasi konversi?
+    a: 'Diasumsikan obligasi dikonversi pada awal periode (atau saat diterbitkan jika lebih akhir): **pembilang** ditambah beban bunga setelah pajak, **penyebut** ditambah saham hasil konversi.'
+  - q: Apa itu efek antidilutif dan bagaimana urutan memasukkan efek berpotensi saham biasa?
+    a: 'Efek yang jika dimasukkan **menaikkan** laba per saham (atau menurunkan rugi per saham); tidak dimasukkan. Efek dimasukkan berurutan dari yang **paling dilutif** (laba tambahan per saham tambahan paling kecil) ke yang paling tidak dilutif.'
+  - q: Bagaimana obligasi konversi dicatat saat diterbitkan?
+    a: 'Dipisah: **komponen liabilitas** = nilai kini arus kas pada suku bunga obligasi serupa tanpa hak konversi; **komponen ekuitas** = sisa hasil penerbitan. Komponen ekuitas tidak diukur ulang.'
+  - q: Bagaimana opsi saham karyawan yang diselesaikan dengan instrumen ekuitas diukur menurut PSAK 102?
+    a: 'Pada **nilai wajar opsi pada tanggal pemberian** (*grant date*), diakui sebagai beban selama **periode vesting** dengan kredit ke ekuitas. Tidak diukur ulang untuk perubahan harga saham; hanya disesuaikan untuk estimasi jumlah opsi yang akan vest karena kondisi jasa.'
+feynman: Jelaskan kepada investor ritel kenapa laba PT Kopi Senja Nusantara 2030 naik 407% tetapi laba per sahamnya hanya naik 377%, dan kenapa ada dua angka laba per saham di laporan laba rugi.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **rata-rata tertimbang saham beredar**, termasuk penerbitan, pembelian kembali, pemecahan saham, dividen saham, dan HMETD.
+- Menghitung **laba per saham dasar** termasuk dampak saham preferen.
+- Memisahkan **obligasi konversi** menjadi komponen liabilitas dan ekuitas, dan mencatat konversinya.
+- Mencatat **opsi saham karyawan** menurut PSAK 102.
+- Menghitung **laba per saham dilusian** dengan metode saham treasuri dan metode jika dikonversi, termasuk urutan dan uji antidilusi.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Laba PT Kopi Senja Nusantara 2029 Rp947 juta. Saham beredar akhir tahun 50 juta. Apakah laba per sahamnya Rp18,94?
+2. Perusahaan memecah setiap saham menjadi dua pada Februari 2031, sebelum laporan 2030 terbit. Apakah laba per saham 2030 ikut berubah?
+3. Opsi karyawan dengan harga eksekusi Rp1.200 ketika harga saham Rp1.000. Apakah opsi itu mengurangi laba per saham dilusian?
+</Callout>
+
+## 📜 Asal-usul: satu angka untuk satu saham
+
+Ketika saham mulai dimiliki publik secara luas pada awal abad ke-20, investor butuh cara membandingkan perusahaan yang ukurannya sangat berbeda. **Benjamin Graham dan David Dodd** dalam *Security Analysis* (1934) mengajarkan menilai saham dengan kelipatan **laba per saham** rata-rata beberapa tahun. Angka itu kemudian menjadi pusat analisis pasar: rasio harga terhadap laba (**PER**), target laba analis, dan bonus manajemen.
+
+Masalahnya, banyak perusahaan pada 1960-an menerbitkan **obligasi konversi dan waran** dalam gelombang merger konglomerat. Laba per saham tampak tinggi karena saham baru belum benar-benar diterbitkan, padahal pemegang efek itu bisa mengubahnya menjadi saham kapan saja. Amerika Serikat merespons dengan **APB Opinion 15 (1969)**, yang mewajibkan angka laba per saham "dilusian penuh". Aturannya rumit dan berbeda dari negara lain sampai **1997**, ketika IASC menerbitkan **IAS 33** dan FASB menerbitkan **SFAS 128** dengan konsep yang sama: laba per saham **dasar** dan **dilusian**.
+
+Perdebatan lain terjadi soal **opsi saham karyawan**. Pada 1990-an, perusahaan teknologi memberikan opsi besar-besaran tanpa mencatat beban apa pun, sehingga laba tampak tinggi. Upaya FASB mewajibkan pembebanan pada 1994 gagal karena tekanan politik. Setelah skandal Enron dan dot-com, **IFRS 2 (2004)** akhirnya mewajibkan opsi dibebankan pada nilai wajar.
+
+## Laba per saham dasar
+
+> **Laba per saham dasar** = (laba yang diatribusikan ke pemilik entitas induk − dividen preferen) ÷ rata-rata tertimbang saham biasa beredar
+
+**Pembilang:**
+- Di laporan konsolidasian, laba yang dipakai adalah bagian **pemilik entitas induk**, bukan kepentingan nonpengendali.
+- **Saham preferen kumulatif**: dikurangi dividen periode itu **walaupun belum diumumkan**.
+- **Saham preferen nonkumulatif**: dikurangi dividen yang **diumumkan** untuk periode itu.
+- Saham preferen yang diklasifikasikan sebagai **liabilitas** ([[ekuitas]]): "dividennya" sudah menjadi beban bunga, jadi tidak dikurangkan lagi.
+
+**Penyebut:** saham diperhitungkan sejak tanggal imbalannya **dapat ditagih** (biasanya tanggal penerbitan), dan saham treasuri dikeluarkan sejak dibeli.
+
+### Contoh 2029: tahun IPO
+
+Sebelum IPO, PT Kopi Senja Nusantara memiliki **30 juta** saham (modal saham Rp3.000 juta, nominal Rp100). Pada **1 Maret 2029** diterbitkan **20 juta** saham baru. Laba 2029 **Rp947,07 juta** ([[studi-kasus-tutup-buku-tahunan]]).
+
+| Periode | Saham beredar | Bobot | Tertimbang |
+|---|---|---|---|
+| 1 Jan – 28 Feb | 30 juta | 2/12 | 5,000 juta |
+| 1 Mar – 31 Des | 50 juta | 10/12 | 41,667 juta |
+| **Rata-rata tertimbang** | | | **46,667 juta** |
+
+Laba per saham dasar 2029 = 947,07 ÷ 46,667 = **Rp20,29**.
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Rp18,94 memakai saham akhir tahun. Dana IPO baru masuk Maret, sehingga laba Januari–Februari dihasilkan oleh 30 juta saham. Rata-rata tertimbang mencocokkan laba dengan modal yang benar-benar tersedia sepanjang tahun.
+
+### Contoh 2030: saham treasuri
+
+Data dari [[ekuitas]]: laba 2030 **Rp4.800 juta**; 1 Agustus 2030 dibeli kembali **1 juta** saham; 1 Desember 2030 dijual kembali **600.000** saham treasuri.
+
+| Periode | Saham beredar | Bobot | Tertimbang |
+|---|---|---|---|
+| 1 Jan – 31 Jul | 50,0 juta | 7/12 | 29,167 juta |
+| 1 Agu – 30 Nov | 49,0 juta | 4/12 | 16,333 juta |
+| 1 Des – 31 Des | 49,6 juta | 1/12 | 4,133 juta |
+| **Rata-rata tertimbang** | | | **49,633 juta** |
+
+Laba per saham dasar 2030 = 4.800 ÷ 49,633 = **Rp96,71**, naik **377%** dari Rp20,29, sedangkan laba naik **407%**. Selisihnya karena rata-rata saham 2030 lebih besar (efek penuh setahun dari saham IPO).
+
+### Penyesuaian retrospektif tanpa sumber daya baru
+
+| Peristiwa | Perlakuan |
+|---|---|
+| **Pemecahan saham**, penggabungan saham | Seolah-olah terjadi sejak awal periode paling awal yang disajikan; angka pembanding disajikan kembali |
+| **Dividen saham, saham bonus** | Sama |
+| Peristiwa di atas yang terjadi **setelah tanggal neraca** tetapi sebelum otorisasi | **Tetap** disesuaikan, dan diungkapkan |
+| **HMETD** (*rights issue*) dengan harga di bawah pasar | Mengandung **unsur bonus**: saham sebelum HMETD dikalikan faktor penyesuaian |
+
+Jawaban "Tebak dulu" nomor 2: **ya**. Pemecahan 1:2 pada Februari 2031 membuat laba per saham 2030 disajikan **Rp48,36** (4.800 ÷ 99,267 juta), dan pembanding 2029 menjadi Rp10,15. Tidak ada uang baru yang masuk, sehingga menyajikan angka lama dengan jumlah saham lama akan membuat perbandingan antarperiode menyesatkan.
+
+**Faktor HMETD** = nilai wajar per saham sesaat sebelum pelaksanaan hak (*cum-rights*) ÷ **harga teoretis ex-rights** (TERP). Contohnya ada di latihan tingkat 3. HMETD sangat umum di pasar modal Indonesia, terutama untuk bank yang memperkuat permodalan.
+
+<Recall q="Kenapa penerbitan saham IPO dihitung tertimbang waktu, sedangkan pemecahan saham disesuaikan seolah sejak awal?">
+IPO membawa **sumber daya baru** (kas) yang baru menghasilkan laba sejak diterima, sehingga sahamnya diberi bobot sesuai waktu. Pemecahan saham **tidak** membawa sumber daya apa pun; ia hanya mengubah jumlah potongan kue yang sama. Agar laba per saham antarperiode bisa dibandingkan, semua periode disajikan dengan jumlah potongan baru.
+</Recall>
+
+## Efek berpotensi saham biasa
+
+Instrumen yang bisa memberi pemegangnya hak atas saham biasa: **opsi dan waran**, **obligasi konversi**, **saham preferen konversi**, **saham kontinjensi** (diterbitkan jika target tertentu tercapai), dan kontrak yang dapat diselesaikan dengan saham. Sebelum menghitung dilusi, kita perlu memahami cara mencatat dua yang paling umum.
+
+### Obligasi konversi: instrumen majemuk (PSAK 232)
+
+Pada **1 Januari 2030**, PT Kopi Senja Nusantara menerbitkan **obligasi konversi** Rp5.000 juta, 5 tahun, kupon **5%** dibayar setiap akhir tahun. Setiap Rp1.250 nominal dapat dikonversi menjadi 1 saham, sehingga konversi penuh menghasilkan **4 juta saham**. Obligasi serupa **tanpa** hak konversi memberi imbal hasil **9%**.
+
+- Komponen liabilitas = 250 × faktor anuitas (9%, 5) + 5.000 × faktor nilai kini (9%, 5) = 250 × 3,8897 + 5.000 × 0,6499 = **4.222,07**
+- Komponen ekuitas = 5.000 − 4.222,07 = **777,93**
+
+<Jurnal date="1 Jan 2030" title="Penerbitan obligasi konversi (Rp juta)" rows={[['Kas', 5000, 0], ['Liabilitas obligasi konversi', 0, 4222.07], ['Ekuitas: opsi konversi obligasi', 0, 777.93]]} note="Biaya transaksi, jika ada, dialokasikan ke kedua komponen secara proporsional." />
+
+| Tahun | Saldo awal | Beban bunga 9% | Kupon 5% | Saldo akhir |
+|---|---|---|---|---|
+| 2030 | 4.222,07 | 379,99 | 250,00 | 4.352,06 |
+| 2031 | 4.352,06 | 391,69 | 250,00 | 4.493,74 |
+| 2032 | 4.493,74 | 404,44 | 250,00 | 4.648,18 |
+| 2033 | 4.648,18 | 418,34 | 250,00 | 4.816,51 |
+| 2034 | 4.816,51 | 433,49 | 250,00 | 5.000,00 |
+
+Pemisahan ini membuat beban bunga mencerminkan biaya pinjaman sebenarnya (9%), bukan kupon murah (5%) yang "dibayar" investor dengan menerima hak konversi.
+
+**Konversi.** Jika seluruh obligasi dikonversi pada 31 Desember 2032, nilai tercatat liabilitas dan komponen ekuitas dipindahkan ke modal saham dan agio, **tanpa laba atau rugi**:
+
+<Jurnal date="31 Des 2032" title="Konversi obligasi menjadi saham (Rp juta)" rows={[['Liabilitas obligasi konversi', 4648.18, 0], ['Ekuitas: opsi konversi obligasi', 777.93, 0], ['Modal saham (4 juta × Rp100)', 0, 400], ['Agio saham', 0, 5026.11]]} />
+
+### Opsi saham karyawan (PSAK 102)
+
+Pada **1 Januari 2030**, PT Kopi Senja Nusantara memberikan program **MESOP** (*management and employee stock option program*): **2 juta opsi** dengan harga eksekusi **Rp1.200**, vesting setelah karyawan bekerja **3 tahun**. Nilai wajar opsi pada tanggal pemberian, dihitung dengan model Black-Scholes atau binomial, **Rp300** per opsi. Perusahaan memperkirakan seluruh opsi akan vest.
+
+- Nilai wajar total = 2 juta × Rp300 = **Rp600 juta**, dibebankan selama 3 tahun → **Rp200 juta** per tahun.
+
+<Jurnal date="31 Des 2030" title="Beban opsi saham karyawan (Rp juta)" rows={[['Beban gaji: pembayaran berbasis saham', 200, 0], ['Ekuitas: cadangan pembayaran berbasis saham', 0, 200]]} note="Tidak diukur ulang walaupun harga saham berubah. Jika estimasi karyawan yang keluar sebelum vesting berubah, beban kumulatif disesuaikan." />
+
+<Jurnal date="2033" title="Eksekusi seluruh opsi setelah vesting" rows={[['Kas (2 juta × Rp1.200)', 2400, 0], ['Ekuitas: cadangan pembayaran berbasis saham', 600, 0], ['Modal saham (2 juta × Rp100)', 0, 200], ['Agio saham', 0, 2800]]} />
+
+**Kondisi vesting.** Kondisi **jasa** dan kondisi kinerja **nonpasar** (misalnya target laba) memengaruhi jumlah opsi yang diperkirakan vest; beban disesuaikan. Kondisi **pasar** (misalnya harga saham mencapai Rp2.000) sudah tercermin dalam nilai wajar pada tanggal pemberian; beban tidak dibalik walaupun kondisinya gagal dicapai. Opsi yang **diselesaikan dengan kas** (*share appreciation rights*) adalah liabilitas yang **diukur ulang** setiap tanggal pelaporan.
+
+## Laba per saham dilusian
+
+Laba per saham dilusian menjawab pertanyaan: **berapa laba per saham jika semua efek yang bisa menjadi saham sudah menjadi saham?** Angka ini konservatif dan memperingatkan investor tentang potensi pengenceran.
+
+### Metode saham treasuri (opsi dan waran)
+
+Diasumsikan opsi dieksekusi pada awal periode (atau saat diberikan), dan kas hasil eksekusi dipakai **membeli kembali saham pada harga pasar rata-rata** periode itu. Yang menambah penyebut hanya selisihnya.
+
+Harga pasar rata-rata saham PT KSN 2030: **Rp1.500**.
+- Kas hasil eksekusi = 2 juta × 1.200 = 2.400 → saham yang bisa dibeli kembali = 2.400 ÷ 1.500 = 1,6 juta
+- **Tambahan saham = 2,0 − 1,6 = 0,4 juta**; tambahan laba = 0
+
+Untuk opsi yang belum vest, PSAK 233 mengharuskan "kas hasil eksekusi" juga mencakup **nilai wajar jasa yang masih akan diterima** (beban opsi yang belum diakui). Ini memperkecil tambahan saham; untuk penyederhanaan diabaikan di sini.
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Jika harga eksekusi Rp1.200 di atas harga pasar Rp1.000, kas eksekusi bisa membeli kembali **lebih banyak** saham daripada yang diterbitkan. Opsi itu *out of the money* dan **antidilutif**, sehingga tidak dimasukkan.
+
+### Metode jika dikonversi (obligasi konversi)
+
+Diasumsikan obligasi dikonversi pada awal periode (atau saat diterbitkan):
+- Pembilang **ditambah** beban bunga yang tidak akan terjadi, **setelah pajak**: 379,99 × (1 − 22%) = **296,39**
+- Penyebut **ditambah** saham hasil konversi: **4 juta**
+- Laba tambahan per saham tambahan = 296,39 ÷ 4 = **Rp74,10**
+
+### Urutan dan uji antidilusi
+
+| Efek | Laba tambahan | Saham tambahan | Per saham tambahan | Urutan |
+|---|---|---|---|---|
+| Opsi MESOP | 0 | 0,4 juta | Rp0 | 1 (paling dilutif) |
+| Obligasi konversi | 296,39 | 4,0 juta | Rp74,10 | 2 |
+
+| Langkah | Laba | Saham | Laba per saham | Dilutif? |
+|---|---|---|---|---|
+| Dasar | 4.800,00 | 49,633 juta | Rp96,71 | |
+| + Opsi | 4.800,00 | 50,033 juta | Rp95,94 | Ya (turun) |
+| + Obligasi konversi | 5.096,39 | 54,033 juta | **Rp94,32** | Ya (turun) |
+
+**Laba per saham dilusian 2030 = Rp94,32.** Jika laba per saham tambahan sebuah efek **lebih besar** dari laba per saham pada langkah sebelumnya, efek itu antidilutif dan dilewati. Jika perusahaan **rugi**, semua efek berpotensi saham biasa biasanya antidilutif, sehingga rugi per saham dasar sama dengan dilusian.
+
+<Recall q="Kenapa bunga obligasi konversi ditambahkan ke pembilang setelah pajak, bukan sebelum pajak?">
+Jika obligasi sudah dikonversi, beban bunga 379,99 tidak ada, sehingga laba sebelum pajak naik 379,99. Tetapi laba yang lebih tinggi juga dikenai pajak 22%, sehingga laba bersih hanya naik 296,39. Pembilang laba per saham adalah laba **setelah pajak**.
+</Recall>
+
+### Penyajian
+
+- Entitas yang sahamnya **diperdagangkan di pasar publik** (atau sedang dalam proses) wajib menyajikan laba per saham dasar dan dilusian di **laporan laba rugi**, dengan **keunggulan yang sama**, untuk laba dari operasi yang dilanjutkan dan laba tahun berjalan.
+- Laba per saham dari **operasi yang dihentikan** disajikan di laporan atau catatan.
+- Diungkapkan: rekonsiliasi pembilang dan penyebut, efek yang antidilutif (yang mungkin dilutif di masa depan), dan transaksi saham setelah tanggal neraca.
+- Menurut PSAK 118, entitas boleh menyajikan laba per saham **tambahan** berdasarkan ukuran laba lain hanya di catatan, dengan pembilang yang merupakan ukuran kinerja yang ditentukan manajemen atau subtotal yang diwajibkan.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Investor relations** dan analis mengutip laba per saham dan PER setiap rilis kinerja kuartalan; selisih kecil dari ekspektasi analis bisa menggerakkan harga saham.
+- Tim **HR dan keuangan** merancang MESOP, menunjuk aktuaris atau penilai untuk menghitung nilai wajar opsi, dan menghitung beban per kuartal.
+- **Corporate finance** menimbang obligasi konversi (kupon rendah, tetapi dilusi) dibandingkan obligasi biasa atau HMETD.
+- Di Indonesia, MESOP dan HMETD tunduk pada **peraturan OJK** dan persetujuan RUPS; akuntan memastikan jumlah saham di catatan sesuai daftar pemegang saham dari biro administrasi efek.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memakai saham **akhir tahun** atau rata-rata sederhana, bukan rata-rata tertimbang.
+- Lupa menyajikan kembali laba per saham pembanding setelah **pemecahan saham atau dividen saham**, termasuk yang terjadi setelah tanggal neraca.
+- Memasukkan opsi *out of the money* atau efek **antidilutif** lain ke laba per saham dilusian.
+- Menambahkan bunga obligasi konversi ke pembilang **sebelum pajak**, atau memakai **kupon** padahal beban bunga yang diakui adalah bunga efektif.
+- Lupa mengurangi dividen **saham preferen kumulatif** yang belum diumumkan.
+- Mencatat obligasi konversi seluruhnya sebagai liabilitas, sehingga beban bunga terlalu rendah.
+- **Mengukur ulang** opsi saham yang diselesaikan dengan ekuitas setiap kali harga saham berubah.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** PT Seduh Raya memiliki 12 juta saham pada 1 Januari. Pada 1 April menerbitkan 3 juta saham; pada 1 September membeli kembali 1,2 juta saham treasuri; pada 1 November membagikan dividen saham 10%. Laba tahun berjalan Rp5.600 juta. Hitung rata-rata tertimbang saham dan laba per saham dasar.
+
+<Toggle title="Pembahasan tingkat 1">
+Dividen saham 10% diterapkan retrospektif ke semua periode sebelum 1 November (faktor 1,1).
+
+| Periode | Saham | Faktor | Bobot | Tertimbang |
+|---|---|---|---|---|
+| 1 Jan – 31 Mar | 12,0 juta | 1,1 | 3/12 | 3,300 juta |
+| 1 Apr – 31 Agu | 15,0 juta | 1,1 | 5/12 | 6,875 juta |
+| 1 Sep – 31 Okt | 13,8 juta | 1,1 | 2/12 | 2,530 juta |
+| 1 Nov – 31 Des | 15,18 juta | | 2/12 | 2,530 juta |
+| **Total** | | | | **15,235 juta** |
+
+Laba per saham dasar = 5.600 ÷ 15,235 = **Rp367,57**.
+</Toggle>
+
+**Tingkat 2.** PT Roastery Lereng: laba Rp10.000 juta, rata-rata tertimbang 40 juta saham, tarif pajak 22%. Efek beredar sepanjang tahun:
+- **Saham preferen kumulatif** 10% senilai Rp5.000 juta (ekuitas), dividen tahun ini belum diumumkan; dapat dikonversi menjadi 4 juta saham biasa.
+- **Waran** 3 juta, harga eksekusi Rp1.600; harga pasar rata-rata Rp2.000.
+- **Obligasi konversi**: beban bunga efektif tahun ini Rp900 juta; dapat dikonversi menjadi 5 juta saham.
+
+Hitung laba per saham dasar dan dilusian.
+
+<Toggle title="Pembahasan tingkat 2">
+**Dasar:** (10.000 − 500) ÷ 40 = **Rp237,50**. Dividen preferen kumulatif 500 dikurangkan walaupun belum diumumkan.
+
+**Laba tambahan per saham tambahan:**
+- Waran: tambahan saham = 3 − (3 × 1.600 ÷ 2.000) = 0,6 juta; laba tambahan 0 → Rp0.
+- Obligasi: 900 × 78% = 702 ÷ 5 = Rp140,40.
+- Saham preferen konversi: dividen 500 (tidak ada efek pajak, karena dividen bukan beban) ÷ 4 = Rp125.
+
+Urutan: waran → saham preferen → obligasi.
+
+| Langkah | Laba | Saham | Laba per saham |
+|---|---|---|---|
+| Dasar | 9.500 | 40,0 | 237,50 |
+| + Waran | 9.500 | 40,6 | 233,99 |
+| + Saham preferen | 10.000 | 44,6 | 224,22 |
+| + Obligasi | 10.702 | 49,6 | **215,77** |
+
+Semua dilutif; **laba per saham dilusian Rp215,77**.
+</Toggle>
+
+**Tingkat 3.** PT Kopi Senja Nusantara melakukan **HMETD** pada 1 Juli 2031: setiap 5 saham lama berhak membeli 1 saham baru seharga Rp1.000. Harga saham sesaat sebelum pelaksanaan (*cum-rights*) Rp1.600. Saham beredar sebelum HMETD 50 juta (anggap tidak ada saham treasuri dan pemecahan saham). Laba 2031 Rp6.200 juta; laba per saham dasar 2030 yang dilaporkan sebelumnya Rp96,71.
+a. Hitung TERP dan faktor penyesuaian.
+b. Hitung laba per saham dasar 2031 dan laba per saham 2030 yang disajikan kembali.
+c. Direktur keuangan bertanya kenapa laba per saham 2030 "turun" padahal labanya tidak berubah. Jelaskan.
+
+<Toggle title="Pembahasan tingkat 3">
+**a.** TERP = (5 × 1.600 + 1 × 1.000) ÷ 6 = 9.000 ÷ 6 = **Rp1.500**. Faktor = 1.600 ÷ 1.500 = **1,0667**.
+
+**b.** Saham baru = 50 ÷ 5 = 10 juta.
+- Rata-rata tertimbang 2031 = 50 × 1,0667 × 6/12 + 60 × 6/12 = 26,667 + 30 = **56,667 juta**.
+- Laba per saham dasar 2031 = 6.200 ÷ 56,667 = **Rp109,41**.
+- Laba per saham 2030 disajikan kembali = 96,71 ÷ 1,0667 = **Rp90,67**.
+
+**c.** HMETD di bawah harga pasar sama dengan gabungan dua transaksi: penerbitan saham pada **harga pasar** (yang membawa kas baru) dan **dividen saham gratis** (unsur bonus). Unsur bonus tidak membawa sumber daya baru, sehingga seperti pemecahan saham, diterapkan retrospektif ke semua periode. Laba 2030 tidak berubah; yang berubah adalah jumlah "potongan kue" agar perbandingan 2030 dan 2031 setara. Kenaikan laba per saham yang sebenarnya adalah 90,67 → 109,41 (+20,7%), bukan 96,71 → 109,41 (+13,1%).
+</Toggle>
+
+## Benang merah
+
+Ekuitas, efek konversi, dan opsi saham melengkapi sisi kanan neraca dari sudut **penerbit**. Tetapi PT Kopi Senja Nusantara juga memegang instrumen yang diterbitkan pihak lain: dana IPO ditempatkan di obligasi pemerintah, reksa dana, dan saham perusahaan lain. Bagaimana investor mencatat instrumen keuangan itu? Lanjutkan ke [[investasi-instrumen-keuangan]].
