@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+const acts = [
+  { n: 1, title: 'Bulan Pertama', company: 'Kedai Kopi Senja (usaha perorangan)', role: 'Staf Akuntansi Junior', topics: 'Jurnal umum, buku besar, neraca saldo, penyesuaian, laporan keuangan', href: '/simulasi/kopi-senja-1', ready: true },
+  { n: 2, title: 'Menjadi PT & Buka Cabang', company: 'PT Kopi Senja Nusantara', role: 'Staf Akuntansi', topics: 'Pendirian PT & ekuitas saham, persediaan perpetual, aset tetap, payroll & PPh 21, PPN & faktur pajak, rekonsiliasi bank' },
+  { n: 3, title: 'Pabrik Roasting', company: 'PT Kopi Senja Nusantara', role: 'Akuntan Senior', topics: 'Akuntansi biaya, HPP produksi, job order vs process costing, CVP, anggaran' },
+  { n: 4, title: 'Ekspor ke Jepang', company: 'PT Kopi Senja Nusantara', role: 'Supervisor Akuntansi', topics: 'Transaksi valas, pinjaman bank & covenant, pajak tangguhan, sewa (PSAK 116)' },
+  { n: 5, title: 'Akuisisi', company: 'Grup Kopi Senja', role: 'Manajer Akuntansi', topics: 'Kombinasi bisnis, goodwill, laporan konsolidasian, eliminasi transaksi antar-perusahaan' },
+  { n: 6, title: 'Menuju IPO', company: 'PT Kopi Senja Tbk', role: 'CFO', topics: 'Audit eksternal, IFRS penuh, tata kelola, prospektus, analisis & valuasi, kasus fraud' },
+];
+---
+<Base title="Kantor Simulasi" crumbs={[{ label: '🏢 Kantor Simulasi' }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:860px">
+      <span class="page-icon">🏢</span>
+      <h1 class="page-title">Kantor Simulasi</h1>
+      <p class="page-lede">
+        Fase <strong>Mainkan</strong> dari TANAM. Kamu bekerja di perusahaan fiktif yang tumbuh dari kedai kopi kecil sampai siap melantai di bursa.
+        Setiap babak membuka konsep baru tepat saat bisnisnya membutuhkannya, dan jabatanmu naik setiap kali lulus penilaian kinerja.
+      </p>
+      <div class="callout yellow">
+        <div class="callout-icon">☕</div>
+        <div class="callout-body">
+          <div class="callout-title">Cara kerja</div>
+          Dokumen sumber (nota, faktur, mutasi bank, email atasan, chat pemilik) masuk ke inbox. Kamu menjurnal setiap dokumen. Sistem memeriksa, memberi umpan balik spesifik, lalu memposting ke buku besar. Neraca saldo dan laporan keuangan tersusun otomatis dari jurnal<em>mu</em>. Di akhir babak ada penilaian kinerja.
+        </div>
+      </div>
+      <h2 class="section-title">Alur karier <small>6 babak</small></h2>
+      <div class="tl">
+        {acts.map((a) => (
+          <div class="tl-item">
+            <div class="tl-year">BABAK {a.n} · {a.role.toUpperCase()}</div>
+            {a.ready ? (
+              <a class="card" href={a.href} style="margin-top:6px">
+                <div class="card-title">☕ {a.title} <span class="chip c-green" style="margin-left:6px">Tersedia</span></div>
+                <p class="card-text">{a.company}</p>
+                <div class="card-meta"><span>{a.topics}</span></div>
+              </a>
+            ) : (
+              <div class="card planned" style="margin-top:6px">
+                <div class="card-title" style="color:var(--text-2)">🔒 {a.title}</div>
+                <p class="card-text">{a.company}</p>
+                <div class="card-meta"><span>{a.topics}</span></div>
+              </div>
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</Base>

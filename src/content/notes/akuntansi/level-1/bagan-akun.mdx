@@ -1,0 +1,191 @@
+---
+title: Bagan Akun (Chart of Accounts)
+icon: 🗂️
+subject: akuntansi
+module: akt-1
+order: 4
+summary: Daftar akun beserta kodenya adalah fondasi setiap sistem akuntansi. Cara merancangnya, logika penomoran, akun kontra, akun kontrol dan buku pembantu, sampai bagan akun standar di Prancis, Jerman, dan pemerintah Indonesia.
+tags: [fondasi, bagan akun, kode akun, sistem akuntansi]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1927, label: 'Eugen Schmalenbach menerbitkan Kontenrahmen, kerangka bagan akun standar yang memengaruhi praktik Jerman dan Eropa' }
+  - { year: 1947, label: 'Prancis menetapkan Plan Comptable Général, bagan akun nasional yang wajib' }
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 2: chart of accounts.' }
+  - { title: 'Accounting Information Systems', author: 'Marshall B. Romney & Paul J. Steinbart', year: 2021, note: 'Bab tentang pengodean dan desain bagan akun.' }
+  - { title: 'Peraturan Menteri Keuangan tentang Bagan Akun Standar', author: 'Kementerian Keuangan RI', note: 'Rujukan BAS untuk sektor pemerintah pusat.' }
+cards:
+  - q: Apa itu bagan akun (chart of accounts)?
+    a: '**Daftar seluruh akun** yang dipakai sebuah entitas, lengkap dengan **kode/nomor**, nama, dan pengelompokannya. Bagan akun menentukan bagaimana transaksi diklasifikasikan dan laporan disusun.'
+  - q: Jelaskan logika penomoran akun yang umum (digit pertama).
+    a: '**1** Aset, **2** Liabilitas, **3** Ekuitas, **4** Pendapatan, **5** Beban (kadang 5 untuk harga pokok penjualan dan **6** untuk beban operasional, **7–8** untuk pendapatan/beban lain-lain). Digit berikutnya merinci subkelompok, misalnya 11 aset lancar, 12 aset tidak lancar.'
+  - q: Kenapa kode akun diberi celah (misalnya 1-101, 1-102, lalu 1-110)?
+    a: 'Agar **akun baru bisa disisipkan** di posisi yang logis tanpa mengubah kode akun lama. Mengubah kode setelah sistem berjalan sangat mahal, karena laporan historis dan integrasi sistem bergantung padanya.'
+  - q: Apa beda akun kontrol (buku besar) dan buku pembantu?
+    a: '**Akun kontrol** (misalnya Piutang Usaha di buku besar) menampung **total**. **Buku pembantu** (subsidiary ledger) merinci per pelanggan atau pemasok. Jumlah semua saldo buku pembantu harus **sama** dengan saldo akun kontrol.'
+  - q: Apa prinsip "cukup rinci, tapi tidak berlebihan" dalam merancang bagan akun?
+    a: 'Akun harus cukup rinci untuk **kebutuhan laporan, pajak, dan keputusan manajemen**, tapi tidak terlalu banyak sampai membingungkan dan rawan salah posting. Rincian tambahan (per proyek, cabang, departemen) sebaiknya memakai **dimensi atau segmen** di sistem, bukan akun baru.'
+  - q: Apa itu Bagan Akun Standar (BAS) dalam konteks Indonesia?
+    a: 'Bagan akun **seragam untuk sektor pemerintah** yang ditetapkan Kementerian Keuangan, agar pencatatan APBN dan laporan keuangan pemerintah konsisten. Untuk perusahaan swasta, tidak ada bagan akun nasional yang diwajibkan; setiap entitas merancang sendiri sesuai kebutuhan dan SAK.'
+feynman: Kenapa merancang bagan akun yang buruk di awal bisa menyusahkan perusahaan bertahun-tahun kemudian? Jelaskan dengan contoh.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan fungsi bagan akun dan logika penomorannya.
+- Merancang bagan akun sederhana untuk usaha kecil.
+- Memahami akun kontra, akun kontrol, buku pembantu, dan dimensi/segmen di sistem ERP.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Perusahaan dengan 50 cabang: sebaiknya punya 50 akun "Pendapatan Cabang X" atau satu akun Pendapatan dengan penanda cabang?
+2. Kenapa kode akun Kas biasanya diawali angka 1?
+3. Apakah semua perusahaan di Indonesia wajib memakai daftar akun yang sama?
+</Callout>
+
+## 📜 Asal-usul: dari halaman buku besar ke kerangka nasional
+
+Di buku besar pedagang Venesia, setiap akun menempati **halamannya sendiri**. Nomor halaman itulah "kode akun" pertama: di jurnal, pedagang menulis nomor halaman buku besar tempat transaksi diposting. Kolom **"Ref"** di jurnal modern adalah sisa dari kebiasaan ini.
+
+Ketika perusahaan membesar dan akuntansi industri berkembang, para akademisi Eropa mulai menyusun **kerangka bagan akun standar**:
+
+- Di Jerman, **Eugen Schmalenbach** menerbitkan ***Kontenrahmen*** (1927), kerangka akun berbasis sepuluh kelas (0–9) yang menyusun akun mengikuti alur proses bisnis. Kerangka sejenis kemudian dipakai luas di Jerman.
+- Di Prancis, ***Plan Comptable Général*** (bagan akun umum) ditetapkan secara nasional pada **1947** dan menjadi **wajib** bagi perusahaan. Akarnya bahkan sudah ada pada rancangan 1942. Hingga hari ini, akuntan Prancis tahu bahwa akun kelas 6 adalah beban dan kelas 7 adalah pendapatan, di perusahaan mana pun.
+- Di negara-negara Anglo-Saxon seperti Inggris dan AS, bagan akun **tidak distandarkan** oleh negara. Setiap perusahaan merancang sendiri, dan standar akuntansi hanya mengatur **apa yang disajikan**, bukan **bagaimana akunnya diberi kode**.
+
+Indonesia mengikuti model kedua untuk sektor swasta. Untuk **sektor pemerintah**, Kementerian Keuangan menetapkan **Bagan Akun Standar (BAS)** agar pencatatan APBN di seluruh kementerian dan lembaga seragam.
+
+## Apa itu bagan akun?
+
+**Bagan akun** adalah daftar seluruh akun yang dipakai sebuah entitas, lengkap dengan **kode**, **nama**, **kelompok**, dan biasanya **saldo normal**. Ia adalah "kamus" pembukuan: setiap transaksi harus diterjemahkan ke dalam akun-akun yang ada di daftar ini.
+
+Bagan akun menentukan:
+
+- **Bagaimana transaksi diklasifikasikan.** Pembelian cup plastik: Perlengkapan atau Beban Perlengkapan?
+- **Bagaimana laporan keuangan tersusun.** Urutan dan pengelompokan akun mengikuti urutan pos di laporan.
+- **Informasi apa yang bisa dianalisis.** Kalau tidak ada akun "Beban Pemasaran Digital", kamu tidak akan pernah tahu berapa biaya iklan online-mu.
+
+## Logika penomoran
+
+Pola penomoran yang paling umum di Indonesia (dan di banyak buku teks):
+
+| Digit pertama | Kelompok | Saldo normal |
+|---|---|---|
+| **1** | Aset | Debit |
+| **2** | Liabilitas | Kredit |
+| **3** | Ekuitas | Kredit |
+| **4** | Pendapatan | Kredit |
+| **5** | Beban (atau Harga Pokok Penjualan) | Debit |
+| **6** | Beban operasional (pada sebagian perusahaan) | Debit |
+| **7–8** | Pendapatan dan beban lain-lain | — |
+
+Urutan ini **mengikuti urutan laporan keuangan**: neraca (aset, liabilitas, ekuitas), lalu laba rugi (pendapatan, beban). Digit-digit berikutnya merinci subkelompok:
+
+```
+1         ASET
+1-1       Aset lancar
+1-101       Kas
+1-102       Piutang Usaha
+1-103       Persediaan
+1-2       Aset tidak lancar
+1-201       Peralatan
+1-202       Akumulasi Penyusutan Peralatan   ← akun kontra
+2         LIABILITAS
+2-101       Utang Usaha
+...
+```
+
+### Prinsip merancang kode
+
+1. **Beri celah.** Jangan langsung 1-101, 1-102, 1-103 tanpa ruang. Gunakan misalnya 1-110, 1-120, 1-130, agar akun baru bisa disisipkan di posisi logis. Mengganti kode setelah sistem berjalan sangat mahal.
+2. **Konsisten panjangnya.** Semua akun detail memakai jumlah digit yang sama, supaya sistem bisa mengurutkan dan merangkum dengan benar.
+3. **Satu akun, satu makna.** Hindari akun "Lain-lain" yang menjadi tempat sampah. Kalau saldonya membesar, itu tanda perlu akun baru.
+4. **Cukup rinci untuk tiga kebutuhan**: penyajian laporan sesuai SAK, perhitungan pajak (beberapa beban diperlakukan berbeda secara fiskal), dan keputusan manajemen.
+5. **Jangan berlebihan.** Ratusan akun yang jarang dipakai membuat staf bingung dan salah posting meningkat.
+
+<Recall q="Kenapa urutan kode akun (1 aset, 2 liabilitas, 3 ekuitas, 4 pendapatan, 5 beban) masuk akal?">
+Karena mengikuti **urutan penyajian laporan keuangan**: laporan posisi keuangan (aset, liabilitas, ekuitas), lalu laporan laba rugi (pendapatan, beban). Dengan begitu, neraca saldo yang diurutkan berdasarkan kode langsung tersusun sesuai urutan laporan.
+</Recall>
+
+## Contoh: bagan akun usaha jasa kecil
+
+Bagan akun **Rana Studio** (jasa fotografi) bisa sesederhana ini:
+
+| Kode | Nama akun | Kelompok | Normal |
+|---|---|---|---|
+| 1-110 | Kas | Aset lancar | D |
+| 1-120 | Bank | Aset lancar | D |
+| 1-130 | Piutang Usaha | Aset lancar | D |
+| 1-140 | Perlengkapan | Aset lancar | D |
+| 1-150 | Sewa Dibayar di Muka | Aset lancar | D |
+| 1-210 | Peralatan Fotografi | Aset tetap | D |
+| 1-215 | Akumulasi Penyusutan Peralatan | Kontra aset | **K** |
+| 2-110 | Utang Usaha | Liabilitas | K |
+| 2-120 | Utang Gaji | Liabilitas | K |
+| 2-130 | Pendapatan Diterima di Muka | Liabilitas | K |
+| 3-110 | Modal Rana | Ekuitas | K |
+| 3-120 | Prive Rana | Pengurang ekuitas | **D** |
+| 4-110 | Pendapatan Jasa Foto | Pendapatan | K |
+| 4-120 | Pendapatan Cetak Foto | Pendapatan | K |
+| 5-110 | Beban Gaji | Beban | D |
+| 5-120 | Beban Sewa | Beban | D |
+| 5-130 | Beban Perlengkapan | Beban | D |
+| 5-140 | Beban Penyusutan | Beban | D |
+| 5-150 | Beban Listrik & Internet | Beban | D |
+| 5-190 | Beban Lain-lain | Beban | D |
+
+Bandingkan dengan bagan akun Kedai Kopi Senja di tab **🗂 Bagan Akun** di [kantor simulasi](/simulasi/kopi-senja-1). Usaha dagang dan produksi membutuhkan akun persediaan dan harga pokok yang tidak ada di usaha jasa.
+
+## Akun-akun khusus
+
+### Akun kontra
+
+**Akun kontra** mengurangi akun induknya dan karena itu memiliki **saldo normal yang berlawanan**:
+
+| Akun kontra | Induk | Saldo normal | Kenapa tidak langsung mengurangi induk? |
+|---|---|---|---|
+| Akumulasi Penyusutan | Aset tetap | Kredit | Agar **harga perolehan** asli tetap terlihat |
+| Cadangan Kerugian Penurunan Nilai Piutang | Piutang Usaha | Kredit | Agar jumlah tagihan **bruto** tetap tercatat, sementara estimasi tak tertagih terpisah |
+| Retur dan Potongan Penjualan | Pendapatan | Debit | Agar manajemen bisa memantau **berapa banyak barang dikembalikan** |
+| Prive | Modal | Debit | Agar **pengambilan pemilik** terlacak terpisah |
+
+### Akun kontrol dan buku pembantu
+
+Bayangkan Kedai Kopi Senja punya 200 pelanggan katering. Membuat 200 akun "Piutang PT A", "Piutang PT B" di buku besar akan membuat neraca saldo sepanjang ratusan baris. Solusinya:
+
+- **Akun kontrol** di buku besar: **Piutang Usaha**, satu akun yang menampung total.
+- **Buku pembantu piutang** (*subsidiary ledger*): rincian per pelanggan.
+
+Aturannya: **jumlah seluruh saldo buku pembantu = saldo akun kontrol**. Rekonsiliasi keduanya adalah pekerjaan rutin setiap akhir bulan. Pola yang sama berlaku untuk **utang usaha** (per pemasok), **persediaan** (per barang), dan **aset tetap** (per aset).
+
+<Recall q="Saldo akun kontrol Piutang Usaha Rp50 juta, tapi jumlah buku pembantu per pelanggan hanya Rp48 juta. Apa artinya, dan apa yang harus dilakukan?">
+Ada **selisih Rp2 juta** antara akun kontrol dan rinciannya, tanda ada kesalahan. Misalnya transaksi diposting ke buku besar tapi tidak ke kartu pelanggan, salah jumlah, atau ada jurnal manual langsung ke akun kontrol. Akuntan harus **menelusuri dan merekonsiliasi** sampai keduanya cocok sebelum laporan ditutup.
+</Recall>
+
+### Dimensi dan segmen di sistem modern
+
+Sistem ERP modern tidak menambah akun untuk setiap cabang, proyek, atau produk. Mereka memakai **segmen** atau **dimensi**: satu baris jurnal diberi akun **plus** penanda tambahan.
+
+```
+4-110 · Pendapatan Penjualan  |  Cabang: Bandung  |  Produk: Kopi Susu  |  Kanal: GoFood
+```
+
+Dengan satu akun Pendapatan, manajemen tetap bisa melihat pendapatan per cabang, produk, atau kanal. Inilah jawaban untuk pertanyaan "tebak dulu" nomor 1: **satu akun dengan dimensi cabang** jauh lebih baik daripada 50 akun.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Merancang atau membenahi bagan akun** adalah salah satu pekerjaan awal saat perusahaan memasang software akuntansi atau ERP baru. Keputusan ini akan dirasakan bertahun-tahun.
+- Grup perusahaan biasanya punya **bagan akun grup** yang seragam, dan setiap anak usaha memetakan akunnya ke bagan grup untuk **konsolidasi** (Level 4).
+- Saat diaudit, auditor sering menyoroti akun **"Lain-lain"** yang saldonya besar. Itu tanda klasifikasi yang malas atau ada yang disembunyikan.
+- Untuk pajak, akun beban sering dipisah antara yang **boleh dan tidak boleh dikurangkan** secara fiskal (misalnya sumbangan atau natura tertentu), agar **rekonsiliasi fiskal** lebih mudah.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Membuat akun untuk setiap hal kecil.** Lebih baik pakai dimensi atau keterangan.
+- **Akun "Lain-lain" yang membengkak.** Setiap akhir bulan, periksa isinya dan pindahkan ke akun yang tepat.
+- **Mengganti nama akun dengan makna berbeda di tengah tahun.** Data historis menjadi tidak bisa dibandingkan.
+- **Menganggap bagan akun adalah laporan keuangan.** Bagan akun adalah daftar, sedangkan laporan adalah hasil pengelompokan saldo akun-akun itu.
+</Callout>
+
+## Benang merah
+
+Kamu kini punya "kamus" (bagan akun) dan "tata bahasa" (debit-kredit). Saatnya melihat gambaran besarnya: urutan langkah yang dijalani setiap akuntan, setiap periode, dari dokumen sampai laporan. Lanjutkan ke [[siklus-akuntansi]].

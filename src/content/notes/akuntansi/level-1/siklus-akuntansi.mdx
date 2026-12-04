@@ -1,0 +1,159 @@
+---
+title: Siklus Akuntansi
+icon: 🔄
+subject: akuntansi
+module: akt-1
+order: 5
+summary: Peta seluruh perjalanan, dari dokumen sumber sampai laporan keuangan dan tutup buku. Sepuluh langkah yang dijalani setiap akuntan setiap periode, dan seperti apa wujudnya di kantor modern sebagai month-end close.
+tags: [fondasi, siklus akuntansi, tutup buku, month-end close]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 2–4: siklus akuntansi lengkap.' }
+  - { title: 'Particularis de computis et scripturis (dalam Summa)', author: 'Luca Pacioli', year: 1494, note: 'Inventarisasi, memoriale, jurnal, buku besar, neraca saldo, penutupan.' }
+cards:
+  - q: Sebutkan langkah-langkah siklus akuntansi secara berurutan.
+    a: '1) Analisis transaksi dari **dokumen sumber**, 2) **Jurnal**, 3) **Posting** ke buku besar, 4) **Neraca saldo** (sebelum penyesuaian), 5) **Jurnal penyesuaian**, 6) Neraca saldo **setelah penyesuaian**, 7) **Laporan keuangan**, 8) **Jurnal penutup**, 9) Neraca saldo **setelah penutupan**. Opsional: kertas kerja dan jurnal pembalik.'
+  - q: Langkah mana yang terjadi sepanjang periode, dan mana yang hanya di akhir periode?
+    a: '**Sepanjang periode:** analisis transaksi, jurnal, posting. **Akhir periode:** neraca saldo, penyesuaian, laporan keuangan, penutupan.'
+  - q: Kenapa jurnal penyesuaian diperlukan?
+    a: 'Karena sebagian peristiwa ekonomi **tidak terpicu oleh dokumen** pada saat terjadinya (misalnya waktu berlalu sehingga sewa terpakai, aset menyusut, gaji terutang). Penyesuaian memastikan pendapatan dan beban tercatat di **periode yang tepat** (basis akrual).'
+  - q: Apa yang dimaksud month-end close di perusahaan modern?
+    a: 'Proses **tutup buku bulanan**: memastikan semua transaksi tercatat, melakukan rekonsiliasi (bank, piutang, utang, persediaan), membuat penyesuaian dan akrual, menelaah, lalu menerbitkan laporan keuangan bulanan. Banyak perusahaan menargetkan selesai dalam beberapa hari kerja setelah akhir bulan.'
+  - q: Apa tujuan neraca saldo setelah penutupan (post-closing trial balance)?
+    a: 'Memastikan **akun-akun nominal (pendapatan, beban, prive) sudah bersaldo nol** dan buku siap memulai periode baru, dengan hanya akun riil (aset, liabilitas, ekuitas) yang bersaldo, dan debit = kredit.'
+feynman: Ceritakan perjalanan sebuah nota pembelian dari saat diterima sampai angkanya muncul di laporan keuangan.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menyebutkan dan mengurutkan langkah-langkah siklus akuntansi.
+- Menjelaskan tujuan setiap langkah dan kaitannya satu sama lain.
+- Membayangkan bagaimana siklus ini berjalan sebagai **tutup buku bulanan** di perusahaan nyata.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Mana yang lebih dulu: jurnal atau buku besar?
+2. Kalau semua transaksi sudah dicatat dari dokumen, kenapa masih perlu langkah "penyesuaian"?
+3. Kenapa akun pendapatan harus "dinolkan" di akhir tahun?
+</Callout>
+
+## 📜 Asal-usul: siklus Venesia yang tak pernah berubah
+
+Lihat lagi sistem yang dijelaskan Luca Pacioli pada 1494 di [[lahirnya-pembukuan-berpasangan]]: inventarisasi, *memoriale* (catatan kasar), *giornale* (jurnal), *quaderno* (buku besar), neraca saldo, lalu penutupan ke akun laba-rugi dan modal.
+
+Lima ratus tahun kemudian, setelah mesin cetak, mesin tik, komputer mainframe, spreadsheet, dan ERP berbasis cloud, **urutannya hampir tidak berubah**. Yang berubah adalah **siapa** yang menjalankan setiap langkah. Dulu juru tulis dengan pena bulu, kini sebagian besar dikerjakan perangkat lunak. Logikanya tetap logika Venesia.
+
+## Peta besar
+
+```
+  SEPANJANG PERIODE                         AKHIR PERIODE
+  ─────────────────                         ─────────────
+  ① Dokumen sumber                          ④ Neraca saldo
+       │  dianalisis                              │
+  ② Jurnal umum                             ⑤ Jurnal penyesuaian
+       │  diposting                               │
+  ③ Buku besar  ─────────────────────────▶  ⑥ Neraca saldo setelah penyesuaian
+                                                  │
+                                            ⑦ Laporan keuangan
+                                                  │
+                                            ⑧ Jurnal penutup
+                                                  │
+                                            ⑨ Neraca saldo setelah penutupan
+                                                  │
+                                            (⑩ jurnal pembalik, opsional)
+                                                  ▼
+                                            periode baru dimulai
+```
+
+## Langkah demi langkah
+
+### ① Mengidentifikasi & menganalisis transaksi
+
+Setiap pencatatan berawal dari **dokumen sumber**: nota, faktur, kuitansi, mutasi bank, laporan kasir, kontrak, memo internal. Akuntan menjawab dua pertanyaan: *apakah ini transaksi yang perlu dicatat?* (lihat [[apa-itu-akuntansi]]) dan *apa dampaknya pada persamaan akuntansi?*
+
+### ② Menjurnal
+
+Transaksi dicatat **secara kronologis** dalam **jurnal**, "buku harian" akuntansi, dalam bentuk debit dan kredit. Jurnal menjawab pertanyaan *apa yang terjadi pada tanggal ini?* Detailnya di [[jurnal-umum]].
+
+### ③ Memposting ke buku besar
+
+Setiap baris jurnal dipindahkan ke **akunnya masing-masing** di buku besar. Jurnal mengelompokkan per **waktu**, buku besar mengelompokkan per **akun**. Dari buku besar kita tahu saldo setiap akun, misalnya berapa kas saat ini.
+
+### ④ Menyusun neraca saldo
+
+Daftar **saldo semua akun** pada akhir periode. Fungsinya memastikan **total debit = total kredit**, sekaligus menjadi titik awal penyesuaian. Langkah ③ dan ④ dibahas di [[buku-besar-dan-neraca-saldo]].
+
+### ⑤ Membuat jurnal penyesuaian
+
+Tidak semua peristiwa ekonomi datang bersama dokumen. Waktu berlalu, sehingga sewa yang dibayar di muka terpakai, mesin menyusut, karyawan bekerja tapi belum digaji, dan bunga pinjaman bertambah. **Jurnal penyesuaian** mencatat semua ini agar pendapatan dan beban berada di **periode yang tepat**. Ini jantung basis akrual, dibahas tuntas di [[basis-akrual-dan-penyesuaian]].
+
+### ⑥ Neraca saldo setelah penyesuaian
+
+Neraca saldo disusun ulang setelah penyesuaian. Inilah **bahan baku langsung** laporan keuangan.
+
+### ⑦ Menyusun laporan keuangan
+
+Dari neraca saldo setelah penyesuaian disusun, dalam urutan yang logis:
+
+1. **Laporan laba rugi**: pendapatan − beban = laba.
+2. **Laporan perubahan ekuitas**: modal awal + laba − prive = modal akhir.
+3. **Laporan posisi keuangan (neraca)**: aset = liabilitas + ekuitas (memakai modal akhir dari langkah 2).
+4. **Laporan arus kas** dan **catatan atas laporan keuangan**.
+
+Detailnya di [[laporan-keuangan]].
+
+### ⑧ Jurnal penutup
+
+Akun **pendapatan, beban, dan prive** adalah akun **sementara** (nominal). Mereka mengukur aktivitas **satu periode** saja. Di akhir periode saldonya dipindahkan ke **modal** (atau saldo laba), sehingga periode berikutnya dimulai dari nol. Lihat [[jurnal-penutup]].
+
+### ⑨ Neraca saldo setelah penutupan
+
+Hanya berisi akun **riil** (permanen): aset, liabilitas, ekuitas. Fungsinya memastikan buku sudah "bersih" dan seimbang untuk memulai periode baru.
+
+### ⑩ Jurnal pembalik (opsional)
+
+Di awal periode baru, sebagian akrual tertentu dapat **dibalik** untuk menyederhanakan pencatatan rutin. Banyak perusahaan modern melakukannya otomatis di sistem.
+
+<Recall q="Apa beda fungsi jurnal dan buku besar? Kenapa keduanya dibutuhkan?">
+**Jurnal** mencatat transaksi secara **kronologis**, lengkap dalam satu tempat (semua sisi debit-kredit plus keterangan), sehingga mudah ditelusuri per kejadian. **Buku besar** mengelompokkan per **akun**, sehingga saldo setiap akun bisa diketahui. Tanpa jurnal kita kehilangan jejak transaksi. Tanpa buku besar kita tidak tahu saldo. Auditor menelusuri bolak-balik antara keduanya.
+</Recall>
+
+## Di kantor modern: *month-end close*
+
+Di perusahaan nyata, siklus ini berjalan **setiap bulan** sebagai proses **tutup buku bulanan** (*month-end close*). Langkah ①–③ sebagian besar terjadi otomatis: transaksi penjualan dari sistem kasir, pembelian dari modul procurement, dan gaji dari sistem payroll mengalir ke buku besar. Pekerjaan utama tim akuntansi justru ada di akhir bulan.
+
+Contoh **kalender tutup buku** sebuah perusahaan menengah (H = hari kerja setelah akhir bulan):
+
+| Hari | Kegiatan |
+|---|---|
+| H-2 s.d. H0 | *Cut-off*: pastikan semua faktur, penerimaan barang, dan penjualan bulan ini masuk. Ingatkan departemen lain untuk menyerahkan dokumen |
+| H+1 | **Rekonsiliasi bank**, rekonsiliasi kas kecil, posting transaksi tertunda |
+| H+2 | **Akrual & penyesuaian**: penyusutan, amortisasi biaya dibayar di muka, akrual gaji dan bonus, akrual beban yang fakturnya belum datang |
+| H+2 | Rekonsiliasi **piutang & utang** (buku pembantu vs akun kontrol), stock opname atau rekonsiliasi persediaan |
+| H+3 | Rekonsiliasi **antar-perusahaan** (dalam grup), hitung pajak (PPN, PPh) |
+| H+3 | **Review analitis**: bandingkan dengan bulan lalu dan anggaran, selidiki selisih yang tidak wajar |
+| H+4 | Finalisasi neraca saldo, susun **laporan keuangan bulanan** dan laporan manajemen |
+| H+5 | Presentasi ke manajemen; jurnal pembalik untuk bulan berikutnya |
+
+Perusahaan yang matang bisa menutup buku dalam 3–5 hari kerja, sementara yang prosesnya masih manual bisa butuh 2–3 minggu. Tren terbaru adalah **akuntansi berkelanjutan** (*continuous accounting*): rekonsiliasi dan akrual dikerjakan setiap hari atau minggu, sehingga beban akhir bulan berkurang.
+
+Di akhir tahun, proses ini menjadi **tutup buku tahunan** yang lebih berat, lalu dilanjutkan dengan **audit** oleh akuntan publik untuk perusahaan yang diwajibkan.
+
+<Callout icon="🏢" color="green" title="Kamu akan mengalaminya">
+Di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1) kamu menjalankan **siklus penuh** untuk Januari 2026:
+- Tab **📥 Inbox** = langkah ① dan ② (dokumen dan jurnal), plus ⑤ (memo penyesuaian dari Mas Dimas).
+- Tab **📚 Buku Besar** = langkah ③, terisi otomatis dari jurnalmu.
+- Tab **⚖️ Neraca Saldo** = langkah ④ dan ⑥.
+- Tab **📊 Laporan Keuangan** = langkah ⑦.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Melompat dari jurnal ke laporan tanpa penyesuaian.** Hasilnya laba yang salah. Ini kesalahan paling umum di usaha kecil.
+- **Menyusun neraca sebelum laporan laba rugi.** Neraca butuh **modal akhir**, yang butuh **laba**. Urutan laporan bukan kebetulan.
+- **Lupa menutup akun nominal.** Pendapatan tahun lalu akan "bocor" ke tahun ini.
+- **Mengira ERP menghapus siklus ini.** ERP mengotomatiskan langkahnya, tapi seseorang tetap harus memahami dan memeriksa setiap tahap. Ketika angka salah, orang yang paham siklusnya yang bisa menemukan sebabnya.
+</Callout>
+
+## Benang merah
+
+Peta sudah di tangan. Sekarang kita masuki setiap langkah secara mendalam, dimulai dari langkah yang paling sering kamu kerjakan: [[jurnal-umum]].

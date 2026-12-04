@@ -1,0 +1,36 @@
+// Pustaka: buku dan sumber yang menjadi fondasi kebun. `level` menunjukkan kapan buku itu paling berguna.
+export type Book = { title: string; author: string; year: number; subject: string; level: string; why: string; kind?: 'buku' | 'standar' | 'jurnal' };
+
+export const library: Book[] = [
+  // Akuntansi — sejarah
+  { subject: 'akuntansi', level: 'Level 0', title: 'Double Entry: How the Merchants of Venice Created Modern Finance', author: 'Jane Gleeson-White', year: 2011, why: 'Kisah pembukuan berpasangan dari Fibonacci, Pacioli, sampai PDB modern. Pintu masuk paling enak dibaca.' },
+  { subject: 'akuntansi', level: 'Level 0', title: 'The Reckoning: Financial Accountability and the Rise and Fall of Nations', author: 'Jacob Soll', year: 2014, why: 'Sejarah 700 tahun yang menunjukkan bahwa negara dan perusahaan bangkit ketika pembukuannya jujur dan runtuh ketika tidak.' },
+  { subject: 'akuntansi', level: 'Level 0', title: 'How Writing Came About', author: 'Denise Schmandt-Besserat', year: 1996, why: 'Teori bahwa tulisan dan bilangan lahir dari token akuntansi Mesopotamia.' },
+  { subject: 'akuntansi', level: 'Level 0', title: 'Ancient Double-Entry Bookkeeping (terjemahan Inggris risalah Pacioli 1494)', author: 'John B. Geijsbeek', year: 1914, why: 'Membaca langsung kata-kata Pacioli. Mengejutkan betapa mirip dengan praktik hari ini.' },
+  { subject: 'akuntansi', level: 'Level 0', title: 'The Rise and Decline of the Medici Bank, 1397–1494', author: 'Raymond de Roover', year: 1963, why: 'Studi klasik tentang bagaimana bank terbesar Eropa abad ke-15 memakai (dan gagal menjaga) pembukuannya.' },
+  { subject: 'akuntansi', level: 'Level 0', title: 'The Merchant of Prato', author: 'Iris Origo', year: 1957, why: 'Kehidupan Francesco Datini, pedagang yang meninggalkan ratusan buku besar dan ratusan ribu surat.' },
+  // Akuntansi — teknis
+  { subject: 'akuntansi', level: 'Level 1', title: 'Accounting Principles / Financial Accounting with IFRS', author: 'Weygandt, Kimmel & Kieso', year: 2018, why: 'Buku teks pengantar standar di banyak universitas. Siklus akuntansi dijelaskan sangat runtut.' },
+  { subject: 'akuntansi', level: 'Level 1', title: 'Conceptual Framework for Financial Reporting', author: 'IASB / IFRS Foundation', year: 2018, kind: 'standar', why: 'Dokumen resmi tentang tujuan laporan keuangan, karakteristik kualitatif, dan definisi elemen. Diadopsi IAI sebagai Kerangka Konseptual Pelaporan Keuangan.' },
+  { subject: 'akuntansi', level: 'Level 2', title: 'Intermediate Accounting: IFRS Edition', author: 'Kieso, Weygandt & Warfield', year: 2020, why: '“Kitab” akuntansi keuangan menengah. Tebal, lengkap, dan menjadi rujukan ujian profesi.' },
+  { subject: 'akuntansi', level: 'Level 2', title: 'Akuntansi Keuangan Menengah Berbasis PSAK', author: 'Dwi Martani dkk.', year: 2016, why: 'Padanan Indonesia yang langsung mengacu ke PSAK, dengan contoh konteks lokal.' },
+  { subject: 'akuntansi', level: 'Level 2', title: 'Standar Akuntansi Keuangan (SAK) Indonesia', author: 'Ikatan Akuntan Indonesia', year: 2024, kind: 'standar', why: 'Sumber primer PSAK dan ISAK. Mulai 2024 penomorannya mengikuti IFRS (mis. PSAK 115 = IFRS 15).' },
+  { subject: 'akuntansi', level: 'Level 3', title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', year: 2015, why: 'Rujukan utama akuntansi biaya dan manajerial: costing, CVP, budgeting, varians.' },
+  { subject: 'akuntansi', level: 'Level 3', title: 'Auditing and Assurance Services', author: 'Arens, Elder & Beasley', year: 2019, why: 'Fondasi audit: risiko, bukti, pengendalian internal, dan opini.' },
+  { subject: 'akuntansi', level: 'Level 3', title: 'Perpajakan Indonesia', author: 'Waluyo', year: 2020, why: 'Pengantar perpajakan Indonesia yang komprehensif (pastikan memakai edisi yang mengikuti UU HPP).' },
+  { subject: 'akuntansi', level: 'Level 4', title: 'Financial Shenanigans', author: 'Howard Schilit dkk.', year: 2018, why: 'Katalog trik manipulasi laporan keuangan dan cara mendeteksinya.' },
+  { subject: 'akuntansi', level: 'Level 4', title: 'The Smartest Guys in the Room', author: 'Bethany McLean & Peter Elkind', year: 2003, why: 'Kisah runtuhnya Enron, kasus yang melahirkan Sarbanes-Oxley.' },
+  // Sains belajar
+  { subject: 'metode', level: 'Fondasi', title: 'Make It Stick: The Science of Successful Learning', author: 'Brown, Roediger & McDaniel', year: 2014, why: 'Ringkasan riset retrieval practice, spacing, interleaving, untuk pembaca umum. Fondasi utama metode TANAM.' },
+  { subject: 'metode', level: 'Fondasi', title: 'Improving Students’ Learning With Effective Learning Techniques', author: 'Dunlosky, Rawson, Marsh, Nathan & Willingham', year: 2013, kind: 'jurnal', why: 'Tinjauan 10 teknik belajar. Hanya practice testing dan distributed practice yang mendapat nilai “high utility”.' },
+  { subject: 'metode', level: 'Fondasi', title: 'Test-Enhanced Learning', author: 'Roediger & Karpicke', year: 2006, kind: 'jurnal', why: 'Eksperimen klasik: menguji diri mengalahkan membaca ulang untuk ingatan jangka panjang.' },
+  { subject: 'metode', level: 'Fondasi', title: 'Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis', author: 'Cepeda, Pashler, Vul, Wixted & Rohrer', year: 2006, kind: 'jurnal', why: 'Meta-analisis efek jeda (spacing): kapan dan seberapa jauh jarak pengulangan yang optimal.' },
+  { subject: 'metode', level: 'Lanjutan', title: 'How We Learn', author: 'Benedict Carey', year: 2014, why: 'Jurnalisme sains tentang memori, lupa, tidur, dan konteks belajar.' },
+  { subject: 'metode', level: 'Lanjutan', title: 'A Mind for Numbers', author: 'Barbara Oakley', year: 2014, why: 'Mode fokus vs mode menyebar, chunking. Sangat relevan untuk ilmu kuantitatif seperti akuntansi.' },
+  { subject: 'metode', level: 'Lanjutan', title: 'Peak: Secrets from the New Science of Expertise', author: 'Anders Ericsson & Robert Pool', year: 2016, why: 'Latihan terarah (deliberate practice): bagaimana orang benar-benar menjadi ahli.' },
+  { subject: 'metode', level: 'Otak kedua', title: 'How to Take Smart Notes', author: 'Sönke Ahrens', year: 2017, why: 'Metode Zettelkasten Niklas Luhmann: catatan atomik yang saling terhubung.' },
+  { subject: 'metode', level: 'Otak kedua', title: 'Building a Second Brain', author: 'Tiago Forte', year: 2022, why: 'Kerangka CODE dan PARA untuk mengelola informasi pribadi.' },
+  { subject: 'metode', level: 'Riset', title: 'Why Minimal Guidance During Instruction Does Not Work', author: 'Kirschner, Sweller & Clark', year: 2006, kind: 'jurnal', why: 'Peringatan penting: pemula butuh contoh terbimbing, bukan dilepas mencari sendiri. Karena itu simulasi kita punya petunjuk bertingkat.' },
+  { subject: 'metode', level: 'Riset', title: 'The 2 Sigma Problem', author: 'Benjamin Bloom', year: 1984, kind: 'jurnal', why: 'Murid dengan tutor satu-satu dan mastery learning tampil 2 simpangan baku di atas kelas biasa.' },
+  { subject: 'metode', level: 'Riset', title: 'The Pretesting Effect', author: 'Richland, Kornell & Kao', year: 2009, kind: 'jurnal', why: 'Mencoba menjawab sebelum belajar, meskipun salah, meningkatkan pemahaman. Dasar bagian “Tebak dulu” di setiap catatan.' },
+];

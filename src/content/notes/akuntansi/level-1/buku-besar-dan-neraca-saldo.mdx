@@ -1,0 +1,170 @@
+---
+title: Buku Besar & Neraca Saldo
+icon: 📚
+subject: akuntansi
+module: akt-1
+order: 7
+summary: Memposting jurnal ke buku besar, membaca saldo berjalan, menyusun neraca saldo, dan yang paling penting, memahami kesalahan apa saja yang tidak bisa dideteksi neraca saldo, serta cara memburu selisih.
+tags: [fondasi, buku besar, neraca saldo, posting, kesalahan]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 2: posting dan trial balance.' }
+  - { title: 'Ancient Double-Entry Bookkeeping', author: 'John B. Geijsbeek', year: 1914, note: 'Pacioli tentang buku besar (quaderno) dan neraca saldo.' }
+cards:
+  - q: Apa itu posting?
+    a: 'Proses **memindahkan** setiap baris jurnal ke **akun yang bersangkutan di buku besar**, di sisi yang sama (debit ke debit, kredit ke kredit), lalu mencatat kode akun di kolom Ref jurnal sebagai tanda sudah diposting.'
+  - q: Apa kelebihan format buku besar empat kolom (saldo berjalan) dibanding akun-T?
+    a: 'Format empat kolom (debit, kredit, saldo debit, saldo kredit) menampilkan **saldo setelah setiap transaksi**, sehingga saldo bisa diketahui kapan saja dan penelusuran lebih mudah. Akun-T lebih cocok sebagai alat berpikir dan latihan.'
+  - q: Apa fungsi neraca saldo?
+    a: '(1) Membuktikan **total debit = total kredit** di buku besar, (2) mendeteksi **sebagian** kesalahan pencatatan, dan (3) menjadi **titik awal** penyesuaian dan penyusunan laporan keuangan.'
+  - q: Sebutkan empat jenis kesalahan yang TIDAK terdeteksi oleh neraca saldo.
+    a: '(1) **Transaksi tidak dicatat sama sekali** (omission), (2) **dicatat dua kali**, (3) **salah akun** di sisi yang benar (misalnya Beban Sewa ditulis Beban Gaji), (4) **jumlah salah di kedua sisi** (salah sejak dokumen), (5) **kesalahan yang saling mengimbangi**.'
+  - q: Apa trik "habis dibagi 9" untuk mencari selisih neraca saldo?
+    a: 'Jika selisih debit-kredit **habis dibagi 9**, kemungkinan besar ada **transposisi** (angka tertukar, misalnya 540 ditulis 450, selisih 90) atau **salah geser** (*slide*, misalnya 2.500 ditulis 25.000, selisih 22.500). Keduanya selalu menghasilkan selisih kelipatan 9.'
+  - q: Jika selisih neraca saldo Rp600.000 dan ada satu transaksi Rp300.000, kemungkinan kesalahannya apa?
+    a: 'Transaksi Rp300.000 itu kemungkinan **diposting dua kali di sisi yang sama** (misalnya dua kali di debit), sehingga selisihnya **dua kali** jumlah transaksi. Trik ini: bagi selisih dengan 2, lalu cari angka itu.'
+  - q: Kenapa neraca saldo yang seimbang tidak berarti pembukuan benar?
+    a: 'Karena neraca saldo hanya menguji **keseimbangan matematis**. Banyak kesalahan tetap seimbang: salah akun, transaksi terlewat, transaksi dobel, salah jumlah di kedua sisi. Kebenaran klasifikasi dan kelengkapan diuji lewat **rekonsiliasi, review analitis, dan audit**.'
+feynman: Jelaskan kenapa neraca saldo itu seperti "alarm asap" yang hanya mendeteksi sebagian jenis kebakaran.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Memposting jurnal ke buku besar dan membaca saldo berjalan.
+- Menyusun neraca saldo.
+- Menyebutkan kesalahan yang **bisa** dan **tidak bisa** dideteksi neraca saldo.
+- Memakai teknik mencari selisih seperti akuntan berpengalaman.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Neraca saldomu seimbang. Apakah itu berarti semua jurnalmu benar?
+2. Selisih neraca saldo Rp90.000. Kesalahan jenis apa yang paling mungkin?
+3. Bagaimana cara tercepat mengetahui saldo kas hari ini?
+</Callout>
+
+## 📜 Asal-usul: *quaderno* dan malam tanpa tidur
+
+Dalam sistem Venesia, buku besar disebut ***quaderno***. Setiap akun mendapat halamannya sendiri, dengan debit di halaman kiri dan kredit di halaman kanan. Buku besar dilengkapi **indeks alfabetis** agar akun mudah dicari. Pacioli menekankan bahwa setiap entri jurnal harus dipindahkan ke buku besar dengan **saling merujuk**: di jurnal ditulis nomor halaman buku besar, dan di buku besar ditulis nomor halaman jurnal.
+
+Di akhir periode, pedagang menyusun ***summa summarum***, menjumlah semua debit dan semua kredit di buku besar. Jika keduanya sama, buku dianggap seimbang. Pacioli terkenal karena menasihati pedagang untuk tidak tidur sebelum debit sama dengan kredit. Sampai hari ini, akuntan yang menghabiskan malam memburu selisih Rp1.000 akan mengerti maksudnya.
+
+## Posting: dari kronologis ke per akun
+
+Jurnal dan buku besar menyimpan informasi yang sama dengan **susunan berbeda**:
+
+- **Jurnal**: disusun per **tanggal**. *"Apa yang terjadi pada 15 Januari?"*
+- **Buku besar**: disusun per **akun**. *"Bagaimana pergerakan akun Kas sepanjang Januari, dan berapa saldonya?"*
+
+**Posting** adalah proses memindahkan setiap baris jurnal ke akunnya:
+
+1. Cari akun di buku besar.
+2. Catat tanggal, keterangan atau referensi jurnal, dan jumlah **di sisi yang sama** (debit ke debit).
+3. Hitung saldo baru.
+4. Tulis kode akun di kolom **Ref** jurnal sebagai tanda sudah diposting.
+
+### Format empat kolom
+
+Akun-T bagus untuk berpikir. Di praktik, buku besar memakai format **saldo berjalan**. Contoh akun Kas Kedai Kopi Senja (dalam ribuan):
+
+| Tanggal | Keterangan | Ref | Debit | Kredit | Saldo |
+|---|---|---|---|---|---|
+| 2 Jan | Setoran modal | J1 | 50.000 | | 50.000 |
+| 3 Jan | Mesin espresso | J1 | | 18.000 | 32.000 |
+| 3 Jan | Sewa 3 bulan | J1 | | 9.000 | 23.000 |
+| 5 Jan | DP meja-kursi | J1 | | 1.800 | 21.200 |
+| 6 Jan | Perlengkapan | J1 | | 1.200 | 20.000 |
+| 15 Jan | Penjualan 1–15 Jan | J2 | 5.800 | | 25.800 |
+| … | … | | | | … |
+
+Keunggulannya: **saldo bisa dibaca kapan saja** tanpa menghitung ulang. Di [kantor simulasi](/simulasi/kopi-senja-1), tab **📚 Buku Besar** menampilkan format ini dan terisi otomatis dari jurnalmu.
+
+<Recall q="Jika kamu ingin tahu 'berapa total utang ke pemasok saat ini', kamu membuka jurnal atau buku besar? Kenapa?">
+**Buku besar**, akun Utang Usaha (dan buku pembantu utang untuk rincian per pemasok). Buku besar sudah mengumpulkan semua transaksi yang memengaruhi utang beserta **saldo berjalannya**. Di jurnal, kamu harus menyisir semua transaksi dan menjumlahkannya sendiri.
+</Recall>
+
+## Neraca saldo
+
+**Neraca saldo** (*trial balance*) adalah daftar **semua akun beserta saldonya** pada suatu tanggal, dengan saldo debit dan kredit di kolom terpisah. Contoh Rana Studio per 31 Maret 2026 (dari transaksi di [[persamaan-akuntansi]], dalam ribuan):
+
+| Kode | Akun | Debit | Kredit |
+|---|---|---|---|
+| 1-110 | Kas | 22.500 | |
+| 1-140 | Perlengkapan | 1.500 | |
+| 1-210 | Peralatan Fotografi | 18.000 | |
+| 2-110 | Utang Usaha | | 7.500 |
+| 3-110 | Modal Rana | | 30.000 |
+| 3-120 | Prive Rana | 1.000 | |
+| 4-110 | Pendapatan Jasa Foto | | 10.000 |
+| 5-110 | Beban Gaji | 2.000 | |
+| 5-120 | Beban Sewa | 2.500 | |
+| | **Total** | **47.500** | **47.500** |
+
+Neraca saldo punya tiga fungsi:
+
+1. **Membuktikan keseimbangan**: total debit = total kredit.
+2. **Mendeteksi sebagian kesalahan**: kalau tidak seimbang, pasti ada yang salah.
+3. **Titik awal**: dari sinilah penyesuaian dibuat dan laporan keuangan disusun.
+
+Neraca saldo **bukan** laporan keuangan. Ia alat kerja internal akuntan.
+
+## Batas neraca saldo: yang tidak bisa ia lihat
+
+Ini bagian terpenting catatan ini. Neraca saldo hanya menguji **keseimbangan matematis**. Banyak kesalahan serius **tetap seimbang**:
+
+| Jenis kesalahan | Contoh | Terdeteksi? |
+|---|---|---|
+| **Kelalaian**: transaksi tidak dicatat | Lupa mencatat tagihan listrik | ❌ |
+| **Pencatatan ganda** | Faktur pemasok dicatat dua kali | ❌ |
+| **Salah akun** (sisi benar) | Beban sewa dicatat sebagai beban gaji | ❌ |
+| **Kesalahan prinsip** | Pembelian aset dicatat sebagai beban | ❌ |
+| **Salah jumlah sejak awal** | Faktur Rp540.000 dijurnal Rp450.000 di kedua sisi | ❌ |
+| **Saling mengimbangi** | Dua kesalahan berbeda yang kebetulan saling menutupi | ❌ |
+| **Posting hanya satu sisi** | Debit diposting, kreditnya lupa | ✅ |
+| **Salah jumlah di satu sisi** | Debit 540, kredit 450 | ✅ |
+| **Posting ke sisi yang salah** | Kredit diposting sebagai debit | ✅ |
+| **Salah menjumlah saldo** | Penjumlahan akun keliru | ✅ |
+
+Karena itu akuntan memakai pengaman lain:
+
+- **Rekonsiliasi**: mencocokkan saldo buku dengan sumber independen (rekening koran bank, konfirmasi pemasok, hitung fisik persediaan).
+- **Review analitis**: membandingkan dengan bulan lalu dan anggaran. *"Kenapa beban listrik bulan ini tiga kali lipat?"*
+- **Pemisahan tugas dan persetujuan berjenjang.**
+- **Audit**.
+
+<Recall q="Kedai Kopi Senja mencatat pembelian mesin espresso Rp18 juta sebagai 'Beban Lain-lain'. Apakah neraca saldo akan seimbang? Apa dampaknya pada laporan keuangan?">
+**Seimbang**: debit Rp18 juta (beban) dan kredit Rp18 juta (kas) tetap sama. Tapi laporannya **salah besar**. Beban lebih saji Rp18 juta sehingga laba (atau rugi) sangat terdistorsi, dan aset tetap kurang saji Rp18 juta. Ini **kesalahan prinsip** yang hanya bisa ditemukan lewat review dan pemahaman, bukan lewat neraca saldo.
+</Recall>
+
+## Memburu selisih: teknik akuntan berpengalaman
+
+Neraca saldo tidak seimbang? Jangan panik dan jangan memeriksa dari awal secara acak. Ikuti urutan ini:
+
+1. **Hitung selisihnya.** Misalnya debit lebih besar Rp450.000.
+2. **Cari angka yang sama persis** di jurnal. Mungkin satu baris kredit **lupa diposting**.
+3. **Bagi selisih dengan 2**, lalu cari angka itu (Rp225.000). Mungkin ada kredit yang **diposting di sisi debit**. Kesalahan sisi menghasilkan selisih **dua kali lipat**.
+4. **Bagi selisih dengan 9.** Kalau habis dibagi, kemungkinan ada:
+   - **Transposisi**: dua angka bertukar posisi, misalnya 540 ditulis 450 (selisih 90), atau 72.000 ditulis 27.000 (selisih 45.000).
+   - **Salah geser** (*slide*): koma atau nol bergeser, misalnya 2.500 ditulis 25.000 (selisih 22.500).
+   Keduanya **selalu** menghasilkan selisih kelipatan 9. Ini fakta matematika sederhana tentang sistem desimal.
+5. **Periksa penjumlahan** setiap akun dan neraca saldo itu sendiri.
+6. **Periksa saldo akun yang tidak wajar**, misalnya akun aset yang bersaldo kredit atau akun beban yang bersaldo kredit.
+
+<Callout icon="🧮" color="purple" title="Kenapa transposisi selalu habis dibagi 9?">
+Angka dua digit dengan digit *a* dan *b* bernilai 10a + b. Jika tertukar menjadi 10b + a, selisihnya adalah (10a + b) − (10b + a) = 9a − 9b = **9(a − b)**, yang selalu kelipatan 9. Logika serupa berlaku untuk angka yang lebih panjang dan untuk salah geser (×10 − ×1 = ×9).
+</Callout>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Di software akuntansi, posting terjadi **otomatis** dan neraca saldo **selalu seimbang**, karena sistem menolak jurnal yang tidak seimbang. Jadi keterampilan yang benar-benar dicari bukan menyeimbangkan, melainkan **menemukan kesalahan yang tetap seimbang**: salah akun, salah periode, transaksi dobel, transaksi terlewat.
+- Setiap akhir bulan, akuntan menyusun **rekonsiliasi akun neraca** (*balance sheet reconciliation*): setiap saldo di neraca saldo harus bisa dijelaskan dan didukung bukti (rekening koran, daftar piutang per pelanggan, daftar aset tetap, dll.).
+- Auditor memulai pekerjaan dari **neraca saldo** klien, lalu menelusuri saldo-saldo material ke buku besar dan dokumen sumber.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **"Seimbang = benar."** Lihat tabel di atas.
+- **Memaksa seimbang** dengan memasukkan selisih ke akun "Selisih" atau "Lain-lain" tanpa menyelidiki. Ini cara paling cepat menyembunyikan masalah, sengaja maupun tidak.
+- **Memposting ke akun yang namanya mirip** (Piutang Usaha vs Piutang Karyawan, Beban Sewa vs Sewa Dibayar di Muka).
+</Callout>
+
+## Benang merah
+
+Neraca saldo Rana Studio di atas sudah seimbang. Tapi apakah sudah **benar**? Belum. Kamera yang dipakai sebulan belum disusutkan, perlengkapan yang terpakai belum dibebankan, dan mungkin ada gaji yang belum dibayar. Di sinilah akuntansi berhenti menjadi pencatatan biasa dan mulai membutuhkan **pertimbangan**. Lanjutkan ke [[basis-akrual-dan-penyesuaian]].

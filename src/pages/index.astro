@@ -1,0 +1,109 @@
+---
+import Base from '../layouts/Base.astro';
+import Capture from '../components/Capture';
+import MasteryBadge from '../components/MasteryBadge';
+import { subjects } from '../data/subjects';
+import { allNotes, cardId, readingMinutes } from '../lib/garden';
+
+const notes = await allNotes();
+const recent = [...notes].sort((a, b) => +b.data.updated - +a.data.updated).slice(0, 6);
+const totalCards = notes.reduce((s, n) => s + n.data.cards.length, 0);
+const totalWords = notes.reduce((s, n) => s + (n.body ?? '').split(/\s+/).length, 0);
+const path = notes.filter((n) => n.data.subject === 'akuntansi');
+const TANAM = [
+  ['T', 'Tangkap', 'capture', 'Pertanyaan, ide, dan bacaan masuk ke kotak masuk sebelum hilang.'],
+  ['A', 'Anyam', 'connect', 'Setiap catatan ditautkan ke catatan lain. Pengetahuan tumbuh sebagai jaringan, bukan tumpukan.'],
+  ['N', 'Nalar', 'understand', 'Jelaskan ulang dengan bahasamu sendiri (Feynman). Di bagian yang tersendat, di situlah celahnya.'],
+  ['A', 'Asah', 'retrieve', 'Uji diri dengan kartu berjadwal. Mengingat itu sendiri yang menguatkan ingatan.'],
+  ['M', 'Mainkan', 'apply', 'Pakai di kasus nyata. Untuk akuntansi: bekerja di kantor simulasi.'],
+];
+---
+<Base title="thoughts">
+  <div class="page">
+    <div class="page-col page-wide">
+      <section class="hero">
+        <div class="kicker">KEBUN BELAJAR · OTAK KEDUA · {notes.length} CATATAN · {totalCards} KARTU · ±{Math.round(totalWords / 1000)}K KATA</div>
+        <h1>Catatan yang tumbuh<br />menjadi pemahaman.<span class="cursor"></span></h1>
+        <p>
+          Ini bukan sekadar tempat menyimpan catatan. Di kebun ini setiap catatan dirawat sampai benar-benar kamu kuasai:
+          dibaca, dijelaskan ulang, diuji dengan jeda, lalu dipraktikkan. Semua ilmu ditelusuri dari sejarahnya, karena memahami{' '}
+          <em>kenapa sesuatu ada</em>{' '}membuatnya jauh lebih mudah diingat.
+        </p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a class="btn dark" href={`/catatan/${path[0]?.id}`}>Mulai dari Level 0 →</a>
+          <a class="btn" href="/review">🔁 Review hari ini <span class="count mono" data-due-count style="font-size:12px"></span></a>
+          <a class="btn ghost" href="/metode">🧭 Kenapa metode ini bekerja</a>
+        </div>
+      </section>
+
+      <h2 class="section-title">Metode TANAM <small>lima fase setiap pengetahuan</small><a href="/metode">baca risetnya →</a></h2>
+      <div class="tanam">
+        {TANAM.map(([l, name, en, desc]) => (
+          <div>
+            <div class="tanam-letter">{l}</div>
+            <div class="tanam-name">{name}</div>
+            <div class="tanam-en">{en}</div>
+            <div class="tanam-desc">{desc}</div>
+          </div>
+        ))}
+      </div>
+
+      <h2 class="section-title">Ilmu <small>{subjects.filter((s) => s.status === 'active').length} aktif · {subjects.filter((s) => s.status === 'planned').length} direncanakan</small></h2>
+      <div class="grid grid-3">
+        {subjects.map((s) => {
+          const n = notes.filter((x) => x.data.subject === s.id).length;
+          const planned = s.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0);
+          return (
+            <a class={`card ${s.status === 'planned' ? 'planned' : ''}`} href={`/${s.id}`}>
+              <span class="card-icon">{s.icon}</span>
+              <div class="card-title">{s.name}</div>
+              <p class="card-text">{s.tagline}</p>
+              <div class="card-meta">
+                {s.status === 'active' ? <><span>🌱 {n} catatan</span><span>🌰 {planned} akan ditanam</span></> : <span>🌰 segera ditanam</span>}
+              </div>
+            </a>
+          );
+        })}
+      </div>
+
+      <div class="grid grid-2" style="margin-top:8px;align-items:start">
+        <div>
+          <h2 class="section-title">Jalur Akuntansi <small>urutan yang disarankan</small></h2>
+          <div class="db">
+            {path.slice(0, 15).map((n, i) => (
+              <a class="db-row" href={`/catatan/${n.id}`} style="grid-template-columns:28px minmax(0,1fr) auto">
+                <span class="mono faint" style="font-size:12px">{String(i + 1).padStart(2, '0')}</span>
+                <span class="db-title"><span>{n.data.icon}</span><span>{n.data.title}</span></span>
+                <MasteryBadge client:idle noteId={n.id} cardIds={n.data.cards.map((c) => cardId(n.id, c.q))} />
+              </a>
+            ))}
+          </div>
+        </div>
+        <div>
+          <h2 class="section-title">📥 Tangkap <small>kotak masuk pikiran</small></h2>
+          <Capture client:idle compact />
+
+          <h2 class="section-title">🏢 Kantor Simulasi</h2>
+          <a class="card" href="/simulasi/kopi-senja-1">
+            <span class="card-icon">☕</span>
+            <div class="card-title">Kedai Kopi Senja · Babak 1</div>
+            <p class="card-text">Hari pertamamu sebagai staf akuntansi junior. Catat 21 dokumen Januari, buat penyesuaian, susun laporan keuangan, lalu hadapi penilaian kinerja.</p>
+            <div class="card-meta"><span>Level 1</span><span>± 60–90 menit</span></div>
+          </a>
+        </div>
+      </div>
+
+      <h2 class="section-title">Baru dirawat</h2>
+      <div class="grid grid-3">
+        {recent.map((n) => (
+          <a class="card" href={`/catatan/${n.id}`}>
+            <span class="card-icon">{n.data.icon}</span>
+            <div class="card-title">{n.data.title}</div>
+            <p class="card-text">{n.data.summary}</p>
+            <div class="card-meta"><span>{readingMinutes(n)} mnt</span><span>{n.data.cards.length} kartu</span></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</Base>

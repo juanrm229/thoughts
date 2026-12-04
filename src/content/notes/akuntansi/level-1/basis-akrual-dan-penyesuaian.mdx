@@ -1,0 +1,209 @@
+---
+title: Basis Akrual & Jurnal Penyesuaian
+icon: ⏳
+subject: akuntansi
+module: akt-1
+order: 8
+summary: Kenapa uang masuk belum tentu pendapatan dan uang keluar belum tentu beban. Basis kas vs basis akrual, pengakuan pendapatan, empat jenis penyesuaian, dan penyusutan. Inilah titik di mana akuntansi mulai membutuhkan pertimbangan.
+tags: [fondasi, akrual, penyesuaian, pengakuan pendapatan, penyusutan]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 3: adjusting the accounts.' }
+  - { title: 'Conceptual Framework for Financial Reporting', author: 'IASB', year: 2018, note: 'Basis akrual (Bab 1) dan pengakuan (Bab 5).' }
+  - { title: 'IFRS 15 / PSAK 115: Pendapatan dari Kontrak dengan Pelanggan', author: 'IASB / DSAK IAI' }
+  - { title: 'SAK EMKM', author: 'DSAK IAI', year: 2016, note: 'Bahkan usaha mikro diminta memakai basis akrual.' }
+cards:
+  - q: Apa beda basis kas dan basis akrual?
+    a: '**Basis kas**: pendapatan dicatat saat **kas diterima**, beban saat **kas dibayar**. **Basis akrual**: pendapatan dicatat saat **diperoleh** (barang/jasa diserahkan), beban saat **terjadi** (sumber daya dipakai), terlepas dari kapan kas berpindah. SAK mewajibkan basis akrual (kecuali untuk laporan arus kas).'
+  - q: Kapan pendapatan diakui menurut prinsip PSAK 115 / IFRS 15?
+    a: 'Saat (atau selama) entitas **memenuhi kewajiban pelaksanaan**, yaitu ketika **pengendalian atas barang atau jasa beralih** ke pelanggan, sebesar imbalan yang diharapkan berhak diterima. Model lima langkah: identifikasi kontrak → identifikasi kewajiban pelaksanaan → tentukan harga transaksi → alokasikan harga → akui pendapatan saat kewajiban dipenuhi.'
+  - q: Sebutkan empat jenis jurnal penyesuaian beserta contohnya.
+    a: '**Penangguhan:** (1) **Beban dibayar di muka** (sewa, asuransi, perlengkapan): D Beban / K Aset. (2) **Pendapatan diterima di muka** (uang muka pelanggan): D Liabilitas / K Pendapatan. **Akrual:** (3) **Pendapatan akrual** (jasa sudah diberikan, belum ditagih): D Piutang / K Pendapatan. (4) **Beban akrual** (gaji, listrik, bunga terutang): D Beban / K Utang. Ditambah **estimasi** seperti penyusutan.'
+  - q: Kenapa jurnal penyesuaian tidak pernah melibatkan akun Kas?
+    a: 'Karena penyesuaian mencatat peristiwa yang **tidak disertai perpindahan kas** pada saat itu (waktu berlalu, jasa diberikan, beban terjadi). Kasnya sudah berpindah sebelumnya (penangguhan) atau baru akan berpindah nanti (akrual). Setiap penyesuaian melibatkan **satu akun neraca dan satu akun laba rugi**.'
+  - q: Hitung penyusutan garis lurus bulanan kamera Rp18 juta, umur 3 tahun, tanpa nilai sisa. Tulis jurnalnya.
+    a: 'Rp18.000.000 ÷ 36 bulan = **Rp500.000/bulan**. Jurnal: **D Beban Penyusutan** 500.000 / **K Akumulasi Penyusutan Peralatan** 500.000.'
+  - q: Perusahaan menerima Rp12 juta pada 1 Oktober untuk jasa pemeliharaan 12 bulan, dicatat sebagai pendapatan diterima di muka. Apa penyesuaian per 31 Desember?
+    a: 'Sudah lewat 3 bulan: 3/12 × 12 juta = **Rp3 juta** sudah menjadi pendapatan. **D Pendapatan Diterima di Muka** 3 jt / **K Pendapatan Jasa** 3 jt. Sisa liabilitas Rp9 juta.'
+  - q: Apa dampaknya jika penyesuaian beban akrual (gaji terutang Rp600 ribu) lupa dibuat?
+    a: 'Beban **kurang saji** Rp600 ribu, sehingga laba **lebih saji** Rp600 ribu. Liabilitas (utang gaji) juga **kurang saji** Rp600 ribu, dan ekuitas lebih saji. Bulan berikutnya terjadi kebalikannya saat gaji dibayar dan seluruhnya dibebankan.'
+  - q: Apa yang dimaksud prinsip pengaitan (matching)?
+    a: 'Beban diakui **pada periode yang sama** dengan pendapatan yang dihasilkannya, atau saat manfaatnya dinikmati. Contoh: biaya bahan kopi diakui sebagai beban pada periode kopinya terjual; biaya mesin dialokasikan lewat penyusutan ke tahun-tahun pemakaiannya.'
+feynman: Jelaskan kepada pemilik warung kenapa "uang yang masuk bulan ini" belum tentu sama dengan "pendapatan bulan ini", dengan dua contoh dari usaha warung.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membedakan basis kas dan basis akrual, dan menjelaskan kenapa standar memakai akrual.
+- Menentukan kapan pendapatan dan beban diakui.
+- Membuat **empat jenis jurnal penyesuaian** dan menghitung **penyusutan** garis lurus.
+- Menganalisis dampak penyesuaian yang terlewat pada laporan keuangan.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Pada 29 Januari kamu menerima DP Rp1 juta untuk acara tanggal 7 Februari. Pendapatan Januari atau Februari?
+2. Kamu membayar sewa setahun Rp36 juta di bulan Januari. Apakah beban Januari Rp36 juta?
+3. Karyawan bekerja di minggu terakhir Desember, tapi gajinya dibayar 5 Januari. Bebannya milik tahun berapa?
+</Callout>
+
+## 📜 Asal-usul: masalah memotong waktu
+
+Pedagang Venesia yang membiayai satu pelayaran punya cara mudah menghitung laba: tunggu kapal pulang, jual semua barang, hitung uangnya. Laba dihitung **per usaha (venture)**, setelah semuanya selesai dan menjadi kas.
+
+Masalah muncul ketika usaha menjadi **berkelanjutan**: perusahaan yang hidup terus-menerus, seperti VOC, pabrik, dan kereta api. Pemilik dan investor tidak bisa menunggu sampai perusahaan dibubarkan untuk tahu apakah ia untung. Mereka butuh laporan **berkala**: tahunan, lalu kuartalan, lalu bulanan. Begitu umur perusahaan dipotong-potong menjadi periode, muncul pertanyaan yang tidak ada habisnya: *transaksi yang melintasi batas periode, misalnya sewa tiga bulan, mesin lima tahun, atau proyek dua tahun, harus dicatat di periode mana?*
+
+Jawaban akuntansi modern adalah **basis akrual**. Kita sudah melihat salah satu kelahirannya di [[akuntansi-dan-kapitalisme|era kereta api]], ketika penyusutan diciptakan agar laba setiap tahun bermakna. Kasus [[sejarah-akuntansi-indonesia|Garuda Indonesia 2018]] menunjukkan bahwa pertanyaan "kapan pendapatan diakui" masih bisa mengguncang perusahaan besar hari ini.
+
+## Basis kas vs basis akrual
+
+| | **Basis kas** | **Basis akrual** |
+|---|---|---|
+| Pendapatan dicatat saat… | Kas **diterima** | Barang/jasa **diserahkan** (pendapatan diperoleh) |
+| Beban dicatat saat… | Kas **dibayar** | Sumber daya **dipakai** / kewajiban terjadi |
+| Kelebihan | Sederhana, objektif, mudah dipahami | Mencerminkan **kinerja ekonomi** yang sebenarnya |
+| Kelemahan | Laba bisa sangat menyesatkan | Butuh pertimbangan dan estimasi |
+| Dipakai oleh | Pencatatan sederhana, sebagian usaha sangat kecil, **laporan arus kas** | **Semua SAK** (termasuk SAK EMKM) dan SAP pemerintah sejak 2015 |
+
+Kenapa basis kas menyesatkan? Bayangkan Kedai Kopi Senja membayar sewa tiga bulan Rp9 juta di Januari. Dengan basis kas, Januari terlihat rugi besar, sedangkan Februari dan Maret terlihat sangat untung, padahal operasi ketiga bulan itu sama persis. Pembaca laporan akan mengambil keputusan yang keliru.
+
+Kerangka Konseptual menyatakan bahwa **akuntansi akrual** memberikan dasar yang lebih baik untuk menilai kinerja masa lalu dan masa depan daripada informasi penerimaan dan pembayaran kas saja.
+
+> 📝 Dalam perpajakan Indonesia, wajib pajak orang pribadi dengan peredaran bruto di bawah Rp4,8 miliar setahun boleh menyelenggarakan **pencatatan** (bukan pembukuan lengkap) dan memakai norma penghitungan. Itu aturan pajak. Untuk laporan keuangan berbasis SAK, termasuk SAK EMKM, basis yang dipakai tetap **akrual**.
+
+## Kapan pendapatan diakui?
+
+Prinsip dasarnya: pendapatan diakui saat entitas **memenuhi kewajibannya kepada pelanggan**, yaitu ketika **pengendalian atas barang atau jasa beralih** kepada pelanggan, bukan saat uang diterima.
+
+Standar yang mengaturnya, **PSAK 115 / IFRS 15** (dulu PSAK 72), memakai **model lima langkah**:
+
+1. **Identifikasi kontrak** dengan pelanggan.
+2. **Identifikasi kewajiban pelaksanaan**: janji-janji untuk menyerahkan barang atau jasa yang berbeda.
+3. **Tentukan harga transaksi.**
+4. **Alokasikan harga** ke setiap kewajiban pelaksanaan.
+5. **Akui pendapatan** saat (atau selama) setiap kewajiban dipenuhi.
+
+Untuk kedai kopi, semuanya terjadi dalam sekejap: kopi diserahkan dan pendapatan diakui. Untuk kontrak konstruksi dua tahun atau langganan software, model ini menjadi sangat penting. Kamu akan mendalaminya di Level 2.
+
+## Kapan beban diakui?
+
+Beban diakui saat **sumber daya dipakai** atau **kewajiban terjadi**. Buku teks merangkumnya sebagai **prinsip pengaitan** (*matching*): beban dicatat pada periode yang sama dengan pendapatan yang dihasilkannya.
+
+- Bahan kopi menjadi beban **saat kopinya terjual** (harga pokok).
+- Gaji menjadi beban **saat karyawan bekerja**, bukan saat gaji dibayar.
+- Mesin menjadi beban **sedikit demi sedikit selama dipakai**, lewat penyusutan.
+- Sewa menjadi beban **seiring waktu berjalan**.
+
+<Recall q="Kedai menerima Rp1 juta DP pada 29 Januari untuk acara 7 Februari. Apa jurnalnya tanggal 29 Januari, dan apa jurnalnya tanggal 7 Februari?">
+**29 Januari:** D Kas 1 jt / K **Pendapatan Diterima di Muka** 1 jt (liabilitas, karena kedai berutang jasa). **7 Februari** (acara terlaksana): D Pendapatan Diterima di Muka 1 jt / K **Pendapatan** 1 jt. Pendapatannya milik **Februari**.
+</Recall>
+
+## Empat jenis jurnal penyesuaian
+
+Di akhir periode, akuntan memeriksa setiap akun dan bertanya: *apakah saldonya sudah mencerminkan kenyataan per tanggal ini?* Penyesuaian dibagi dua keluarga besar:
+
+- **Penangguhan** (*deferral*): **kas sudah berpindah**, tapi pendapatan atau bebannya belum (seluruhnya) terjadi.
+- **Akrual** (*accrual*): pendapatan atau beban **sudah terjadi**, tapi kas belum berpindah dan belum tercatat.
+
+### 1. Beban dibayar di muka (penangguhan beban)
+
+Kas sudah dibayar untuk manfaat beberapa periode. Di akhir periode, **bagian yang sudah terpakai** dipindahkan dari aset ke beban.
+
+**Contoh:** Kopi Senja membayar sewa Rp9 juta untuk Januari–Maret, dicatat sebagai Sewa Dibayar di Muka. Per 31 Januari, satu bulan sudah lewat.
+
+<Jurnal date="31 Jan 2026" title="Jurnal Penyesuaian" rows={[["Beban Sewa", 3000000, 0], ["Sewa Dibayar di Muka", 0, 3000000]]} note="Sewa Januari: 9.000.000 ÷ 3 bulan. Sisa aset 6.000.000 untuk Februari–Maret." />
+
+Pola yang sama berlaku untuk **perlengkapan** (beban = pembelian − sisa hasil hitung fisik) dan **asuransi**.
+
+### 2. Pendapatan diterima di muka (penangguhan pendapatan)
+
+Kas sudah diterima untuk barang atau jasa yang **belum diserahkan**. Saat dicatat, ini liabilitas. Di akhir periode, **bagian yang sudah dikerjakan** dipindahkan ke pendapatan.
+
+**Contoh:** Rana Studio menerima Rp3 juta pada 20 Maret untuk paket tiga sesi foto keluarga. Sampai 31 Maret, satu sesi sudah dikerjakan.
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penyesuaian" rows={[["Pendapatan Diterima di Muka", 1000000, 0], ["Pendapatan Jasa Foto", 0, 1000000]]} note="1 dari 3 sesi sudah diberikan. Sisa kewajiban Rp2 juta." />
+
+### 3. Pendapatan akrual
+
+Jasa **sudah diberikan**, tapi **belum ditagih** dan belum dicatat.
+
+**Contoh:** pada 30–31 Maret Rana memotret acara kantor senilai Rp2 juta. Invoice baru akan dikirim 2 April.
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penyesuaian" rows={[["Piutang Usaha", 2000000, 0], ["Pendapatan Jasa Foto", 0, 2000000]]} note="Jasa sudah diberikan di bulan Maret, sehingga pendapatannya milik Maret meskipun ditagih April." />
+
+Contoh lain: bunga deposito yang sudah berjalan tapi belum dibayarkan bank.
+
+### 4. Beban akrual
+
+Beban **sudah terjadi**, tapi **belum dibayar** dan belum dicatat.
+
+**Contoh:** tagihan listrik dan internet Maret Rp400 ribu baru datang 5 April. Asisten bekerja 2 hari terakhir Maret dengan upah Rp150 ribu/hari, dibayar April.
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penyesuaian" rows={[["Beban Listrik & Internet", 400000, 0], ["Beban Gaji", 300000, 0], ["Utang Beban (Utilitas)", 0, 400000], ["Utang Gaji", 0, 300000]]} total note="Beban Maret yang belum dibayar. Saat dibayar April: D Utang / K Kas, tanpa beban lagi." />
+
+Contoh lain: bunga pinjaman yang sudah berjalan, pajak terutang, bonus karyawan.
+
+<Recall q="Tanpa melihat ke atas: untuk masing-masing dari empat jenis penyesuaian, sebutkan akun neraca dan akun laba rugi yang terlibat.">
+1. **Beban dibayar di muka**: D Beban (L/R) / K Aset dibayar di muka (neraca).
+2. **Pendapatan diterima di muka**: D Liabilitas (neraca) / K Pendapatan (L/R).
+3. **Pendapatan akrual**: D Piutang (neraca) / K Pendapatan (L/R).
+4. **Beban akrual**: D Beban (L/R) / K Utang (neraca).
+Polanya: **selalu satu akun neraca dan satu akun laba rugi, dan tidak pernah kas.**
+</Recall>
+
+## Estimasi: penyusutan
+
+Aset tetap seperti mesin, kendaraan, dan peralatan memberi manfaat bertahun-tahun. **Penyusutan** mengalokasikan biayanya ke periode-periode yang menikmati manfaat itu. Metode paling sederhana adalah **garis lurus**:
+
+> **Penyusutan per periode = (Harga perolehan − Nilai sisa) ÷ Umur manfaat**
+
+**Contoh:** kamera Rana Rp18 juta, umur manfaat 3 tahun (36 bulan), tanpa nilai sisa: 18.000.000 ÷ 36 = **Rp500.000 per bulan**.
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penyesuaian" rows={[["Beban Penyusutan", 500000, 0], ["Akumulasi Penyusutan Peralatan", 0, 500000]]} />
+
+Di neraca, peralatan disajikan sebagai:
+
+| | |
+|---|---|
+| Peralatan fotografi (harga perolehan) | 18.000.000 |
+| Dikurangi: akumulasi penyusutan | (500.000) |
+| **Nilai tercatat (nilai buku)** | **17.500.000** |
+
+Akun **Akumulasi Penyusutan** dipakai, bukan langsung mengkredit Peralatan, agar **harga perolehan asli tetap terlihat**. Pembaca juga bisa memperkirakan seberapa "tua" aset perusahaan. Umur manfaat dan nilai sisa adalah **estimasi manajemen**, dan di sinilah pertimbangan profesional mulai berperan. Metode lain, seperti saldo menurun dan unit produksi, ada di Level 2.
+
+## Dampak penyesuaian pada laporan
+
+Kembali ke Rana Studio. Sebelum penyesuaian, labanya **Rp5,5 juta** (pendapatan 10 jt − beban 4,5 jt). Mari terapkan penyesuaian per 31 Maret (anggap transaksi DP paket keluarga di atas juga terjadi):
+
+| Penyesuaian | Dampak pada laba |
+|---|---|
+| Pendapatan diterima di muka yang sudah dikerjakan | +1.000.000 |
+| Pendapatan akrual (acara kantor) | +2.000.000 |
+| Beban akrual listrik & gaji | −700.000 |
+| Perlengkapan terpakai (sisa fisik Rp900 rb dari Rp1,5 jt) | −600.000 |
+| Penyusutan kamera | −500.000 |
+| **Perubahan laba** | **+1.200.000** |
+
+Laba setelah penyesuaian menjadi **Rp6,7 juta**. Perbedaan ini bukan sekadar teknis. Bayangkan bank memutuskan memberi kredit, atau Rana memutuskan menambah karyawan, berdasarkan angka yang salah.
+
+<Recall q="Kedai Kopi Senja lupa membuat penyesuaian penyusutan Rp400 ribu di bulan Januari. Sebutkan dampaknya pada laba, total aset, dan ekuitas.">
+Beban **kurang saji** Rp400 ribu, sehingga **laba lebih saji** Rp400 ribu. Akumulasi penyusutan kurang saji, sehingga **total aset lebih saji** Rp400 ribu. **Ekuitas lebih saji** Rp400 ribu (lewat laba). Neraca tetap seimbang, karena kedua sisi sama-sama lebih saji. Itulah sebabnya kesalahan seperti ini tidak terlihat di neraca saldo.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Jurnal akrual dan penyesuaian adalah inti tutup buku bulanan.** Akuntan menyusun daftar akrual berulang (penyusutan, amortisasi sewa dan asuransi, gaji, bonus, bunga), sebagian dijalankan otomatis oleh sistem setiap bulan.
+- **Akrual beban yang fakturnya belum datang** (*accrued expenses / GRNI*) adalah pekerjaan rutin: barang atau jasa sudah diterima, tapi tagihan belum ada. Akuntan mengumpulkan informasi dari departemen lain untuk mengestimasinya.
+- **Pengakuan pendapatan** adalah area yang paling sering menjadi temuan audit dan kasus manipulasi, mulai dari kasus Garuda di Indonesia sampai banyak skandal global.
+- Di startup SaaS, **deferred revenue** (pendapatan diterima di muka dari langganan tahunan) bisa menjadi salah satu pos liabilitas terbesar, dan tim keuangan memantaunya ketat.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Mengakui pendapatan saat kas diterima.** Uang muka adalah liabilitas.
+- **Mengakui beban saat kas dibayar.** Sewa setahun bukan beban satu bulan.
+- **Melibatkan kas dalam jurnal penyesuaian.** Jika jurnal penyesuaianmu menyentuh kas, hampir pasti salah.
+- **Mengkredit akun Peralatan untuk penyusutan.** Gunakan akun kontra Akumulasi Penyusutan.
+- **Lupa penyesuaian perlengkapan dan persediaan.** Saldo di buku harus sesuai dengan **hasil hitung fisik**.
+</Callout>
+
+## Benang merah
+
+Setelah penyesuaian, neraca saldo kini mencerminkan kenyataan. Saatnya menyusun hasil akhir yang akan dibaca pemilik, bank, investor, dan pemerintah. Lanjutkan ke [[laporan-keuangan]]. Atau praktikkan lima penyesuaian akhir bulan di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).

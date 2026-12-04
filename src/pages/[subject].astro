@@ -1,0 +1,69 @@
+---
+import Base from '../layouts/Base.astro';
+import MasteryBadge from '../components/MasteryBadge';
+import { subjects, type Subject } from '../data/subjects';
+import { allNotes, cardId, readingMinutes } from '../lib/garden';
+
+export function getStaticPaths() {
+  return subjects.map((s) => ({ params: { subject: s.id }, props: { subject: s } }));
+}
+const { subject } = Astro.props as { subject: Subject };
+const notes = (await allNotes()).filter((n) => n.data.subject === subject.id);
+const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0);
+---
+<Base title={subject.name} current={subject.id} crumbs={[{ label: `${subject.icon} ${subject.name}` }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:860px">
+      <span class="page-icon">{subject.icon}</span>
+      <h1 class="page-title">{subject.name}</h1>
+      <p class="page-lede">{subject.description}</p>
+      <div class="props">
+        <div class="prop-key">◫ Status</div>
+        <div class="prop-val">{subject.status === 'active' ? <span class="chip c-green">🌿 Aktif dirawat</span> : <span class="chip">🌰 Direncanakan</span>}</div>
+        <div class="prop-key">▤ Isi</div>
+        <div class="prop-val muted">{notes.length} catatan ditanam · {planned} topik akan ditanam · {notes.reduce((s, n) => s + n.data.cards.length, 0)} kartu latihan</div>
+        {subject.id === 'akuntansi' && <>
+          <div class="prop-key">⚖ Standar</div>
+          <div class="prop-val"><span class="chip c-red">PSAK (Indonesia)</span><span class="chip c-blue">IFRS (internasional)</span></div>
+          <div class="prop-key">🏢 Praktik</div>
+          <div class="prop-val"><a class="chip c-yellow" href="/simulasi">Kantor Simulasi PT Kopi Senja</a></div>
+        </>}
+      </div>
+      <hr class="divider" />
+
+      {subject.status === 'planned' && (
+        <div class="callout"><div class="callout-icon">🌰</div><div class="callout-body"><div class="callout-title">Ilmu ini sedang disiapkan.</div>Kerangkanya sudah ada di bawah. Kebun ini dirancang agar setiap ilmu baru memakai metode TANAM yang sama: sejarah sebagai pintu masuk, catatan yang saling terhubung, kartu latihan berjadwal, dan praktik.</div></div>
+      )}
+
+      {subject.modules.map((m) => {
+        const mNotes = notes.filter((n) => n.data.module === m.id);
+        return (
+          <section id={m.id} style="margin-bottom:44px">
+            <h2 class="section-title" style="margin-top:28px">
+              <span class="chip mono" style="font-size:12px">{m.level}</span> {m.title}
+              <small>{mNotes.length ? `${mNotes.length} catatan` : ''}{m.planned?.length ? ` · ${m.planned.length} akan ditanam` : ''}</small>
+            </h2>
+            <p class="muted" style="margin:-6px 0 14px;font-size:15.5px">{m.description}</p>
+            <div class="db">
+              <div class="db-row head"><span>Catatan</span><span>Penguasaan</span><span class="num">Baca</span></div>
+              {mNotes.map((n) => (
+                <a class="db-row" href={`/catatan/${n.id}`}>
+                  <span class="db-title"><span>{n.data.icon}</span><span>{n.data.title}</span></span>
+                  <span><MasteryBadge client:idle noteId={n.id} cardIds={n.data.cards.map((c) => cardId(n.id, c.q))} /></span>
+                  <span class="num">{readingMinutes(n)} mnt</span>
+                </a>
+              ))}
+              {(m.planned ?? []).map((p) => (
+                <div class="db-row planned">
+                  <span class="db-title"><span>🌰</span><span>{p}</span></span>
+                  <span style="font-size:12.5px">akan ditanam</span>
+                  <span class="num">—</span>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  </div>
+</Base>

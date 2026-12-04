@@ -1,0 +1,12 @@
+---
+// Pertanyaan uji-diri di tengah bacaan (retrieval practice).
+interface Props { q: string; label?: string }
+const { q, label = 'Uji diri' } = Astro.props;
+---
+<div class="recall">
+  <div class="recall-q"><span class="recall-tag">⟲ {label}</span><p set:html={q.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')} /></div>
+  <details>
+    <summary>Jawab dulu di kepala (atau tulis), lalu buka →</summary>
+    <div class="recall-a"><slot /></div>
+  </details>
+</div>

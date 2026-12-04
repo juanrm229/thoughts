@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Review from '../components/Review';
+import { allCards } from '../lib/garden';
+const cards = await allCards();
+---
+<Base title="Review hari ini" crumbs={[{ label: '🔁 Review hari ini' }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:760px">
+      <span class="page-icon">🔁</span>
+      <h1 class="page-title">Review hari ini</h1>
+      <p class="page-lede">
+        Kartu muncul tepat saat kamu mulai melupakannya. Setiap kali berhasil diingat, jedanya makin panjang: 1 hari, 3 hari, seminggu, sebulan…
+        Sepuluh sampai dua puluh menit sehari sudah cukup.
+      </p>
+      <Review client:load cards={cards} />
+    </div>
+  </div>
+</Base>

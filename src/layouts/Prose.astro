@@ -1,0 +1,15 @@
+---
+import Base from './Base.astro';
+const { frontmatter } = Astro.props;
+---
+<Base title={frontmatter.title} description={frontmatter.summary} crumbs={[{ label: `${frontmatter.icon} ${frontmatter.title}` }]} progress>
+  <div class="page">
+    <article class="page-col">
+      <span class="page-icon">{frontmatter.icon}</span>
+      <h1 class="page-title">{frontmatter.title}</h1>
+      <p class="page-lede">{frontmatter.summary}</p>
+      <hr class="divider" />
+      <div class="prose"><slot /></div>
+    </article>
+  </div>
+</Base>

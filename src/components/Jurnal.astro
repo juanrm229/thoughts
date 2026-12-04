@@ -1,0 +1,21 @@
+---
+// Tampilan entri jurnal. rows: [akun, debit, kredit]
+interface Props { rows: [string, number, number][]; date?: string; title?: string; note?: string; total?: boolean }
+const { rows, date, title, note, total = false } = Astro.props;
+const f = (n: number) => (n ? n.toLocaleString('id-ID') : '');
+const td = rows.reduce((s, r) => s + r[1], 0);
+const tc = rows.reduce((s, r) => s + r[2], 0);
+---
+<div class="journal">
+  {(date || title) && <div class="journal-head"><span>{title ?? 'Jurnal Umum'}</span><span>{date}</span></div>}
+  <table>
+    <thead><tr><th>Akun</th><th class="n">Debit</th><th class="n">Kredit</th></tr></thead>
+    <tbody>
+      {rows.map(([acc, d, c]) => (
+        <tr><td class={c && !d ? 'acc-cr' : ''}>{acc}</td><td class="n">{f(d)}</td><td class="n">{f(c)}</td></tr>
+      ))}
+      {total && <tr class="total"><td>Total</td><td class="n">{f(td)}</td><td class="n">{f(tc)}</td></tr>}
+    </tbody>
+  </table>
+  {note && <div class="journal-note">{note}</div>}
+</div>

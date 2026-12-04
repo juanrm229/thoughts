@@ -1,0 +1,220 @@
+---
+import '../styles/global.css';
+import { subjects } from '../data/subjects';
+import { allNotes, searchIndex, allCards } from '../lib/garden';
+import Search from '../components/Search';
+
+interface Props {
+  title: string;
+  description?: string;
+  crumbs?: { label: string; href?: string }[];
+  current?: string;
+  progress?: boolean;
+}
+const { title, description = 'Kebun belajar & otak kedua — catatan yang tumbuh.', crumbs = [], current = '', progress = false } = Astro.props;
+const notes = await allNotes();
+const index = await searchIndex();
+const cardIds = (await allCards()).map((c) => c.id);
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+
+const nav = [
+  { href: '/', icon: '🏡', label: 'Beranda' },
+  { href: '/review', icon: '🔁', label: 'Review hari ini', due: true },
+  { href: '/tangkap', icon: '📥', label: 'Tangkap' },
+  { href: '/simulasi', icon: '🏢', label: 'Kantor Simulasi' },
+  { href: '/graph', icon: '🕸️', label: 'Graph' },
+  { href: '/timeline', icon: '⏳', label: 'Timeline' },
+  { href: '/pustaka', icon: '📚', label: 'Pustaka' },
+  { href: '/metode', icon: '🧭', label: 'Metode TANAM' },
+];
+---
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === 'thoughts' ? 'thoughts — kebun belajar' : `${title} · thoughts`}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>" />
+    <link rel="preload" href="/fonts/iAWriterQuattroS-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <script is:inline>
+      (function () {
+        var t = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+  </head>
+  <body>
+    {progress && <div class="progress-bar" id="progress"></div>}
+    <div class="app">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <a class="workspace" href="/">
+            <span class="workspace-logo">t</span>
+            <span>
+              <div class="workspace-name">thoughts</div>
+              <div class="workspace-sub">kebun belajar · otak kedua</div>
+            </span>
+          </a>
+          <button class="side-search" data-open-search>
+            <span>🔍</span> Cari <kbd>⌘K</kbd>
+          </button>
+        </div>
+        <nav class="sidebar-scroll side-tree">
+          {nav.map((n) => (
+            <a class="side-link" href={n.href} aria-current={path === n.href ? 'page' : undefined}>
+              <span class="ico">{n.icon}</span>
+              {n.label}
+              {n.due && <span class="count" data-due-count></span>}
+            </a>
+          ))}
+
+          <div class="side-label">Ilmu</div>
+          {subjects.map((s) => {
+            const sNotes = notes.filter((n) => n.data.subject === s.id);
+            return (
+              <details open={s.status === 'active' && (current.startsWith(s.id) || path === '/')} class={s.status === 'planned' ? 'planned' : ''}>
+                <summary class="side-link" aria-current={path === `/${s.id}` ? 'page' : undefined}>
+                  <span class="caret">▶</span>
+                  <span class="ico">{s.icon}</span>
+                  <a href={`/${s.id}`} style="text-decoration:none;color:inherit">{s.name}</a>
+                  <span class="count">{s.status === 'planned' ? 'segera' : sNotes.length}</span>
+                </summary>
+                <div class="indent">
+                  {s.modules.map((m) => {
+                    const mNotes = sNotes.filter((n) => n.data.module === m.id);
+                    if (!mNotes.length) return null;
+                    return (
+                      <details open={mNotes.some((n) => current === `${s.id}/${n.id}`)}>
+                        <summary class="side-link">
+                          <span class="caret">▶</span>
+                          <span class="mono faint" style="font-size:11px">{m.level.replace('Level ', 'L')}</span>
+                          {m.title}
+                        </summary>
+                        <div class="indent">
+                          {mNotes.map((n) => (
+                            <a class="side-link" href={`/catatan/${n.id}`} aria-current={path === `/catatan/${n.id}` ? 'page' : undefined}>
+                              <span class="ico">{n.data.icon}</span>
+                              <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{n.data.title}</span>
+                            </a>
+                          ))}
+                        </div>
+                      </details>
+                    );
+                  })}
+                </div>
+              </details>
+            );
+          })}
+        </nav>
+        <div class="sidebar-foot">
+          <button class="icon-btn" data-theme-toggle title="Ganti tema"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg> <span style="font-size:13px">Tema</span></button>
+          <a class="icon-btn" href="/review#cadangan" title="Cadangkan progres" style="text-decoration:none">⤓ <span style="font-size:13px">Cadangan</span></a>
+        </div>
+      </aside>
+      <div class="scrim" data-close-nav></div>
+
+      <div class="main">
+        <header class="topbar">
+          <button class="icon-btn menu-btn" data-open-nav aria-label="Menu">☰</button>
+          <nav class="crumbs">
+            <a href="/">thoughts</a>
+            {crumbs.map((c, i) => (
+              <>
+                <span class="sep">/</span>
+                {c.href && i < crumbs.length - 1 ? <a href={c.href}>{c.label}</a> : <span class="here">{c.label}</span>}
+              </>
+            ))}
+          </nav>
+          <div class="top-actions">
+            <button class="icon-btn" data-open-search title="Cari (⌘K)">🔍</button>
+            <button class="icon-btn" data-focus-toggle aria-pressed="false" title="Mode fokus (⌘.)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg> <span class="btn-label" style="font-size:13px">Fokus</span></button>
+            <button class="icon-btn" data-theme-toggle title="Ganti tema"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+          </div>
+        </header>
+        <slot />
+      </div>
+    </div>
+
+    <Search client:idle index={index} />
+    <script type="application/json" id="card-ids" set:html={JSON.stringify(cardIds)} />
+
+    <script>
+      import { load } from '../lib/store';
+
+      const html = document.documentElement;
+      document.querySelectorAll('[data-theme-toggle]').forEach((b) =>
+        b.addEventListener('click', () => {
+          const t = html.dataset.theme === 'dark' ? 'light' : 'dark';
+          html.dataset.theme = t;
+          localStorage.setItem('theme', t);
+        }),
+      );
+
+      // Mode fokus ala iA Writer: sembunyikan panel, redupkan paragraf lain.
+      const focusBtn = document.querySelector<HTMLButtonElement>('[data-focus-toggle]');
+      const setFocus = (on: boolean) => {
+        document.body.classList.toggle('focus', on);
+        focusBtn?.setAttribute('aria-pressed', String(on));
+        sessionStorage.setItem('focus', on ? '1' : '');
+      };
+      focusBtn?.addEventListener('click', () => setFocus(!document.body.classList.contains('focus')));
+      if (sessionStorage.getItem('focus')) setFocus(true);
+      window.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key === '.') { e.preventDefault(); setFocus(!document.body.classList.contains('focus')); }
+        if (e.key === 'Escape' && document.body.classList.contains('focus') && !document.querySelector('.palette')) setFocus(false);
+      });
+      // Paragraf yang paling dekat dengan tengah layar menyala.
+      const prose = document.querySelector('.prose');
+      if (prose) {
+        let ticking = false;
+        const lit = () => {
+          ticking = false;
+          if (!document.body.classList.contains('focus')) return;
+          const mid = innerHeight * 0.42;
+          let best: Element | null = null, bestD = Infinity;
+          for (const el of prose.children) {
+            const r = el.getBoundingClientRect();
+            const d = r.top <= mid && r.bottom >= mid ? 0 : Math.min(Math.abs(r.top - mid), Math.abs(r.bottom - mid));
+            if (d < bestD) { bestD = d; best = el; }
+          }
+          prose.querySelectorAll(':scope > .lit').forEach((el) => el.classList.remove('lit'));
+          best?.classList.add('lit');
+        };
+        addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(lit); } }, { passive: true });
+        focusBtn?.addEventListener('click', () => setTimeout(lit, 50));
+        lit();
+      }
+
+      // Progres baca
+      const bar = document.getElementById('progress');
+      if (bar) {
+        const upd = () => {
+          const h = document.documentElement.scrollHeight - innerHeight;
+          bar.style.width = `${h > 0 ? (scrollY / h) * 100 : 0}%`;
+        };
+        addEventListener('scroll', upd, { passive: true });
+        upd();
+      }
+
+      // Navigasi mobile
+      document.querySelector('[data-open-nav]')?.addEventListener('click', () => document.body.classList.add('nav-open'));
+      document.querySelector('[data-close-nav]')?.addEventListener('click', () => document.body.classList.remove('nav-open'));
+
+      // Jumlah kartu jatuh tempo
+      const ids: string[] = JSON.parse(document.getElementById('card-ids')?.textContent || '[]');
+      const paint = () => {
+        const s = load();
+        const now = Date.now();
+        const due = ids.filter((id) => s.cards[id] && s.cards[id].due <= now).length;
+        const fresh = ids.filter((id) => !s.cards[id]).length;
+        document.querySelectorAll<HTMLElement>('[data-due-count]').forEach((el) => {
+          el.textContent = due ? String(due) : fresh ? `${fresh} baru` : '✓';
+          el.classList.toggle('hot', due > 0);
+        });
+      };
+      paint();
+      window.addEventListener('tanam:change', paint);
+    </script>
+  </body>
+</html>

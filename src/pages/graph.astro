@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Graph from '../components/Graph';
+import { graphData } from '../lib/garden';
+const data = await graphData();
+---
+<Base title="Graph" crumbs={[{ label: '🕸️ Graph' }]}>
+  <div class="page">
+    <div class="page-col page-wide">
+      <span class="page-icon">🕸️</span>
+      <h1 class="page-title">Graph pengetahuan</h1>
+      <p class="page-lede">
+        {data.nodes.length} catatan, {data.links.length} tautan. Warna menunjukkan seberapa dalam kamu menguasai catatan itu:
+        abu-abu masih benih, hijau tua sudah menjadi pohon. Lihat kebunmu tumbuh.
+      </p>
+      <Graph client:only="react" data={data} height={640} />
+    </div>
+  </div>
+</Base>

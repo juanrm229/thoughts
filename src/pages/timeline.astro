@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { allNotes } from '../lib/garden';
+import { subjectById } from '../data/subjects';
+const notes = await allNotes();
+const events = notes
+  .flatMap((n) => n.data.timeline.map((t) => ({ ...t, note: n })))
+  .sort((a, b) => a.year - b.year);
+const fmt = (y: number) => (y < 0 ? `${Math.abs(y).toLocaleString('id-ID')} SM` : `${y}`);
+const eras = [
+  { from: -99999, to: 500, label: 'Dunia Kuno' },
+  { from: 500, to: 1500, label: 'Abad Pertengahan' },
+  { from: 1500, to: 1800, label: 'Awal Modern' },
+  { from: 1800, to: 1945, label: 'Revolusi Industri & Kolonial' },
+  { from: 1945, to: 2000, label: 'Pasca-Perang' },
+  { from: 2000, to: 9999, label: 'Abad ke-21' },
+];
+---
+<Base title="Timeline" crumbs={[{ label: '⏳ Timeline' }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:780px">
+      <span class="page-icon">⏳</span>
+      <h1 class="page-title">Timeline lintas ilmu</h1>
+      <p class="page-lede">
+        Sejarah adalah benang merah kebun ini. Setiap peristiwa di sini berasal dari sebuah catatan. Saat filsafat, psikologi, dan matematika
+        ditanam, peristiwanya akan bertemu di garis waktu yang sama, dan kamu akan melihat bagaimana ilmu-ilmu saling memengaruhi.
+      </p>
+      {eras.map((era) => {
+        const ev = events.filter((e) => e.year >= era.from && e.year < era.to);
+        if (!ev.length) return null;
+        return (
+          <section>
+            <h2 class="section-title">{era.label} <small>{ev.length} peristiwa</small></h2>
+            <div class="tl">
+              {ev.map((e) => {
+                const s = subjectById(e.note.data.subject);
+                return (
+                  <div class="tl-item">
+                    <div class="tl-year">{e.display ?? fmt(e.year)}</div>
+                    <div class="tl-label">{e.label}</div>
+                    <div class="tl-note"><a href={`/catatan/${e.note.id}`} style="color:inherit">{s?.icon} {e.note.data.title}</a></div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  </div>
+</Base>

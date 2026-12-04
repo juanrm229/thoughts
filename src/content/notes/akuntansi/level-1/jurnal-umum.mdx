@@ -1,0 +1,172 @@
+---
+title: Jurnal Umum & Dokumen Sumber
+icon: 📓
+subject: akuntansi
+module: akt-1
+order: 6
+summary: Cara membaca dokumen sumber dan mengubahnya menjadi jurnal yang benar. Format jurnal, jurnal majemuk, jurnal khusus, dan kesalahan-kesalahan klasik yang dibuat pemula maupun akuntan berpengalaman.
+tags: [fondasi, jurnal, dokumen sumber, pencatatan]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 2 (jurnal) dan lampiran tentang jurnal khusus.' }
+  - { title: 'Accounting Information Systems', author: 'Romney & Steinbart', year: 2021, note: 'Dokumen sumber dan siklus transaksi.' }
+cards:
+  - q: Apa itu dokumen sumber? Sebutkan lima contoh.
+    a: 'Bukti tertulis (kertas atau elektronik) bahwa suatu transaksi terjadi, dan menjadi **dasar pencatatan jurnal**. Contoh: **nota/struk, faktur penjualan atau pembelian, kuitansi, mutasi/rekening koran bank, laporan kasir (POS), slip gaji, bukti kas keluar/masuk, memo internal, kontrak**.'
+  - q: Sebutkan elemen-elemen sebuah entri jurnal umum.
+    a: '**Tanggal**, **akun yang didebit** (ditulis lebih dulu) beserta jumlahnya, **akun yang dikredit** (menjorok ke kanan) beserta jumlahnya, **referensi/kode akun**, dan **keterangan** singkat transaksi (plus nomor dokumen sumber).'
+  - q: Apa itu jurnal majemuk (compound entry)?
+    a: 'Jurnal yang melibatkan **lebih dari dua akun**. Contoh: membeli peralatan Rp4,8 juta, dibayar DP Rp1,8 juta dan sisanya utang: D Peralatan 4,8 jt / K Kas 1,8 jt / K Utang Usaha 3 jt. Syaratnya tetap total debit = total kredit.'
+  - q: Apa fungsi jurnal khusus dan sebutkan empat jenisnya?
+    a: 'Mencatat transaksi **berulang yang sejenis** secara efisien, dengan total yang diposting berkala. Empat jenis klasik: **jurnal penjualan** (penjualan kredit), **jurnal pembelian** (pembelian kredit), **jurnal penerimaan kas**, dan **jurnal pengeluaran kas**. Di sistem modern, fungsinya digantikan **modul/subledger** ERP.'
+  - q: Kenapa setiap jurnal harus didukung dokumen sumber?
+    a: 'Untuk **keterverifikasian** dan **pengendalian internal**: auditor dan pihak lain bisa memastikan transaksi benar-benar terjadi, nilainya benar, dan sudah diotorisasi. Jurnal tanpa bukti adalah tanda bahaya (red flag) kecurangan.'
+  - q: Membeli perlengkapan Rp1,2 juta tunai. Tuliskan jurnalnya dengan pendekatan aset dan pendekatan beban.
+    a: '**Pendekatan aset:** D Perlengkapan 1,2 jt / K Kas 1,2 jt (nanti disesuaikan sebesar yang terpakai). **Pendekatan beban:** D Beban Perlengkapan 1,2 jt / K Kas 1,2 jt (nanti disesuaikan sebesar yang tersisa). Hasil akhir laporan sama jika penyesuaian dibuat dengan benar.'
+  - q: Sebutkan tiga kesalahan klasik dalam menjurnal.
+    a: 'Contoh: **mencatat pendapatan saat menerima pelunasan piutang** (pendapatan ganda), **membebankan pembelian aset tetap**, **mencatat pengeluaran pribadi pemilik sebagai beban**, **mencatat uang muka pelanggan sebagai pendapatan**, **sisi debit-kredit terbalik**.'
+feynman: Ambil satu struk belanja di dompetmu (atau bayangkan satu), lalu jelaskan bagaimana struk itu akan dijurnal oleh sebuah usaha.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membaca dokumen sumber dan menentukan transaksi yang terjadi.
+- Menulis jurnal umum dengan format yang benar, termasuk jurnal majemuk.
+- Mengenali jurnal khusus dan padanannya di sistem modern.
+- Menghindari kesalahan menjurnal yang paling sering terjadi.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Sebuah faktur pembelian ditulis "Net 30". Apa artinya bagi jurnalmu?
+2. Apakah satu jurnal boleh punya tiga akun?
+3. Mutasi bank menunjukkan transfer masuk Rp2 juta dari pelanggan. Apakah itu pendapatan?
+</Callout>
+
+## 📜 Asal-usul: dari *memoriale* ke *giornale*
+
+Pacioli menjelaskan dua tahap pencatatan harian. Pertama, ***memoriale***: catatan kasar yang ditulis siapa saja di toko (pemilik, istri, pegawai) dalam bahasa apa saja, dengan mata uang apa saja, segera setelah transaksi terjadi. Kedua, ***giornale*** (jurnal, dari kata *giorno*, "hari"): pemegang buku membaca *memoriale*, lalu merumuskan ulang setiap transaksi dengan **bahasa akuntansi yang baku**, yaitu debit (*Per*) dan kredit (*A*), dalam satu mata uang.
+
+Hari ini, peran *memoriale* diambil alih oleh **dokumen sumber**: nota, faktur, dan mutasi bank, yang sebagian besar sudah elektronik. Pekerjaan akuntan masih sama dengan pemegang buku Venesia: **membaca dokumen, memahami transaksinya, lalu merumuskannya dalam debit dan kredit**.
+
+## Dokumen sumber: bukti bahwa sesuatu terjadi
+
+Tidak ada jurnal tanpa bukti. Prinsip ini sudah ada sejak [[akuntansi-sebelum-tulisan|Hammurabi]] mewajibkan tanda terima bersegel. Dokumen sumber yang paling sering kamu temui:
+
+| Dokumen | Diterbitkan oleh | Biasanya menghasilkan jurnal |
+|---|---|---|
+| **Faktur penjualan** (*invoice*) | Kita, kepada pelanggan | D Piutang Usaha / K Pendapatan |
+| **Faktur pembelian** | Pemasok, kepada kita | D Persediaan atau Beban / K Utang Usaha |
+| **Nota / struk** | Penjual (transaksi tunai) | D Aset atau Beban / K Kas |
+| **Kuitansi** | Pihak yang menerima uang | Bukti pembayaran, misalnya sewa |
+| **Mutasi rekening / rekening koran** | Bank | Berbagai penerimaan dan pengeluaran kas |
+| **Laporan kasir (POS) / laporan Z** | Sistem kasir kita | D Kas / K Pendapatan Penjualan |
+| **Slip gaji / rekap payroll** | Bagian SDM | D Beban Gaji / K Kas, Utang Gaji, Utang Pajak |
+| **Bukti kas keluar / masuk** | Internal, ditandatangani pejabat berwenang | Pengeluaran atau penerimaan kas kecil |
+| **Memo penyesuaian** | Akuntan, internal | Jurnal penyesuaian (penyusutan, akrual) |
+
+### Membaca dokumen seperti akuntan
+
+Saat menerima dokumen, perhatikan:
+
+- **Siapa kepada siapa?** Faktur yang **kita terbitkan** berarti penjualan. Faktur yang **kita terima** berarti pembelian.
+- **Tanggal transaksi**, bukan tanggal pembayaran. Ini penting untuk periode pencatatan.
+- **Syarat pembayaran.** "Tunai/lunas" berarti kas. "Net 30" berarti dibayar paling lambat 30 hari, jadi muncul **utang atau piutang**. "DP" berarti sebagian tunai, sebagian utang.
+- **Apa yang dibeli atau dijual, dan untuk apa?** Mesin yang dipakai bertahun-tahun adalah **aset**. Pulsa telepon bulan ini adalah **beban**. Barang yang akan dijual kembali adalah **persediaan**.
+- **Pajak.** Faktur pajak memisahkan **DPP** dan **PPN**. Perlakuannya dibahas di Level 3.
+
+## Format jurnal umum
+
+<Jurnal title="Jurnal Umum · Rana Studio" date="Hal. 1" rows={[["2 Mar · Kas (1-110)", 30000000, 0], ["Modal Rana (3-110)", 0, 30000000]]} note="Setoran modal awal pemilik. Bukti: mutasi bank 02/03." />
+
+Aturan penulisannya:
+
+1. **Tanggal** di kolom pertama.
+2. **Akun debit ditulis lebih dulu**, rata kiri.
+3. **Akun kredit ditulis di bawahnya, menjorok ke kanan.** Ini memudahkan mata membedakan sisi, terutama di jurnal manual.
+4. **Ref** diisi kode akun saat jurnal **sudah diposting** ke buku besar. Kolom kosong berarti belum diposting, kebiasaan yang diwarisi dari pedagang Italia.
+5. **Keterangan** singkat yang menjelaskan transaksi dan merujuk dokumen sumber.
+6. **Total debit = total kredit.** Selalu.
+
+## Jurnal majemuk
+
+Banyak transaksi melibatkan lebih dari dua akun. Contoh dari [kantor simulasi](/simulasi/kopi-senja-1): Kedai Kopi Senja membeli meja-kursi **Rp4.800.000**, membayar DP **Rp1.800.000**, dan sisanya **Rp3.000.000** jatuh tempo 30 hari.
+
+<Jurnal date="5 Jan 2026" rows={[["Peralatan", 4800000, 0], ["Kas", 0, 1800000], ["Utang Usaha", 0, 3000000]]} total note="Pembelian meja-kursi dari Toko Mebel Jati Asri, faktur JA/26/014. Aset dicatat sebesar harga perolehan penuh." />
+
+Contoh lain yang sangat umum adalah **pembayaran gaji dengan potongan pajak**. Gaji bruto Rp10 juta, dipotong PPh 21 Rp300 ribu yang akan disetor ke kas negara:
+
+<Jurnal date="25 Mar 2026" rows={[["Beban Gaji", 10000000, 0], ["Kas", 0, 9700000], ["Utang PPh 21", 0, 300000]]} total note="Beban gaji dicatat sebesar bruto. Potongan pajak adalah kewajiban perusahaan kepada negara (perhitungan PPh 21 dibahas di Level 3)." />
+
+<Recall q="Pelanggan membeli paket foto Rp5 juta: membayar Rp2 juta tunai, sisanya dibayar bulan depan. Jasanya sudah diberikan hari ini. Tulis jurnalnya.">
+D **Kas** 2.000.000, D **Piutang Usaha** 3.000.000 / K **Pendapatan Jasa** 5.000.000. Pendapatan diakui **penuh** karena jasa sudah diberikan, tidak peduli berapa yang sudah dibayar.
+</Recall>
+
+## Contoh lengkap: membaca lalu menjurnal
+
+Berikut beberapa dokumen dari Kedai Kopi Senja (Babak 1) dan cara berpikirnya. Coba tutup kolom kanan dan tebak dulu.
+
+| Dokumen | Cara berpikir | Jurnal |
+|---|---|---|
+| Kuitansi sewa ruko Rp9 juta untuk Jan–Mar | Manfaat 3 bulan belum dinikmati, jadi **aset** | D Sewa Dibayar di Muka 9 jt / K Kas 9 jt |
+| Faktur pemasok biji kopi Rp6 juta, tempo 30 hari | Bahan belum dipakai (aset), belum dibayar (utang) | D Persediaan Bahan Baku 6 jt / K Utang Usaha 6 jt |
+| Mutasi bank: terima Rp2 juta dari pelanggan katering | Pendapatan sudah dicatat saat katering diantar, jadi ini **pelunasan piutang** | D Kas 2 jt / K Piutang Usaha 2 jt |
+| Chat pemilik: ambil Rp1,5 juta kas untuk SPP anak | Bukan untuk usaha, jadi **prive** | D Prive 1,5 jt / K Kas 1,5 jt |
+| Email: kontrak barista mulai bulan depan | Belum ada pertukaran nilai | **Tidak dijurnal** |
+| Mutasi: DP Rp1 juta untuk acara bulan depan | Kas masuk, tapi jasa belum diberikan, jadi **liabilitas** | D Kas 1 jt / K Pendapatan Diterima di Muka 1 jt |
+
+### Pendekatan aset vs pendekatan beban
+
+Untuk pembelian yang akan **terpakai dalam waktu dekat** (perlengkapan, sewa, asuransi), ada dua cara mencatat yang sama-sama sah:
+
+- **Pendekatan aset**: catat dulu sebagai aset (Perlengkapan, Sewa Dibayar di Muka). Di akhir periode, **bagian yang terpakai** dipindahkan ke beban.
+- **Pendekatan beban**: catat langsung sebagai beban. Di akhir periode, **bagian yang tersisa** dipindahkan ke aset.
+
+Jika penyesuaian dibuat dengan benar, **laporan akhirnya identik**. Yang penting adalah **konsisten** dan tidak lupa menyesuaikan. Kopi Senja memakai pendekatan aset.
+
+## Jurnal khusus: ketika transaksi ribuan per bulan
+
+Bayangkan toko grosir dengan 3.000 penjualan kredit per bulan. Menulis 3.000 jurnal umum lalu memposting 6.000 baris ke buku besar sangat tidak efisien. Solusi klasiknya adalah **jurnal khusus**:
+
+| Jurnal khusus | Mencatat | Diposting ke buku besar |
+|---|---|---|
+| **Jurnal penjualan** | Semua penjualan **kredit** | Total sebulan: D Piutang / K Penjualan. Rincian per pelanggan ke buku pembantu piutang |
+| **Jurnal pembelian** | Semua pembelian **kredit** | Total: D Persediaan / K Utang. Rincian ke buku pembantu utang |
+| **Jurnal penerimaan kas** | Semua kas **masuk** | Total per kolom |
+| **Jurnal pengeluaran kas** | Semua kas **keluar** | Total per kolom |
+| **Jurnal umum** | Sisanya: penyesuaian, koreksi, transaksi tidak rutin | Per baris |
+
+Di sistem modern, jurnal khusus "menjelma" menjadi **modul atau subledger**: modul penjualan (*accounts receivable*), pembelian (*accounts payable*), kas & bank, persediaan, aset tetap, dan payroll. Setiap faktur yang dibuat di modul penjualan otomatis menghasilkan jurnal di buku besar. Jurnal umum manual (sering disebut *manual journal entry* atau *JV*) tetap dipakai untuk penyesuaian dan koreksi, dan justru jurnal manual inilah yang paling diawasi auditor.
+
+<Recall q="Kenapa auditor biasanya lebih menyoroti jurnal manual daripada jurnal otomatis dari modul penjualan?">
+Karena jurnal manual **melewati kontrol sistem** yang melekat pada modul otomatis (otorisasi faktur, pencocokan dengan pengiriman, dll.), bisa dibuat kapan saja dengan akun apa saja, dan karena itu menjadi **sarana paling umum untuk rekayasa atau kecurangan laporan keuangan**, misalnya jurnal besar di akhir periode tanpa dokumen pendukung.
+</Recall>
+
+## Kesalahan klasik saat menjurnal
+
+| Kesalahan | Contoh | Yang benar |
+|---|---|---|
+| **Pendapatan ganda** | Mencatat pendapatan lagi saat piutang dilunasi | D Kas / K Piutang |
+| **Kas masuk = pendapatan** | Uang muka pelanggan dicatat sebagai pendapatan | K Pendapatan Diterima di Muka |
+| **Pinjaman = pendapatan** | Pinjaman bank dicatat sebagai pendapatan | K Utang Bank |
+| **Bayar utang = beban** | Pelunasan pemasok dicatat sebagai beban | D Utang Usaha |
+| **Aset dibebankan** | Laptop Rp15 juta langsung dicatat sebagai beban | D Peralatan (lalu disusutkan) |
+| **Pribadi = usaha** | Belanja rumah tangga pemilik dicatat sebagai beban | D Prive |
+| **Sisi terbalik** | D Pendapatan / K Kas untuk penjualan tunai | D Kas / K Pendapatan |
+| **Salah periode** | Faktur Desember dicatat Januari | Catat di periode transaksi terjadi (*cut-off*) |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Staf akuntansi junior biasanya memulai karier dengan **memproses dokumen**: memeriksa kelengkapan, mencocokkan faktur dengan pesanan pembelian dan bukti penerimaan barang (*three-way match*), lalu menginput atau menyetujui jurnal.
+- Setiap jurnal manual umumnya butuh **persetujuan atasan** (*maker-checker*), yaitu satu orang membuat dan orang lain menyetujui. Ini prinsip **pemisahan tugas** yang sama dengan juru tulis Mesir.
+- Teknologi OCR dan AI kini membaca faktur secara otomatis dan **mengusulkan jurnal**. Peran akuntan bergeser ke **meninjau, memutuskan kasus yang tidak biasa, dan memastikan klasifikasinya benar**, yang semuanya butuh pemahaman seperti di catatan ini.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menjurnal **tanpa membaca syarat pembayaran** di faktur.
+- Memakai **tanggal pembayaran** alih-alih tanggal transaksi.
+- Menulis keterangan yang tidak berguna ("transaksi", "lain-lain"). Enam bulan lagi, kamu atau auditor tidak akan tahu ini transaksi apa.
+- Lupa bahwa **satu dokumen bisa menghasilkan beberapa baris** (misalnya mutasi bank berisi tiga tagihan utilitas yang masuk ke satu akun beban).
+</Callout>
+
+## Benang merah
+
+Jurnal mencatat **apa yang terjadi** secara kronologis. Tapi manajer bertanya hal lain: *berapa kas kita sekarang? Berapa total utang ke pemasok?* Untuk menjawabnya, setiap baris jurnal harus dipindahkan ke akunnya masing-masing. Lanjutkan ke [[buku-besar-dan-neraca-saldo]]. Lalu uji dirimu di [kantor simulasi](/simulasi/kopi-senja-1): 16 dokumen menunggu dijurnal.

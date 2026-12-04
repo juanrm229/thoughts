@@ -1,0 +1,206 @@
+// Peta seluruh ilmu di kebun. Setiap subjek punya modul berjenjang (kurikulum spiral).
+// `planned` = topik yang sudah direncanakan tapi belum ditulis (tampil sebagai 🌰 "akan ditanam").
+
+export type Module = {
+  id: string;
+  level: string;
+  title: string;
+  description: string;
+  planned?: string[];
+};
+
+export type Subject = {
+  id: string;
+  name: string;
+  icon: string;
+  tagline: string;
+  description: string;
+  status: 'active' | 'planned';
+  color: string; // nama warna callout ala Notion
+  modules: Module[];
+};
+
+export const subjects: Subject[] = [
+  {
+    id: 'akuntansi',
+    name: 'Akuntansi',
+    icon: '📒',
+    tagline: 'Bahasa bisnis: dari token tanah liat sampai laporan konsolidasi.',
+    description:
+      'Belajar akuntansi dari akar sejarahnya sampai tingkat mahir, mengacu ke PSAK (Indonesia) dan IFRS (internasional) sekaligus. Setiap konsep langsung dipraktikkan di simulasi kantor PT Kopi Senja.',
+    status: 'active',
+    color: 'yellow',
+    modules: [
+      {
+        id: 'akt-0',
+        level: 'Level 0',
+        title: 'Akar Sejarah',
+        description:
+          'Kenapa manusia mencatat? Perjalanan 10.000 tahun dari token Mesopotamia, pembukuan berpasangan Venesia, sampai standar global hari ini.',
+      },
+      {
+        id: 'akt-1',
+        level: 'Level 1',
+        title: 'Fondasi',
+        description:
+          'Persamaan akuntansi, debit-kredit, siklus akuntansi lengkap, sampai menyusun laporan keuangan sendiri.',
+      },
+      {
+        id: 'akt-2',
+        level: 'Level 2',
+        title: 'Akuntansi Keuangan Menengah',
+        description: 'Pos demi pos laporan keuangan, dibahas dengan standar PSAK dan IFRS.',
+        planned: [
+          'Kerangka Konseptual Pelaporan Keuangan',
+          'Kas, setara kas & rekonsiliasi bank',
+          'Piutang & kerugian kredit ekspektasian (PSAK 109 / IFRS 9)',
+          'Persediaan: FIFO, rata-rata, NRV (PSAK 202 / IAS 2)',
+          'Aset tetap & penyusutan (PSAK 216 / IAS 16)',
+          'Aset takberwujud & goodwill',
+          'Penurunan nilai aset (PSAK 236 / IAS 36)',
+          'Liabilitas, provisi & kontinjensi',
+          'Pendapatan dari kontrak dengan pelanggan (PSAK 115 / IFRS 15)',
+          'Sewa (PSAK 116 / IFRS 16)',
+          'Ekuitas, dividen & saham treasuri',
+          'Laporan arus kas: metode langsung & tidak langsung',
+          'Kebijakan akuntansi, estimasi & koreksi kesalahan',
+          'Imbalan kerja & pesangon',
+        ],
+      },
+      {
+        id: 'akt-3',
+        level: 'Level 3',
+        title: 'Spesialisasi',
+        description: 'Akuntansi biaya & manajerial, perpajakan Indonesia, audit, sistem informasi akuntansi.',
+        planned: [
+          'Akuntansi biaya: job order, proses, ABC',
+          'Analisis biaya-volume-laba (CVP)',
+          'Penganggaran & analisis varians',
+          'Perpajakan: PPh 21, 23, 25, 29 & PPh Final UMKM',
+          'Perpajakan: PPN, faktur pajak & Coretax',
+          'Rekonsiliasi fiskal',
+          'Pengendalian internal & COSO',
+          'Audit: proses, bukti, opini',
+          'Fraud: segitiga fraud & forensik',
+          'Sistem informasi akuntansi & ERP',
+          'Excel untuk akuntan',
+          'Etika profesi akuntan',
+        ],
+      },
+      {
+        id: 'akt-4',
+        level: 'Level 4',
+        title: 'Mahir',
+        description: 'Akuntansi grup, instrumen keuangan, pajak tangguhan, analisis & valuasi.',
+        planned: [
+          'Kombinasi bisnis (PSAK 103 / IFRS 3)',
+          'Laporan keuangan konsolidasian (PSAK 110 / IFRS 10)',
+          'Investasi pada entitas asosiasi & ventura bersama',
+          'Transaksi valuta asing',
+          'Pajak penghasilan & pajak tangguhan (PSAK 212 / IAS 12)',
+          'Instrumen keuangan & lindung nilai',
+          'Analisis laporan keuangan & rasio',
+          'FP&A dan model keuangan',
+          'Valuasi perusahaan',
+          'IFRS 18: penyajian laporan laba rugi baru',
+          'Pelaporan keberlanjutan (IFRS S1 & S2)',
+        ],
+      },
+      {
+        id: 'akt-5',
+        level: 'Level 5',
+        title: 'Akuntansi di Industri',
+        description: 'Bagaimana akuntansi berbeda di tiap industri, dan seperti apa pekerjaannya di kantor.',
+        planned: [
+          'Ritel & F&B',
+          'Manufaktur',
+          'Perbankan & lembaga keuangan',
+          'Konstruksi & kontrak jangka panjang',
+          'Startup & SaaS: ARR, deferred revenue, unit economics',
+          'Pertambangan & migas',
+          'Organisasi nirlaba',
+          'Akuntansi pemerintahan (SAP)',
+          'Akuntansi syariah',
+          'Peta karier & sertifikasi: CA, CPA, ACCA, CMA, Brevet',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'sejarah',
+    name: 'Sejarah',
+    icon: '🏛️',
+    tagline: 'Lensa yang menghubungkan semua ilmu.',
+    description:
+      'Sejarah peradaban, ekonomi dan gagasan. Sementara ini sejarah sudah hadir di setiap subjek (bagian “Asal-usul” dan halaman Timeline).',
+    status: 'planned',
+    color: 'brown',
+    modules: [
+      {
+        id: 'sej-0',
+        level: 'Rencana',
+        title: 'Peta Besar',
+        description: 'Kerangka kronologis peradaban.',
+        planned: ['Revolusi Neolitikum', 'Peradaban sungai besar', 'Jalur Sutra & Nusantara', 'Revolusi ilmiah & industri'],
+      },
+    ],
+  },
+  {
+    id: 'filsafat',
+    name: 'Filsafat',
+    icon: '🦉',
+    tagline: 'Cara berpikir tentang cara berpikir.',
+    description: 'Dari pra-Sokratik sampai filsafat kontemporer, ditelusuri secara historis.',
+    status: 'planned',
+    color: 'purple',
+    modules: [
+      {
+        id: 'fil-0',
+        level: 'Rencana',
+        title: 'Pengantar',
+        description: 'Cabang-cabang filsafat dan pertanyaan besarnya.',
+        planned: ['Epistemologi', 'Etika', 'Logika', 'Metafisika', 'Stoikisme'],
+      },
+    ],
+  },
+  {
+    id: 'psikologi',
+    name: 'Psikologi',
+    icon: '🧠',
+    tagline: 'Memahami pikiran, termasuk cara kita belajar.',
+    description: 'Psikologi kognitif, perilaku, sosial, dan sains belajar yang menjadi dasar kebun ini.',
+    status: 'planned',
+    color: 'pink',
+    modules: [
+      {
+        id: 'psi-0',
+        level: 'Rencana',
+        title: 'Pengantar',
+        description: 'Sejarah dan aliran psikologi.',
+        planned: ['Memori & lupa', 'Bias kognitif', 'Motivasi', 'Psikologi perkembangan'],
+      },
+    ],
+  },
+  {
+    id: 'matematika',
+    name: 'Matematika',
+    icon: '∑',
+    tagline: 'Bahasa alam semesta.',
+    description: 'Dari aritmetika sampai kalkulus dan statistik, dengan sejarah setiap penemuannya.',
+    status: 'planned',
+    color: 'blue',
+    modules: [
+      {
+        id: 'mat-0',
+        level: 'Rencana',
+        title: 'Pengantar',
+        description: 'Fondasi matematika.',
+        planned: ['Sejarah bilangan', 'Aljabar', 'Kalkulus', 'Probabilitas & statistik'],
+      },
+    ],
+  },
+];
+
+export const subjectById = (id: string) => subjects.find((s) => s.id === id);
+export const moduleById = (id: string) =>
+  subjects.flatMap((s) => s.modules.map((m) => ({ ...m, subject: s }))).find((m) => m.id === id);

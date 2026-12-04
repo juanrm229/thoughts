@@ -1,0 +1,13 @@
+---
+interface Props { items: { year: string; label: string; note?: string }[] }
+const { items } = Astro.props;
+---
+<div class="tl">
+  {items.map((i) => (
+    <div class="tl-item">
+      <div class="tl-year">{i.year}</div>
+      <div class="tl-label">{i.label}</div>
+      {i.note && <div class="tl-note">{i.note}</div>}
+    </div>
+  ))}
+</div>

@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Capture from '../components/Capture';
+---
+<Base title="Tangkap" crumbs={[{ label: '📥 Tangkap' }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:720px">
+      <span class="page-icon">📥</span>
+      <h1 class="page-title">Tangkap</h1>
+      <p class="page-lede">
+        Fase pertama TANAM. Pikiran kerja (working memory) hanya mampu memegang segelintir hal sekaligus. Apa pun yang terlintas,
+        tuliskan di sini supaya kepalamu bebas untuk berpikir. Seminggu sekali, olah tangkapanmu: jawab pertanyaannya, jadikan catatan, atau buang.
+      </p>
+      <Capture client:load />
+    </div>
+  </div>
+</Base>

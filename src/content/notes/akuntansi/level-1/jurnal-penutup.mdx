@@ -1,0 +1,164 @@
+---
+title: Jurnal Penutup & Memulai Periode Baru
+icon: 🔐
+subject: akuntansi
+module: akt-1
+order: 10
+summary: Menutup akun sementara (pendapatan, beban, prive) ke modal lewat ikhtisar laba rugi, menyusun neraca saldo setelah penutupan, dan jurnal pembalik. Langkah terakhir siklus, yang sejak era Pacioli menjadi cara "membersihkan meja" untuk periode berikutnya.
+tags: [fondasi, jurnal penutup, ikhtisar laba rugi, jurnal pembalik, tutup buku]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 4: completing the accounting cycle.' }
+  - { title: 'Ancient Double-Entry Bookkeeping', author: 'John B. Geijsbeek', year: 1914, note: 'Pacioli tentang penutupan ke akun Pro e Danno.' }
+cards:
+  - q: Apa beda akun riil (permanen) dan akun nominal (sementara)?
+    a: '**Akun riil**: aset, liabilitas, ekuitas (modal), yang saldonya **dibawa ke periode berikutnya**. **Akun nominal**: pendapatan, beban, prive/dividen, yang mengukur aktivitas **satu periode** saja, dan **ditutup (dinolkan)** di akhir periode.'
+  - q: Sebutkan empat langkah jurnal penutup (dengan ikhtisar laba rugi).
+    a: '(1) Tutup **pendapatan**: D Pendapatan / K Ikhtisar Laba Rugi. (2) Tutup **beban**: D Ikhtisar Laba Rugi / K masing-masing Beban. (3) Tutup **Ikhtisar Laba Rugi** (saldo = laba) ke Modal: D Ikhtisar L/R / K Modal (jika rugi, sebaliknya). (4) Tutup **Prive**: D Modal / K Prive.'
+  - q: Kenapa prive ditutup langsung ke Modal, bukan lewat Ikhtisar Laba Rugi?
+    a: 'Karena prive **bukan beban** dan tidak memengaruhi laba. Ikhtisar Laba Rugi hanya menampung pendapatan dan beban sehingga saldonya **sama dengan laba bersih**. Prive langsung mengurangi Modal.'
+  - q: Pada perseroan terbatas, ke akun apa laba ditutup?
+    a: 'Ke **Saldo Laba** (*retained earnings*), bukan ke akun modal disetor. Dividen (padanan prive) juga dikurangkan dari saldo laba.'
+  - q: Apa ciri neraca saldo setelah penutupan?
+    a: 'Hanya berisi **akun riil** (aset, liabilitas, ekuitas). Semua akun pendapatan, beban, dan prive bersaldo **nol**. Total debit = total kredit, dan saldo Modal sama dengan modal akhir di laporan perubahan ekuitas.'
+  - q: Apa fungsi jurnal pembalik dan kapan biasanya dipakai?
+    a: 'Jurnal di **awal periode baru** yang membalik **penyesuaian akrual** tertentu (misalnya utang gaji, pendapatan akrual), agar transaksi rutin berikutnya bisa dicatat dengan cara biasa tanpa harus mengingat akrual sebelumnya. **Opsional**, hasil akhirnya sama.'
+feynman: Jelaskan kenapa pendapatan dan beban harus "dinolkan" di akhir tahun, tapi kas dan utang tidak.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membedakan akun riil dan akun nominal.
+- Membuat jurnal penutup dengan dan tanpa ikhtisar laba rugi.
+- Menyusun neraca saldo setelah penutupan.
+- Menjelaskan fungsi jurnal pembalik.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Pada 1 Januari 2027, berapa seharusnya saldo akun "Pendapatan Penjualan"?
+2. Pada 1 Januari 2027, apakah saldo Kas juga kembali ke nol?
+3. Ke mana laba tahun 2026 "pergi" setelah buku ditutup?
+</Callout>
+
+## 📜 Asal-usul: *Pro e Danno*
+
+Dalam risalah Pacioli (1494), pedagang menutup buku dengan langkah yang hampir sama dengan hari ini. Semua akun pendapatan dan beban dipindahkan ke satu akun bernama ***Pro e Danno***, "Untung dan Rugi". Saldo akun itu, berupa laba atau rugi, kemudian dipindahkan ke akun **modal** (*cavedale*). Akun-akun harta dan utang **dipindahkan** (*carried forward*) ke buku besar baru.
+
+Lima abad kemudian, *Pro e Danno* masih hidup dengan nama ***Income Summary*** atau **Ikhtisar Laba Rugi**. Software akuntansi modern menjalankan langkah ini dengan satu klik "tutup tahun". Tapi saat angka saldo laba terasa janggal, akuntan yang memahami logika penutupan adalah yang bisa menemukan penyebabnya.
+
+## Akun riil vs akun nominal
+
+| | **Akun riil (permanen)** | **Akun nominal (sementara)** |
+|---|---|---|
+| Jenis | Aset, liabilitas, ekuitas | Pendapatan, beban, prive/dividen |
+| Mengukur | **Posisi** pada suatu saat | **Aktivitas** selama satu periode |
+| Muncul di | Laporan posisi keuangan | Laporan laba rugi (dan perubahan ekuitas untuk prive) |
+| Di akhir periode | Saldo **dibawa** ke periode berikutnya | Saldo **ditutup** (dinolkan) ke modal |
+
+Analoginya **odometer dan trip meter** di mobil. Odometer (akun riil) terus menghitung total kilometer sepanjang umur mobil. Trip meter (akun nominal) di-*reset* ke nol di awal setiap perjalanan agar kamu tahu jarak **perjalanan ini saja**. Kalau akun pendapatan tidak dinolkan, pendapatan tahun 2027 akan bercampur dengan pendapatan 2026, dan laporan laba rugi menjadi tidak bermakna.
+
+Akun nominal sebenarnya adalah **subdivisi dari modal**: pendapatan adalah tambahan modal, beban dan prive adalah pengurang modal, yang dicatat terpisah selama periode agar kinerjanya bisa dianalisis. Penutupan hanya **mengembalikan mereka ke rumah asalnya**, yaitu akun modal.
+
+## Empat langkah penutupan
+
+Kita lanjutkan contoh **Rana Studio per 31 Maret 2026** (setelah penyesuaian, lihat [[laporan-keuangan]]):
+
+- Pendapatan jasa foto: **13.000.000** (kredit)
+- Beban: gaji 2.300.000, sewa 2.500.000, perlengkapan 600.000, penyusutan 500.000, listrik & internet 400.000 (total **6.300.000**, debit)
+- Prive: **1.000.000** (debit)
+- Modal Rana sebelum penutupan: **30.000.000** (kredit)
+
+### Langkah 1: Tutup pendapatan ke Ikhtisar Laba Rugi
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penutup" rows={[["Pendapatan Jasa Foto", 13000000, 0], ["Ikhtisar Laba Rugi", 0, 13000000]]} note="Akun pendapatan bersaldo kredit, sehingga didebit sebesar saldonya agar menjadi nol." />
+
+### Langkah 2: Tutup beban ke Ikhtisar Laba Rugi
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penutup" rows={[["Ikhtisar Laba Rugi", 6300000, 0], ["Beban Gaji", 0, 2300000], ["Beban Sewa", 0, 2500000], ["Beban Perlengkapan", 0, 600000], ["Beban Penyusutan", 0, 500000], ["Beban Listrik & Internet", 0, 400000]]} total note="Setiap akun beban bersaldo debit, sehingga dikredit sebesar saldonya." />
+
+Sekarang Ikhtisar Laba Rugi bersaldo kredit 13.000.000 − 6.300.000 = **6.700.000**, persis sama dengan **laba bersih**.
+
+### Langkah 3: Tutup Ikhtisar Laba Rugi ke Modal
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penutup" rows={[["Ikhtisar Laba Rugi", 6700000, 0], ["Modal Rana", 0, 6700000]]} note="Laba menambah modal. Jika rugi, jurnalnya dibalik: D Modal / K Ikhtisar Laba Rugi." />
+
+### Langkah 4: Tutup Prive ke Modal
+
+<Jurnal date="31 Mar 2026" title="Jurnal Penutup" rows={[["Modal Rana", 1000000, 0], ["Prive Rana", 0, 1000000]]} note="Prive tidak lewat Ikhtisar Laba Rugi, karena ia bukan beban." />
+
+Saldo **Modal Rana** sekarang 30.000.000 + 6.700.000 − 1.000.000 = **35.700.000**, sama dengan modal akhir di laporan perubahan ekuitas dan neraca.
+
+<TAkunGrid>
+  <TAkun name="Ikhtisar Laba Rugi" debit={[["(2) beban", 6300000], ["(3) ke modal", 6700000]]} credit={[["(1) pendapatan", 13000000]]} />
+  <TAkun name="Modal Rana" normal="K" debit={[["(4) prive", 1000000]]} credit={[["Setoran", 30000000], ["(3) laba", 6700000]]} />
+</TAkunGrid>
+
+<Recall q="Seandainya Rana Studio rugi Rp2 juta, bagaimana jurnal langkah ke-3? Apa yang terjadi pada modal?">
+Ikhtisar Laba Rugi akan bersaldo **debit** Rp2 juta, sehingga ditutup dengan **D Modal Rana 2 jt / K Ikhtisar Laba Rugi 2 jt**. Modal **berkurang** Rp2 juta (ditambah pengurangan karena prive).
+</Recall>
+
+## Neraca saldo setelah penutupan
+
+**Rana Studio · Neraca Saldo Setelah Penutupan · 31 Maret 2026**
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas | 25.500.000 | |
+| Piutang Usaha | 2.000.000 | |
+| Perlengkapan | 900.000 | |
+| Peralatan Fotografi | 18.000.000 | |
+| Akumulasi Penyusutan Peralatan | | 500.000 |
+| Utang Usaha | | 7.500.000 |
+| Utang Beban | | 400.000 |
+| Utang Gaji | | 300.000 |
+| Pendapatan Diterima di Muka | | 2.000.000 |
+| Modal Rana | | 35.700.000 |
+| **Total** | **46.400.000** | **46.400.000** |
+
+Tidak ada lagi akun pendapatan, beban, atau prive. Yang tersisa hanya akun riil, sehingga buku siap untuk April.
+
+## Variasi: perseroan terbatas
+
+Pada **PT**, ekuitas dibagi menjadi **modal disetor** (dari pemegang saham) dan **saldo laba** (laba yang ditahan). Penutupan dilakukan ke **Saldo Laba**:
+
+- Ikhtisar Laba Rugi → **Saldo Laba**
+- **Dividen** (padanan prive di PT) → mengurangi **Saldo Laba**
+
+Modal disetor tidak tersentuh. Kamu akan mengalaminya di Babak 2 simulasi, saat Kopi Senja menjadi PT.
+
+## Jurnal pembalik (opsional)
+
+Ingat penyesuaian **utang gaji Rp300.000** per 31 Maret (upah asisten 2 hari yang dibayar April). Misalkan pada 5 April asisten dibayar upah 10 hari, Rp1.500.000, termasuk 2 hari bulan Maret.
+
+**Tanpa jurnal pembalik**, staf yang mencatat pembayaran harus **ingat** memisahkan bagian Maret:
+
+<Jurnal date="5 Apr 2026" rows={[["Utang Gaji", 300000, 0], ["Beban Gaji", 1200000, 0], ["Kas", 0, 1500000]]} total />
+
+**Dengan jurnal pembalik**, pada 1 April penyesuaian dibalik:
+
+<Jurnal date="1 Apr 2026" title="Jurnal Pembalik" rows={[["Utang Gaji", 300000, 0], ["Beban Gaji", 0, 300000]]} />
+
+Pada 5 April, pembayaran dicatat **seperti biasa**: D Beban Gaji 1.500.000 / K Kas 1.500.000. Hasilnya, Beban Gaji April = 1.500.000 − 300.000 = **1.200.000**. Angkanya sama dengan cara pertama, tapi staf tidak perlu mengingat akrual bulan lalu. Ini berguna di perusahaan dengan ribuan transaksi dan banyak staf. Banyak ERP menjalankan pembalikan akrual secara **otomatis** di awal bulan.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Di software akuntansi, akun nominal biasanya **tidak benar-benar dijurnal tutup setiap bulan**. Laporan bulanan dihasilkan dengan menyaring periode. Penutupan formal ke saldo laba terjadi saat **tutup buku tahunan** (*year-end close*), sering dengan satu proses otomatis.
+- Setelah buku tahunan ditutup, periode tersebut dikunci (***period lock***) agar tidak ada jurnal yang masuk diam-diam. Koreksi setelah laporan diaudit harus melalui prosedur khusus, bahkan **penyajian kembali** (*restatement*) jika material.
+- Memastikan **saldo laba awal tahun = saldo laba akhir tahun lalu** di laporan yang diaudit adalah salah satu pemeriksaan pertama auditor dan akuntan setiap awal tahun.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menutup prive lewat Ikhtisar Laba Rugi.** Laba jadi tampak lebih kecil.
+- **Menutup akun riil.** Kas, piutang, dan utang tidak pernah ditutup.
+- **Lupa menutup salah satu akun beban**, sehingga beban "bocor" ke tahun berikutnya.
+- **Saldo Ikhtisar Laba Rugi tidak sama dengan laba di laporan laba rugi.** Pasti ada akun yang terlewat atau salah tutup.
+</Callout>
+
+## 🎓 Level 1 selesai: apa selanjutnya?
+
+Kamu sudah menempuh **seluruh siklus akuntansi**, dari [[apa-itu-akuntansi|mengenali transaksi]], [[persamaan-akuntansi]], [[debit-dan-kredit]], [[bagan-akun]], [[jurnal-umum]], [[buku-besar-dan-neraca-saldo]], [[basis-akrual-dan-penyesuaian|penyesuaian]], [[laporan-keuangan]], sampai penutupan.
+
+Langkah berikutnya:
+
+1. **Mainkan**: selesaikan **Babak 1 di [Kantor Simulasi Kopi Senja](/simulasi/kopi-senja-1)** dan lulus penilaian kinerja.
+2. **Asah**: kerjakan [Review](/review) setiap hari sampai semua catatan Level 1 menjadi 🌳 Pohon.
+3. **Level 2: Akuntansi Keuangan Menengah**: setiap pos laporan keuangan (kas, piutang, persediaan, aset tetap, pendapatan, sewa, dan seterusnya) dibahas mendalam dengan PSAK dan IFRS.

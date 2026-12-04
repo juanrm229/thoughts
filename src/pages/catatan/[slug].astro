@@ -1,0 +1,132 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { mdxComponents } from '../../components/mdx';
+import MasteryBadge from '../../components/MasteryBadge';
+import NotePractice from '../../components/NotePractice';
+import LocalGraph from '../../components/Graph';
+import { allNotes, backlinksMap, cardId, fmtDate, readingMinutes, graphData, type Note } from '../../lib/garden';
+import { subjectById, moduleById } from '../../data/subjects';
+
+export async function getStaticPaths() {
+  const notes = await allNotes();
+  return notes.map((note, i) => ({ params: { slug: note.id }, props: { note } }));
+}
+
+const { note } = Astro.props as { note: Note };
+const { Content, headings } = await render(note);
+const d = note.data;
+const subject = subjectById(d.subject)!;
+const mod = moduleById(d.module);
+const backlinks = (await backlinksMap()).get(note.id) ?? [];
+const notes = await allNotes();
+const siblings = notes.filter((n) => n.data.subject === d.subject);
+const idx = siblings.findIndex((n) => n.id === note.id);
+const prev = siblings[idx - 1];
+const next = siblings[idx + 1];
+const cards = d.cards.map((c) => ({ id: cardId(note.id, c.q), q: c.q, a: c.a }));
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const graph = await graphData();
+const statusLabel = { draft: '✏️ Draf', growing: '🌿 Terus dirawat', evergreen: '🌲 Evergreen' }[d.status];
+---
+<Base
+  title={d.title}
+  description={d.summary}
+  current={`${d.subject}/${note.id}`}
+  progress
+  crumbs={[{ label: `${subject.icon} ${subject.name}`, href: `/${subject.id}` }, { label: mod ? `${mod.level} · ${mod.title}` : '', href: `/${subject.id}#${d.module}` }, { label: d.title }]}
+>
+  <div class="page">
+    <article class="page-col">
+      <span class="page-icon">{d.icon}</span>
+      <h1 class="page-title">{d.title}</h1>
+      <p class="page-lede">{d.summary}</p>
+
+      <div class="props">
+        <div class="prop-key">◫ Subjek</div>
+        <div class="prop-val"><a class={`chip c-${subject.color}`} href={`/${subject.id}`}>{subject.icon} {subject.name}</a> {mod && <span class="chip">{mod.level} · {mod.title}</span>}</div>
+        <div class="prop-key">⟡ Penguasaan</div>
+        <div class="prop-val"><MasteryBadge client:load noteId={note.id} cardIds={cards.map((c) => c.id)} withHint /></div>
+        {d.tags.length > 0 && <>
+          <div class="prop-key"># Tag</div>
+          <div class="prop-val">{d.tags.map((t) => <span class="chip">{t}</span>)}</div>
+        </>}
+        <div class="prop-key">◷ Waktu baca</div>
+        <div class="prop-val muted">± {readingMinutes(note)} menit · {cards.length} kartu latihan</div>
+        <div class="prop-key">✎ Tulisan</div>
+        <div class="prop-val muted">{statusLabel} · diperbarui {fmtDate(d.updated)}</div>
+      </div>
+      <hr class="divider" />
+
+      <div class="prose">
+        <Content components={mdxComponents} />
+      </div>
+
+      {d.sources.length > 0 && (
+        <section style="margin-top:56px">
+          <h2 style="font-size:1.15rem;letter-spacing:-0.01em">📚 Sumber & bacaan lanjutan</h2>
+          <ol class="sources">
+            {d.sources.map((s) => (
+              <li><strong>{s.title}</strong> <span class="muted">— {s.author}{s.year ? `, ${s.year}` : ''}</span>{s.note && <div class="muted" style="font-size:14px">{s.note}</div>}</li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <NotePractice client:visible noteId={note.id} title={d.title} cards={cards} feynman={d.feynman} simHref={d.subject === 'akuntansi' ? '/simulasi/kopi-senja-1' : undefined} />
+
+      <section style="margin-top:56px">
+        <h2 style="font-size:1.15rem;letter-spacing:-0.01em">↩ Disebut di catatan lain <span class="faint mono" style="font-size:12px">{backlinks.length}</span></h2>
+        {backlinks.length === 0 && <p class="muted" style="font-size:15px">Belum ada catatan lain yang menautkan ke sini.</p>}
+        <div class="grid grid-2">
+          {backlinks.map((b) => (
+            <a class="card" href={`/catatan/${b.id}`}>
+              <div class="card-title">{b.data.icon} {b.data.title}</div>
+              <p class="card-text">{b.data.summary}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <nav class="grid grid-2" style="margin-top:40px">
+        {prev ? <a class="card" href={`/catatan/${prev.id}`}><div class="card-meta" style="margin:0 0 4px">← Sebelumnya</div><div class="card-title">{prev.data.icon} {prev.data.title}</div></a> : <span />}
+        {next && <a class="card" href={`/catatan/${next.id}`} style="text-align:right"><div class="card-meta" style="margin:0 0 4px;justify-content:flex-end">Berikutnya →</div><div class="card-title">{next.data.icon} {next.data.title}</div></a>}
+      </nav>
+    </article>
+
+    <aside class="rail">
+      {toc.length > 0 && (
+        <div class="rail-block">
+          <div class="rail-title">Di halaman ini</div>
+          <nav class="toc">
+            {toc.map((h) => <a href={`#${h.slug}`} class={h.depth === 3 ? 'd3' : ''}>{h.text}</a>)}
+            <a href="#latihan">✦ Nalar & Asah</a>
+          </nav>
+        </div>
+      )}
+      <div class="rail-block">
+        <div class="rail-title">Graph lokal</div>
+        <LocalGraph client:visible data={graph} focus={note.id} height={220} compact />
+      </div>
+      {backlinks.length > 0 && (
+        <div class="rail-block">
+          <div class="rail-title">Backlinks</div>
+          {backlinks.map((b) => <a class="bl-item" href={`/catatan/${b.id}`}><strong>{b.data.icon} {b.data.title}</strong><span>{b.data.summary}</span></a>)}
+        </div>
+      )}
+    </aside>
+  </div>
+</Base>
+
+<script>
+  // Sorot judul bagian yang sedang dibaca di daftar isi.
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.toc a')];
+  const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter(Boolean) as HTMLElement[];
+  const onScroll = () => {
+    let cur = targets[0];
+    for (const t of targets) if (t.getBoundingClientRect().top < 120) cur = t;
+    links.forEach((a) => a.classList.toggle('active', a.hash.slice(1) === cur?.id));
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+</script>

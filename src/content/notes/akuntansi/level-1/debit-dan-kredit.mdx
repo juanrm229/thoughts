@@ -1,0 +1,169 @@
+---
+title: Debit dan Kredit
+icon: ↔️
+subject: akuntansi
+module: akt-1
+order: 3
+summary: Debit artinya kiri, kredit artinya kanan, tidak lebih. Dari mana istilah ini berasal, kenapa aset bertambah di debit sedangkan pendapatan di kredit, dan kenapa "kredit" di mutasi bankmu justru berarti uangmu bertambah.
+tags: [fondasi, debit kredit, saldo normal, akun-T]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1494, label: 'Pacioli menandai sisi debit dengan "Per" dan sisi kredit dengan "A" dalam jurnal Venesia' }
+sources:
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 2: the recording process.' }
+  - { title: 'Double Entry', author: 'Jane Gleeson-White', year: 2011, note: 'Asal-usul istilah debit dan kredit.' }
+  - { title: 'Ancient Double-Entry Bookkeeping', author: 'John B. Geijsbeek', year: 1914 }
+cards:
+  - q: Apa arti harfiah debit dan kredit dalam akuntansi?
+    a: '**Debit = sisi kiri** sebuah akun. **Kredit = sisi kanan.** Keduanya bukan berarti "tambah" atau "kurang". Bertambah atau berkurangnya tergantung jenis akunnya.'
+  - q: Dari bahasa apa istilah debit dan kredit berasal, dan apa artinya?
+    a: 'Bahasa Latin: **debere** = berutang (debitor = orang yang berutang kepada kita) dan **credere** = percaya/memercayakan (kreditor = orang yang memercayakan uangnya kepada kita). Awalnya dipakai untuk akun **perorangan**, lalu diperluas ke semua akun.'
+  - q: Sebutkan aturan bertambah dan saldo normal untuk enam jenis akun.
+    a: '**Bertambah di DEBIT, saldo normal debit:** Aset, Beban, Prive. **Bertambah di KREDIT, saldo normal kredit:** Liabilitas, Ekuitas/Modal, Pendapatan.'
+  - q: Kenapa beban bertambah di debit, padahal ia ada di "sisi kanan" persamaan (bagian dari ekuitas)?
+    a: 'Karena beban **mengurangi ekuitas**. Ekuitas bertambah di kredit, sehingga apa pun yang mengurangi ekuitas dicatat di **debit**. Beban adalah "pengurang ekuitas" yang dicatat di akun tersendiri agar kinerja bisa dilacak.'
+  - q: Kenapa di mutasi rekening bank, setoranmu ditulis "kredit" (CR)?
+    a: 'Karena mutasi disusun dari **sudut pandang pembukuan bank**. Bagi bank, uang nasabah adalah **utang** (liabilitas) bank kepada nasabah. Setoran menambah liabilitas bank, dan liabilitas bertambah di **kredit**. Di pembukuan perusahaanmu sendiri, setoran itu menambah kas (aset), jadi dicatat di **debit**.'
+  - q: Apa itu akun kontra? Beri contoh.
+    a: 'Akun yang saldonya **mengurangi** akun induknya, sehingga saldo normalnya berlawanan. Contoh: **Akumulasi Penyusutan** (kontra aset, saldo normal kredit), **Retur Penjualan** (kontra pendapatan, saldo normal debit).'
+  - q: Transaksi "membayar gaji Rp4 juta tunai". Akun apa didebit dan apa dikredit?
+    a: '**Debit Beban Gaji** Rp4 juta (beban bertambah), **Kredit Kas** Rp4 juta (aset berkurang).'
+  - q: Transaksi "menerima uang muka pelanggan Rp1 juta". Akun apa didebit dan apa dikredit?
+    a: '**Debit Kas** Rp1 juta (aset bertambah), **Kredit Pendapatan Diterima di Muka** Rp1 juta (liabilitas bertambah).'
+feynman: Jelaskan kepada temanmu yang bingung kenapa "kredit" di mutasi bank artinya uangnya bertambah, sedangkan di pembukuan perusahaan kas bertambah dicatat di debit.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan arti debit dan kredit, serta asal-usul istilahnya.
+- Menerapkan aturan debit-kredit untuk semua jenis akun **dengan logika**, bukan hafalan.
+- Membaca dan membuat akun-T.
+- Menjelaskan kenapa mutasi bank tampak "terbalik".
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Apakah "debit" berarti uang masuk?
+2. Kalau kas bertambah di sisi debit, di sisi mana pendapatan bertambah?
+3. Kenapa di mutasi rekening, setoran ditulis sebagai "CR" (kredit)?
+</Callout>
+
+## 📜 Asal-usul: dari utang-piutang perorangan
+
+Pembukuan awal pedagang Italia sebagian besar berisi **akun perorangan**: catatan siapa berutang kepada kita dan kepada siapa kita berutang. Istilahnya berasal dari bahasa Latin:
+
+- ***Debere***, "berutang". Seorang ***debitor*** adalah orang yang **berutang kepada kita**. Di halaman akunnya, apa yang ia terima dari kita ditulis di sisi kiri: "dia berutang kepada kita sebesar ini".
+- ***Credere***, "percaya, memercayakan". Seorang ***creditor*** adalah orang yang **memercayakan** uang atau barangnya kepada kita, sehingga kita berutang kepadanya. Kata *kredit*, *kredibel*, dan *credo* berasal dari akar yang sama. Kredit adalah soal **kepercayaan**.
+
+Singkatan **Dr** dan **Cr** yang masih dipakai hari ini berasal dari *debtor* dan *creditor*. Pacioli menuliskan sisi debit dengan kata ***Per*** dan sisi kredit dengan ***A***.
+
+Lama-kelamaan, pedagang memperlakukan **semua** akun seolah-olah orang: akun Kas "berutang" kepada pemilik atas uang yang ia terima, akun Persediaan "berutang" atas barang yang masuk. Personifikasi ini lalu ditinggalkan, dan yang tersisa hanyalah **konvensi posisi**: **debit = kiri, kredit = kanan**.
+
+> Debit dan kredit tidak berarti baik atau buruk, tambah atau kurang, masuk atau keluar. Debit hanyalah **kiri**, kredit hanyalah **kanan**.
+
+## Akun-T: alat berpikir akuntan
+
+Bentuk paling sederhana sebuah akun adalah **akun-T**, dinamai dari bentuknya:
+
+<TAkunGrid>
+  <TAkun name="Nama Akun" debit={[["Debit (kiri)", 0]]} credit={[["Kredit (kanan)", 0]]} />
+</TAkunGrid>
+
+Setiap akun punya dua sisi. Transaksi yang menambah dicatat di satu sisi, yang mengurangi di sisi lain. **Saldo** adalah selisih kedua sisi, dan biasanya ada di sisi **bertambah**-nya, yang disebut **saldo normal**.
+
+## Aturan debit-kredit, diturunkan dari persamaan
+
+Jangan menghafal aturan debit-kredit. **Turunkan** dari [[persamaan-akuntansi]]:
+
+> **ASET = LIABILITAS + EKUITAS**
+
+1. **Aset** ada di **sisi kiri** persamaan, jadi aset **bertambah di kiri (debit)** dan berkurang di kredit.
+2. **Liabilitas dan ekuitas** ada di **sisi kanan**, jadi keduanya **bertambah di kanan (kredit)** dan berkurang di debit.
+3. **Pendapatan** menambah ekuitas, jadi **bertambah di kredit**, sama seperti ekuitas.
+4. **Beban** mengurangi ekuitas. Kalau ekuitas bertambah di kredit, maka pengurangnya **bertambah di debit**.
+5. **Prive** juga mengurangi ekuitas, jadi **bertambah di debit**.
+
+| Jenis akun | Bertambah | Berkurang | Saldo normal |
+|---|---|---|---|
+| **Aset** | Debit | Kredit | **Debit** |
+| **Beban** | Debit | Kredit | **Debit** |
+| **Prive / Dividen** | Debit | Kredit | **Debit** |
+| **Liabilitas** | Kredit | Debit | **Kredit** |
+| **Ekuitas (Modal)** | Kredit | Debit | **Kredit** |
+| **Pendapatan** | Kredit | Debit | **Kredit** |
+
+<Callout icon="🧠" color="purple" title="Jembatan ingatan">
+Pelajar Indonesia sering memakai **"HBP di kiri"**: **H**arta (aset), **B**eban, **P**rive bertambah di debit. Sisanya (utang, modal, pendapatan) bertambah di kredit. Dalam bahasa Inggris dikenal **DEALER**: **D**ividends, **E**xpenses, **A**ssets di debit, sedangkan **L**iabilities, **E**quity, **R**evenue di kredit.
+
+Tapi jembatan ingatan hanya pegangan sementara. Tujuan akhirnya: kamu bisa **menurunkannya sendiri** dari persamaan akuntansi kapan pun.
+</Callout>
+
+<Recall q="Tanpa melihat tabel: kenapa beban dan prive bertambah di debit? Turunkan dari persamaan akuntansi.">
+Keduanya **mengurangi ekuitas**. Ekuitas ada di sisi kanan persamaan dan bertambah di **kredit**, sehingga pengurangan ekuitas dicatat di **debit**. Beban dan prive dicatat di akun tersendiri, bukan langsung mendebit Modal, supaya kita bisa melacak kinerja (beban) dan pengambilan pemilik (prive) secara terpisah.
+</Recall>
+
+## Contoh: akun-T Rana Studio
+
+Ingat sepuluh transaksi [[persamaan-akuntansi|Rana Studio]] bulan Maret. Inilah tampilannya di beberapa akun-T (dalam ribuan rupiah):
+
+<TAkunGrid>
+  <TAkun name="Kas" normal="D" debit={[["(1) setoran", 30000], ["(4) jasa", 7000], ["(8) pelunasan", 3000]]} credit={[["(2) kamera", 8000], ["(6) sewa", 2500], ["(7) utang", 4000], ["(9) gaji", 2000], ["(10) prive", 1000]]} />
+  <TAkun name="Utang Usaha" normal="K" debit={[["(7) bayar", 4000]]} credit={[["(2) kamera", 10000], ["(3) perlengk.", 1500]]} />
+  <TAkun name="Pendapatan Jasa" normal="K" credit={[["(4) tunai", 7000], ["(5) kredit", 3000]]} />
+  <TAkun name="Beban Sewa" normal="D" debit={[["(6)", 2500]]} />
+</TAkunGrid>
+
+Perhatikan:
+- **Kas**: total debit 40.000, total kredit 17.500, saldo debit **22.500**, sama dengan hasil tabel persamaan.
+- **Utang Usaha**: kredit 11.500, debit 4.000, saldo kredit **7.500**.
+- Setiap transaksi muncul di **dua akun** dengan jumlah yang sama, sekali di debit dan sekali di kredit. Itulah sebabnya total semua debit di seluruh akun **selalu sama** dengan total semua kredit.
+
+## Menganalisis transaksi dengan debit-kredit
+
+Untuk setiap transaksi, pakai **tiga pertanyaan Mas Dimas** (mentor di kantor simulasi):
+
+1. **Akun apa saja yang terpengaruh?**
+2. **Masing-masing bertambah atau berkurang?**
+3. **Jadi, debit atau kredit?** (lihat jenis akunnya)
+
+| Transaksi | Akun & arah | Jurnal |
+|---|---|---|
+| Pemilik setor modal Rp30 juta | Kas (aset ↑), Modal (ekuitas ↑) | **D** Kas / **K** Modal |
+| Beli perlengkapan kredit Rp1,5 juta | Perlengkapan (aset ↑), Utang (liabilitas ↑) | **D** Perlengkapan / **K** Utang Usaha |
+| Jasa tunai Rp7 juta | Kas (aset ↑), Pendapatan (↑) | **D** Kas / **K** Pendapatan Jasa |
+| Bayar sewa Rp2,5 juta | Beban Sewa (beban ↑), Kas (aset ↓) | **D** Beban Sewa / **K** Kas |
+| Bayar utang Rp4 juta | Utang (liabilitas ↓), Kas (aset ↓) | **D** Utang Usaha / **K** Kas |
+| Terima uang muka Rp1 juta | Kas (aset ↑), Pendapatan Diterima di Muka (liabilitas ↑) | **D** Kas / **K** Pend. Diterima di Muka |
+| Prive Rp1 juta | Prive (↑), Kas (aset ↓) | **D** Prive / **K** Kas |
+
+<Recall q="Sebuah perusahaan membayar Rp3 juta untuk premi asuransi satu tahun ke depan. Akun apa yang didebit dan apa yang dikredit? Kenapa bukan beban?">
+**Debit Asuransi Dibayar di Muka** (aset ↑), **Kredit Kas** (aset ↓). Belum menjadi beban karena manfaatnya, yaitu perlindungan selama setahun, **belum dinikmati**. Hak atas perlindungan itu adalah aset. Setiap bulan, 1/12-nya dipindahkan ke Beban Asuransi lewat jurnal penyesuaian. Lihat [[basis-akrual-dan-penyesuaian]].
+</Recall>
+
+## Teka-teki mutasi bank
+
+Ini sumber kebingungan nomor satu bagi pemula. Di mutasi rekening, setoran ditulis **CR (kredit)** dan penarikan ditulis **DB (debit)**. Bukankah kas bertambah seharusnya di debit?
+
+Jawabannya: **mutasi itu disusun dari sudut pandang pembukuan bank, bukan pembukuanmu.**
+
+- Bagi bank, uang yang kamu simpan adalah **utang bank kepadamu**. Bank wajib mengembalikannya kapan pun kamu minta. Di neraca bank, simpananmu adalah **liabilitas**.
+- Ketika kamu menyetor, utang bank kepadamu **bertambah**, dan liabilitas bertambah di **kredit**. Jadi bank "mengkredit rekeningmu".
+- Di pembukuan **usahamu sendiri**, setoran yang sama menambah **Kas** (aset), yang dicatat di **debit**.
+
+Satu transaksi, dua pembukuan, dua sudut pandang yang saling mencerminkan. Ini juga menjelaskan istilah sehari-hari seperti **kartu kredit**, yang berarti bank *memercayakan* uangnya kepadamu.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Di software akuntansi dan ERP, kamu memilih akun dan mengisi kolom debit atau kredit. Sistem **menolak** jurnal yang tidak seimbang.
+- Akuntan berpengalaman berpikir dalam akun-T. Saat menghadapi transaksi rumit, mereka sering menggambar akun-T di kertas untuk melacak dampaknya.
+- **Rekonsiliasi bank**, pekerjaan bulanan setiap staf akuntansi, menuntut pemahaman bahwa "kredit" di mutasi bank adalah "debit" di buku kas perusahaan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **"Debit = uang masuk, kredit = uang keluar."** Hanya benar untuk akun Kas. Beban Gaji didebit saat bertambah, padahal kasnya keluar.
+- **Terbalik saat membaca mutasi bank.** Ingat sudut pandang bank.
+- **Mendebit akun Peralatan untuk penyusutan.** Penyusutan dikredit ke **Akumulasi Penyusutan** (akun kontra), bukan ke Peralatan.
+- **Lupa bahwa satu jurnal bisa lebih dari dua akun.** Debit dan kredit boleh terdiri dari beberapa baris, asalkan **totalnya sama**.
+</Callout>
+
+## Benang merah
+
+Sebelum mulai menjurnal, satu hal lagi: daftar akun yang dipakai sebuah entitas, beserta kodenya, harus dirancang dengan baik. Lanjutkan ke [[bagan-akun]]. Atau langsung praktikkan aturan debit-kredit di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).

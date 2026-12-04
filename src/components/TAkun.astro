@@ -1,0 +1,21 @@
+---
+// Akun-T: debit di kiri, kredit di kanan.
+interface Props { name: string; debit?: [string, number][]; credit?: [string, number][]; normal?: 'D' | 'K' }
+const { name, debit = [], credit = [], normal } = Astro.props;
+const f = (n: number) => n.toLocaleString('id-ID');
+const d = debit.reduce((s, r) => s + r[1], 0);
+const c = credit.reduce((s, r) => s + r[1], 0);
+const side = normal ?? (d >= c ? 'D' : 'K');
+const bal = Math.abs(d - c);
+---
+<div class="taccount">
+  <div class="taccount-name">{name}</div>
+  <div class="taccount-body">
+    <div class="taccount-side">{debit.map(([l, v]) => <div><span>{l}</span><span>{v ? f(v) : ''}</span></div>)}</div>
+    <div class="taccount-side">{credit.map(([l, v]) => <div><span>{l}</span><span>{v ? f(v) : ''}</span></div>)}</div>
+    {(d > 0 || c > 0) && <div class="taccount-bal">
+      <div>{side === 'D' ? `Saldo ${f(bal)}` : ''}</div>
+      <div>{side === 'K' ? `Saldo ${f(bal)}` : ''}</div>
+    </div>}
+  </div>
+</div>

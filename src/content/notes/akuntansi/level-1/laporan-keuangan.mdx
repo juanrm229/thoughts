@@ -1,0 +1,220 @@
+---
+title: Laporan Keuangan
+icon: 📊
+subject: akuntansi
+module: akt-1
+order: 9
+summary: Hasil akhir seluruh siklus. Lima komponen laporan keuangan menurut PSAK 201, bagaimana mereka saling terhubung, contoh lengkap dari Rana Studio termasuk laporan arus kas, dan cara pertama membaca laporan seperti analis.
+tags: [fondasi, laporan keuangan, neraca, laba rugi, arus kas, psak 201]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 2024, label: 'IASB menerbitkan IFRS 18, pengganti IAS 1, dengan struktur laporan laba rugi baru (berlaku 2027)' }
+sources:
+  - { title: 'PSAK 201 (dulu PSAK 1) / IAS 1: Penyajian Laporan Keuangan', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 207 (dulu PSAK 2) / IAS 7: Laporan Arus Kas', author: 'DSAK IAI / IASB' }
+  - { title: 'IFRS 18: Presentation and Disclosure in Financial Statements', author: 'IASB', year: 2024 }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 1, 4, dan 12 (arus kas).' }
+  - { title: 'SAK EMKM', author: 'DSAK IAI', year: 2016 }
+cards:
+  - q: Sebutkan komponen laporan keuangan lengkap menurut PSAK 201 / IAS 1.
+    a: '(1) **Laporan posisi keuangan** (neraca), (2) **laporan laba rugi dan penghasilan komprehensif lain**, (3) **laporan perubahan ekuitas**, (4) **laporan arus kas**, (5) **catatan atas laporan keuangan**, ditambah informasi komparatif periode sebelumnya (dan neraca awal periode komparatif jika ada penyajian kembali).'
+  - q: Laporan keuangan apa saja yang diwajibkan SAK EMKM?
+    a: 'Hanya tiga: **laporan posisi keuangan**, **laporan laba rugi**, dan **catatan atas laporan keuangan**.'
+  - q: Kenapa laporan disusun dengan urutan laba rugi → perubahan ekuitas → posisi keuangan?
+    a: 'Karena saling bergantung: **laba bersih** dari laporan laba rugi dibutuhkan untuk menghitung **ekuitas akhir** di laporan perubahan ekuitas, dan ekuitas akhir itu dibutuhkan agar **neraca seimbang**.'
+  - q: Apa beda laporan posisi keuangan dan laporan laba rugi dari sisi waktu?
+    a: 'Laporan posisi keuangan adalah **potret pada satu titik waktu** ("per 31 Maret"). Laporan laba rugi, perubahan ekuitas, dan arus kas menggambarkan **aliran selama satu periode** ("untuk periode yang berakhir 31 Maret").'
+  - q: Sebutkan tiga kelompok aktivitas dalam laporan arus kas dan contohnya.
+    a: '**Operasi**: penerimaan dari pelanggan, pembayaran ke pemasok dan karyawan. **Investasi**: pembelian/penjualan aset tetap dan investasi. **Pendanaan**: setoran modal, prive/dividen, penerimaan dan pelunasan pinjaman.'
+  - q: Apa beda metode langsung dan tidak langsung dalam laporan arus kas?
+    a: '**Langsung**: menyajikan penerimaan dan pembayaran kas bruto (dari pelanggan, ke pemasok, dll.). **Tidak langsung**: dimulai dari **laba bersih**, lalu disesuaikan dengan pos nonkas (penyusutan) dan perubahan modal kerja (piutang, persediaan, utang). Hasil arus kas operasinya sama.'
+  - q: Apa fungsi catatan atas laporan keuangan?
+    a: 'Menjelaskan **kebijakan akuntansi**, **rincian** pos-pos laporan, **estimasi dan pertimbangan** penting, serta informasi yang tidak tampak di angka (kontinjensi, komitmen, peristiwa setelah periode pelaporan). Tanpa catatan, angka sering tidak bisa ditafsirkan dengan benar.'
+  - q: Rumus rasio lancar dan apa yang diukurnya?
+    a: '**Rasio lancar = aset lancar ÷ liabilitas jangka pendek.** Mengukur kemampuan membayar kewajiban jangka pendek dengan aset yang bisa segera dicairkan (likuiditas).'
+feynman: Jelaskan kenapa sebuah perusahaan bisa untung tapi bangkrut karena kehabisan kas, dengan memakai tiga laporan (laba rugi, posisi keuangan, arus kas).
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menyebutkan komponen laporan keuangan lengkap menurut PSAK 201 dan SAK EMKM.
+- Menyusun laporan laba rugi, perubahan ekuitas, posisi keuangan, dan arus kas dari neraca saldo setelah penyesuaian.
+- Menjelaskan bagaimana laporan-laporan itu **saling terhubung**.
+- Membaca laporan dengan beberapa rasio sederhana.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kalau neraca adalah "foto", laporan laba rugi itu apa?
+2. Bisakah perusahaan yang untung kehabisan uang tunai?
+3. Laporan mana yang disusun lebih dulu: neraca atau laba rugi?
+</Callout>
+
+## 📜 Asal-usul: dari neraca pedagang ke paket lima laporan
+
+Pedagang Venesia sebenarnya hanya butuh satu hal di akhir periode: menutup akun-akun ke **akun laba-rugi**, lalu ke **modal**. Laporan formal untuk orang luar belum ada, karena pemiliknya sendiri yang membaca buku besar.
+
+Begitu pemilik dan pengelola terpisah, seperti pada VOC, perusahaan saham Inggris, dan korporasi Amerika, muncul kebutuhan **laporan untuk pihak luar**. Undang-undang perusahaan Inggris abad ke-19 mewajibkan **neraca**. Pada abad ke-20 **laporan laba rugi** menjadi sama penting, karena investor lebih peduli pada **kemampuan menghasilkan laba** daripada daftar harta. **Laporan arus kas** baru diwajibkan di AS pada akhir 1980-an, setelah sejumlah perusahaan yang tampak untung ternyata bangkrut karena kehabisan kas. Kini paket lengkapnya diatur **PSAK 201 / IAS 1**, yang akan digantikan **IFRS 18** mulai 2027.
+
+## Lima komponen laporan keuangan
+
+| # | Laporan | Pertanyaan yang dijawab | Waktu |
+|---|---|---|---|
+| 1 | **Laporan posisi keuangan** (neraca) | Apa yang dimiliki dan siapa yang mendanainya? | Per tanggal |
+| 2 | **Laporan laba rugi & penghasilan komprehensif lain** | Seberapa menguntungkan selama periode ini? | Selama periode |
+| 3 | **Laporan perubahan ekuitas** | Bagaimana kekayaan pemilik berubah dan kenapa? | Selama periode |
+| 4 | **Laporan arus kas** | Dari mana kas datang dan ke mana perginya? | Selama periode |
+| 5 | **Catatan atas laporan keuangan** | Bagaimana angka-angka itu dihitung, dan apa yang tidak tampak di angka? | — |
+
+Laporan juga harus menyajikan **angka komparatif** periode sebelumnya. Usaha yang memakai **SAK EMKM** cukup menyajikan tiga: **posisi keuangan, laba rugi, dan catatan**.
+
+Analogi yang membantu: **neraca adalah foto** kondisi pada satu detik, sedangkan **laba rugi dan arus kas adalah video** yang merekam apa yang terjadi di antara dua foto.
+
+## Contoh lengkap: Rana Studio, Maret 2026
+
+Data diambil dari transaksi di [[persamaan-akuntansi]] ditambah penyesuaian di [[basis-akrual-dan-penyesuaian]] (termasuk DP paket foto keluarga Rp3 juta). Laba setelah penyesuaian adalah Rp6,7 juta.
+
+### 1. Laporan laba rugi
+
+**Rana Studio · Laporan Laba Rugi · Untuk periode yang berakhir 31 Maret 2026**
+
+| | Rp |
+|---|---|
+| **Pendapatan jasa foto** | **13.000.000** |
+| Beban gaji | (2.300.000) |
+| Beban sewa | (2.500.000) |
+| Beban perlengkapan | (600.000) |
+| Beban penyusutan | (500.000) |
+| Beban listrik & internet | (400.000) |
+| **Total beban** | **(6.300.000)** |
+| **Laba bersih** | **6.700.000** |
+
+Format ini disebut **satu tahap** (*single-step*): semua pendapatan dikurangi semua beban. Perusahaan dagang dan manufaktur biasanya memakai format **bertahap** (*multi-step*): penjualan − harga pokok penjualan = **laba kotor**, lalu dikurangi beban operasi = **laba operasi**, dan seterusnya. Di bawah IFRS 18, struktur bertahap dengan kategori **operasi, investasi, dan pendanaan** akan menjadi wajib.
+
+### 2. Laporan perubahan ekuitas
+
+**Rana Studio · Laporan Perubahan Ekuitas · Untuk periode yang berakhir 31 Maret 2026**
+
+| | Rp |
+|---|---|
+| Modal Rana, 1 Maret 2026 | 0 |
+| Setoran modal | 30.000.000 |
+| Laba bersih periode berjalan | 6.700.000 ← *dari laporan laba rugi* |
+| Prive | (1.000.000) |
+| **Modal Rana, 31 Maret 2026** | **35.700.000** |
+
+### 3. Laporan posisi keuangan
+
+**Rana Studio · Laporan Posisi Keuangan · Per 31 Maret 2026**
+
+| **ASET** | Rp | **LIABILITAS & EKUITAS** | Rp |
+|---|---|---|---|
+| *Aset lancar* | | *Liabilitas jangka pendek* | |
+| Kas | 25.500.000 | Utang usaha | 7.500.000 |
+| Piutang usaha | 2.000.000 | Utang beban | 400.000 |
+| Perlengkapan | 900.000 | Utang gaji | 300.000 |
+| **Total aset lancar** | **28.400.000** | Pendapatan diterima di muka | 2.000.000 |
+| *Aset tidak lancar* | | **Total liabilitas** | **10.200.000** |
+| Peralatan fotografi | 18.000.000 | *Ekuitas* | |
+| Akumulasi penyusutan | (500.000) | Modal Rana | 35.700.000 ← *dari perubahan ekuitas* |
+| **Total aset tidak lancar** | **17.500.000** | **Total ekuitas** | **35.700.000** |
+| **TOTAL ASET** | **45.900.000** | **TOTAL LIABILITAS + EKUITAS** | **45.900.000** |
+
+Aset dan liabilitas dipisahkan menjadi **lancar** (diharapkan direalisasi atau diselesaikan dalam 12 bulan atau satu siklus operasi) dan **tidak lancar**. Pemisahan ini penting untuk menilai likuiditas.
+
+### 4. Laporan arus kas (metode langsung)
+
+**Rana Studio · Laporan Arus Kas · Untuk periode yang berakhir 31 Maret 2026**
+
+| | Rp |
+|---|---|
+| **Arus kas dari aktivitas operasi** | |
+| Penerimaan dari pelanggan (7 jt tunai + 3 jt pelunasan + 3 jt DP) | 13.000.000 |
+| Pembayaran sewa | (2.500.000) |
+| Pembayaran gaji | (2.000.000) |
+| **Kas neto dari aktivitas operasi** | **8.500.000** |
+| **Arus kas dari aktivitas investasi** | |
+| Pembayaran pembelian peralatan (DP 8 jt + cicilan 4 jt) | (12.000.000) |
+| **Kas neto untuk aktivitas investasi** | **(12.000.000)** |
+| **Arus kas dari aktivitas pendanaan** | |
+| Setoran modal pemilik | 30.000.000 |
+| Prive | (1.000.000) |
+| **Kas neto dari aktivitas pendanaan** | **29.000.000** |
+| **Kenaikan kas neto** | **25.500.000** |
+| Kas awal periode | 0 |
+| **Kas akhir periode** | **25.500.000** ← *sama dengan neraca* |
+
+Dengan **metode tidak langsung**, arus kas operasi dihitung mulai dari laba:
+
+| | Rp |
+|---|---|
+| Laba bersih | 6.700.000 |
+| + Penyusutan (beban nonkas) | 500.000 |
+| − Kenaikan piutang usaha | (2.000.000) |
+| − Kenaikan perlengkapan | (900.000) |
+| + Kenaikan utang usaha (atas perlengkapan) | 1.500.000 |
+| + Kenaikan utang beban dan utang gaji | 700.000 |
+| + Kenaikan pendapatan diterima di muka | 2.000.000 |
+| **Kas neto dari aktivitas operasi** | **8.500.000** ✓ |
+
+<Recall q="Rana Studio membukukan laba Rp6,7 juta, tapi arus kas operasinya Rp8,5 juta. Sebutkan dua penyebab perbedaannya.">
+Contoh: (1) **DP pelanggan Rp3 juta** sudah diterima sebagai kas, tapi baru Rp1 juta yang menjadi pendapatan. (2) **Penyusutan Rp500 ribu** mengurangi laba tapi tidak mengeluarkan kas. (3) **Beban akrual** (listrik, gaji Rp700 ribu) sudah dibebankan tapi belum dibayar. Sebaliknya, **pendapatan akrual Rp2 juta** sudah diakui sebagai laba tapi kasnya belum masuk.
+</Recall>
+
+### 5. Catatan atas laporan keuangan
+
+Untuk Rana Studio, catatannya antara lain:
+
+1. **Informasi umum**: Rana Studio adalah usaha perorangan jasa fotografi yang beroperasi sejak 1 Maret 2026.
+2. **Dasar penyusunan**: disusun berdasarkan **SAK EMKM**, dengan basis akrual dan biaya historis, dalam Rupiah.
+3. **Kebijakan akuntansi**: peralatan disusutkan dengan **metode garis lurus** selama 3 tahun tanpa nilai sisa; pendapatan diakui saat jasa diberikan.
+4. **Rincian pos**: misalnya rincian peralatan (kamera, lensa) dan utang usaha (per pemasok).
+5. **Peristiwa setelah periode pelaporan**, jika ada.
+
+Di perusahaan besar, catatan bisa mencapai ratusan halaman, dan sering kali lebih informatif daripada angka-angka di laporan utama.
+
+## Bagaimana laporan saling terhubung
+
+```
+ LAPORAN LABA RUGI                 LAPORAN PERUBAHAN EKUITAS          LAPORAN POSISI KEUANGAN
+ Pendapatan 13,0 jt                Modal awal         0               Aset           45,9 jt
+ Beban      (6,3) jt               + Setoran       30,0 jt            = Liabilitas    10,2 jt
+ ─────────────────                 + Laba bersih    6,7 jt  ───┐      + Ekuitas       35,7 jt ◀──┐
+ Laba bersih 6,7 jt ───────────────┘ − Prive         (1,0) jt  │                                  │
+                                   = Modal akhir   35,7 jt ────┴──────────────────────────────────┘
+
+ LAPORAN ARUS KAS:  kenaikan kas 25,5 jt  ─────────────▶  sama dengan Kas di neraca (25,5 jt)
+```
+
+Keterkaitan ini disebut **artikulasi**. Kalau satu angka salah, efeknya menjalar ke laporan lain. Itulah sebabnya laporan disusun dengan urutan **laba rugi → perubahan ekuitas → posisi keuangan → arus kas**.
+
+## Membaca laporan: lima rasio pertama
+
+Laporan keuangan baru berguna setelah **dibaca**. Beberapa rasio dasar untuk Rana Studio:
+
+| Rasio | Rumus | Rana Studio | Artinya |
+|---|---|---|---|
+| **Margin laba bersih** | Laba ÷ Pendapatan | 6,7 ÷ 13 = **51,5%** | Setiap Rp100 pendapatan menghasilkan Rp51,5 laba (tinggi, khas usaha jasa kecil yang belum menggaji pemilik) |
+| **Rasio lancar** | Aset lancar ÷ Liabilitas lancar | 28,4 ÷ 10,2 = **2,8×** | Aset lancar hampir tiga kali kewajiban jangka pendek, likuiditas baik |
+| **Rasio utang terhadap ekuitas** | Total liabilitas ÷ Ekuitas | 10,2 ÷ 35,7 = **0,29×** | Sebagian besar aset didanai modal sendiri |
+| **ROA** (sederhana) | Laba ÷ Total aset | 6,7 ÷ 45,9 = **14,6%** sebulan | Efisiensi aset menghasilkan laba |
+| **Kualitas laba** | Arus kas operasi ÷ Laba | 8,5 ÷ 6,7 = **1,27×** | Laba didukung kas. Rasio jauh di bawah 1 secara terus-menerus adalah tanda waspada |
+
+Analisis rasio yang mendalam, termasuk analisis DuPont dari [[akuntansi-dan-kapitalisme]], ada di Level 4.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Perusahaan tercatat** di BEI wajib menyampaikan laporan keuangan **tahunan yang diaudit** (paling lambat akhir bulan ketiga setelah tahun buku berakhir) dan laporan **tengah tahunan serta kuartalan**. Semuanya bisa kamu unduh gratis di situs BEI. Latihan terbaik: ambil laporan tahunan perusahaan yang produknya kamu kenal, lalu baca.
+- **Laporan manajemen bulanan** biasanya lebih ringkas, tapi dilengkapi perbandingan dengan **anggaran** dan bulan lalu, serta penjelasan selisih (*variance commentary*).
+- Bank meminta laporan keuangan (sering yang diaudit) sebagai syarat kredit, lalu memantau **rasio-rasio dalam perjanjian kredit** (*covenant*).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Memasukkan prive sebagai beban di laba rugi.** Prive ada di laporan perubahan ekuitas.
+- **Menyajikan akumulasi penyusutan di sisi liabilitas.** Ia akun **kontra aset**, mengurangi aset tetap.
+- **Pendapatan diterima di muka disajikan sebagai pendapatan.** Ia **liabilitas**.
+- **Menganggap laba = kas.** Bandingkan laporan laba rugi dengan laporan arus kas.
+- **Mengabaikan catatan atas laporan keuangan.** Banyak "kejutan" tersembunyi di sana: utang di luar neraca, perkara hukum, perubahan kebijakan akuntansi.
+</Callout>
+
+## Benang merah
+
+Laporan sudah terbit. Tapi pekerjaan akhir periode belum selesai. Akun pendapatan dan beban masih bersaldo, padahal periode baru harus dimulai dari nol. Lanjutkan ke catatan terakhir Level 1: [[jurnal-penutup]]. Lalu susun laporan keuanganmu sendiri di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).

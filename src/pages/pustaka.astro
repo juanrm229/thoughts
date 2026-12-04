@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { library } from '../data/library';
+const groups = [
+  { id: 'akuntansi', title: '📒 Akuntansi' },
+  { id: 'metode', title: '🧭 Sains Belajar & Otak Kedua' },
+];
+const kindIcon = { buku: '📕', standar: '⚖️', jurnal: '🔬' };
+---
+<Base title="Pustaka" crumbs={[{ label: '📚 Pustaka' }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:860px">
+      <span class="page-icon">📚</span>
+      <h1 class="page-title">Pustaka</h1>
+      <p class="page-lede">
+        Kebun ini tidak berhenti di ringkasan. Setiap catatan dibangun dari buku-buku panjang, standar resmi, dan riset berikut,
+        dan setiap catatan mencantumkan sumbernya. Kalau satu topik membuatmu penasaran, ini peta untuk menggali lebih dalam.
+      </p>
+      {groups.map((g) => {
+        const books = library.filter((b) => b.subject === g.id);
+        const levels = [...new Set(books.map((b) => b.level))];
+        return (
+          <section>
+            <h2 class="section-title">{g.title} <small>{books.length} sumber</small></h2>
+            {levels.map((lv) => (
+              <>
+                <div class="side-label" style="padding-left:0">{lv}</div>
+                <div class="db">
+                  {books.filter((b) => b.level === lv).map((b) => (
+                    <div class="db-row" style="grid-template-columns:28px minmax(0,1fr);align-items:start;padding:10px 4px">
+                      <span>{kindIcon[b.kind ?? 'buku']}</span>
+                      <span>
+                        <strong>{b.title}</strong> <span class="muted">— {b.author} ({b.year})</span>
+                        <div class="muted" style="font-size:14px;margin-top:2px">{b.why}</div>
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </>
+            ))}
+          </section>
+        );
+      })}
+    </div>
+  </div>
+</Base>
