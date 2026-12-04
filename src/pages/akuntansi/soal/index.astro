@@ -1,0 +1,43 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { subjects } from '../../../data/subjects';
+import { banks } from '../../../data/soal';
+
+const akt = subjects.find((s) => s.id === 'akuntansi')!;
+const rows = banks.map((b) => {
+  const m = akt.modules.find((x) => x.id === b.moduleId)!;
+  const count = (k: string) => b.questions.filter((q) => q.kind === k).length;
+  return { b, m, pg: count('pg'), hitung: count('hitung'), kasus: count('kasus') };
+});
+const total = banks.reduce((s, b) => s + b.questions.length, 0);
+---
+<Base title="Bank Soal" current="akuntansi" crumbs={[{ label: '📒 Akuntansi', href: '/akuntansi' }, { label: '📝 Bank Soal' }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:860px">
+      <span class="page-icon">📝</span>
+      <h1 class="page-title">Bank Soal</h1>
+      <p class="page-lede">
+        Fase <strong>Asah</strong> dari TANAM dalam bentuk ujian. {total} soal yang disusun mengikuti catatan setiap level: pilihan ganda untuk konsep,
+        hitungan untuk keterampilan, dan kasus untuk analisis seperti ujian profesi. Setiap soal punya pembahasan dan tautan ke catatan sumbernya.
+      </p>
+      <div class="callout blue">
+        <div class="callout-icon">🧭</div>
+        <div class="callout-body">
+          <div class="callout-title">Cara memakai</div>
+          Kerjakan bank soal sebuah level setelah selesai membaca catatannya. Mulai dari <strong>Tingkat 1</strong> (paham), lalu <strong>Tingkat 2</strong> (terapkan) dan <strong>Tingkat 3</strong> (analisis).
+          Pakai mode <strong>Ujian</strong> untuk mengukur diri, lalu ulangi soal yang salah lewat filter <em>Salah atau sebagian</em> di mode <strong>Latihan</strong>.
+          Angka bisa ditulis gaya Indonesia (1.250,5) atau internasional (1250.5); negatif dengan tanda minus atau kurung.
+        </div>
+      </div>
+      <div class="grid grid-2" style="margin-top:22px">
+        {rows.map(({ b, m, pg, hitung, kasus }) => (
+          <a class="card" href={`/akuntansi/soal/${b.slug}`}>
+            <div class="card-title"><span class="chip mono" style="font-size:12px;margin-right:6px">{m.level}</span>{m.title}</div>
+            <p class="card-text">{b.intro}</p>
+            <div class="card-meta"><span>{b.questions.length} soal · {pg} PG · {hitung} hitungan · {kasus} kasus</span></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+</Base>

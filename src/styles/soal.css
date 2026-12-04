@@ -1,0 +1,45 @@
+/* Bank soal */
+.qb-bar { height: 6px; border-radius: 99px; background: var(--gray-bg); overflow: hidden; }
+.qb-bar > span { display: block; height: 100%; background: var(--green-tx); border-radius: 99px; transition: width 0.3s; }
+.qb-stats { margin: 6px 0 0; }
+.qb-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 22px 0 14px; }
+.qb-mode { text-align: left; display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--border-2); border-radius: 10px; background: var(--bg-elev); cursor: pointer; font-size: 14px; color: var(--text-2); }
+.qb-mode strong { color: var(--text); font-size: 15.5px; }
+.qb-mode.on { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.qb-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.qb-filter { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-family: var(--mono); color: var(--text-3); }
+.qb-filter select.field { padding: 7px 10px; font-size: 14px; font-family: inherit; }
+.qb-check { flex-direction: row; align-items: center; gap: 8px; font-size: 14px; font-family: inherit; color: var(--text-2); padding-top: 18px; }
+.qb-list-title { margin: 34px 0 10px; font-size: 15px; color: var(--text-2); }
+.qb-row { grid-template-columns: 1fr auto 40px; }
+.qb-row-q { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qb-row-meta { display: flex; gap: 6px; }
+.qb-run-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.qb-q { font-size: 18px; font-weight: 600; line-height: 1.6; padding-bottom: 18px; }
+.qb-options { display: flex; flex-direction: column; gap: 8px; padding: 0 28px 20px; }
+.qb-opt { display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 10px 14px; border: 1px solid var(--border-2); border-radius: 8px; background: var(--bg-elev); cursor: pointer; font-size: 15.5px; line-height: 1.55; color: var(--text); }
+.qb-opt:hover:not(:disabled) { border-color: var(--text-3); }
+.qb-opt:disabled { cursor: default; }
+.qb-opt.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.qb-opt.right { border-color: var(--green-tx); background: var(--green-bg); }
+.qb-opt.wrong { border-color: var(--red-tx); background: var(--red-bg); }
+.qb-opt.dim { opacity: 0.6; }
+.qb-letter { font-family: var(--mono); font-size: 12px; color: var(--text-3); min-width: 16px; padding-top: 3px; }
+.qb-num { display: flex; gap: 10px; align-items: center; padding: 0 28px 20px; }
+.qb-num input.field { max-width: 320px; }
+.qb-actions { display: flex; gap: 8px; padding: 0 28px 22px; }
+.qb-feedback { margin: 0 28px 18px; padding: 14px 16px; border-radius: 8px; background: var(--bg-side); border: 1px solid var(--border); font-size: 15.5px; line-height: 1.65; }
+.qb-feedback.ok { background: var(--green-bg); border-color: transparent; }
+.qb-feedback.no { background: var(--red-bg); border-color: transparent; }
+.qb-verdict { font-weight: 700; margin-bottom: 6px; }
+.qb-rubric { margin: 0; padding-left: 20px; }
+.qb-exam-item { margin-bottom: 16px; }
+.qb-done .flash-actions { grid-template-columns: 1fr; }
+.qb .flash-actions, .qb-run .flash-actions { grid-template-columns: auto repeat(3, 1fr); }
+@media (max-width: 640px) {
+  .qb-modes { grid-template-columns: 1fr; }
+  .qb-row-meta { display: none; }
+  .qb-row { grid-template-columns: 1fr 34px; }
+  .qb-options, .qb-num, .qb-actions { padding-left: 16px; padding-right: 16px; }
+  .qb-feedback { margin-left: 16px; margin-right: 16px; }
+}

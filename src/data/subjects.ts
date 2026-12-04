@@ -43,6 +43,12 @@ export const subjects: Subject[] = [
         label: 'Kantor Simulasi',
         description: 'Bekerja di perusahaan fiktif PT Kopi Senja: menjurnal dokumen sumber, menyusun laporan, dan naik jabatan setiap lulus penilaian kinerja.',
       },
+      {
+        href: '/akuntansi/soal',
+        icon: '📝',
+        label: 'Bank Soal',
+        description: 'Ratusan soal per level: pilihan ganda, hitungan, dan kasus, dengan pembahasan, mode ujian, dan pengulangan soal yang salah.',
+      },
     ],
     modules: [
       {

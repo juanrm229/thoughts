@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import QuestionBank from '../../../components/QuestionBank';
+import { subjects } from '../../../data/subjects';
+import { banks } from '../../../data/soal';
+import type { Bank } from '../../../data/soal/types';
+import { allNotes } from '../../../lib/garden';
+import '../../../styles/soal.css';
+
+export function getStaticPaths() {
+  return banks.map((b) => ({ params: { level: b.slug }, props: { bank: b } }));
+}
+const { bank } = Astro.props as { bank: Bank };
+const akt = subjects.find((s) => s.id === 'akuntansi')!;
+const m = akt.modules.find((x) => x.id === bank.moduleId)!;
+const notes = await allNotes();
+const titles: Record<string, string> = {};
+for (const n of notes) titles[n.id] = n.data.title;
+const missing = bank.questions.filter((q) => q.note && !titles[q.note]).map((q) => `${q.id} → ${q.note}`);
+if (missing.length) throw new Error(`Rujukan catatan tidak ditemukan: ${missing.join(', ')}`);
+---
+<Base title={`Bank Soal ${m.level}`} current="akuntansi" crumbs={[{ label: '📒 Akuntansi', href: '/akuntansi' }, { label: '📝 Bank Soal', href: '/akuntansi/soal' }, { label: m.level }]}>
+  <div class="page">
+    <div class="page-col" style="max-width:860px">
+      <span class="page-icon">📝</span>
+      <h1 class="page-title">Bank Soal {m.level}: {m.title}</h1>
+      <p class="page-lede">{bank.intro} <a href={`/akuntansi#${m.id}`}>Lihat catatan {m.level} →</a></p>
+      <QuestionBank client:only="react" questions={bank.questions} parts={m.parts ?? []} notes={titles} />
+    </div>
+  </div>
+</Base>

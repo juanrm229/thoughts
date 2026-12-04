@@ -19,10 +19,14 @@ export type Store = {
   captures: Capture[];
   sim: Record<string, unknown>;
   log: Record<string, number>; // tanggal (YYYY-MM-DD) -> jumlah review
+  soal: Record<string, SoalState>; // id soal -> hasil latihan bank soal
 };
 
+/** Hasil terakhir sebuah soal: 0 = salah, 1 = sebagian, 2 = benar. */
+export type SoalState = { tries: number; correct: number; last: 0 | 1 | 2; ts: number };
+
 const KEY = 'tanam:v1';
-const empty = (): Store => ({ cards: {}, read: {}, feynman: {}, captures: [], sim: {}, log: {} });
+const empty = (): Store => ({ cards: {}, read: {}, feynman: {}, captures: [], sim: {}, log: {}, soal: {} });
 
 export function load(): Store {
   if (typeof localStorage === 'undefined') return empty();

@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import MasteryBadge from '../components/MasteryBadge';
 import { subjects, type Subject } from '../data/subjects';
 import { allNotes, cardId, readingMinutes } from '../lib/garden';
+import { banks } from '../data/soal';
 
 export function getStaticPaths() {
   return subjects.map((s) => ({ params: { subject: s.id }, props: { subject: s } }));
@@ -57,6 +58,9 @@ const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0
               <small>{mNotes.length ? `${mNotes.length} catatan` : ''}{m.planned?.length ? ` · ${m.planned.length} akan ditanam` : ''}</small>
             </h2>
             <p class="muted" style="margin:-6px 0 14px;font-size:15.5px">{m.description}</p>
+            {(() => { const bk = banks.find((x) => x.moduleId === m.id); return bk && subject.id === 'akuntansi' ? (
+              <p style="margin:-4px 0 14px;font-size:14px"><a class="chip c-yellow" href={`/akuntansi/soal/${bk.slug}`}>📝 Bank soal {m.level} · {bk.questions.length} soal</a></p>
+            ) : null; })()}
             <div class="db">
               <div class="db-row head"><span>Catatan</span><span>Penguasaan</span><span class="num">Baca</span></div>
               {mNotes.map((n, i) => (
