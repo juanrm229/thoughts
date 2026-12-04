@@ -77,10 +77,6 @@ export const subjects: Subject[] = [
           { id: 'd', title: 'D · Pendapatan, arus kas & pelaporan' },
         ],
         planned: [
-          'Aset tetap: pengakuan & biaya perolehan (PSAK 216 / IAS 16)',
-          'Penyusutan, revaluasi & penghentian aset tetap',
-          'Aset takberwujud & goodwill (PSAK 238 / IAS 38)',
-          'Penurunan nilai aset (PSAK 236 / IAS 36)',
           'Liabilitas jangka pendek, provisi & kontinjensi (PSAK 237 / IAS 37)',
           'Liabilitas jangka panjang: obligasi & metode suku bunga efektif',
           'Sewa (PSAK 116 / IFRS 16)',

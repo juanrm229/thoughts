@@ -1,0 +1,292 @@
+---
+title: "Penurunan Nilai Aset (PSAK 236)"
+icon: 🔻
+subject: akuntansi
+module: akt-2
+order: 9
+part: b
+summary: "Aset tidak boleh disajikan melebihi jumlah terpulihkannya. Catatan ini membahas kapan uji penurunan nilai wajib dilakukan (indikasi eksternal dan internal, uji tahunan untuk goodwill), cara menghitung jumlah terpulihkan (nilai wajar dikurangi biaya pelepasan dan nilai pakai dengan arus kas terdiskonto), unit penghasil kas, alokasi goodwill dan aset korporat, alokasi rugi penurunan nilai dengan batas bawah per aset, serta pembalikan rugi penurunan nilai dan larangan membalik penurunan nilai goodwill."
+tags: [menengah, penurunan nilai, PSAK 236, IAS 36, jumlah terpulihkan, nilai pakai, unit penghasil kas, goodwill, pembalikan, big bath]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1998, label: 'IAS 36 Penurunan Nilai Aset diterbitkan' }
+  - { year: 2002, label: 'AOL Time Warner mencatat rugi sekitar US$99 miliar, sebagian besar penurunan nilai goodwill setelah gelembung dot-com' }
+  - { year: 2008, label: 'Krisis keuangan global memicu gelombang penurunan nilai goodwill di bank dan industri' }
+  - { year: 2011, label: 'PSAK 48 revisi 2009 berlaku di Indonesia, mengadopsi IAS 36' }
+  - { year: 2019, label: 'Kraft Heinz mencatat penurunan nilai merek dan goodwill sekitar US$15 miliar' }
+  - { year: 2020, label: 'Pandemi COVID-19 menjadi indikasi penurunan nilai massal untuk maskapai, hotel, ritel, dan pusat belanja' }
+  - { year: 2024, label: 'PSAK 48 dinomori ulang menjadi PSAK 236' }
+sources:
+  - { title: 'PSAK 236 / IAS 36: Penurunan Nilai Aset', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 113 / IFRS 13: Pengukuran Nilai Wajar', author: 'DSAK IAI / IASB' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab impairments.' }
+  - { title: 'Discussion Paper: Business Combinations, Disclosures, Goodwill and Impairment', author: 'IASB', year: 2020, note: 'Kritik "too little, too late" atas uji penurunan nilai goodwill.' }
+  - { title: 'Financial Shenanigans', author: 'Howard Schilit, Jeremy Perler & Yoni Engelhart', note: 'Teknik "big bath" dan cadangan tersembunyi.' }
+cards:
+  - q: Apa itu jumlah terpulihkan?
+    a: 'Nilai yang **lebih tinggi** antara **nilai wajar dikurangi biaya pelepasan** (FVLCD) dan **nilai pakai** (VIU). Jika salah satunya sudah di atas nilai tercatat, aset tidak turun nilai dan yang lain tidak perlu dihitung.'
+  - q: Aset apa yang wajib diuji penurunan nilai setiap tahun walaupun tidak ada indikasi?
+    a: '**Goodwill**, aset takberwujud berumur **tidak terbatas**, dan aset takberwujud yang **belum tersedia untuk digunakan**. Aset lain diuji jika ada **indikasi** penurunan nilai pada tanggal pelaporan.'
+  - q: Sebutkan contoh indikasi penurunan nilai.
+    a: '**Eksternal**: nilai pasar aset turun signifikan, perubahan teknologi, pasar, ekonomi, atau hukum yang merugikan, kenaikan suku bunga pasar, nilai tercatat aset neto melebihi kapitalisasi pasar. **Internal**: keusangan atau kerusakan fisik, aset menganggur atau rencana restrukturisasi dan pelepasan, kinerja ekonomi aset lebih buruk dari yang diharapkan.'
+  - q: Apa saja ketentuan arus kas dalam nilai pakai?
+    a: 'Proyeksi berdasarkan anggaran yang disetujui manajemen, umumnya **maksimal 5 tahun**, lalu diekstrapolasi dengan tingkat pertumbuhan stabil atau menurun. Aset dinilai pada **kondisi kini**: tidak termasuk arus kas dari restrukturisasi yang belum dikomitmenkan atau peningkatan kinerja aset. **Tidak termasuk** arus kas pendanaan dan pajak penghasilan. Didiskonto dengan tingkat diskonto **sebelum pajak** yang mencerminkan risiko spesifik aset.'
+  - q: Apa itu unit penghasil kas (UPK)?
+    a: 'Kelompok aset **terkecil** yang dapat diidentifikasi yang menghasilkan arus kas masuk yang **sebagian besar independen** dari arus kas masuk aset atau kelompok aset lain. Contoh: satu gerai kedai, satu pabrik, satu rute bus.'
+  - q: Bagaimana rugi penurunan nilai UPK dialokasikan?
+    a: 'Pertama mengurangi **goodwill** yang dialokasikan ke UPK; sisanya ke aset lain dalam UPK **secara proporsional** berdasarkan nilai tercatat. Nilai tercatat setiap aset **tidak boleh** turun di bawah nilai tertinggi antara FVLCD-nya, VIU-nya (jika dapat ditentukan), dan **nol**; kelebihan rugi dialokasikan ulang ke aset lain.'
+  - q: Bagaimana aturan pembalikan rugi penurunan nilai?
+    a: 'Jika estimasi jumlah terpulihkan **berubah naik**, rugi dibalik, tetapi nilai tercatat baru **tidak boleh melebihi** nilai tercatat yang seharusnya (setelah penyusutan) jika rugi tidak pernah diakui. **Rugi penurunan nilai goodwill tidak boleh dibalik.**'
+feynman: Jelaskan kepada direktur operasional kenapa kedai di Bandung yang baru direnovasi Rp2,3 miliar harus "dihapus" hampir setengahnya di laporan keuangan, padahal kedainya masih buka dan peralatannya masih bagus.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan **kapan** uji penurunan nilai wajib dilakukan berdasarkan indikasi atau jadwal tahunan.
+- Menghitung **jumlah terpulihkan** dari FVLCD dan **nilai pakai** dengan arus kas terdiskonto.
+- Mengidentifikasi **unit penghasil kas** dan mengalokasikan **goodwill** dan aset korporat.
+- Mengalokasikan **rugi penurunan nilai** ke goodwill dan aset lain dengan **batas bawah** per aset.
+- Mencatat **pembalikan** rugi penurunan nilai dengan batas atasnya, dan mengenali praktik **big bath**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Pesaing besar membuka gerai di seberang kedai PT Kopi Senja Nusantara di Bandung, dan penjualan kedai turun 30%. Apakah ini alasan untuk menurunkan nilai peralatan kedai?
+2. Mesin espresso di satu kedai tidak menghasilkan pendapatan sendiri; pendapatan datang dari kedai secara keseluruhan. Bagaimana menguji penurunan nilainya?
+3. Setelah goodwill akuisisi diturunkan nilainya, bisnis yang diakuisisi ternyata pulih. Bolehkah goodwill dinaikkan kembali?
+</Callout>
+
+## 📜 Asal-usul: dari gelembung dot-com ke "big bath"
+
+Pada Januari 2000, di puncak gelembung dot-com, America Online mengumumkan merger dengan Time Warner dalam transaksi yang menilai gabungan keduanya lebih dari US$300 miliar. Sebagian besar harga yang dibayar dicatat sebagai **goodwill**. Dua tahun kemudian gelembung pecah, pelanggan internet dial-up AOL menyusut, dan sinergi yang dijanjikan tidak terwujud. Pada **2002**, AOL Time Warner mencatat **rugi sekitar US$99 miliar**, sebagian besar akibat penurunan nilai goodwill, saat itu rugi tahunan terbesar dalam sejarah korporasi Amerika.
+
+Kasus itu menunjukkan dua sisi uji penurunan nilai. Di satu sisi, uji ini memaksa perusahaan mengakui bahwa akuisisi gagal. Di sisi lain, uji itu sering **terlambat**: nilai goodwill bertahan di neraca bertahun-tahun karena proyeksi manajemen yang optimistis, lalu turun sekaligus. Kritik "*too little, too late*" inilah yang membuat IASB menimbang ulang amortisasi goodwill pada 2020 (lihat [[aset-takberwujud-dan-goodwill]]).
+
+Penurunan nilai juga bisa disalahgunakan ke arah sebaliknya. Pada **2019**, **Kraft Heinz** mencatat penurunan nilai merek Kraft, Oscar Mayer, dan goodwill sekitar **US$15 miliar**, sahamnya anjlok, dan regulator pasar modal AS menyelidiki praktik akuntansinya. Analis sering mencurigai pola **big bath**: CEO baru mencatat penurunan nilai sebesar-besarnya di tahun pertama ("itu kesalahan manajemen lama"), sehingga beban penyusutan dan amortisasi masa depan mengecil dan laba tahun-tahun berikutnya tampak membaik.
+
+**IAS 36** terbit **1998**. Indonesia mengadopsinya melalui **PSAK 48** revisi 2009 (berlaku 2011), kini **PSAK 236**. Pada **2020**, pandemi COVID-19 menjadi indikasi penurunan nilai bagi hampir semua maskapai, hotel, pusat belanja, dan jaringan kafe, termasuk di Indonesia.
+
+## Ruang lingkup dan prinsip
+
+> **Rugi penurunan nilai** = nilai tercatat − **jumlah terpulihkan**, jika nilai tercatat lebih tinggi.
+> **Jumlah terpulihkan** = nilai **tertinggi** antara nilai wajar dikurangi biaya pelepasan (FVLCD) dan **nilai pakai** (VIU).
+
+Logikanya: entitas yang rasional akan memilih jalan terbaik untuk memulihkan nilai aset, yaitu **menjualnya** (FVLCD) atau **terus memakainya** (VIU). Jika kedua jalan menghasilkan lebih kecil dari nilai tercatat, aset tersaji terlalu tinggi.
+
+PSAK 236 berlaku untuk **aset tetap**, **aset takberwujud**, **goodwill**, **aset hak guna** (sewa), properti investasi yang diukur dengan model biaya, dan investasi pada entitas anak, asosiasi, dan ventura bersama di laporan tersendiri.
+
+**Tidak** berlaku untuk aset yang memiliki aturan sendiri: persediaan (NRV, PSAK 202), aset kontrak dan biaya kontrak (PSAK 115), aset keuangan (kerugian kredit ekspektasian, PSAK 109), aset pajak tangguhan, aset imbalan kerja, properti investasi dan aset biologis yang diukur pada nilai wajar, serta aset dimiliki untuk dijual (PSAK 105).
+
+## Kapan diuji?
+
+**Setiap akhir periode pelaporan**, entitas menilai apakah ada **indikasi** penurunan nilai. Jika ada, jumlah terpulihkan diestimasi.
+
+| Sumber eksternal | Sumber internal |
+|---|---|
+| Nilai pasar aset turun jauh lebih besar dari perkiraan karena waktu atau pemakaian normal | Bukti **keusangan** atau **kerusakan** fisik |
+| Perubahan teknologi, pasar, ekonomi, atau hukum yang merugikan (pesaing baru, regulasi baru, larangan impor) | Aset **menganggur**, rencana menghentikan atau merestrukturisasi operasi, rencana melepas aset lebih awal |
+| **Kenaikan suku bunga pasar** yang menaikkan tingkat diskonto dan menurunkan nilai pakai | **Kinerja ekonomi** aset lebih buruk dari yang diharapkan: arus kas aktual jauh di bawah anggaran, kerugian operasi berulang |
+| Nilai tercatat aset neto entitas **melebihi kapitalisasi pasarnya** | Dividen dari entitas anak melebihi total penghasilan komprehensifnya (untuk laporan tersendiri) |
+
+**Tanpa menunggu indikasi**, uji wajib dilakukan **setiap tahun** (boleh kapan saja selama setahun, asalkan pada waktu yang sama setiap tahun) untuk **goodwill**, aset takberwujud berumur **tidak terbatas**, dan aset takberwujud yang **belum tersedia untuk digunakan** (misalnya proyek pengembangan yang sedang berjalan).
+
+Jawaban "Tebak dulu" nomor 1: **ya**, pesaing baru dan penurunan penjualan signifikan adalah indikasi eksternal dan internal. Indikasi tidak otomatis berarti rugi; indikasi berarti **uji wajib dilakukan**.
+
+## Menghitung jumlah terpulihkan
+
+### Nilai wajar dikurangi biaya pelepasan (FVLCD)
+
+**Nilai wajar** diukur menurut PSAK 113: harga yang akan diterima untuk menjual aset dalam transaksi teratur antara pelaku pasar. **Biaya pelepasan** adalah biaya inkremental untuk melepas aset: biaya hukum, bea materai, biaya pembongkaran dan pemindahan. Biaya pendanaan dan pajak penghasilan **tidak** termasuk.
+
+### Nilai pakai (VIU)
+
+**Nilai kini arus kas masa depan** yang diharapkan dari aset atau UPK:
+
+| Ketentuan | Isi |
+|---|---|
+| Dasar proyeksi | Anggaran atau prakiraan terbaru yang **disetujui manajemen**, berdasarkan asumsi yang wajar dan dapat didukung |
+| Horizon | Umumnya **maksimal 5 tahun**; setelah itu diekstrapolasi dengan tingkat pertumbuhan **stabil atau menurun** yang tidak melebihi rata-rata jangka panjang industri atau negara |
+| Kondisi aset | Pada **kondisi kini**: tidak memasukkan arus kas dari restrukturisasi yang **belum dikomitmenkan** atau dari investasi yang meningkatkan kinerja aset |
+| Yang dikecualikan | Arus kas **pendanaan** (bunga, pokok pinjaman) dan **pajak penghasilan** |
+| Tingkat diskonto | **Sebelum pajak**, mencerminkan nilai waktu uang dan **risiko spesifik** aset yang belum tercermin dalam arus kas; sering diturunkan dari WACC lalu disesuaikan |
+
+**Tidak ada FVLCD yang andal?** Jumlah terpulihkan cukup VIU. **Aset dimiliki untuk dilepas segera?** VIU-nya hampir sama dengan hasil pelepasan, sehingga jumlah terpulihkan ≈ FVLCD.
+
+## Unit penghasil kas
+
+Jumlah terpulihkan sedapat mungkin diestimasi untuk **aset individual**. Namun banyak aset tidak menghasilkan arus kas sendiri: mesin espresso, meja, dan renovasi interior kedai menghasilkan arus kas **bersama-sama**. Dalam hal itu, uji dilakukan pada **unit penghasil kas** (UPK): kelompok aset terkecil yang menghasilkan arus kas masuk yang sebagian besar **independen**.
+
+Jawaban "Tebak dulu" nomor 2: mesin espresso diuji sebagai bagian dari **UPK kedai**. Untuk jaringan kafe, ritel, dan restoran, UPK biasanya **per gerai**, karena setiap gerai punya pelanggan dan pendapatan sendiri. Untuk pabrik terintegrasi, UPK bisa satu pabrik penuh. Jika ada **pasar aktif** untuk output suatu tahap produksi (misalnya biji kopi sangrai yang bisa dijual ke pihak luar), tahap itu bisa menjadi UPK tersendiri walaupun sebagian output-nya dipakai internal.
+
+UPK harus diidentifikasi **konsisten** dari periode ke periode.
+
+### Goodwill dan aset korporat
+
+**Goodwill** tidak menghasilkan arus kas sendiri, sehingga dialokasikan ke **UPK atau kelompok UPK** yang diperkirakan memperoleh manfaat sinergi kombinasi bisnis. Kelompok itu harus merupakan tingkat terendah tempat goodwill **dipantau manajemen** dan **tidak lebih besar dari segmen operasi**.
+
+**Aset korporat** (gedung kantor pusat, pusat data, sistem ERP) juga tidak menghasilkan arus kas sendiri. Bagiannya dialokasikan secara wajar dan konsisten ke UPK; jika tidak bisa, diuji pada kelompok UPK yang lebih besar.
+
+## Contoh 1: kedai Braga, Bandung
+
+Kedai Braga adalah satu UPK. Per 31 Desember 2028 (Rp juta):
+
+| Aset | Nilai tercatat |
+|---|---|
+| Renovasi interior dan peralatan | 1.400 |
+| Aset hak guna atas sewa ruko (PSAK 116) | 900 |
+| **Total** | **2.300** |
+
+**Indikasi:** pesaing besar membuka gerai di seberang jalan, penjualan turun 30%, dan kedai rugi dua kuartal berturut-turut.
+
+**Nilai pakai** dengan tingkat diskonto sebelum pajak 12% (sisa masa sewa 5 tahun):
+
+| Tahun | Arus kas neto | Faktor diskonto 12% | Nilai kini |
+|---|---|---|---|
+| 2029 | 420 | 0,8929 | 375,0 |
+| 2030 | 400 | 0,7972 | 318,9 |
+| 2031 | 380 | 0,7118 | 270,5 |
+| 2032 | 360 | 0,6355 | 228,8 |
+| 2033 | 340 | 0,5674 | 192,9 |
+| **Nilai pakai** | | | **1.386,1** |
+
+**FVLCD:** jika kedai dilepas (sewa dialihkan ke penyewa lain dan peralatan dijual), taksiran hasil neto **1.100**.
+
+**Jumlah terpulihkan** = nilai tertinggi (1.386,1; 1.100) = **1.386,1** → dibulatkan **1.386**.
+**Rugi penurunan nilai** = 2.300 − 1.386 = **914**.
+
+Alokasi proporsional terhadap nilai tercatat:
+
+| Aset | Nilai tercatat | Alokasi rugi | Nilai tercatat baru |
+|---|---|---|---|
+| Renovasi dan peralatan | 1.400 | 914 × 1.400/2.300 = 556,3 | 843,7 |
+| Aset hak guna | 900 | 914 × 900/2.300 = 357,7 | 542,3 |
+| **Total** | **2.300** | **914,0** | **1.386,0** |
+
+<Jurnal
+  date="31 Des 2028"
+  title="Rugi penurunan nilai UPK kedai Braga (Rp juta)"
+  rows={[
+    ['Rugi penurunan nilai', 914, 0],
+    ['Akumulasi penurunan nilai: renovasi dan peralatan', 0, 556.3],
+    ['Akumulasi penurunan nilai: aset hak guna', 0, 357.7],
+  ]}
+  note="Sebagian entitas mengkredit akumulasi penyusutan langsung. Untuk aset yang diukur dengan model revaluasi, rugi penurunan nilai diperlakukan sebagai penurunan revaluasi: mengurangi surplus revaluasi dulu, sisanya ke laba rugi."
+/>
+
+Setelah penurunan nilai, penyusutan masa depan dihitung dari nilai tercatat baru sepanjang sisa umur. Inilah jawaban pertanyaan Feynman: peralatan masih bagus secara fisik, tetapi kedai itu tidak lagi mampu menghasilkan arus kas yang cukup untuk memulihkan seluruh investasinya. Neraca harus mencerminkan kemampuan memulihkan nilai, bukan kondisi fisik.
+
+## Contoh 2: UPK dengan goodwill dan batas bawah
+
+UPK "Kopi Lembah Toraja" (hasil akuisisi pada catatan sebelumnya) per 31 Desember 2029:
+
+| Aset | Nilai tercatat | FVLCD per aset |
+|---|---|---|
+| Goodwill | 2.700 | n/a |
+| Merek "Lembah" | 1.500 | tidak dapat diukur andal |
+| Tanah dan bangunan | 3.000 | **3.200** |
+| Mesin | 2.000 | tidak dapat diukur andal |
+| Aset lain | 800 | tidak dapat diukur andal |
+| **Total** | **10.000** | |
+
+**Skenario A: jumlah terpulihkan UPK 7.600.** Rugi = 2.400, seluruhnya mengurangi **goodwill** (2.700 → 300). Aset lain tidak berubah.
+
+**Skenario B: jumlah terpulihkan UPK 6.000.** Rugi = **4.000**.
+
+1. Goodwill dihapus seluruhnya: **2.700**. Sisa rugi **1.300**.
+2. Alokasi proporsional awal ke aset lain (total 7.300). Namun **tanah dan bangunan** tidak boleh turun di bawah FVLCD-nya 3.200, yang sudah di atas nilai tercatat 3.000. Jadi tanah dan bangunan **tidak diturunkan** sama sekali.
+3. Sisa rugi 1.300 dialokasikan ke merek, mesin, dan aset lain (total 4.300):
+
+| Aset | Nilai tercatat | Alokasi rugi | Nilai tercatat baru |
+|---|---|---|---|
+| Goodwill | 2.700 | 2.700,0 | 0 |
+| Merek "Lembah" | 1.500 | 1.300 × 1.500/4.300 = 453,5 | 1.046,5 |
+| Tanah dan bangunan | 3.000 | 0 | 3.000,0 |
+| Mesin | 2.000 | 1.300 × 2.000/4.300 = 604,7 | 1.395,3 |
+| Aset lain | 800 | 1.300 × 800/4.300 = 241,8 | 558,2 |
+| **Total** | **10.000** | **4.000,0** | **6.000,0** |
+
+Batas bawah ini mencegah aset yang punya nilai pasar andal diturunkan di bawah nilai jualnya hanya karena berada dalam UPK yang merugi.
+
+## Pembalikan rugi penurunan nilai
+
+Setiap akhir periode, entitas menilai apakah ada **indikasi** bahwa rugi penurunan nilai periode lalu (selain goodwill) sudah **berkurang atau tidak ada lagi**, misalnya pesaing di seberang kedai Braga tutup. Jika jumlah terpulihkan naik karena **perubahan estimasi** (bukan sekadar berlalunya waktu yang membuat diskonto berkurang), rugi dibalik:
+
+- **Batas atas**: nilai tercatat baru tidak boleh melebihi nilai tercatat yang seharusnya, **setelah penyusutan**, jika rugi penurunan nilai tidak pernah diakui.
+- Pembalikan diakui di **laba rugi** (atau sebagai kenaikan revaluasi untuk aset yang direvaluasi).
+- Untuk UPK, pembalikan dialokasikan ke aset selain goodwill secara proporsional, dengan batas atas per aset.
+- **Goodwill: tidak boleh dibalik.** Kenaikan jumlah terpulihkan setelah penurunan nilai goodwill kemungkinan besar berasal dari **goodwill internal** yang baru terbentuk, yang tidak boleh diakui. Itulah jawaban "Tebak dulu" nomor 3.
+
+Penghitungan batas atas dilatih di Tingkat 2.
+
+## Pengungkapan dan analisis
+
+Untuk setiap UPK dengan goodwill atau aset takberwujud berumur tidak terbatas yang signifikan, entitas mengungkapkan dasar jumlah terpulihkan, **asumsi kunci** (tingkat pertumbuhan, margin, tingkat diskonto), periode proyeksi, dan **analisis sensitivitas**: berapa perubahan asumsi kunci yang akan membuat nilai tercatat melebihi jumlah terpulihkan.
+
+Bagi analis, rugi penurunan nilai adalah pos **nonkas** yang tidak berulang, tetapi menunjukkan bahwa investasi masa lalu **gagal** menghasilkan imbal hasil yang diharapkan. Penurunan nilai yang besar setelah pergantian CEO, apalagi diikuti lonjakan laba, perlu dibaca dengan curiga.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **FP&A dan akuntansi** menyusun model nilai pakai per UPK setiap akhir tahun dari anggaran lima tahun yang disetujui direksi; **tim valuasi** menghitung tingkat diskonto.
+- Jaringan ritel dan kafe menjalankan **uji per gerai** setiap tahun dengan pemicu sederhana (misalnya gerai yang rugi dua tahun berturut-turut), lalu uji rinci untuk gerai yang terpicu.
+- **Auditor** menantang asumsi: membandingkan anggaran tahun lalu dengan realisasinya (apakah manajemen selalu terlalu optimistis?), menguji tingkat diskonto dengan spesialis valuasi, dan menghitung ulang sensitivitas. Penurunan nilai goodwill sering menjadi **hal audit utama** (*key audit matter*) dalam laporan auditor.
+- **Komite audit** menelaah apakah besarnya penurunan nilai wajar, terutama saat pergantian manajemen.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Membandingkan nilai tercatat hanya dengan FVLCD** (atau hanya VIU), padahal jumlah terpulihkan adalah nilai yang **lebih tinggi** dari keduanya.
+- **Memasukkan arus kas dari rencana ekspansi** atau restrukturisasi yang belum dikomitmenkan ke nilai pakai.
+- **Memasukkan bunga atau pajak** ke arus kas nilai pakai, atau memakai tingkat diskonto setelah pajak dengan arus kas sebelum pajak.
+- **Menguji goodwill hanya jika ada indikasi**, padahal wajib setiap tahun.
+- **Mengalokasikan rugi ke aset lain sebelum goodwill habis**, atau menurunkan aset di bawah FVLCD-nya.
+- **Membalik rugi penurunan nilai goodwill**, atau membalik rugi aset lain melebihi nilai tercatat yang seharusnya setelah penyusutan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Mesin pengering biji kopi milik PT Kopi Senja Nusantara memiliki nilai tercatat Rp800 juta pada 31 Desember 2028, sisa umur 4 tahun, residu nol. Karena teknologi pengering baru jauh lebih hemat energi, harga pasar mesin bekas jenis ini anjlok. FVLCD mesin Rp520 juta; nilai pakainya Rp610 juta (mesin ini menghasilkan arus kas sendiri karena jasa pengeringan juga dijual ke petani). Hitung rugi penurunan nilai dan penyusutan 2029.
+
+<Toggle title="Pembahasan tingkat 1">
+- Jumlah terpulihkan = nilai tertinggi (520; 610) = **610**.
+- Rugi penurunan nilai = 800 − 610 = **190**.
+- Penyusutan 2029 = 610 ÷ 4 = **152,5** (sebelumnya 200).
+
+Perhatikan bahwa memakai FVLCD saja akan menghasilkan rugi 280, berlebihan 90, karena PT KSN memang berencana terus memakai mesin itu.
+</Toggle>
+
+**Tingkat 2.** Sebuah mesin dibeli awal tahun 1 seharga Rp1.000 juta, umur 10 tahun, residu nol, garis lurus. Pada akhir tahun 3, jumlah terpulihkannya Rp420 juta. Pada akhir tahun 5, keadaan membaik dan jumlah terpulihkan ditaksir Rp600 juta. Hitung rugi penurunan nilai tahun 3, penyusutan tahun 4–5, dan pembalikan tahun 5.
+
+<Toggle title="Pembahasan tingkat 2">
+- Akhir tahun 3: nilai tercatat = 1.000 − 300 = 700; rugi = 700 − 420 = **280**.
+- Tahun 4–5: penyusutan = 420 ÷ 7 = **60** per tahun; nilai tercatat akhir tahun 5 = 420 − 120 = **300**.
+- **Batas atas** akhir tahun 5 = nilai tercatat jika tidak pernah turun nilai = 1.000 − 5 × 100 = **500**.
+- Jumlah terpulihkan 600 melebihi batas atas, sehingga nilai tercatat hanya boleh naik ke 500.
+- **Pembalikan = 500 − 300 = 200**, bukan 300. Penyusutan tahun 6 dan seterusnya: 500 ÷ 5 = 100 per tahun, kembali seperti jalur semula.
+</Toggle>
+
+**Tingkat 3.** UPK "Divisi Ritel Merchandise" PT Kopi Senja Nusantara per 31 Desember 2029: goodwill 500; merek 400; peralatan toko 900 (FVLCD 850); aset hak guna 1.200. Jumlah terpulihkan UPK: 2.100.
+
+a. Hitung dan alokasikan rugi penurunan nilai.
+b. Pada akhir 2030, jumlah terpulihkan UPK naik menjadi 2.900. Bagian mana yang boleh dibalik?
+c. Pada 2031, CEO baru meminta tim memakai proyeksi yang sangat pesimistis (pertumbuhan negatif 10% per tahun selamanya) untuk seluruh UPK, sehingga rugi penurunan nilai mencapai Rp1.500 juta. Apa risikonya dan bagaimana tim akuntansi seharusnya merespons?
+
+<Toggle title="Pembahasan tingkat 3">
+**a.** Nilai tercatat = 500 + 400 + 900 + 1.200 = 3.000; rugi = 3.000 − 2.100 = **900**.
+
+1. Goodwill: **500** (habis). Sisa 400.
+2. Alokasi awal ke 2.500: merek 64, peralatan 144, aset hak guna 192.
+3. Peralatan tidak boleh turun di bawah 850 → hanya boleh turun **50**. Kelebihan 94 dialokasikan ulang ke merek dan aset hak guna (400 : 1.200): merek +23,5, aset hak guna +70,5.
+
+| Aset | Rugi | Nilai tercatat baru |
+|---|---|---|
+| Goodwill | 500 | 0 |
+| Merek | 87,5 | 312,5 |
+| Peralatan | 50 | 850 |
+| Aset hak guna | 262,5 | 937,5 |
+| **Total** | **900** | **2.100** |
+
+**b.** Goodwill **tidak boleh** dibalik. Pembalikan hanya untuk merek, peralatan, dan aset hak guna, masing-masing dibatasi nilai tercatat seharusnya setelah penyusutan atau amortisasi tahun 2030 jika tidak pernah turun nilai. Akibatnya, walaupun jumlah terpulihkan 2.900 hampir sama dengan nilai tercatat semula, sebagian "pemulihan" tidak tercatat karena berasal dari goodwill.
+
+**c.** Ini pola **big bath**. Proyeksi yang sengaja pesimistis melanggar ketentuan PSAK 236 bahwa arus kas harus didasarkan pada asumsi **wajar dan dapat didukung** yang mencerminkan estimasi terbaik manajemen, dan pertumbuhan negatif "selamanya" harus konsisten dengan bukti pasar. Dampaknya: rugi besar 2031 yang bisa dikambinghitamkan pada manajemen lama, beban penyusutan dan amortisasi lebih kecil sesudahnya, dan pembalikan (kecuali goodwill) yang kelak menaikkan laba. Tim akuntansi seharusnya meminta proyeksi yang konsisten dengan anggaran yang disetujui direksi, membandingkannya dengan data historis dan prospek industri, mendokumentasikan dasar asumsi, dan membawa perbedaan pendapat ke komite audit. Auditor akan menguji konsistensi asumsi ini dengan dokumen lain, misalnya proyeksi yang diberikan kepada bank.
+</Toggle>
+
+## Benang merah
+
+Dengan catatan ini, sisi aset neraca PT Kopi Senja Nusantara sudah lengkap: kas, piutang, persediaan, aset tetap, aset takberwujud, goodwill, dan uji penurunan nilainya. Sekarang kita beralih ke sisi kanan: apa yang perusahaan **utang**, termasuk kewajiban yang jumlah dan waktunya belum pasti, seperti gugatan hukum dan garansi. Lanjutkan ke [[liabilitas-provisi-dan-kontinjensi]].
