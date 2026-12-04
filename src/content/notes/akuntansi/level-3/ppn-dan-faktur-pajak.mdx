@@ -1,0 +1,213 @@
+---
+title: "PPN & Faktur Pajak"
+icon: 🧾
+subject: akuntansi
+module: akt-3
+order: 12
+part: b
+summary: "Pajak Pertambahan Nilai dari ide Maurice Lauré sampai faktur pajak di Coretax. Catatan ini membahas mekanisme pajak keluaran dikurangi pajak masukan, siapa yang wajib menjadi PKP, tarif 12% dengan DPP nilai lain 11/12 untuk barang bukan mewah, saat terutang, isi faktur pajak, syarat pengkreditan dan pajak masukan yang tidak dapat dikreditkan, PPN impor dan pemanfaatan dari luar negeri, ekspor 0%, pemungut PPN, retur, kurang bayar dan lebih bayar (kompensasi dan restitusi), PBJT makanan dan minuman di kedai sebagai pembanding, serta SPT Masa PPN satu bulan PT Kopi Senja Nusantara lengkap dengan jurnalnya."
+tags: [lanjutan, perpajakan, PPN, VAT, pajak masukan, pajak keluaran, faktur pajak, PKP, DPP nilai lain, ekspor, impor, pemungut PPN, restitusi, PBJT, Coretax]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1919, label: 'Wilhelm von Siemens mengusulkan pajak atas nilai tambah di Jerman' }
+  - { year: 1954, label: 'Maurice Lauré menerapkan TVA (taxe sur la valeur ajoutée) di Prancis' }
+  - { year: 1985, label: 'PPN Indonesia berlaku 1 April dengan tarif 10%, menggantikan Pajak Penjualan 1951' }
+  - { year: 2014, label: 'e-Faktur mulai diwajibkan bertahap' }
+  - { year: 2022, label: 'Tarif PPN naik menjadi 11% (1 April) berdasarkan UU HPP' }
+  - { year: 2025, label: 'Tarif 12%; untuk barang dan jasa bukan mewah dipakai DPP nilai lain 11/12 (PMK 131/2024); faktur dibuat di Coretax' }
+sources:
+  - { title: 'UU 8/1983 tentang PPN Barang dan Jasa dan PPnBM beserta perubahannya, terakhir UU 7/2021 (HPP)', author: 'Republik Indonesia' }
+  - { title: 'PMK 131/2024 tentang Perlakuan PPN atas Impor dan Penyerahan Barang Kena Pajak, Jasa Kena Pajak, dan Pemanfaatan dari Luar Daerah Pabean', author: 'Kementerian Keuangan', year: 2024 }
+  - { title: 'PMK 81/2024 tentang Ketentuan Perpajakan dalam rangka Pelaksanaan Sistem Inti Administrasi Perpajakan', author: 'Kementerian Keuangan', year: 2024 }
+  - { title: 'The Modern VAT', author: 'Liam Ebrill, Michael Keen, Jean-Paul Bodin & Victoria Summers (IMF)', year: 2001 }
+cards:
+  - q: Bagaimana PPN yang harus disetor PKP dihitung setiap bulan?
+    a: '**Pajak keluaran − pajak masukan yang dapat dikreditkan**. Positif = kurang bayar (disetor); negatif = lebih bayar (dikompensasikan ke masa berikutnya atau diminta restitusi).'
+  - q: Berapa PPN atas penjualan barang bukan mewah senilai Rp100 juta sejak 2025?
+    a: '12% × (11/12 × 100) = **Rp11 juta**. Secara efektif 11% dari harga jual. Barang mewah (objek PPnBM) memakai DPP harga jual penuh: 12% × 100 = Rp12 juta.'
+  - q: Kapan PPN terutang?
+    a: 'Pada saat **penyerahan** barang/jasa atau saat **pembayaran** (termasuk uang muka) diterima, mana yang **lebih dahulu**. Faktur pajak dibuat pada saat itu.'
+  - q: Sebutkan pajak masukan yang tidak dapat dikreditkan.
+    a: 'Antara lain pajak masukan untuk penyerahan yang **tidak terutang PPN** atau dibebaskan (misalnya bahan minuman yang disajikan di kedai, yang dikenai pajak daerah), faktur yang **tidak memenuhi syarat**, dan pengeluaran yang tidak berhubungan dengan kegiatan usaha.'
+  - q: Apa perlakuan PPN atas ekspor barang?
+    a: 'Tarif **0%**. Pajak keluaran nol, tetapi pajak masukan **tetap dapat dikreditkan**, sehingga eksportir sering lebih bayar dan berhak atas restitusi.'
+  - q: Kenapa PPN disebut netral bagi pengusaha?
+    a: 'Karena pengusaha memungut PPN dari pembeli dan mengkreditkan PPN yang dibayar ke pemasok; beban akhirnya ditanggung **konsumen akhir**. PPN tidak menjadi biaya, kecuali pajak masukan yang tidak dapat dikreditkan.'
+feynman: Jelaskan kepada pemilik kedai kenapa PPN atas susu dan gelas plastik yang dibeli untuk kopi susu tidak dapat dikreditkan, padahal PPN atas kemasan biji kopi dapat dikreditkan.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **mekanisme** PPN sepanjang rantai pasok dan kenapa PPN netral bagi pengusaha.
+- Menghitung PPN dengan tarif **12%** dan **DPP nilai lain 11/12**.
+- Menentukan **saat terutang**, isi **faktur pajak**, dan syarat **pengkreditan**.
+- Menangani **impor**, **ekspor**, **pemungut PPN**, **retur**, dan **lebih bayar**.
+- Menyusun **SPT Masa PPN** satu bulan dan jurnalnya, serta membedakan PPN dari **PBJT**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN menjual biji kopi ke hotel Rp100 juta. Tarif PPN 12%. Berapa PPN di faktur?
+2. Bulan ini PT KSN banyak mengekspor dan membeli mesin baru, sehingga pajak masukan lebih besar daripada pajak keluaran. Apakah negara "berutang" ke PT KSN?
+3. Apakah PPN masukan atas susu untuk kopi susu di kedai dapat dikreditkan?
+</Callout>
+
+## 📜 Asal-usul: pajak yang dipungut sedikit demi sedikit
+
+Pajak penjualan lama dikenakan setiap kali barang berpindah tangan atas **seluruh** harga, sehingga pajak menumpuk (*cascading*): barang yang melewati lima tahap produksi dipajaki lima kali, mendorong perusahaan menggabungkan semua tahap agar terhindar dari pajak. Pada **1919**, industrialis Jerman **Wilhelm von Siemens** mengusulkan memajaki hanya **nilai tambah** di setiap tahap. Ide itu baru diwujudkan oleh **Maurice Lauré**, pejabat pajak Prancis, pada **1954**: *taxe sur la valeur ajoutée* (TVA). Kunci rancangannya adalah **metode kredit faktur**: setiap pengusaha memungut pajak atas penjualannya dan mengurangkan pajak yang tertera di faktur pembeliannya. Kini lebih dari 170 negara memakai PPN/VAT/GST; Amerika Serikat adalah pengecualian besar.
+
+Indonesia memberlakukan PPN pada **1 April 1985** dengan tarif **10%**, menggantikan Pajak Penjualan 1951. Tarif itu bertahan 37 tahun sampai UU HPP menaikkannya menjadi **11%** (April 2022) dan **12%** (Januari 2025). Menjelang 2025, setelah protes publik, pemerintah memutuskan tarif 12% secara penuh hanya untuk barang mewah; untuk barang dan jasa lain, **DPP** dihitung **11/12** dari harga jual sehingga beban efektif tetap 11% (PMK 131/2024).
+
+## Mekanisme: nilai tambah di setiap tahap
+
+| Tahap (Rp, per kg) | Harga jual (DPP) | PPN keluaran (11% efektif) | PPN masukan | Disetor | Nilai tambah |
+|---|---|---|---|---|---|
+| Koperasi tani (PKP) menjual biji kopi beras | 80.000 | 8.800 | 0 | 8.800 | 80.000 |
+| PT KSN menyangrai dan menjual ke hotel | 130.000 | 14.300 | 8.800 | 5.500 | 50.000 |
+| Hotel menjual kopi kemasan di butik hotel | 180.000 | 19.800 | 14.300 | 5.500 | 50.000 |
+| **Total disetor** | | | | **19.800** | **180.000** |
+
+Total PPN yang masuk ke negara = 11% × harga akhir 180.000 = **19.800**, dibayar oleh **konsumen akhir**. Setiap pengusaha hanya menyetor PPN atas nilai tambahnya sendiri. Jika salah satu mata rantai tidak memungut (atau memalsukan faktur), rantai pengawasan terputus, karena itulah faktur pajak dijaga ketat.
+
+(Untuk barang hasil pertanian, PKP penjual dapat memilih **besaran tertentu**, misalnya 1,1% dari harga jual sesuai PMK 64/2022. Angka 11% pada tahap koperasi di atas disederhanakan.)
+
+## Unsur-unsur PPN
+
+| Unsur | Isi |
+|---|---|
+| **Pemungut** | **PKP**: pengusaha dengan penyerahan kena pajak di atas **Rp4,8 miliar** setahun, atau yang memilih dikukuhkan |
+| **Objek** | Penyerahan BKP/JKP di dalam daerah pabean oleh PKP, impor BKP, pemanfaatan BKP tidak berwujud dan JKP dari luar negeri, ekspor BKP/JKP tertentu |
+| **Bukan objek** | Antara lain makanan dan minuman yang disajikan di hotel, restoran, warung (objek pajak daerah), jasa kesenian dan hiburan, jasa perhotelan, jasa parkir (pajak daerah), uang dan surat berharga |
+| **Dibebaskan / tidak dipungut** | Fasilitas untuk barang kebutuhan pokok, jasa kesehatan dan pendidikan tertentu, kawasan berikat, dan lain-lain |
+| **Tarif** | **12%**; ekspor **0%** |
+| **DPP** | Harga jual/penggantian; untuk barang dan jasa bukan mewah **11/12 × harga jual** (DPP nilai lain) |
+
+Jawaban "Tebak dulu" nomor 1: PPN = 12% × 11/12 × 100 = **Rp11 juta**. Faktur memuat harga jual 100, DPP nilai lain 91,67, PPN 11.
+
+## Saat terutang dan faktur pajak
+
+PPN terutang saat **penyerahan** atau **pembayaran diterima**, mana yang lebih dahulu. Uang muka dari hotel untuk pengiriman bulan depan sudah memicu faktur pada bulan uang muka diterima.
+
+Faktur pajak di Coretax memuat: identitas penjual dan pembeli (NPWP atau NIK, NITKU), jenis dan harga barang/jasa, potongan harga, DPP, PPN, PPnBM, tanggal, dan tanda tangan elektronik. Nomor seri faktur dibuat oleh sistem. Kesalahan isi diperbaiki dengan **faktur pengganti**; transaksi batal diikuti **pembatalan faktur**; pengembalian barang memakai **nota retur** yang mengurangi pajak keluaran penjual dan pajak masukan pembeli.
+
+Faktur yang terlambat dibuat (setelah batas waktu) dikenai denda **1% dari DPP** dan pembeli mungkin tidak dapat mengkreditkannya, sehingga ketepatan waktu faktur adalah kendali kunci di siklus pendapatan.
+
+## Pajak masukan: kapan dapat dikreditkan
+
+**Syarat:** faktur sah atas nama PT KSN, perolehan berhubungan langsung dengan kegiatan usaha untuk **penyerahan yang terutang PPN**, dan dikreditkan pada masa yang sama atau paling lambat **3 masa pajak** setelah masa faktur (sepanjang belum dibebankan sebagai biaya dan belum diperiksa).
+
+**Tidak dapat dikreditkan**, antara lain:
+- Untuk penyerahan yang **bukan objek** atau **dibebaskan** dari PPN;
+- Faktur yang tidak memenuhi syarat formal atau material;
+- Pengeluaran yang tidak berhubungan langsung dengan kegiatan usaha.
+
+Pajak masukan yang tidak dapat dikreditkan menjadi bagian **biaya perolehan** barang/jasa (atau beban).
+
+Jawaban pertanyaan Feynman dan "Tebak dulu" nomor 3: kopi susu yang **disajikan** di kedai bukan penyerahan yang terutang PPN (melainkan objek **PBJT**). Susu dan gelas plastik dipakai untuk penyerahan itu, sehingga PPN masukannya **tidak dapat dikreditkan** dan menjadi bagian harga pokok minuman. Kemasan biji kopi dipakai untuk produk yang dijual **dengan PPN**, sehingga PPN masukannya dapat dikreditkan. Untuk biaya bersama (misalnya sewa kedai yang dipakai untuk keduanya), pengkreditan dilakukan **secara proporsional**.
+
+## Impor, pemanfaatan dari luar negeri, dan ekspor
+
+| Transaksi | Perlakuan |
+|---|---|
+| **Impor** biji kopi Ethiopia, mesin roasting | PPN impor dipungut DJBC bersama bea masuk dan PPh 22; DPP = nilai impor (CIF + bea masuk), dengan DPP nilai lain untuk barang bukan mewah. PPN impor **dapat dikreditkan** |
+| **Pemanfaatan** lisensi perangkat lunak dan jasa dari luar negeri | PT KSN **menyetor sendiri** PPN, lalu mengkreditkannya pada masa yang sama |
+| **Ekspor** biji kopi sangrai ke Jepang | Tarif **0%**, dokumen PEB sebagai dasar; pajak masukan tetap dapat dikreditkan |
+
+## Pemungut PPN
+
+Instansi pemerintah, BUMN tertentu, dan pihak lain yang ditunjuk (termasuk platform perdagangan melalui sistem elektronik) **memungut sendiri** PPN atas pembelian mereka. PT KSN tetap membuat faktur dengan keterangan dipungut pemungut, tetapi tidak menerima uang PPN dan tidak menyetornya. Akibatnya, penjual yang banyak menjual ke pemungut cenderung **lebih bayar** karena pajak masukannya tetap berjalan.
+
+## SPT Masa PPN Oktober 2032 PT KSN
+
+Data (Rp juta, harga sebelum PPN):
+
+| Transaksi | Nilai | PPN |
+|---|---|---|
+| Penjualan dalam negeri ke hotel, kafe, ritel (bukan pemungut) | 3.000 | Keluaran **330** |
+| Ekspor ke Jepang | 500 | Keluaran **0** |
+| Pembelian kemasan | 400 | Masukan 44 |
+| Jasa servis dan lain-lain | 50 | Masukan 5,5 |
+| Listrik pabrik | 200 | Masukan 22 |
+| Impor biji kopi Ethiopia (nilai impor) | 300 | Masukan (impor) 33 |
+| Mesin pengemas baru | 600 | Masukan 66 |
+| Biji kopi lokal dari petani bukan PKP | 1.800 | 0 |
+| Bahan untuk minuman di kedai (susu, gula, gelas) | 150 | 16,5 **tidak dapat dikreditkan** |
+
+| Perhitungan | Rp juta |
+|---|---|
+| Pajak keluaran | 330,0 |
+| Pajak masukan yang dapat dikreditkan: 44 + 5,5 + 22 + 33 + 66 | (170,5) |
+| **PPN kurang bayar** | **159,5** |
+
+<Jurnal date="Okt 2032" title="Contoh jurnal transaksi (Rp juta)" rows={[['Piutang usaha', 3330, 0], ['Penjualan', 0, 3000], ['PPN keluaran', 0, 330], ['Persediaan kemasan', 400, 0], ['PPN masukan', 44, 0], ['Utang usaha', 0, 444], ['Persediaan bahan kedai', 166.5, 0], ['Utang usaha', 0, 166.5]]} note="PPN atas bahan kedai tidak dapat dikreditkan sehingga masuk ke harga perolehan persediaan (150 + 16,5)." />
+
+<Jurnal date="31 Okt 2032" title="Penutupan PPN masa Oktober (Rp juta)" rows={[['PPN keluaran', 330, 0], ['PPN masukan', 0, 170.5], ['Utang PPN', 0, 159.5]]} note="Utang PPN disetor dan SPT Masa PPN dilaporkan paling lambat akhir November 2032." />
+
+**Lebih bayar.** Jika pajak masukan melebihi pajak keluaran (jawaban "Tebak dulu" nomor 2: ya, secara efektif negara berutang), selisihnya **dikompensasikan** ke masa berikutnya, atau diminta **restitusi**. Restitusi biasanya didahului pemeriksaan; PKP tertentu (misalnya berisiko rendah, atau eksportir yang memenuhi syarat) dapat memperoleh **pengembalian pendahuluan**. Restitusi yang tertahan berbulan-bulan adalah masalah arus kas nyata bagi eksportir. Saldo PPN lebih bayar disajikan sebagai **pajak dibayar di muka** (aset).
+
+<Recall q="Apakah PPN masuk ke pendapatan dan beban di laporan laba rugi?">
+**Tidak**. PPN keluaran adalah **utang** kepada negara yang ditagih atas nama negara, dan PPN masukan yang dapat dikreditkan adalah **piutang/aset**. Pendapatan (PSAK 115) diukur tanpa PPN karena PPN adalah jumlah yang ditagih atas nama pihak ketiga. Hanya PPN masukan yang tidak dapat dikreditkan yang menjadi biaya.
+</Recall>
+
+## PBJT di kedai: pembanding
+
+Penjualan makanan dan minuman yang disajikan di kedai dikenai **Pajak Barang dan Jasa Tertentu (PBJT)** berdasarkan UU 1/2022 dan perda setempat, tarif **paling tinggi 10%**, dengan DPP jumlah pembayaran konsumen. Berbeda dengan PPN, **tidak ada mekanisme kredit**: pajak atas bahan baku tidak dapat dikurangkan.
+
+<Jurnal title="Penjualan kopi susu di kedai (Rp)" rows={[['Kas', 33000, 0], ['Pendapatan kedai', 0, 30000], ['Utang PBJT', 0, 3000]]} note="Contoh tarif PBJT 10% sesuai perda. Disetor dan dilaporkan ke Bapenda kota." />
+
+| | PPN | PBJT makanan dan minuman |
+|---|---|---|
+| Pemungut | PKP | Pengusaha restoran/kafe yang terdaftar di pemda |
+| Tarif | 12% (DPP 11/12 untuk barang bukan mewah) | Paling tinggi 10% (perda) |
+| Mekanisme kredit | Ada | Tidak ada |
+| Administrasi | DJP, Coretax | Bapenda, sering dengan alat perekam transaksi |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Staf PPN** membuat dan mengunggah faktur keluaran, merekonsiliasi faktur masukan dengan pembelian di ERP, dan menyiapkan SPT Masa PPN di Coretax.
+- Ketidakcocokan antara faktur yang dilaporkan pembeli dan penjual terdeteksi otomatis oleh DJP; selisih memicu surat permintaan penjelasan.
+- **Faktur pajak fiktif** (tidak berdasarkan transaksi sebenarnya) adalah tindak pidana yang sering diungkap; pembeli yang mengkreditkannya juga ditagih.
+- Perusahaan F&B dengan gerai dan pabrik harus memisahkan kode pajak PPN dan PBJT di sistem kasir dan ERP.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menghitung PPN 12% penuh atas barang bukan mewah (seharusnya 12% × 11/12).
+- Mencatat PPN keluaran sebagai pendapatan atau PPN masukan sebagai beban.
+- Mengkreditkan PPN masukan untuk bahan minuman yang disajikan di kedai.
+- Membuat faktur saat barang dikirim padahal uang muka sudah diterima bulan sebelumnya.
+- Lupa menyetor sendiri PPN atas pemanfaatan jasa dan lisensi dari luar negeri.
+- Tidak memisahkan PPN dan PBJT di sistem kasir.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Hitung PPN: (a) penjualan biji kopi Rp250 juta ke kafe; (b) uang muka Rp40 juta diterima September untuk pengiriman Oktober; (c) ekspor Rp300 juta; (d) penjualan biji kopi Rp100 juta ke kementerian (pemungut).
+
+<Toggle title="Pembahasan tingkat 1">
+- (a) 12% × 11/12 × 250 = **27,5**.
+- (b) PPN atas uang muka terutang **September**: 12% × 11/12 × 40 = **4,4**; sisanya saat pelunasan/penyerahan.
+- (c) **0** (tarif 0%), pajak masukan tetap dapat dikreditkan.
+- (d) PPN **11** dipungut dan disetor kementerian; PT KSN membuat faktur, tidak menyetor.
+</Toggle>
+
+**Tingkat 2.** November 2032: pajak keluaran 280; pajak masukan dapat dikreditkan 210; hotel mengembalikan barang (retur) senilai Rp20 juta DPP penjualan Oktober; PT KSN mengembalikan kemasan cacat Rp10 juta ke pemasok. Hitung PPN November dan buat jurnal retur dari hotel.
+
+<Toggle title="Pembahasan tingkat 2">
+- Retur dari hotel mengurangi pajak keluaran: 12% × 11/12 × 20 = 2,2 → PK = 280 − 2,2 = 277,8.
+- Retur ke pemasok mengurangi pajak masukan: 1,1 → PM = 210 − 1,1 = 208,9.
+- **Kurang bayar** = 277,8 − 208,9 = **68,9**.
+
+<Jurnal title="Retur penjualan dari hotel (Rp juta)" rows={[['Retur penjualan', 20, 0], ['PPN keluaran', 2.2, 0], ['Piutang usaha', 0, 22.2]]} />
+</Toggle>
+
+**Tingkat 3.** Kedai Sunter menjual minuman yang disajikan Rp900 juta dan biji kopi kemasan Rp100 juta setahun. Sewa kedai dari PT Properti (PKP) Rp200 juta + PPN Rp22 juta, dan mesin espresso baru Rp150 juta + PPN Rp16,5 juta dipakai hanya untuk minuman. Berapa PPN masukan yang dapat dikreditkan, berapa yang menjadi biaya, dan bagaimana dampaknya pada laba dan arus kas? (Abaikan PPh 4 ayat (2) atas sewa untuk soal ini.)
+
+<Toggle title="Pembahasan tingkat 3">
+- Sewa (dipakai bersama): pengkreditan proporsional sesuai porsi penyerahan terutang PPN = 100 ÷ 1.000 = 10% → dapat dikreditkan **2,2**; tidak dapat dikreditkan **19,8** (menambah biaya sewa/aset hak guna).
+- Mesin espresso (hanya untuk minuman): **seluruh 16,5 tidak dapat dikreditkan** → harga perolehan mesin 166,5, disusutkan.
+- Dampak: tambahan beban 19,8 per tahun (sewa) dan tambahan penyusutan 16,5 dibagi umur mesin; arus kas keluar PPN tidak kembali.
+
+Pelajaran: untuk bisnis kedai, PPN masukan yang tidak dapat dikreditkan adalah **biaya nyata**, dan harga menu harus memperhitungkannya bersama PBJT yang dibebankan ke konsumen.
+</Toggle>
+
+## Benang merah
+
+Semua pemotongan, pemungutan, dan kredit pajak sepanjang tahun bermuara pada satu dokumen: SPT Tahunan PPh Badan. Di sana laba akuntansi diterjemahkan menjadi laba fiskal lewat rekonsiliasi, kredit pajak diperhitungkan, dan kita kembali bertemu pajak tangguhan dari Level 2. Lanjutkan ke [[pph-badan-dan-rekonsiliasi-fiskal]].

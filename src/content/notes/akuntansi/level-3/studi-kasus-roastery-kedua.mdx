@@ -1,0 +1,263 @@
+---
+title: "Studi Kasus: Roastery Kedua di Medan"
+icon: 🗺️
+subject: akuntansi
+module: akt-3
+order: 20
+part: d
+summary: "Proyek penutup Level 3 berbasis masalah. PT Kopi Senja Nusantara membangun roastery kedua di Medan untuk mengolah kopi Gayo dan Mandailing. Kamu berperan sebagai manajer akuntansi proyek dan menyelesaikan delapan tugas berurutan: keputusan membangun sendiri atau maklun, analisis biaya-volume-laba pabrik baru, tarif overhead dan selisih pembebanan, pajak impor mesin dan sewa gudang, penyusutan fiskal dan pajak tangguhan, desain ERP dan pengendalian untuk pembelian biji kopi dari petani, investigasi rendemen yang janggal, serta dilema etika di akhir tahun pertama."
+tags: [lanjutan, studi kasus, problem based learning, roastery, make or buy, CVP, tarif overhead, PPN impor, PPh 22, PPh 4 ayat 2, pajak tangguhan, ERP, pengendalian, fraud, rendemen, etika]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1908, label: 'Sekitar masa ini perkebunan arabika mulai dibuka di dataran tinggi Gayo, Aceh, pada masa kolonial' }
+  - { year: 2010, label: 'Kopi Arabika Gayo memperoleh sertifikat Indikasi Geografis' }
+  - { year: 2033, label: 'Simulasi: PT KSN memulai operasi roastery Medan' }
+sources:
+  - { title: 'Seluruh catatan Level 3 bagian A sampai D', author: 'Catatan ini' }
+  - { title: 'Problem-Based Learning: An Approach to Medical Education', author: 'Howard Barrows & Robyn Tamblyn', year: 1980, note: 'Dasar metode pembelajaran berbasis masalah yang dipakai di studi kasus ini.' }
+cards:
+  - q: Pada keputusan membangun roastery sendiri atau maklun, kenapa penyusutan mesin baru relevan?
+    a: 'Karena mesin **belum dibeli**: biaya perolehannya adalah pengeluaran masa depan yang dapat dihindari jika memilih maklun. Setelah dibeli, nilai bukunya menjadi biaya tertanam.'
+  - q: Bagaimana kadar air biji kopi memengaruhi analisis rendemen?
+    a: 'Biji yang dibeli lebih basah berbobot lebih berat untuk bahan kering yang sama, sehingga susut lebih besar saat disangrai. Bobot pembelian harus **disetarakan ke kadar air standar** sebelum rendemen dibandingkan.'
+  - q: Apa perlakuan PPN impor mesin bagi PKP?
+    a: 'PPN impor dibayar saat impor dan **dapat dikreditkan** sebagai pajak masukan; karena nilainya besar, sering menyebabkan lebih bayar yang dikompensasikan atau direstitusi.'
+  - q: Kenapa pembayaran kepada petani sebaiknya nontunai?
+    a: 'Untuk menciptakan **jejak audit** independen (rekening atas nama petani), mencegah pembelian fiktif dan penggelembungan bobot, serta mengurangi risiko membawa uang tunai di lapangan.'
+feynman: Ceritakan ulang proyek roastery Medan kepada direksi dalam lima menit, dari keputusan membangun sampai temuan rendemen, dan tunjukkan bagaimana setiap bagian Level 3 (biaya, pajak, pengendalian, sistem) berperan.
+---
+
+<Callout icon="🎯" color="blue" title="Tujuan studi kasus">
+Memakai **seluruh** Level 3 dalam satu proyek: keputusan biaya relevan, CVP, kalkulasi biaya, pajak, pengendalian, ERP, fraud, dan etika. Kerjakan setiap tugas sendiri dulu, baru buka pembahasannya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Maklun roasting di Medan menawarkan Rp28.000 per kg. Biaya variabel roasting sendiri hanya Rp9.000 per kg. Apakah pasti lebih murah membangun sendiri?
+2. Dalam enam bulan pertama, dari 60 ton biji kopi beras hanya dihasilkan 42 ton kopi sangrai. Normalnya 84%. Apakah pasti ada pencurian?
+3. Pembelian mesin Rp2,4 miliar dari Jerman membuat PPN bulan itu lebih bayar. Apakah itu kerugian?
+</Callout>
+
+## 📜 Latar: kopi dari dataran tinggi Gayo
+
+Arabika mulai ditanam di **dataran tinggi Gayo**, Aceh Tengah, pada awal abad ke-20 di masa kolonial. Kini Gayo adalah salah satu penghasil arabika terbesar di Asia, dan **Kopi Arabika Gayo** memperoleh perlindungan **Indikasi Geografis** pada 2010. Di sebelah selatan, Mandailing di Sumatra Utara memberi nama pada "Mandheling" yang dikenal pedagang kopi dunia sejak abad ke-19.
+
+Selama ini PT KSN membeli biji Sumatra melalui pengepul dan mengirimnya ke Bekasi. Biaya angkut, susut selama perjalanan, dan waktu yang hilang membuat kesegaran turun. Pada 2032, direksi memutuskan mengkaji **roastery kedua di Medan** (kawasan industri dekat pelabuhan Belawan) untuk melayani pasar Sumatra dan ekspor langsung. Kamu ditunjuk sebagai **manajer akuntansi proyek**.
+
+## Lembar data
+
+| Data | Nilai |
+|---|---|
+| Volume rencana | **120 ton** kopi sangrai per tahun |
+| Harga jual rata-rata (sebelum PPN) | Rp150.000 per kg |
+| Biji kopi beras per kg kopi sangrai (rendemen 84%, kadar air standar 12%) | 1,19 kg biji (sekitar Rp67.200 per kg biji); biaya biji Rp80.000 per kg kopi sangrai |
+| Biaya variabel roasting sendiri (gas, listrik, operator borongan) | Rp9.000 per kg |
+| Kemasan | Rp4.000 per kg |
+| Biaya variabel penjualan (komisi, ongkos kirim) | Rp9.000 per kg |
+| Tarif maklun roasting (alternatif) | Rp28.000 per kg |
+| Biaya tetap pabrik per tahun jika membangun: sewa gudang 360, gaji tetap 600, penyusutan mesin 240, lain-lain 200 | **Rp1.400 juta** |
+| Biaya tetap penjualan dan pemasaran Sumatra (sama di kedua alternatif) | Rp760 juta |
+| Mesin roasting dari Jerman (CIF, fasilitas pembebasan bea masuk) | Rp2.400 juta, umur 10 tahun, tiba dan dipakai **Februari 2033** |
+| Gudang dari pemilik perorangan | Rp720 juta untuk 2 tahun, dibayar di muka |
+| Jam mesin normal setahun | 3.000 jam |
+
+## Tugas 1: membangun sendiri atau maklun?
+
+Bandingkan biaya relevan setahun untuk 120 ton. Hitung juga volume indiferen, lalu sebutkan pertimbangan kualitatif. (Abaikan nilai waktu uang; analisis investasi dengan NPV dibahas di Level 4.)
+
+<Toggle title="Pembahasan tugas 1">
+Biaya biji, kemasan, dan penjualan **sama** di kedua alternatif, sehingga tidak relevan.
+
+| Rp juta per tahun | Bangun sendiri | Maklun |
+|---|---|---|
+| Biaya variabel roasting: 120.000 × 9.000 | 1.080 | |
+| Biaya tetap pabrik (termasuk penyusutan mesin yang **belum dibeli**) | 1.400 | |
+| Maklun: 120.000 × 28.000 | | 3.360 |
+| **Total relevan** | **2.480** | **3.360** |
+
+Membangun sendiri lebih murah **Rp880 juta** per tahun. Penyusutan relevan karena mesin belum dibeli; pengeluaran Rp2,4 miliar dapat dihindari.
+
+**Volume indiferen** = 1.400 juta ÷ (28.000 − 9.000) = **73.684 kg**. Di bawah sekitar 74 ton per tahun, maklun lebih murah. Jawaban "Tebak dulu" nomor 1: **tidak pasti**; keunggulan membangun sendiri bergantung pada volume yang cukup untuk menutup biaya tetap.
+
+**Kualitatif:** kendali mutu dan profil sangrai, kerahasiaan resep, fleksibilitas kapasitas maklun saat volume belum pasti, risiko permintaan yang belum teruji di Sumatra, dan modal kerja. Kompromi yang sering dipakai: maklun di tahun pertama sambil membangun pasar, lalu membangun sendiri setelah volume melewati titik indiferen dengan margin aman.
+</Toggle>
+
+## Tugas 2: CVP pabrik Medan
+
+Dengan alternatif membangun sendiri, hitung margin kontribusi per kg, titik impas, volume untuk laba Rp2.000 juta, margin keamanan, dan derajat leverage operasi pada 120 ton.
+
+<Toggle title="Pembahasan tugas 2">
+- Biaya variabel per kg = 80.000 + 9.000 + 4.000 + 9.000 = **102.000**; margin kontribusi = 150.000 − 102.000 = **48.000** (rasio 32%).
+- Biaya tetap = 1.400 + 760 = **2.160 juta**.
+- **Titik impas** = 2.160.000.000 ÷ 48.000 = **45.000 kg** (Rp6,75 miliar penjualan).
+- **Volume target laba Rp2.000 juta** = (2.160 + 2.000) juta ÷ 48.000 = **86.667 kg**.
+- Pada 120 ton: margin kontribusi 5.760, laba operasi 3.600.
+- **Margin keamanan** = (120 − 45) ÷ 120 = **62,5%**.
+- **DOL** = 5.760 ÷ 3.600 = **1,6**: penjualan turun 10% → laba turun 16%.
+
+Bandingkan dengan [[analisis-biaya-volume-laba]]: harga biji kopi adalah variabel terbesar; kenaikan harga biji Rp10.000 per kg kopi sangrai memangkas margin kontribusi seperlima dan menaikkan titik impas menjadi 2.160 ÷ 0,038 = 56.842 kg.
+</Toggle>
+
+## Tugas 3: tarif overhead dan selisih pembebanan
+
+Overhead tetap pabrik dibebankan ke produk dengan tarif berbasis jam mesin normal. Tahun 2033, jam mesin sesungguhnya **2.800** dan overhead tetap sesungguhnya **Rp1.430 juta**. Satu pesanan ekspor Gayo 10 ton memakai 260 jam mesin. Hitung tarif, overhead yang dibebankan ke pesanan itu, dan selisih pembebanan akhir tahun beserta jurnalnya.
+
+<Toggle title="Pembahasan tugas 3">
+- **Tarif** = 1.400 juta ÷ 3.000 jam = **Rp466.667 per jam mesin**.
+- Pesanan ekspor Gayo: 260 × 466.667 = **Rp121,33 juta** (Rp12.133 per kg).
+- Overhead dibebankan setahun = 2.800 × 466.667 = **1.306,67**; sesungguhnya 1.430 → **kurang dibebankan 123,33**.
+- Penyebab: volume lebih rendah dari normal (2.800 vs 3.000 jam, selisih volume sekitar 93,33) dan pengeluaran lebih tinggi dari anggaran (1.430 vs 1.400, selisih 30). Lihat [[biaya-standar-dan-analisis-varians]].
+
+<Jurnal date="31 Des 2033" title="Penutupan overhead kurang dibebankan (Rp juta)" rows={[['Harga pokok penjualan', 123.33, 0], ['Overhead pabrik', 0, 123.33]]} note="Jika material dan persediaan akhir signifikan, selisih dialokasikan ke barang dalam proses, barang jadi, dan HPP (biaya-pesanan). Kapasitas menganggur yang tidak normal dibebankan langsung, tidak ke persediaan (PSAK 202)." />
+</Toggle>
+
+## Tugas 4: pajak impor mesin dan sewa gudang
+
+(a) Hitung pajak saat impor mesin (bea masuk dibebaskan; API dimiliki) dan buat jurnalnya. (b) Hitung pajak atas sewa gudang dan buat jurnalnya. (c) Daftar kewajiban registrasi pajak untuk lokasi baru.
+
+<Toggle title="Pembahasan tugas 4">
+**(a) Impor mesin**, nilai impor Rp2.400 juta:
+- PPN impor = 12% × 11/12 × 2.400 = **264**, dapat dikreditkan.
+- PPh 22 impor (dengan API) = 2,5% × 2.400 = **60**, kredit pajak PPh badan.
+- Bea masuk: dibebaskan.
+
+<Jurnal date="Feb 2033" title="Impor mesin roasting (Rp juta)" rows={[['Mesin roasting', 2400, 0], ['PPN masukan', 264, 0], ['PPh 22 dibayar di muka', 60, 0], ['Utang usaha: pemasok Jerman', 0, 2400], ['Kas (dibayar ke kas negara saat impor)', 0, 324]]} note="Jika tagihan pemasok dalam euro, utang usaha dijabarkan dengan kurs dan selisih kurs saat pelunasan dibahas di Level 4. Biaya angkut ke pabrik, pemasangan, dan uji coba ditambahkan ke harga perolehan." />
+
+Jawaban "Tebak dulu" nomor 3: PPN impor 264 membuat pajak masukan Februari besar dan SPT Masa PPN mungkin **lebih bayar**. Itu **bukan kerugian**, melainkan aset (pajak dibayar di muka) yang dikompensasikan ke bulan-bulan berikutnya atau diminta restitusi ([[ppn-dan-faktur-pajak]]). Dampak nyatanya adalah **arus kas** yang tertahan.
+
+**(b) Sewa gudang** Rp720 juta untuk 2 tahun dari perorangan: PPh 4 ayat (2) 10% final = **72**.
+
+<Jurnal date="Jan 2033" title="Sewa gudang Medan (Rp juta)" rows={[['Aset hak guna', 720, 0], ['Utang PPh 4 ayat (2)', 0, 72], ['Kas', 0, 648]]} note="Aset hak guna disusutkan selama 2 tahun (Rp360 juta per tahun), sesuai angka sewa gudang di biaya tetap pabrik." />
+
+**(c) Registrasi:** NITKU untuk pabrik Medan di Coretax; pastikan faktur pajak penjualan dari Medan memakai identitas tempat usaha yang benar; PBB-P2 atas bangunan (jika milik sendiri; di sini disewa, sehingga biasanya ditanggung pemilik sesuai kontrak); pajak reklame untuk papan nama; pendaftaran pegawai baru (NIK, status PTKP, BPJS) dan pemotongan PPh 21 ([[pph-21-dan-penggajian]]); pemotongan PPh 23 atas jasa kontraktor instalasi dan PPh 4 ayat (2) jika jasa konstruksi ([[pemotongan-pph-dan-pph-final-umkm]]).
+</Toggle>
+
+## Tugas 5: penyusutan fiskal dan pajak tangguhan
+
+Akuntansi menyusutkan mesin garis lurus 10 tahun; pajak memakai kelompok 2 saldo menurun 25%. Hitung penyusutan 2033 untuk keduanya, beda temporernya, dan pajak tangguhannya.
+
+<Toggle title="Pembahasan tugas 5">
+Mesin dipakai sejak Februari 2033 → 11 bulan.
+- Komersial: 2.400 ÷ 10 × 11/12 = **220**.
+- Fiskal: 2.400 × 25% × 11/12 = **550** (dimulai bulan perolehan).
+- Beda temporer kena pajak = 550 − 220 = **330** (koreksi fiskal negatif).
+- **Liabilitas pajak tangguhan** = 22% × 330 = **72,6**.
+
+<Jurnal date="31 Des 2033" title="Pajak tangguhan mesin Medan (Rp juta)" rows={[['Beban pajak tangguhan', 72.6, 0], ['Liabilitas pajak tangguhan', 0, 72.6]]} />
+
+Catatan konsistensi: di tugas 1, penyusutan setahun penuh 240 dipakai untuk keputusan; di laporan 2033, penyusutan 220 karena mesin baru dipakai Februari ([[pph-badan-dan-rekonsiliasi-fiskal]], [[pajak-penghasilan-dan-pajak-tangguhan]]).
+</Toggle>
+
+## Tugas 6: desain ERP dan pengendalian pembelian dari petani
+
+Roastery Medan membeli biji kopi beras langsung dari kelompok tani dan pengepul di Gayo dan Mandailing, sebagian besar petani kecil tanpa rekening bisnis. Pembeli lapangan (*field buyer*) membawa uang muka tunai. Rancang (a) struktur di ERP untuk lokasi baru dan (b) matriks risiko dan pengendalian untuk pembelian dari petani.
+
+<Toggle title="Pembahasan tugas 6">
+**(a) ERP** ([[sistem-informasi-akuntansi-dan-erp]]):
+- Kode **plant** dan **gudang** baru (gudang biji beras, gudang barang jadi, area karantina mutu).
+- **Pusat biaya** (roasting Medan, pengemasan Medan, gudang Medan, administrasi Medan) dan **pusat laba** Sumatra.
+- Data induk barang per **asal dan kelas** (Gayo kelas 1, Mandailing kelas 1, dan seterusnya) dengan pengelolaan **lot** dan atribut kadar air.
+- Peran pengguna dengan pemisahan tugas: pembeli lapangan tidak bisa membuat data induk pemasok atau menyetujui pembayaran; penimbang gudang tidak bisa mengubah harga.
+- Integrasi **timbangan digital** dan alat ukur kadar air langsung ke dokumen penerimaan.
+
+**(b) Matriks risiko dan pengendalian** ([[pengendalian-internal-dan-coso]]):
+
+| Risiko | Pengendalian |
+|---|---|
+| Pembelian fiktif (petani tidak ada) | Registrasi petani dengan NIK, foto, lokasi kebun; pembayaran **nontunai** ke rekening atau dompet digital atas nama petani; verifikasi acak oleh tim lain |
+| Bobot digelembungkan | Timbangan digital tersegel dan terintegrasi; tanda terima ditandatangani petani; kalibrasi berkala |
+| Membayar air (kadar air tinggi) dengan harga biji kering | Uji kadar air setiap karung; harga disesuaikan ke kadar air standar 12% secara otomatis |
+| Uang muka tunai disalahgunakan | Batas uang muka; pertanggungjawaban dalam 3 hari; rekonsiliasi uang muka dengan penerimaan barang; dorong nontunai |
+| Harga di atas pasar (kolusi) | Harga acuan harian dari pasar dan koperasi; persetujuan atasan untuk harga di atas acuan; rotasi pembeli lapangan |
+| Susut berlebihan di gudang dan saat sangrai | Stock opname bulanan; pemantauan **rendemen** per lot dan per *batch* sangrai; pengecualian di luar toleransi diinvestigasi |
+
+Pajak: pembelian dari petani orang pribadi yang bukan PKP umumnya tanpa PPN; dari koperasi atau pengepul PKP, pastikan faktur pajak (atau besaran tertentu hasil pertanian) diterima agar pajak masukan dapat dikreditkan.
+</Toggle>
+
+## Tugas 7: investigasi rendemen
+
+Laporan enam bulan pertama: dibeli dan disangrai **60.000 kg** biji kopi beras (dalam bobot pembelian), dihasilkan **42.000 kg** kopi sangrai, rendemen **70%** dibanding standar **84%** pada kadar air 12%. Pengujian ulang sampel arsip menunjukkan kadar air rata-rata saat pembelian **18%**, bukan 12% seperti yang tercatat di sistem. Harga rata-rata biji Rp67.200 per kg (bobot pembelian). Analisis selisihnya dan tentukan langkah berikutnya.
+
+<Toggle title="Pembahasan tugas 7">
+**Langkah 1: setarakan bobot ke kadar air standar.** Biji berkadar air 18% mengandung 82% bahan kering; standar 12% mengandung 88%. Bobot setara standar = 60.000 × 0,82 ÷ 0,88 = **55.909 kg**.
+
+**Langkah 2: rendemen yang diharapkan.** 55.909 × 84% = **46.964 kg** kopi sangrai.
+
+**Langkah 3: pisahkan selisih.**
+
+| | kg kopi sangrai | Setara kg biji (÷ 0,84) | Rp juta (× 67.200 per kg biji) |
+|---|---|---|---|
+| Harapan tanpa koreksi kadar air: 60.000 × 84% | 50.400 | | |
+| Penjelasan kadar air | (3.436) | 4.091 | 275 |
+| Harapan setelah koreksi | 46.964 | | |
+| Hasil sesungguhnya | 42.000 | | |
+| **Selisih belum terjelaskan** | **4.964** | **5.909** | **397** |
+
+Jawaban "Tebak dulu" nomor 2: **tidak pasti pencurian**. Sekitar Rp275 juta selisih dijelaskan oleh kadar air: perusahaan **membayar air** dengan harga biji kering, itu sendiri kegagalan pengendalian (uji kadar air tidak dijalankan atau datanya dimanipulasi, sebab sistem mencatat 12%). Masih ada sekitar **Rp397 juta** yang belum terjelaskan.
+
+**Langkah 4: hipotesis dan pengujian** ([[fraud-dan-akuntansi-forensik]]):
+- Pembelian fiktif atau bobot digelembungkan → cocokkan pembayaran dengan registrasi petani, kunjungi sampel petani, analisis pola transaksi per pembeli lapangan.
+- Pencurian biji di gudang atau hasil sangrai → stock opname mendadak, rekaman CCTV, rendemen per *shift* dan operator.
+- Masalah teknis (profil sangrai terlalu gelap, mesin baru belum stabil) → bandingkan rendemen per *batch* dengan log suhu mesin.
+- Data kadar air 12% di sistem padahal sampel 18% adalah **tanda bahaya** manipulasi data; telusuri siapa yang menginput.
+
+**Langkah 5: akuntansi.** Selisih yang terbukti kerugian dibebankan (bukan dibiarkan dalam persediaan); biaya biji per kg kopi sangrai di kartu biaya diperbarui; jika fraud terbukti, ikuti perlakuan kerugian fraud dan klaim asuransi.
+</Toggle>
+
+## Tugas 8: dilema akhir tahun
+
+Desember 2033, laporan segmen Sumatra menunjukkan laba operasi Rp1,1 miliar, jauh di bawah anggaran Rp3,6 miliar (volume baru 80 ton, kerugian rendemen, overhead kurang dibebankan). Manajer regional memintamu: (1) mencatat selisih rendemen Rp397 juta sebagai "susut normal" di persediaan, bukan beban, sampai investigasi selesai; (2) menggeser biaya pemasaran Desember Rp150 juta ke Januari; (3) tidak menyebut kadar air di laporan ke direksi agar tim lapangan tidak "dihukum dulu". Bonus tim regional bergantung pada laba segmen. Apa responsmu?
+
+<Toggle title="Pembahasan tugas 8">
+Analisis dengan kerangka konseptual ([[etika-profesi-akuntan]]):
+
+| Permintaan | Teknis | Etika |
+|---|---|---|
+| (1) Selisih rendemen sebagai persediaan | Susut **tidak normal** tidak boleh dikapitalisasi ke persediaan; dibebankan pada periode terjadinya (PSAK 202) | Melanggar **integritas**; menyesatkan direksi dan auditor |
+| (2) Menggeser biaya pemasaran | Biaya yang sudah terjadi Desember harus diakrualkan Desember (basis akrual) | Manipulasi pisah batas untuk bonus |
+| (3) Menyembunyikan temuan kadar air | Informasi material untuk pengendalian dan keputusan | Menghambat investigasi; bisa melindungi pelaku |
+
+**Ancaman:** intimidasi dan kepentingan pribadi (bonus, hubungan kerja).
+
+**Respons:**
+1. Tolak ketiga permintaan dengan penjelasan tertulis yang merujuk standar.
+2. Tawarkan cara yang sah dan adil: dalam laporan ke direksi, **pisahkan** dampak hal-hal yang di luar kendali tim tahun pertama (volume pasar baru, mesin belum stabil, kadar air yang sedang diinvestigasi) dari kinerja operasional, sehingga evaluasi bonus mempertimbangkannya secara transparan, bukan dengan mengubah angka.
+3. Laporkan temuan kadar air dan selisih yang belum terjelaskan kepada direksi dan audit internal, dengan bahasa faktual (belum ada kesimpulan siapa yang bersalah).
+4. Jika tekanan berlanjut, eskalasi ke direktur keuangan atau komite audit, dan dokumentasikan.
+
+**Pelajaran penutup Level 3:** angka yang baik bukan angka yang tinggi, melainkan angka yang **benar** dan **berguna** untuk keputusan berikutnya: apakah meneruskan volume, memperbaiki pengendalian pembelian, atau mengubah sistem bonus.
+</Toggle>
+
+## Peta keterampilan
+
+| Tugas | Catatan yang dipakai |
+|---|---|
+| 1. Bangun sendiri atau maklun | [[biaya-relevan-dan-keputusan-jangka-pendek]] |
+| 2. CVP pabrik baru | [[analisis-biaya-volume-laba]] |
+| 3. Tarif overhead | [[biaya-pesanan]], [[biaya-standar-dan-analisis-varians]] |
+| 4. Pajak impor dan sewa | [[dasar-perpajakan-indonesia]], [[ppn-dan-faktur-pajak]], [[pemotongan-pph-dan-pph-final-umkm]] |
+| 5. Pajak tangguhan | [[pph-badan-dan-rekonsiliasi-fiskal]] |
+| 6. ERP dan pengendalian | [[sistem-informasi-akuntansi-dan-erp]], [[pengendalian-internal-dan-coso]] |
+| 7. Investigasi rendemen | [[fraud-dan-akuntansi-forensik]], [[biaya-proses]] |
+| 8. Dilema etika | [[etika-profesi-akuntan]], [[audit-proses-bukti-dan-opini]] |
+
+Untuk membangun model angka tugas 1–3 dan 7 dengan sel cek dan skenario, pakai teknik di [[excel-untuk-akuntan]], dan bandingkan anggarannya dengan [[penganggaran]].
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Proyek ekspansi pabrik melibatkan akuntan sejak awal: studi kelayakan, anggaran modal, desain biaya produk, pajak, sistem, dan pengendalian.
+- **Plant controller** di pabrik daerah menjadi "mata dan telinga" kantor pusat: menghitung biaya, menjaga persediaan, dan menyelidiki selisih.
+- Rantai pasok kopi langsung dari petani makin menuntut keterlacakan (sertifikasi, regulasi anti-deforestasi di pasar ekspor seperti Uni Eropa), sehingga data asal biji, lot, dan pembayaran petani juga menjadi data audit.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum dalam proyek seperti ini">
+- Mengabaikan **titik indiferen** dan memutuskan membangun hanya karena biaya variabel lebih rendah.
+- Membandingkan rendemen tanpa **menyetarakan kadar air**.
+- Menganggap PPN impor sebagai biaya mesin.
+- Memulai penyusutan fiskal di bulan berikutnya, atau penyusutan komersial sebelum aset siap dipakai.
+- Merancang pengendalian kantor pusat tanpa memperhitungkan kondisi lapangan (petani tanpa rekening, lokasi terpencil).
+- Mengubah angka untuk melindungi bonus alih-alih menjelaskan penyebabnya secara transparan.
+</Callout>
+
+## Benang merah
+
+Selamat, Level 3 selesai. Kamu kini bisa menghitung dan mengendalikan biaya, menangani pajak Indonesia, memahami audit, fraud, dan etika, serta bekerja dengan sistem dan spreadsheet. Roastery Medan juga membuka pertanyaan Level 4: bagaimana jika pabrik itu didirikan sebagai **anak perusahaan** dengan mitra lokal (konsolidasi dan kepentingan nonpengendali), mesin dibayar dalam **euro** (transaksi valuta asing dan lindung nilai), dan investasi Rp2,4 miliar dinilai dengan **NPV**? Kembali ke [[apa-itu-akuntansi]] untuk melihat peta perjalanan, atau ulangi kartu-kartu Level 3 sebelum melangkah ke Level 4.

@@ -1,0 +1,284 @@
+---
+title: "PPh 21 & Penggajian"
+icon: 💸
+subject: akuntansi
+module: akt-3
+order: 10
+part: b
+summary: "Pajak atas gaji dari slip gaji sampai jurnal. Catatan ini membahas komponen penggajian Indonesia (gaji, tunjangan, THR, BPJS Ketenagakerjaan dan Kesehatan), status PTKP, tarif efektif rata-rata (TER) bulanan menurut PP 58/2023 dan perhitungan ulang setahun di Desember dengan tarif Pasal 17, penghasilan tidak teratur, natura, PPh 21 bukan pegawai dan pegawai harian, pilihan PPh ditanggung atau tunjangan pajak, bukti potong, serta jurnal penggajian lengkap di PT Kopi Senja Nusantara."
+tags: [lanjutan, perpajakan, PPh 21, penggajian, payroll, TER, PTKP, BPJS, THR, natura, bukti potong, gross up, biaya jabatan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1935, label: 'Ordonansi Pajak Upah (Loonbelasting) di Hindia Belanda: pajak dipotong dari upah oleh majikan' }
+  - { year: 1983, label: 'UU PPh mengatur pemotongan PPh Pasal 21' }
+  - { year: 2014, label: 'BPJS Kesehatan beroperasi; BPJS Ketenagakerjaan penuh pada 2015' }
+  - { year: 2021, label: 'UU HPP menambah lapisan tarif 35% dan menaikkan batas lapisan pertama menjadi Rp60 juta' }
+  - { year: 2024, label: 'PP 58/2023 dan PMK 168/2023: tarif efektif rata-rata (TER) untuk PPh 21 bulanan' }
+sources:
+  - { title: 'PP 58/2023 tentang Tarif Pemotongan PPh Pasal 21 atas Penghasilan Sehubungan dengan Pekerjaan, Jasa, atau Kegiatan Wajib Pajak Orang Pribadi', author: 'Republik Indonesia', year: 2023 }
+  - { title: 'PMK 168/2023 tentang Petunjuk Pelaksanaan Pemotongan Pajak atas Penghasilan sehubungan dengan Pekerjaan, Jasa, atau Kegiatan Orang Pribadi', author: 'Kementerian Keuangan', year: 2023 }
+  - { title: 'PMK 66/2023 tentang Perlakuan PPh atas Penggantian atau Imbalan dalam Bentuk Natura dan/atau Kenikmatan', author: 'Kementerian Keuangan', year: 2023 }
+  - { title: 'PMK 101/2016 tentang Penyesuaian Besarnya PTKP', author: 'Kementerian Keuangan', year: 2016 }
+  - { title: 'Permenaker 6/2016 tentang Tunjangan Hari Raya Keagamaan', author: 'Kementerian Ketenagakerjaan', year: 2016 }
+cards:
+  - q: Berapa PTKP untuk status TK/0, K/0, dan K/3?
+    a: 'TK/0 **Rp54 juta**, K/0 **Rp58,5 juta** (tambahan kawin Rp4,5 juta), K/3 **Rp72 juta** (tambahan Rp4,5 juta per tanggungan, maksimal 3).'
+  - q: Bagaimana PPh 21 pegawai tetap dihitung untuk Januari sampai November?
+    a: '**Penghasilan bruto bulan itu × tarif efektif rata-rata (TER)** sesuai kategori A, B, atau C dari status PTKP. Tidak ada pengurang (biaya jabatan, iuran) dalam perhitungan bulanan.'
+  - q: Bagaimana PPh 21 Desember (atau bulan terakhir bekerja) dihitung?
+    a: 'PPh 21 setahun dihitung dengan tarif **Pasal 17** atas PKP (bruto setahun − biaya jabatan − iuran pensiun/JHT/JP pegawai − PTKP), lalu dikurangi PPh 21 yang sudah dipotong Januari–November. Hasilnya bisa kurang bayar atau lebih potong.'
+  - q: Komponen BPJS mana yang menambah penghasilan bruto pegawai?
+    a: 'Iuran yang dibayar pemberi kerja untuk **JKK, JKM, dan BPJS Kesehatan**. Iuran JHT dan JP bagian pemberi kerja **bukan** penghasilan pegawai.'
+  - q: Berapa biaya jabatan?
+    a: '**5% dari penghasilan bruto**, maksimal **Rp6 juta setahun** (Rp500.000 sebulan), hanya untuk pegawai tetap dalam perhitungan tahunan.'
+  - q: Bagaimana PPh 21 bukan pegawai (misalnya fotografer lepas) dihitung?
+    a: '**Tarif Pasal 17 × 50% penghasilan bruto** untuk setiap pembayaran.'
+  - q: Apakah PPh 21 yang ditanggung perusahaan dapat dikurangkan sebagai biaya?
+    a: '**Tidak** jika "ditanggung" (bukan penghasilan pegawai, biaya tidak dapat dikurangkan). **Ya** jika diberikan sebagai **tunjangan pajak** (menambah bruto pegawai, metode gross up).'
+feynman: Jelaskan kepada barista yang bingung kenapa potongan pajak di slip gaji Maret (bulan THR) jauh lebih besar daripada bulan lain, dan kenapa potongan Desember berbeda lagi.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menyusun **slip gaji** lengkap: gaji, tunjangan, THR, BPJS, PPh 21.
+- Menghitung PPh 21 bulanan dengan **TER** dan PPh 21 Desember dengan **tarif Pasal 17**.
+- Menangani **penghasilan tidak teratur**, natura, **bukan pegawai**, dan **pegawai harian**.
+- Membedakan PPh 21 **ditanggung** dan **tunjangan pajak**.
+- Membuat **jurnal penggajian** dan jurnal penyetoran.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Barista bergaji Rp6 juta dipotong PPh 21 Rp47.043 di Januari. Bulan Maret ada THR satu bulan gaji. Apakah potongannya cukup dua kali lipat?
+2. Kepala roasting dipotong PPh 21 yang sama setiap bulan Januari–November. Mungkinkah di Desember justru menerima pengembalian?
+3. Iuran BPJS Kesehatan 4% yang dibayar perusahaan: menambah atau tidak menambah penghasilan pegawai untuk PPh 21?
+</Callout>
+
+## 📜 Asal-usul: memotong di sumber
+
+Pemotongan pajak atas upah oleh majikan berasal dari kebutuhan perang. Inggris memakai sistem pemotongan sejak awal abad ke-19 untuk membiayai perang melawan Napoleon, dan sistem **PAYE** (*pay as you earn*) modern lahir pada **1944**. Amerika Serikat memberlakukan *withholding* massal lewat **Current Tax Payment Act 1943** untuk membiayai Perang Dunia II; salah satu perancangnya, ekonom **Milton Friedman**, kelak menyesal karena pemotongan membuat pajak "tidak terasa" sehingga negara mudah membesar. Di Hindia Belanda, **Ordonansi Pajak Upah 1935** sudah mewajibkan majikan memotong pajak dari upah.
+
+Di Indonesia, PPh Pasal 21 diatur sejak UU PPh 1983. Selama empat dekade, perhitungan bulanan memakai metode **disetahunkan**: gaji sebulan dikalikan 12, dikurangi biaya jabatan dan PTKP, dikenai tarif Pasal 17, lalu dibagi 12. Rumit, apalagi jika ada bonus atau pegawai keluar-masuk. Sejak **Januari 2024**, PP 58/2023 memperkenalkan **tarif efektif rata-rata (TER)**: cukup kalikan bruto bulanan dengan satu persentase dari tabel, lalu lakukan penghitungan ulang dengan tarif Pasal 17 di bulan terakhir.
+
+## Komponen penggajian
+
+| Komponen | Keterangan |
+|---|---|
+| **Gaji pokok** dan **tunjangan tetap** | Dasar iuran BPJS |
+| Tunjangan tidak tetap, lembur, insentif | Masuk bruto bulan dibayarkan |
+| **THR** | Wajib, paling lambat 7 hari sebelum hari raya; 1 bulan upah bagi masa kerja 12 bulan atau lebih, proporsional jika kurang |
+| Bonus, tantiem | Penghasilan tidak teratur |
+| Natura dan kenikmatan | Objek PPh 21 sejak UU HPP, dengan pengecualian (PMK 66/2023) |
+
+### Iuran BPJS (gambaran umum, cek ketentuan terbaru)
+
+| Program | Pemberi kerja | Pegawai | Menambah bruto PPh 21? |
+|---|---|---|---|
+| JKK (kecelakaan kerja) | 0,24%–1,74% sesuai risiko | — | **Ya** |
+| JKM (kematian) | 0,30% | — | **Ya** |
+| JHT (hari tua) | 3,7% | 2% | Tidak (bagian pegawai menjadi pengurang tahunan) |
+| JP (pensiun), dengan batas upah tertentu yang naik setiap tahun | 2% | 1% | Tidak (bagian pegawai menjadi pengurang tahunan) |
+| BPJS Kesehatan, batas upah Rp12 juta | 4% | 1% | **Ya** (bagian pemberi kerja) |
+
+Jawaban "Tebak dulu" nomor 3: **menambah**. Iuran JKK, JKM, dan BPJS Kesehatan yang dibayar pemberi kerja adalah premi asuransi untuk kepentingan pegawai, sehingga merupakan penghasilan. JHT dan JP bagian pemberi kerja tidak dianggap penghasilan saat dibayar (pajaknya dikenakan saat manfaat diterima).
+
+### PTKP dan kategori TER
+
+| Status | PTKP setahun | Kategori TER |
+|---|---|---|
+| TK/0 | 54.000.000 | A |
+| TK/1, K/0 | 58.500.000 | A |
+| TK/2, K/1 | 63.000.000 | B |
+| TK/3, K/2 | 67.500.000 | B |
+| K/3 | 72.000.000 | C |
+
+TK = tidak kawin, K = kawin, angka = jumlah tanggungan (maksimal 3). Status ditentukan pada **awal tahun** pajak.
+
+### Kutipan tabel TER bulanan
+
+Tabel lengkap memiliki puluhan lapisan per kategori; berikut potongan yang dipakai di catatan ini (lihat lampiran PP 58/2023 untuk tabel lengkap):
+
+| Kategori A: bruto bulanan (Rp) | TER |
+|---|---|
+| sampai 5.400.000 | 0% |
+| 5.950.001 – 6.300.000 | 0,75% |
+| 6.300.001 – 6.750.000 | 1% |
+| 11.600.001 – 12.500.000 | 4% |
+| 12.500.001 – 13.750.000 | 5% |
+
+| Kategori B: bruto bulanan (Rp) | TER |
+|---|---|
+| sampai 6.200.000 | 0% |
+| 14.950.001 – 16.400.000 | 6% |
+| 16.400.001 – 18.450.000 | 7% |
+| 18.450.001 – 21.850.000 | 8% |
+| 21.850.001 – 26.000.000 | 9% |
+
+### Tarif Pasal 17 (orang pribadi, setelah UU HPP)
+
+| PKP setahun | Tarif |
+|---|---|
+| sampai Rp60 juta | 5% |
+| di atas Rp60 juta – Rp250 juta | 15% |
+| di atas Rp250 juta – Rp500 juta | 25% |
+| di atas Rp500 juta – Rp5 miliar | 30% |
+| di atas Rp5 miliar | 35% |
+
+## Kasus 1: Bayu, barista TK/0, dengan THR
+
+Bayu bekerja di kedai Sunter sejak 2029, status **TK/0**. Gaji pokok Rp5.400.000 + tunjangan transport tetap Rp600.000 = **Rp6.000.000** sebulan. JKK risiko sangat rendah 0,24%. THR satu bulan gaji dibayar **Maret 2032**.
+
+### Slip gaji Januari 2032
+
+| Komponen (Rp) | Jumlah |
+|---|---|
+| Gaji dan tunjangan tetap | 6.000.000 |
+| JKK 0,24% (dibayar perusahaan) | 14.400 |
+| JKM 0,30% (dibayar perusahaan) | 18.000 |
+| BPJS Kesehatan 4% (dibayar perusahaan) | 240.000 |
+| **Penghasilan bruto untuk PPh 21** | **6.272.400** |
+| TER kategori A (5.950.001 – 6.300.000) | 0,75% |
+| **PPh 21 Januari** | **47.043** |
+
+| Diterima Bayu (Rp) | |
+|---|---|
+| Gaji dan tunjangan | 6.000.000 |
+| Potongan JHT 2% | (120.000) |
+| Potongan JP 1% | (60.000) |
+| Potongan BPJS Kesehatan 1% | (60.000) |
+| Potongan PPh 21 | (47.043) |
+| **Gaji bersih ditransfer** | **5.712.957** |
+
+Biaya perusahaan juga mencakup JHT 3,7% (222.000) dan JP 2% (120.000) bagian pemberi kerja, yang tidak masuk bruto PPh 21.
+
+<Jurnal date="31 Jan 2032" title="Penggajian Bayu (Rp)" rows={[['Beban gaji', 6000000, 0], ['Beban iuran BPJS pemberi kerja', 614400, 0], ['Utang PPh 21', 0, 47043], ['Utang BPJS Ketenagakerjaan', 0, 554400], ['Utang BPJS Kesehatan', 0, 300000], ['Kas', 0, 5712957]]} note="Beban BPJS pemberi kerja = JKK 14.400 + JKM 18.000 + JHT 222.000 + JP 120.000 + Kesehatan 240.000. Utang BPJS Ketenagakerjaan = bagian pemberi kerja 374.400 + bagian pegawai 180.000. Utang BPJS Kesehatan = 240.000 + 60.000." />
+
+<Jurnal date="15 Feb 2032" title="Penyetoran (Rp)" rows={[['Utang PPh 21', 47043, 0], ['Kas', 0, 47043]]} note="Iuran BPJS disetor sesuai ketentuan BPJS (umumnya paling lambat tanggal 10 atau 15 bulan berikutnya)." />
+
+### Maret: bulan THR
+
+Bruto Maret = 6.272.400 + THR 6.000.000 = **12.272.400** → TER kategori A lapisan 11.600.001 – 12.500.000 = **4%** → PPh 21 **Rp490.896**, lebih dari **sepuluh kali** bulan biasa. Jawaban "Tebak dulu" nomor 1: TER bersifat **progresif** pada bruto bulanan, sehingga bulan dengan THR atau bonus terkena lapisan jauh lebih tinggi. Kelebihannya dikoreksi di Desember.
+
+### Desember: penghitungan ulang setahun
+
+| Rp | |
+|---|---|
+| Bruto setahun: 12 × 6.272.400 + THR 6.000.000 | 81.268.800 |
+| Biaya jabatan 5% (maks. 6.000.000) | (4.063.440) |
+| Iuran JHT dan JP pegawai: 12 × 180.000 | (2.160.000) |
+| **Penghasilan neto setahun** | **75.045.360** |
+| PTKP TK/0 | (54.000.000) |
+| **PKP** (dibulatkan ke bawah ribuan) | **21.045.000** |
+| **PPh 21 setahun**: 5% × 21.045.000 | **1.052.250** |
+| Sudah dipotong: 10 bulan × 47.043 + Maret 490.896 | (961.326) |
+| **PPh 21 Desember** | **90.924** |
+
+Inilah jawaban pertanyaan Feynman. TER adalah **cicilan kasar**; Desember adalah **pelunasan tepat**. Total pajak setahun ditentukan tarif Pasal 17 atas penghasilan neto setahun, bukan oleh pola bulanan. THR di Maret membuat cicilan Maret besar, sehingga kekurangan di Desember kecil. Bukti potong tahunan (formulir **1721-A1**) diberikan kepada Bayu paling lambat sebulan setelah tahun berakhir, untuk SPT Tahunan pribadinya.
+
+## Kasus 2: Rina, kepala roasting K/1, lebih potong
+
+Rina Wulandari, status **K/1** (kategori B). Gaji Rp15.000.000 + tunjangan jabatan Rp3.000.000 = **Rp18.000.000**. Untuk penyederhanaan, batas upah JP diasumsikan **Rp10.500.000** dan tidak ada THR (bayangkan THR dibayar sebagai bagian dari bonus tahun sebelumnya).
+
+| Bulanan (Rp) | |
+|---|---|
+| Gaji dan tunjangan | 18.000.000 |
+| JKK 0,24% + JKM 0,30% | 97.200 |
+| BPJS Kesehatan 4% × 12.000.000 (batas upah) | 480.000 |
+| **Bruto** | **18.577.200** |
+| TER kategori B (18.450.001 – 21.850.000) | 8% |
+| **PPh 21 Januari–November** | **1.486.176** per bulan |
+
+| Desember (Rp) | |
+|---|---|
+| Bruto setahun: 12 × 18.577.200 | 222.926.400 |
+| Biaya jabatan (5% = 11.146.320, dibatasi) | (6.000.000) |
+| Iuran pegawai: 12 × (JHT 360.000 + JP 105.000) | (5.580.000) |
+| **Neto setahun** | **211.346.400** |
+| PTKP K/1 | (63.000.000) |
+| **PKP** | **148.346.000** |
+| PPh 21 setahun: 5% × 60.000.000 + 15% × 88.346.000 | **16.251.900** |
+| Sudah dipotong: 11 × 1.486.176 | (16.347.936) |
+| **Lebih potong** | **(96.036)** |
+
+Jawaban "Tebak dulu" nomor 2: **ya**. Untuk sebagian pegawai dengan bruto stabil, TER sedikit lebih tinggi daripada pajak setahun sebenarnya. Kelebihan **dikembalikan** kepada Rina oleh perusahaan (bersama gaji Desember), dan perusahaan memperhitungkannya dengan setoran PPh 21 masa Desember.
+
+<Recall q="Kenapa biaya jabatan dan iuran pegawai tidak dikurangkan dalam perhitungan TER bulanan?">
+Karena tabel TER sudah **memperhitungkan rata-rata** pengurang itu dan PTKP dalam persentasenya, sehingga perhitungan bulanan cukup satu perkalian. Pengurang yang tepat (biaya jabatan yang dibatasi Rp6 juta, iuran aktual, PTKP sesuai status) baru diterapkan dalam penghitungan ulang setahun.
+</Recall>
+
+## Situasi khusus
+
+| Situasi | Perlakuan |
+|---|---|
+| **Pegawai keluar** di tengah tahun | Bulan terakhir bekerja dihitung seperti Desember: PPh dengan tarif Pasal 17 atas penghasilan selama masa kerja tahun itu, dikurangi yang sudah dipotong (penyetahunan hanya untuk kasus tertentu, misalnya pegawai asing yang meninggalkan Indonesia) |
+| **Pegawai tidak tetap / harian** | TER **harian**: 0% untuk upah sampai Rp450.000 per hari, 0,5% untuk di atas Rp450.000 sampai Rp2.500.000; di atas itu atau jika dibayar bulanan, memakai TER bulanan |
+| **Bukan pegawai** (fotografer, desainer lepas, konsultan orang pribadi) | **Tarif Pasal 17 × 50% × bruto** setiap pembayaran |
+| **Pesangon** | PPh 21 final dengan tarif tersendiri (0% sampai Rp50 juta, lalu 5%, 15%, 25%) |
+| **Natura** (PMK 66/2023) | Objek PPh 21 dan dapat dibiayakan perusahaan; dikecualikan antara lain makanan dan minuman untuk seluruh pegawai, natura yang wajib untuk pekerjaan (seragam, APD), fasilitas di daerah tertentu, dan natura dengan batas nilai tertentu |
+| **Pegawai tanpa NIK/NPWP valid** | Tarif lebih tinggi 20% dari tarif normal |
+
+Kopi dan makan siang gratis untuk **semua** barista di kedai termasuk pengecualian natura; mobil dinas khusus direktur tidak, sehingga nilai kenikmatannya menambah bruto direktur.
+
+## Ditanggung atau tunjangan pajak
+
+Banyak perusahaan menjanjikan gaji "bersih" (pajak ditanggung). Ada dua cara:
+
+| | PPh 21 **ditanggung** | **Tunjangan pajak** (gross up) |
+|---|---|---|
+| Bagi pegawai | Bukan penghasilan | Menambah bruto |
+| Bagi perusahaan | Biaya **tidak dapat dikurangkan** (koreksi fiskal positif) | Biaya **dapat dikurangkan** |
+| Perhitungan | Sederhana | Iteratif: tunjangan = PPh atas (gaji + tunjangan) |
+
+Contoh gross up sederhana dengan TER: untuk pegawai kategori A bergaji bruto Rp12.000.000 tanpa komponen lain, coba tunjangan pajak T sehingga T = TER × (12.000.000 + T). Jika bruto tetap di lapisan 5% (12.500.001 – 13.750.000): T = 5% × 12.000.000 ÷ 95% = **Rp631.579**; bruto 12.631.579 memang berada di lapisan 5%, sehingga konsisten. Bila hasilnya melompat lapisan, ulangi dengan tarif lapisan baru.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Payroll officer** dan tim **HRIS** menjalankan penggajian bulanan dengan aplikasi (Talenta, Gadjian, Mekari, SAP SuccessFactors, modul payroll ERP) yang sudah memuat tabel TER dan tarif BPJS terbaru.
+- Akuntan memeriksa **rekonsiliasi payroll**: total beban gaji di buku besar = laporan payroll = dasar SPT Masa PPh 21 = laporan iuran BPJS.
+- Bukti potong PPh 21 dibuat di Coretax; kesalahan status PTKP atau NIK adalah temuan pemeriksaan yang sangat umum.
+- Auditor internal menguji **pegawai fiktif** (ghost employee) dengan mencocokkan data payroll dengan absensi, rekening bank, dan data HR ([[fraud-dan-akuntansi-forensik]]).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mencatat PPh 21 sebagai **beban perusahaan** (kecuali kebijakan ditanggung atau tunjangan pajak).
+- Lupa memasukkan iuran JKK, JKM, dan BPJS Kesehatan bagian perusahaan ke bruto PPh 21.
+- Mengurangkan biaya jabatan dalam perhitungan TER bulanan.
+- Tidak melakukan penghitungan ulang di Desember atau di bulan pegawai keluar.
+- Salah kategori TER karena status PTKP berubah di tengah tahun (status dipakai sesuai keadaan **awal tahun**).
+- Membayar THR tanpa memotong PPh 21 karena dianggap "bukan gaji".
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan kategori TER dan PTKP: (a) TK/2, (b) K/0, (c) K/3, (d) TK/1.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) B, Rp63 juta. (b) A, Rp58,5 juta. (c) C, Rp72 juta. (d) A, Rp58,5 juta.
+</Toggle>
+
+**Tingkat 2.** Pada Mei 2032, PT KSN membayar fotografer lepas Rp10.000.000 untuk katalog produk, dan barista harian Rp400.000 per hari selama 10 hari untuk acara pameran. Hitung PPh 21 masing-masing dan buat jurnal pembayaran fotografer.
+
+<Toggle title="Pembahasan tingkat 2">
+- Fotografer (bukan pegawai): 5% × 50% × 10.000.000 = **Rp250.000**.
+- Barista harian: upah Rp400.000 per hari di bawah Rp450.000 → TER harian 0% → **nihil** (tetap dibuat bukti potong).
+
+<Jurnal date="Mei 2032" title="Honor fotografer (Rp)" rows={[['Beban pemasaran', 10000000, 0], ['Utang PPh 21', 0, 250000], ['Kas', 0, 9750000]]} />
+</Toggle>
+
+**Tingkat 3.** Rina menerima bonus kinerja Rp36.000.000 pada Februari 2032 (selain gaji biasa). Hitung PPh 21 Februari dan penghitungan ulang Desember. (Anggap bruto Februari itu jatuh pada lapisan TER kategori B sebesar **19%**; dalam praktik, cek lapisannya di tabel resmi.) Apakah bonus mengubah total pajak setahun secara proporsional?
+
+<Toggle title="Pembahasan tingkat 3">
+**Februari:** bruto = 18.577.200 + 36.000.000 = 54.577.200 → PPh 21 Februari = 19% × 54.577.200 = **Rp10.369.668**.
+
+**Desember:**
+- Bruto setahun = 222.926.400 + 36.000.000 = 258.926.400
+- Biaya jabatan (dibatasi) 6.000.000; iuran 5.580.000
+- Neto = 247.346.400; PTKP 63.000.000 → PKP = **184.346.000**
+- PPh setahun = 3.000.000 + 15% × 124.346.000 = 3.000.000 + 18.651.900 = **21.651.900**
+- Sudah dipotong: 10 × 1.486.176 + 10.369.668 = 14.861.760 + 10.369.668 = 25.231.428
+- **Lebih potong** = **Rp3.579.528**, dikembalikan di Desember.
+
+Tambahan pajak setahun karena bonus = 21.651.900 − 16.251.900 = **5.400.000**, tepat 15% × 36.000.000, karena seluruh bonus jatuh di lapisan 15%. TER Februari (19%) jauh lebih tinggi daripada tarif marginal sebenarnya; selisihnya kembali di Desember. Bagi pegawai, arus kasnya tertunda; bagi perusahaan, perlu mengelola pengembalian di akhir tahun.
+</Toggle>
+
+## Benang merah
+
+PPh 21 hanyalah satu dari keluarga pemotongan. Setiap kali PT KSN membayar sewa, jasa, bunga, royalti, atau dividen, ada pajak yang harus dipotong dengan tarif dan dasar berbeda, dan setiap kali pelanggan membayar PT KSN, ada pajak yang mungkin dipotong dari pendapatan PT KSN. Ada pula pengusaha kecil yang cukup membayar 0,5% dari omzet. Lanjutkan ke [[pemotongan-pph-dan-pph-final-umkm]].

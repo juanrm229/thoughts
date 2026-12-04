@@ -1,0 +1,294 @@
+---
+title: "Penganggaran: Anggaran Induk, Anggaran Kas & Anggaran Fleksibel"
+icon: 🗓️
+subject: akuntansi
+module: akt-3
+order: 6
+part: a
+summary: "Anggaran menerjemahkan strategi menjadi angka untuk setiap bagian dan setiap periode. Catatan ini menyusun anggaran induk pabrik roasting PT Kopi Senja Nusantara tahun 2032 per kuartal: anggaran penjualan dengan pola musiman, anggaran produksi, pembelian bahan baku, tenaga kerja dan overhead, beban usaha, anggaran kas dengan jadwal penagihan, pembayaran, dan kebutuhan pinjaman, sampai laporan keuangan anggaran. Lalu membahas anggaran statis vs fleksibel, anggaran partisipatif dan senjangan anggaran, anggaran berbasis nol, anggaran bergulir, beyond budgeting, serta konteks RKAP BUMN dan anggaran pemerintah."
+tags: [lanjutan, akuntansi manajemen, anggaran, anggaran induk, anggaran penjualan, anggaran produksi, anggaran kas, anggaran fleksibel, senjangan anggaran, anggaran berbasis nol, rolling forecast, beyond budgeting, RKAP, FP&A]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1760, label: 'Kata "budget" (dari bahasa Prancis bougette, tas kecil) dipakai untuk pidato anggaran Menteri Keuangan Inggris' }
+  - { year: 1922, label: 'James O. McKinsey menerbitkan Budgetary Control, buku teks penganggaran perusahaan pertama yang berpengaruh' }
+  - { year: 1923, label: 'General Motors di bawah Alfred Sloan dan Donaldson Brown memakai anggaran fleksibel dan prakiraan penjualan untuk mengendalikan divisi' }
+  - { year: 1970, label: 'Peter Pyhrr mengembangkan anggaran berbasis nol di Texas Instruments' }
+  - { year: 2003, label: 'Hope dan Fraser menerbitkan Beyond Budgeting, terinspirasi Svenska Handelsbanken yang meninggalkan anggaran tahunan' }
+sources:
+  - { title: 'Managerial Accounting', author: 'Garrison, Noreen & Brewer', note: 'Bab master budgeting dan flexible budgets.' }
+  - { title: 'Budgetary Control', author: 'James O. McKinsey', year: 1922 }
+  - { title: 'Beyond Budgeting: How Managers Can Break Free from the Annual Performance Trap', author: 'Jeremy Hope & Robin Fraser', year: 2003 }
+  - { title: 'Zero-Base Budgeting', author: 'Peter A. Pyhrr', year: 1970, note: 'Harvard Business Review.' }
+  - { title: 'My Years with General Motors', author: 'Alfred P. Sloan', year: 1963 }
+cards:
+  - q: Apa urutan penyusunan anggaran induk?
+    a: '**Anggaran penjualan** → anggaran produksi → anggaran bahan baku, tenaga kerja, dan overhead → anggaran HPP dan persediaan → anggaran beban usaha → **anggaran kas** → laporan laba rugi dan posisi keuangan anggaran. Anggaran modal (investasi) disusun paralel dan masuk ke anggaran kas.'
+  - q: Bagaimana rumus anggaran produksi?
+    a: '**Penjualan dianggarkan + persediaan barang jadi akhir yang diinginkan − persediaan barang jadi awal**.'
+  - q: Bagaimana rumus pembelian bahan baku?
+    a: '**Kebutuhan bahan untuk produksi + persediaan bahan akhir yang diinginkan − persediaan bahan awal**.'
+  - q: Apa beda anggaran statis dan anggaran fleksibel?
+    a: '**Statis**: disusun untuk satu tingkat aktivitas yang direncanakan. **Fleksibel**: disesuaikan dengan tingkat aktivitas **sesungguhnya**, sehingga perbandingan biaya dengan realisasi adil (tidak mencampur pengaruh volume dengan efisiensi).'
+  - q: Apa itu senjangan anggaran?
+    a: 'Selisih yang sengaja dibuat manajer dengan **merendahkan target pendapatan atau meninggikan anggaran biaya** agar mudah tercapai. Risiko utama anggaran partisipatif, terutama jika bonus dikaitkan langsung dengan pencapaian anggaran.'
+  - q: Apa itu anggaran berbasis nol?
+    a: 'Setiap pos biaya harus **dijustifikasi dari nol** setiap periode, bukan dari anggaran tahun lalu ditambah persentase. Lebih kritis terhadap pemborosan, tetapi memakan waktu.'
+feynman: Jelaskan kepada direktur utama kenapa pabrik yang dianggarkan untung Rp3,9 miliar pada 2032 tetap perlu meminjam Rp2,8 miliar dari bank di kuartal kedua.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan fungsi **perencanaan, koordinasi, komunikasi, dan pengendalian** anggaran.
+- Menyusun **anggaran induk**: penjualan, produksi, bahan baku, tenaga kerja, overhead, dan beban usaha.
+- Menyusun **anggaran kas** termasuk jadwal penagihan, pembayaran, dan kebutuhan pinjaman.
+- Membedakan **anggaran statis** dan **fleksibel**, dan menyusun laporan kinerja fleksibel.
+- Menilai aspek **perilaku** anggaran dan pendekatan alternatif: berbasis nol, bergulir, *beyond budgeting*.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kenapa anggaran produksi kuartal I tidak sama dengan anggaran penjualan kuartal I?
+2. Perusahaan dianggarkan untung setiap kuartal. Apakah kasnya otomatis cukup sepanjang tahun?
+3. Biaya listrik pabrik melebihi anggaran Rp50 juta, tetapi produksi juga 15% di atas rencana. Apakah kepala pabrik boros?
+</Callout>
+
+## 📜 Asal-usul: dari tas kecil Menteri Keuangan ke General Motors
+
+Kata *budget* berasal dari bahasa Prancis kuno *bougette*, tas kulit kecil. Di Inggris abad ke-18, Menteri Keuangan (*Chancellor of the Exchequer*) "membuka tas" berisi rencana pajak dan belanja di depan parlemen, dan sejak itu pidato anggaran disebut *the Budget*. Penganggaran negara jauh lebih tua dari penganggaran perusahaan, dan di Indonesia tradisinya hidup dalam **APBN** dan **APBD**.
+
+Penganggaran perusahaan modern lahir pada 1920-an. **James O. McKinsey**, profesor akuntansi di Chicago (yang kemudian mendirikan firma konsultan McKinsey & Company), menerbitkan **Budgetary Control (1922)**: anggaran sebagai alat mengoordinasikan penjualan, produksi, dan keuangan. Di **General Motors**, Alfred Sloan dan Donaldson Brown (yang sebelumnya merumuskan ROI di DuPont) memakai **prakiraan penjualan** dan **anggaran fleksibel** untuk mengendalikan divisi-divisi otonom: Chevrolet, Buick, Cadillac. Ketika krisis 1920–1921 membuat GM menumpuk persediaan mobil yang tidak terjual, sistem ini lahir agar produksi mengikuti penjualan.
+
+Setengah abad kemudian, kritik bermunculan: anggaran tahunan dianggap kaku, memakan waktu berbulan-bulan, dan mendorong permainan angka. **Peter Pyhrr** di Texas Instruments (1970) mengusulkan **anggaran berbasis nol**, yang kemudian dipakai Gubernur Georgia Jimmy Carter. **Svenska Handelsbanken** di Swedia bahkan meninggalkan anggaran tahunan sejak 1970-an, dan pengalamannya menjadi inspirasi gerakan **Beyond Budgeting** (Hope dan Fraser, 2003).
+
+## Fungsi anggaran
+
+| Fungsi | Contoh di PT KSN |
+|---|---|
+| **Perencanaan** | Memaksa manajemen memikirkan target penjualan, kapasitas, dan pendanaan tahun depan |
+| **Koordinasi** | Penjualan, produksi, pembelian, dan keuangan memakai asumsi yang sama |
+| **Komunikasi** | Setiap kepala bagian tahu targetnya |
+| **Pengendalian** | Realisasi dibandingkan anggaran; selisih dianalisis ([[biaya-standar-dan-analisis-varians]]) |
+| **Penilaian kinerja dan motivasi** | Target menjadi dasar bonus (dengan risiko perilaku) |
+
+## Anggaran induk pabrik roasting 2032
+
+Urutan penyusunan: **penjualan → produksi → bahan baku, tenaga kerja, overhead → beban usaha → kas → laporan keuangan anggaran**. Angka dalam ton dan Rp juta.
+
+### 1. Anggaran penjualan
+
+Penjualan kopi sangrai B2B dan ke kedai sendiri dianggarkan **200 ton** dengan pola musiman: kuartal I ramai karena Ramadan dan Lebaran (permintaan hampers dan kafe), kuartal IV ramai karena akhir tahun dan musim liburan hotel.
+
+| | Q1 | Q2 | Q3 | Q4 | Tahun |
+|---|---|---|---|---|---|
+| Penjualan (ton) | 55 | 45 | 45 | 55 | 200 |
+| Harga per kg | Rp150.000 | Rp150.000 | Rp150.000 | Rp150.000 | |
+| **Pendapatan** | **8.250** | **6.750** | **6.750** | **8.250** | **30.000** |
+
+Anggaran penjualan adalah fondasi seluruh anggaran, dan yang paling sulit. Sumbernya: tren historis, kontrak B2B yang sudah ditandatangani, rencana kedai baru, harga biji kopi dunia, dan pendapat tenaga penjual.
+
+### 2. Anggaran produksi
+
+Kebijakan: persediaan barang jadi akhir kuartal = **20%** penjualan kuartal berikutnya. Penjualan Q1 2033 diperkirakan 58 ton.
+
+| ton | Q1 | Q2 | Q3 | Q4 | Tahun |
+|---|---|---|---|---|---|
+| Penjualan | 55,0 | 45,0 | 45,0 | 55,0 | 200,0 |
+| + Persediaan akhir diinginkan | 9,0 | 9,0 | 11,0 | 11,6 | 11,6 |
+| − Persediaan awal | (11,0) | (9,0) | (9,0) | (11,0) | (11,0) |
+| **Produksi** | **53,0** | **45,0** | **47,0** | **55,6** | **200,6** |
+
+Jawaban "Tebak dulu" nomor 1: produksi menyesuaikan **persediaan**. Kuartal I punya stok awal 11 ton dan hanya perlu menyisakan 9 ton (karena Q2 lebih sepi), sehingga produksinya lebih kecil dari penjualan.
+
+### 3. Anggaran pembelian bahan baku
+
+Setiap kg kopi sangrai membutuhkan **1,2 kg biji** (susut sangrai). Persediaan biji akhir kuartal = **25%** kebutuhan kuartal berikutnya (produksi Q1 2033 diperkirakan 56 ton). Harga biji **Rp70.000 per kg**; kemasan Rp3.000 per kg produk dibeli sesuai produksi.
+
+| | Q1 | Q2 | Q3 | Q4 | Tahun |
+|---|---|---|---|---|---|
+| Kebutuhan biji untuk produksi (ton) | 63,60 | 54,00 | 56,40 | 66,72 | 240,72 |
+| + Persediaan biji akhir | 13,50 | 14,10 | 16,68 | 16,80 | 16,80 |
+| − Persediaan biji awal | (15,90) | (13,50) | (14,10) | (16,68) | (15,90) |
+| **Pembelian biji (ton)** | **61,20** | **54,60** | **58,98** | **66,84** | **241,62** |
+| Biaya biji (Rp juta) | 4.284,0 | 3.822,0 | 4.128,6 | 4.678,8 | 16.913,4 |
+| Kemasan (Rp juta) | 159,0 | 135,0 | 141,0 | 166,8 | 601,8 |
+| **Total pembelian** | **4.443,0** | **3.957,0** | **4.269,6** | **4.845,6** | **17.515,2** |
+
+Persediaan biji kopi yang cukup sangat penting karena biji impor atau dari daerah membutuhkan waktu tunggu berminggu-minggu, dan harga biji dunia berfluktuasi.
+
+### 4. Tenaga kerja langsung dan overhead
+
+| Rp juta | Q1 | Q2 | Q3 | Q4 | Tahun |
+|---|---|---|---|---|---|
+| TKL (Rp7.000 per kg) | 371,0 | 315,0 | 329,0 | 389,2 | 1.404,2 |
+| Overhead variabel (Rp4.000 per kg) | 212,0 | 180,0 | 188,0 | 222,4 | 802,4 |
+| Overhead tetap tunai | 550,0 | 550,0 | 550,0 | 550,0 | 2.200,0 |
+| Penyusutan pabrik (nontunai) | 375,0 | 375,0 | 375,0 | 375,0 | 1.500,0 |
+| **Total overhead** | **1.137,0** | **1.105,0** | **1.113,0** | **1.147,4** | **4.502,4** |
+
+### 5. Beban usaha
+
+Biaya penjualan variabel Rp5.000 per kg terjual (ongkos kirim, komisi), biaya penjualan dan administrasi tetap Rp500 juta per kuartal.
+
+### 6. Anggaran kas
+
+**Asumsi:**
+- Penjualan: **60%** tertagih di kuartal penjualan, **40%** di kuartal berikutnya (termin B2B). Piutang awal 2032 **Rp3.000 juta**.
+- Pembelian: **50%** dibayar di kuartal pembelian, **50%** di kuartal berikutnya. Utang usaha awal **Rp1.400 juta**.
+- TKL, overhead tunai, dan beban usaha dibayar di kuartal terjadinya.
+- **Belanja modal**: tahap pertama roastery kedua Rp5.000 juta di Q2 (dari rencana penggunaan dana IPO, sisanya dari kas operasi).
+- **Dividen** Rp1.500 juta dibayar Q2 setelah RUPS.
+- **Angsuran PPh 25** Rp300 juta per kuartal.
+- Saldo kas minimum **Rp2.000 juta**. Kekurangan ditutup **kredit modal kerja** dalam kelipatan Rp100 juta pada awal kuartal, bunga 10% per tahun dibayar setiap kuartal atas saldo awal kuartal; kelebihan dipakai melunasi pokok di akhir kuartal.
+
+**Jadwal penagihan**
+
+| Rp juta | Q1 | Q2 | Q3 | Q4 |
+|---|---|---|---|---|
+| Piutang awal | 3.000 | | | |
+| Penjualan Q1 (8.250) | 4.950 | 3.300 | | |
+| Penjualan Q2 (6.750) | | 4.050 | 2.700 | |
+| Penjualan Q3 (6.750) | | | 4.050 | 2.700 |
+| Penjualan Q4 (8.250) | | | | 4.950 |
+| **Total penagihan** | **7.950** | **7.350** | **6.750** | **7.650** |
+
+Piutang akhir 2032 = 40% × 8.250 = **3.300**.
+
+**Jadwal pembayaran pembelian**
+
+| Rp juta | Q1 | Q2 | Q3 | Q4 |
+|---|---|---|---|---|
+| Utang awal | 1.400,0 | | | |
+| Pembelian Q1 (4.443,0) | 2.221,5 | 2.221,5 | | |
+| Pembelian Q2 (3.957,0) | | 1.978,5 | 1.978,5 | |
+| Pembelian Q3 (4.269,6) | | | 2.134,8 | 2.134,8 |
+| Pembelian Q4 (4.845,6) | | | | 2.422,8 |
+| **Total pembayaran** | **3.621,5** | **4.200,0** | **4.113,3** | **4.557,6** |
+
+**Anggaran kas**
+
+| Rp juta | Q1 | Q2 | Q3 | Q4 |
+|---|---|---|---|---|
+| Saldo awal | 2.500,0 | 4.620,5 | 2.000,5 | 2.075,2 |
+| Penagihan | 7.950,0 | 7.350,0 | 6.750,0 | 7.650,0 |
+| **Kas tersedia** | **10.450,0** | **11.970,5** | **8.750,5** | **9.725,2** |
+| Pembayaran pembelian | (3.621,5) | (4.200,0) | (4.113,3) | (4.557,6) |
+| TKL | (371,0) | (315,0) | (329,0) | (389,2) |
+| Overhead tunai (variabel + tetap) | (762,0) | (730,0) | (738,0) | (772,4) |
+| Biaya penjualan variabel | (275,0) | (225,0) | (225,0) | (275,0) |
+| Biaya penjualan dan administrasi tetap | (500,0) | (500,0) | (500,0) | (500,0) |
+| Belanja modal roastery kedua | 0 | (5.000,0) | 0 | 0 |
+| Dividen | 0 | (1.500,0) | 0 | 0 |
+| Angsuran PPh 25 | (300,0) | (300,0) | (300,0) | (300,0) |
+| Bunga kredit modal kerja | 0 | 0 | (70,0) | (60,0) |
+| **Surplus (defisit) sebelum pendanaan** | **4.620,5** | **(799,5)** | **2.475,2** | **2.871,0** |
+| Pinjaman | 0 | 2.800,0 | 0 | 0 |
+| Pelunasan pokok | 0 | 0 | (400,0) | (800,0) |
+| **Saldo akhir** | **4.620,5** | **2.000,5** | **2.075,2** | **2.071,0** |
+| Saldo kredit modal kerja akhir | 0 | 2.800 | 2.400 | 1.600 |
+
+Kuartal II: kas tersedia 11.970,5 dikurangi pengeluaran 12.770 menghasilkan defisit 799,5; untuk mencapai saldo minimum 2.000 dibutuhkan 2.799,5 → dibulatkan **2.800**.
+
+Jawaban "Tebak dulu" nomor 2 dan pertanyaan Feynman: **tidak**. Laba operasi anggaran 2032 sekitar Rp3,9 miliar ([[analisis-biaya-volume-laba]]), tetapi kuartal II menanggung belanja modal Rp5 miliar dan dividen Rp1,5 miliar sekaligus, sementara penagihan dari penjualan Lebaran yang besar baru masuk sebagian. **Laba bukan kas**: anggaran kas mengungkap kapan perusahaan kekurangan uang, sehingga fasilitas kredit bisa diatur jauh hari, atau belanja modal dan dividen dijadwalkan ulang.
+
+<Recall q="Dua cara apa yang bisa menghindari pinjaman di kuartal II tanpa mengubah laba?">
+Menggeser jadwal **belanja modal** (misalnya membayar mesin roastery kedua bertahap atau dengan termin pemasok) dan menggeser **pembayaran dividen** ke kuartal III. Cara lain: mempercepat penagihan (diskon pembayaran cepat untuk B2B) atau memperpanjang termin pemasok, yang sama-sama memengaruhi modal kerja, bukan laba.
+</Recall>
+
+### 7. Laporan keuangan anggaran
+
+Dari anggaran-anggaran di atas disusun **laporan laba rugi anggaran** (laba operasi pabrik sekitar 3.900, dikurangi bunga 130 dan pajak) dan **laporan posisi keuangan anggaran** (kas 2.071, piutang 3.300, persediaan biji 16,8 ton dan barang jadi 11,6 ton, aset tetap bertambah 5.000, utang usaha 2.422,8, kredit modal kerja 1.600). Di Excel, semua anggaran ini dihubungkan dengan rumus sehingga perubahan satu asumsi (misalnya harga biji) langsung mengalir ke laba dan kas ([[excel-untuk-akuntan]]).
+
+## Anggaran statis vs fleksibel
+
+Anggaran overhead variabel kuartal I disusun untuk produksi **53 ton**. Realisasinya, produksi **61 ton** (15% di atas rencana) dan overhead variabel sesungguhnya **Rp262 juta**.
+
+| Rp juta | Anggaran statis (53 ton) | Realisasi (61 ton) | Selisih "statis" |
+|---|---|---|---|
+| Overhead variabel | 212 | 262 | **50 tidak menguntungkan** |
+
+Sekilas kepala pabrik boros Rp50 juta. Tetapi anggaran itu disusun untuk 53 ton. **Anggaran fleksibel** menyesuaikan biaya ke produksi sesungguhnya: 61 ton × Rp4 juta = **244**.
+
+| Rp juta | Anggaran fleksibel (61 ton) | Realisasi | Selisih |
+|---|---|---|---|
+| Overhead variabel | 244 | 262 | **18 tidak menguntungkan** |
+| Selisih volume (244 − 212) | | | 32 (karena produksi lebih banyak, bukan pemborosan) |
+
+Jawaban "Tebak dulu" nomor 3: sebagian besar kelebihan (32) adalah konsekuensi **wajar** produksi yang lebih tinggi. Pemborosan yang sebenarnya hanya **18** dan itulah yang perlu dijelaskan kepala pabrik. Untuk biaya tetap, anggaran fleksibel sama dengan anggaran statis dalam rentang relevan.
+
+## Aspek perilaku
+
+| Isu | Penjelasan | Penangkal |
+|---|---|---|
+| **Anggaran partisipatif** | Manajer ikut menyusun; lebih realistis dan memotivasi | Telaah atasan, data historis, *benchmark* |
+| **Senjangan anggaran** (*budgetary slack*) | Target pendapatan direndahkan atau biaya ditinggikan agar mudah dicapai | Pisahkan anggaran dari bonus; insentif untuk prakiraan akurat |
+| **"Habiskan atau hilang"** | Unit menghabiskan sisa anggaran di akhir tahun agar anggaran tahun depan tidak dipotong | Anggaran berbasis nol, penghargaan atas penghematan |
+| **Kekakuan** | Anggaran tahunan dibuat berbulan-bulan sebelumnya dan cepat usang | Anggaran bergulir, prakiraan triwulanan |
+| **Fokus jangka pendek** | Memotong riset, pelatihan, atau pemeliharaan untuk mencapai target laba | Ukuran kinerja seimbang (*balanced scorecard*) |
+
+## Pendekatan alternatif
+
+| Pendekatan | Inti | Cocok untuk |
+|---|---|---|
+| **Inkremental** | Anggaran tahun lalu ± persentase | Biaya stabil; sederhana tetapi melanggengkan pemborosan |
+| **Berbasis nol** (ZBB) | Setiap pos dijustifikasi dari nol, sering dalam "paket keputusan" berperingkat | Biaya diskresioner (pemasaran, kantor pusat); program efisiensi |
+| **Berbasis aktivitas** | Anggaran dari aktivitas dan pemicunya ([[activity-based-costing]]) | Organisasi dengan overhead besar |
+| **Bergulir** (*rolling budget/forecast*) | Selalu memproyeksikan 4–6 kuartal ke depan; diperbarui setiap kuartal | Lingkungan yang cepat berubah |
+| ***Beyond budgeting*** | Mengganti target tetap dengan target relatif (terhadap pesaing), prakiraan bergulir, dan alokasi sumber daya dinamis | Organisasi dengan otonomi tinggi |
+
+### Di Indonesia
+
+- **BUMN** menyusun **RKAP** (Rencana Kerja dan Anggaran Perusahaan) setiap tahun yang disahkan RUPS (Kementerian BUMN atau pemegang saham), dan menjadi dasar penilaian kinerja direksi.
+- **Pemerintah** menyusun APBN dan APBD dengan siklus perencanaan, penganggaran berbasis kinerja, pelaksanaan, dan pertanggungjawaban; akuntansinya mengikuti Standar Akuntansi Pemerintahan (Level 5).
+- Perusahaan swasta besar biasanya memiliki tim **FP&A** (*financial planning and analysis*) yang mengoordinasikan anggaran tahunan dan prakiraan bergulir.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Siklus anggaran tahunan biasanya dimulai **September–Oktober**: direksi menetapkan target, setiap departemen menyusun usulan, FP&A mengonsolidasikan dan melakukan beberapa putaran revisi, lalu anggaran disahkan direksi dan dewan komisaris pada Desember.
+- **Analis FP&A** membangun model anggaran terintegrasi di Excel atau perangkat seperti Anaplan, Adaptive, atau modul ERP, dan menyusun laporan **realisasi vs anggaran** bulanan dengan penjelasan selisih.
+- **Treasury** memakai anggaran kas dan prakiraan kas 13 minggu untuk mengatur fasilitas kredit, penempatan dana, dan jadwal pembayaran.
+- Bank kreditur meminta **proyeksi keuangan** saat perusahaan mengajukan kredit, dan memantau covenant berdasarkan realisasi.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menyusun anggaran produksi tanpa memperhitungkan **perubahan persediaan**.
+- Memasukkan **penyusutan** ke anggaran kas.
+- Mengasumsikan semua penjualan **tertagih** di periode yang sama.
+- Membandingkan realisasi dengan **anggaran statis** untuk menilai efisiensi biaya variabel.
+- Menyusun anggaran penjualan dari **target** direksi semata tanpa dasar pasar.
+- Lupa memasukkan pembayaran **pajak, dividen, belanja modal, dan pokok pinjaman** ke anggaran kas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** PT Seduh Raya menganggarkan penjualan botol kopi siap minum: April 40.000, Mei 50.000, Juni 60.000, Juli 55.000. Persediaan akhir diinginkan 30% penjualan bulan berikutnya; persediaan 1 April 12.000 botol. Susun anggaran produksi April–Juni.
+
+<Toggle title="Pembahasan tingkat 1">
+| botol | April | Mei | Juni |
+|---|---|---|---|
+| Penjualan | 40.000 | 50.000 | 60.000 |
+| + Persediaan akhir | 15.000 | 18.000 | 16.500 |
+| − Persediaan awal | (12.000) | (15.000) | (18.000) |
+| **Produksi** | **43.000** | **53.000** | **58.500** |
+</Toggle>
+
+**Tingkat 2.** Dengan data anggaran kas di atas, direksi PT KSN mempertimbangkan memberi **diskon 2%** kepada pelanggan B2B yang membayar di kuartal penjualan, sehingga porsi tertagih di kuartal penjualan naik dari 60% menjadi 80%. Anggap diskon berlaku untuk seluruh penjualan yang dibayar cepat. Hitung dampaknya pada penagihan Q2 dan kebutuhan pinjaman Q2 (abaikan perubahan di Q1 terhadap saldo awal Q2, kecuali yang kamu hitung). Apakah diskon ini masuk akal?
+
+<Toggle title="Pembahasan tingkat 2">
+**Q1**: penagihan = 3.000 + 80% × 8.250 × 98% = 3.000 + 6.468 = **9.468** (naik 1.518). Saldo akhir Q1 = 4.620,5 + 1.518 = **6.138,5**.
+
+**Q2**: penagihan = 20% × 8.250 (sisa Q1, tanpa diskon) + 80% × 6.750 × 98% = 1.650 + 5.292 = **6.942** (turun 408 dibanding 7.350, karena porsi tagihan dari Q1 yang tersisa lebih kecil dan ada diskon).
+
+Kas tersedia Q2 = 6.138,5 + 6.942 = 13.080,5; pengeluaran 12.770 → surplus **310,5**; untuk saldo minimum 2.000 dibutuhkan pinjaman 1.689,5 → **1.700** (turun dari 2.800).
+
+Biaya diskon setahun ≈ 2% × 80% × 30.000 = **Rp480 juta**, sedangkan penghematan bunga dari pinjaman yang lebih kecil hanya puluhan juta. Secara bunga, diskon 2% untuk mempercepat pembayaran sekitar satu kuartal setara bunga sekitar 8% per tahun. Itu mendekati bunga kredit 10%, jadi tidak jelas lebih murah. Pertimbangkan alternatif: menunda belanja modal atau dividen, atau negosiasi termin pemasok.
+</Toggle>
+
+**Tingkat 3.** Kepala pabrik mengusulkan anggaran overhead tetap 2033 sebesar Rp2.640 juta tunai (naik 20%), "karena tahun ini anggaran hampir habis dan tahun depan pasti lebih sibuk". Kamu menemukan bahwa pada Desember 2032, departemennya membeli suku cadang Rp180 juta yang belum dibutuhkan dan menjadwalkan pelatihan di hotel mewah. Analisis masalahnya dan usulkan pendekatan penganggaran yang lebih baik.
+
+<Toggle title="Pembahasan tingkat 3">
+- Ini pola **"habiskan atau hilang"** dan **senjangan anggaran**: anggaran inkremental berbasis tahun lalu membuat manajer menghabiskan sisa anggaran agar tidak dipotong, lalu meminta kenaikan persentase.
+- Volume 2033 belum tentu naik, dan overhead **tetap** seharusnya tidak berubah dengan volume dalam rentang relevan. Kenaikan harus dijustifikasi dengan rencana spesifik (shift baru, mesin baru).
+- **Usulan**: (1) terapkan **anggaran berbasis nol** untuk overhead tetap diskresioner (pelatihan, pemeliharaan nonrutin, perjalanan), dengan setiap pos dijustifikasi dan diberi peringkat; (2) pisahkan **anggaran dari penilaian bonus**, nilai kepala pabrik dari efisiensi dengan anggaran fleksibel, mutu, dan keselamatan; (3) izinkan **penghematan dibawa** atau dihargai, bukan dihukum dengan pemotongan; (4) audit pembelian akhir tahun dan kebijakan persediaan suku cadang.
+</Toggle>
+
+## Benang merah
+
+Anggaran fleksibel memisahkan pengaruh volume dari pengaruh efisiensi. Tetapi kita masih perlu tahu **kenapa** biaya berbeda: apakah karena harga biji kopi naik, karena biji yang terpakai lebih banyak dari seharusnya, atau karena operator bekerja lebih lambat? Untuk itu dibutuhkan biaya standar per kilogram dan analisis selisih yang rinci. Lanjutkan ke [[biaya-standar-dan-analisis-varians]].

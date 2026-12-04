@@ -1,0 +1,249 @@
+---
+title: "Sistem Biaya Pesanan (Job Order Costing) & Pembebanan Overhead"
+icon: 📋
+subject: akuntansi
+module: akt-3
+order: 2
+part: a
+summary: "Cara menghitung biaya ketika setiap pesanan berbeda: kopi private label untuk jaringan hotel, campuran khusus untuk kafe, konstruksi, bengkel, atau proyek konsultan. Catatan ini membahas dokumen biaya pesanan (bukti permintaan bahan, kartu jam kerja, kartu harga pokok pesanan), tarif overhead ditentukan di muka dan alasannya, biaya normal vs biaya sesungguhnya, overhead lebih atau kurang dibebankan beserta perlakuannya di akhir tahun, departementalisasi overhead dan alokasi biaya departemen jasa (metode langsung, bertahap, dan resiprokal), serta jurnal lengkap aliran biaya pesanan di pabrik roasting PT Kopi Senja Nusantara."
+tags: [lanjutan, akuntansi biaya, biaya pesanan, job order costing, kartu harga pokok pesanan, tarif overhead ditentukan di muka, overhead dibebankan, overhead lebih dibebankan, overhead kurang dibebankan, departementalisasi, departemen jasa, metode bertahap, biaya normal]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1880, label: 'Bengkel mesin dan galangan kapal di Inggris dan Amerika menghitung biaya per pesanan dengan kartu biaya' }
+  - { year: 1887, label: 'Emile Garcke dan J.M. Fells menerbitkan Factory Accounts, salah satu buku awal yang membahas pembebanan biaya tidak langsung ke produk' }
+  - { year: 1910, label: 'Alexander Hamilton Church mengusulkan tarif overhead per mesin (machine-hour rate)' }
+  - { year: 1990, label: 'ERP mulai mengotomatisasi production order dan pembebanan overhead di pabrik besar' }
+sources:
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab job costing dan alokasi biaya pendukung.' }
+  - { title: 'Akuntansi Biaya', author: 'Mulyadi', note: 'Metode harga pokok pesanan dan departementalisasi BOP.' }
+  - { title: 'Factory Accounts: Their Principles and Practice', author: 'Emile Garcke & J.M. Fells', year: 1887 }
+  - { title: 'Production Factors in Cost Accounting and Works Management', author: 'A. Hamilton Church', year: 1910 }
+cards:
+  - q: Kapan sistem biaya pesanan dipakai?
+    a: 'Ketika produk atau jasa **berbeda-beda** untuk setiap pesanan dan biayanya dapat ditelusuri per pesanan: percetakan, konstruksi, mebel pesanan, bengkel, konsultan, kopi private label. Untuk produk seragam yang diproduksi terus-menerus, dipakai sistem biaya proses.'
+  - q: Kenapa overhead dibebankan dengan tarif ditentukan di muka, bukan overhead sesungguhnya?
+    a: 'Overhead sesungguhnya baru diketahui di akhir periode, berfluktuasi musiman, dan banyak yang tetap sehingga biaya per unit akan naik turun mengikuti volume bulanan. Tarif di muka (overhead dianggarkan ÷ dasar aktivitas dianggarkan) memungkinkan biaya pesanan dihitung **tepat waktu** dan **stabil** sepanjang tahun.'
+  - q: Apa itu overhead lebih dibebankan dan kurang dibebankan?
+    a: '**Lebih dibebankan**: overhead yang dibebankan ke produksi (tarif × aktivitas sesungguhnya) **melebihi** overhead sesungguhnya. **Kurang dibebankan**: sebaliknya. Di akhir tahun selisihnya ditutup ke HPP jika tidak material, atau dialokasikan ke BDP, barang jadi, dan HPP jika material.'
+  - q: Apa beda metode langsung, bertahap, dan resiprokal dalam alokasi biaya departemen jasa?
+    a: '**Langsung**: biaya departemen jasa dialokasikan hanya ke departemen produksi, mengabaikan jasa antardepartemen jasa. **Bertahap**: dialokasikan berurutan, termasuk ke departemen jasa yang belum dialokasikan. **Resiprokal**: mengakui jasa timbal balik penuh dengan persamaan simultan; paling akurat.'
+  - q: Apa isi kartu harga pokok pesanan?
+    a: 'Nomor dan identitas pesanan, **bahan baku langsung** (dari bukti permintaan bahan), **tenaga kerja langsung** (dari kartu jam kerja), **overhead dibebankan** (tarif × dasar aktivitas), total biaya, biaya per unit, dan harga jual atau margin.'
+feynman: Jelaskan kepada manajer penjualan B2B kenapa biaya pesanan hotel yang ia hitung di bulan Juni berbeda dengan biaya pesanan identik di bulan Desember jika memakai overhead sesungguhnya, dan kenapa itu bermasalah untuk penetapan harga.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan kapan memakai **sistem biaya pesanan** dan dokumen-dokumennya.
+- Menghitung **tarif overhead ditentukan di muka** dan membebankan overhead ke pesanan.
+- Menyusun **kartu harga pokok pesanan** dan jurnal aliran biaya pesanan.
+- Menghitung dan menutup **overhead lebih atau kurang dibebankan**.
+- Melakukan **departementalisasi overhead** dan mengalokasikan biaya departemen jasa dengan metode langsung, bertahap, dan resiprokal.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Pada Februari pabrik hanya berproduksi setengah kapasitas karena libur Imlek dan cuaca. Jika overhead sesungguhnya dibagi produksi Februari, apa yang terjadi pada biaya pesanan yang dikerjakan bulan itu?
+2. Di akhir tahun, overhead yang dibebankan ke produksi Rp4.565 juta, sedangkan overhead sesungguhnya Rp4.500 juta. Apakah HPP harus dikoreksi?
+3. Biaya departemen pemeliharaan, yang tidak memproduksi kopi sama sekali, apakah ikut masuk biaya kopi?
+</Callout>
+
+## 📜 Asal-usul: bengkel, galangan kapal, dan tarif mesin
+
+Akhir abad ke-19, bengkel mesin dan galangan kapal di Inggris dan Amerika Serikat menghadapi masalah klasik: setiap pesanan berbeda (sebuah lokomotif, sebuah kapal, satu set mesin pabrik tekstil), dan harga harus diajukan **sebelum** pekerjaan dimulai. Mereka mencatat bahan dan upah per pesanan dalam **kartu biaya**, tetapi kebingungan dengan biaya "tidak langsung": sewa bengkel, mesin besar, mandor, dan bahan bakar.
+
+**Emile Garcke dan J.M. Fells** dalam *Factory Accounts* (1887) termasuk yang pertama membahas secara sistematis bagaimana biaya pabrik dimasukkan ke biaya produk. Awalnya, overhead dibebankan sebagai persentase dari upah langsung. Namun ketika mesin semakin dominan, cara itu menyesatkan: pesanan yang dikerjakan mesin mahal dengan sedikit pekerja tampak murah. **Alexander Hamilton Church** (1910) mengusulkan tarif per **jam mesin**: setiap mesin dianggap "pusat produksi" dengan biayanya sendiri. Gagasan Church tentang pusat biaya dan pemilihan dasar pembebanan yang mencerminkan **penyebab** biaya adalah cikal bakal *activity-based costing* puluhan tahun kemudian.
+
+Di Indonesia, metode ini diajarkan sebagai **metode harga pokok pesanan** dalam buku-buku akuntansi biaya klasik seperti karya Mulyadi, dan dipakai luas di percetakan, konstruksi, galangan kapal, mebel, dan industri pesanan lain.
+
+## Pesanan vs proses
+
+| | Biaya pesanan | Biaya proses ([[biaya-proses]]) |
+|---|---|---|
+| Produk | Berbeda per pesanan, sering sesuai spesifikasi pelanggan | Seragam, diproduksi terus-menerus |
+| Objek biaya | **Pesanan** | **Departemen atau proses** per periode |
+| Dokumen utama | Kartu harga pokok pesanan | Laporan biaya produksi |
+| Contoh | Kopi *private label* hotel, percetakan, konstruksi, bengkel, kantor akuntan | Kopi sangrai merek sendiri, semen, minyak goreng, air minum kemasan |
+
+Banyak perusahaan memakai **sistem campuran**: pabrik roasting PT Kopi Senja Nusantara memproduksi merek sendiri secara terus-menerus (biaya proses) dan menerima pesanan *private label* B2B (biaya pesanan). Akuntansi biaya untuk jasa juga memakai logika pesanan: kantor akuntan menghitung biaya per penugasan audit dari jam kerja staf dan overhead kantor.
+
+## Dokumen dan alurnya
+
+| Dokumen | Fungsi | Jurnal yang dipicu |
+|---|---|---|
+| **Bukti permintaan bahan** (*material requisition*) | Gudang mengeluarkan bahan untuk pesanan tertentu | Debit BDP (pesanan X) atau overhead, kredit persediaan bahan |
+| **Kartu jam kerja** (*time ticket*) | Mencatat jam setiap pekerja per pesanan | Debit BDP atau overhead, kredit utang gaji |
+| **Kartu harga pokok pesanan** (*job cost sheet*) | Mengakumulasi BBL, TKL, dan overhead per pesanan | Buku pembantu BDP: total kartu pesanan yang belum selesai = saldo BDP |
+| **Laporan produk selesai** | Pesanan selesai dipindahkan ke gudang barang jadi | Debit barang jadi, kredit BDP |
+
+## Tarif overhead ditentukan di muka
+
+> **Tarif overhead** = overhead pabrik **dianggarkan** ÷ dasar aktivitas **dianggarkan**
+
+Dasar aktivitas dipilih yang paling mencerminkan **penyebab** overhead: jam mesin untuk pabrik yang otomatis, jam atau biaya TKL untuk pabrik padat karya, jumlah unit jika produk seragam.
+
+**Anggaran 2031 pabrik roasting:** overhead **Rp4.400 juta**, jam mesin **8.000 jam** → tarif = 4.400 ÷ 8.000 = **Rp550.000 per jam mesin**.
+
+**Overhead dibebankan** = tarif × aktivitas **sesungguhnya**. Sistem yang memakai BBL dan TKL sesungguhnya tetapi overhead dibebankan disebut **biaya normal** (*normal costing*).
+
+Jawaban "Tebak dulu" nomor 1 dan pertanyaan Feynman: dengan overhead sesungguhnya, biaya tetap bulanan (penyusutan, gaji supervisor) dibagi produksi Februari yang separuh, sehingga biaya pesanan bulan itu **melonjak**, padahal pesanan dan efisiensinya identik dengan bulan lain. Harga yang didasarkan pada angka itu akan terlalu tinggi di bulan sepi dan terlalu rendah di bulan ramai. Tarif tahunan meratakan fluktuasi ini, dan biaya bisa dihitung **saat pesanan selesai**, tidak perlu menunggu akhir tahun.
+
+## Contoh: pesanan Oktober 2031
+
+**Pesanan H-101**: Hotel Nusantara Group (fiktif), 2.000 kg *house blend* dengan kemasan berlogo hotel. Harga kontrak Rp165.000 per kg.
+**Pesanan K-102**: jaringan kafe, 800 kg *single origin* Toraja. Harga Rp210.000 per kg.
+**Pesanan S-103**: supermarket, 1.500 kg kopi bubuk *private label*; masih dalam proses pada akhir Oktober.
+**R-10**: produksi merek sendiri untuk kedai bulan Oktober (dicatat sebagai satu pesanan internal).
+
+### Kartu harga pokok pesanan
+
+| Rp juta | H-101 | K-102 | S-103 (belum selesai) |
+|---|---|---|---|
+| **Bahan baku langsung** | | | |
+| Biji kopi | 168,0 (2.400 kg × Rp70.000) | 105,6 (960 kg × Rp110.000) | 120,0 |
+| Kemasan | 16,0 | 4,8 | 6,0 |
+| **Tenaga kerja langsung** | 7,2 (120 jam × Rp60.000) | 3,6 (60 jam) | 3,0 (50 jam) |
+| **Overhead dibebankan** (Rp550.000 × jam mesin) | 49,5 (90 jam) | 22,0 (40 jam) | 16,5 (30 jam) |
+| **Total** | **240,7** | **136,0** | **145,5** |
+| Biaya per kg | Rp120.350 | Rp170.000 | |
+| Pendapatan | 330,0 | 168,0 | |
+| **Laba kotor** | **89,3 (27,1%)** | **32,0 (19,0%)** | |
+
+Biji kopi lebih banyak dari berat produk karena **susut sangrai** sekitar 16% (air menguap). Susut normal adalah bagian biaya produk; susut abnormal dibebankan sebagai rugi periode.
+
+### Jurnal Oktober 2031
+
+R-10 memakai BBL Rp1.180 juta, TKL Rp84 juta, dan 540 jam mesin. Total jam mesin Oktober = 90 + 40 + 30 + 540 = **700 jam**. Overhead sesungguhnya Oktober **Rp392 juta**. H-101 dikirim; K-102 selesai tetapi belum dikirim; R-10 selesai dan dikirim ke kedai-kedai (persediaan barang jadi milik segmen ritel).
+
+<Jurnal date="Okt 2031" title="Pemakaian bahan langsung (Rp juta)" rows={[['BDP: H-101', 184, 0], ['BDP: K-102', 110.4, 0], ['BDP: S-103', 126, 0], ['BDP: R-10', 1180, 0], ['Persediaan bahan baku', 0, 1600.4]]} />
+
+<Jurnal date="Okt 2031" title="Tenaga kerja langsung" rows={[['BDP: H-101', 7.2, 0], ['BDP: K-102', 3.6, 0], ['BDP: S-103', 3, 0], ['BDP: R-10', 84, 0], ['Utang gaji', 0, 97.8]]} />
+
+<Jurnal date="Okt 2031" title="Overhead sesungguhnya" rows={[['Overhead pabrik sesungguhnya', 392, 0], ['Persediaan bahan (penolong), utang gaji, akumulasi penyusutan, utang usaha', 0, 392]]} />
+
+<Jurnal date="Okt 2031" title="Overhead dibebankan (700 jam × Rp0,55 juta)" rows={[['BDP: H-101', 49.5, 0], ['BDP: K-102', 22, 0], ['BDP: S-103', 16.5, 0], ['BDP: R-10', 297, 0], ['Overhead pabrik dibebankan', 0, 385]]} />
+
+<Jurnal date="Okt 2031" title="Pesanan selesai dan penjualan H-101" rows={[['Barang jadi', 1937.7, 0], ['BDP: H-101, K-102, R-10', 0, 1937.7], ['Piutang usaha', 330, 0], ['Pendapatan', 0, 330], ['Harga pokok penjualan', 240.7, 0], ['Barang jadi', 0, 240.7]]} note="Barang jadi = 240,7 + 136,0 + 1.561,0 (R-10: 1.180 + 84 + 297). Saldo BDP akhir Oktober = kartu S-103 = 145,5. PPN keluaran diabaikan di sini; lihat [[ppn-dan-faktur-pajak]]." />
+
+Selisih Oktober: dibebankan 385 − sesungguhnya 392 = **kurang dibebankan 7**. Selisih bulanan **tidak** ditutup setiap bulan; dibiarkan di akun overhead karena di bulan lain bisa lebih dibebankan. Yang dievaluasi adalah saldo **akhir tahun**.
+
+<Recall q="Kenapa saldo BDP di buku besar harus sama dengan total kartu harga pokok pesanan yang belum selesai?">
+Kartu harga pokok pesanan adalah **buku pembantu** akun BDP, seperti kartu piutang per pelanggan terhadap akun piutang usaha ([[jurnal-khusus-dan-buku-pembantu]]). Setiap biaya yang didebit ke BDP juga dicatat di kartu pesanan yang bersangkutan, dan setiap pesanan selesai mengeluarkan kartunya. Selisih menandakan kesalahan pencatatan.
+</Recall>
+
+## Overhead lebih atau kurang dibebankan di akhir tahun
+
+Tahun 2031: jam mesin sesungguhnya **8.300 jam** → overhead dibebankan = 8.300 × 0,55 = **4.565**. Overhead sesungguhnya **4.500**. **Lebih dibebankan 65**.
+
+Penyebab selisih dapat dianalisis menjadi dua: **selisih pengeluaran** (overhead sesungguhnya berbeda dari anggaran untuk aktivitas sesungguhnya) dan **selisih volume** (aktivitas sesungguhnya berbeda dari aktivitas anggaran yang dipakai menghitung tarif overhead tetap). Analisis ini dibahas di [[biaya-standar-dan-analisis-varians]].
+
+**Perlakuan akhir tahun:**
+
+| Kondisi | Perlakuan |
+|---|---|
+| Selisih **tidak material** | Ditutup seluruhnya ke **HPP** |
+| Selisih **material** | **Dialokasikan** ke BDP akhir, barang jadi akhir, dan HPP, sebanding dengan overhead dibebankan di masing-masing (atau saldo akhirnya) |
+| Selisih karena kapasitas menganggur yang abnormal (kurang dibebankan) | **Beban periode**, bukan biaya persediaan (PSAK 202, [[persediaan-biaya-dan-arus-biaya]]) |
+
+**Contoh alokasi** jika 65 dianggap material. Overhead dibebankan tahun 2031 yang masih ada di: BDP akhir 70, barang jadi akhir 300, HPP 4.195 (total 4.565).
+
+| | Overhead dibebankan | Proporsi | Alokasi pengurang |
+|---|---|---|---|
+| BDP akhir | 70 | 1,53% | 1,0 |
+| Barang jadi akhir | 300 | 6,57% | 4,3 |
+| HPP | 4.195 | 91,90% | 59,7 |
+| **Total** | **4.565** | 100% | **65,0** |
+
+<Jurnal date="31 Des 2031" title="Penutupan overhead lebih dibebankan, dialokasikan (Rp juta)" rows={[['Overhead pabrik dibebankan', 4565, 0], ['Overhead pabrik sesungguhnya', 0, 4500], ['Barang dalam proses', 0, 1], ['Barang jadi', 0, 4.3], ['Harga pokok penjualan', 0, 59.7]]} />
+
+Jawaban "Tebak dulu" nomor 2: **ya**, HPP dikoreksi turun karena produk dibebani overhead terlalu besar sepanjang tahun. Jika tidak material, seluruh 65 cukup mengurangi HPP.
+
+## Departementalisasi overhead
+
+Satu tarif untuk seluruh pabrik (*plantwide rate*) sederhana tetapi bisa menyesatkan jika departemen memiliki struktur biaya berbeda. Pabrik roasting punya dua **departemen produksi** dan dua **departemen jasa**:
+
+| Departemen | Overhead langsung dianggarkan (Rp juta) | Dasar pembebanan |
+|---|---|---|
+| Roasting (produksi) | 2.200 | Jam mesin roasting: 6.000 jam |
+| Pengemasan (produksi) | 900 | Jam TKL pengemasan: 12.000 jam |
+| Pemeliharaan (jasa) | 800 | Jam pemeliharaan: QC 10%, roasting 70%, pengemasan 20% |
+| Laboratorium QC (jasa) | 500 | Jumlah uji: roasting 60%, pengemasan 40% |
+| **Total** | **4.400** | |
+
+Jawaban "Tebak dulu" nomor 3: **ya**. Departemen pemeliharaan dan QC tidak menyentuh kopi, tetapi tanpa mereka mesin berhenti dan mutu tidak terjamin. Biayanya dialokasikan ke departemen produksi, lalu ke produk melalui tarif departemen.
+
+### Metode langsung
+
+Abaikan jasa antardepartemen jasa; alokasikan hanya ke departemen produksi sesuai proporsi relatif di antara keduanya.
+- Pemeliharaan 800 → roasting 70/90 = 622,22; pengemasan 20/90 = 177,78
+- QC 500 → roasting 300; pengemasan 200
+- Roasting = 2.200 + 622,22 + 300 = **3.122,22**; pengemasan = 900 + 177,78 + 200 = **1.277,78**
+
+### Metode bertahap
+
+Mulai dari departemen jasa yang paling banyak melayani departemen jasa lain (pemeliharaan melayani QC, tidak sebaliknya). Departemen yang sudah dialokasikan tidak menerima alokasi lagi.
+
+| Rp juta | Pemeliharaan | QC | Roasting | Pengemasan |
+|---|---|---|---|---|
+| Overhead langsung | 800 | 500 | 2.200 | 900 |
+| Alokasi pemeliharaan (10/70/20) | (800) | 80 | 560 | 160 |
+| Alokasi QC (60/40) | | (580) | 348 | 232 |
+| **Total** | 0 | 0 | **3.108** | **1.292** |
+
+**Tarif departemen**: roasting 3.108 ÷ 6.000 = **Rp518.000 per jam mesin**; pengemasan 1.292 ÷ 12.000 = **Rp107.667 per jam TKL**.
+
+### Metode resiprokal
+
+Misalkan selain QC memakai 10% jasa pemeliharaan, pemeliharaan **juga** memakai 10% jasa QC (alat ukur mesin dikalibrasi laboratorium). Metode bertahap mengabaikan arah kedua. Metode resiprokal menyelesaikan persamaan simultan: P = 800 + 0,10Q; Q = 500 + 0,10P, sehingga biaya "penuh" setiap departemen jasa dihitung dulu, lalu dialokasikan. Di Excel, persamaan ini dapat diselesaikan dengan aljabar matriks (`MINVERSE` dan `MMULT`) atau *Goal Seek*. Hasilnya paling akurat secara konsep, tetapi dalam praktik metode bertahap paling banyak dipakai karena mudah dijelaskan.
+
+| Metode | Kelebihan | Kekurangan |
+|---|---|---|
+| Langsung | Paling sederhana | Mengabaikan jasa antardepartemen jasa |
+| Bertahap | Sebagian jasa antardepartemen diakui | Hasil bergantung urutan |
+| Resiprokal | Mengakui seluruh hubungan timbal balik | Perhitungan lebih rumit; kurang intuitif bagi manajer |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Di ERP, setiap pesanan memiliki **production order** atau **work order**; bahan dikeluarkan dengan *goods issue*, jam kerja dari sistem absensi atau *shop floor*, dan overhead dibebankan otomatis dengan *activity rate* per *work center*.
+- **Cost accountant** menutup production order setiap bulan, menganalisis selisih, dan mengevaluasi tarif overhead setiap tahun saat penyusunan anggaran.
+- Tim **penjualan B2B** memakai estimasi kartu harga pokok pesanan untuk mengajukan penawaran harga; akuntan membandingkannya dengan biaya sesungguhnya setelah pesanan selesai (*job profitability review*).
+- Di **jasa profesional** (kantor akuntan, konsultan, hukum), logika yang sama dipakai untuk biaya per penugasan dan tarif per jam staf.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Membebankan overhead dengan overhead **sesungguhnya** bulanan, sehingga biaya pesanan berfluktuasi.
+- Mengalikan tarif dengan aktivitas **dianggarkan**, bukan aktivitas sesungguhnya, saat membebankan overhead.
+- Menutup selisih overhead **setiap bulan** ke HPP.
+- Mendebit bahan penolong dan upah tidak langsung ke **BDP** pesanan, padahal seharusnya ke overhead sesungguhnya.
+- Memilih dasar pembebanan yang tidak mencerminkan penyebab biaya (misalnya jam TKL di pabrik yang sangat otomatis).
+- Memasukkan biaya **kapasitas menganggur abnormal** ke persediaan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Percetakan Aksara Senja menganggarkan overhead Rp1.800 juta dan 30.000 jam TKL. Pesanan #77 (buku menu 5.000 eksemplar) memakai bahan Rp42 juta dan 400 jam TKL dengan upah Rp50.000 per jam. Hitung tarif overhead, total biaya pesanan, dan harga jual jika perusahaan menetapkan markup 40% dari biaya.
+
+<Toggle title="Pembahasan tingkat 1">
+- Tarif = 1.800 ÷ 30.000 = **Rp60.000 per jam TKL**.
+- Biaya = 42 + (400 × 0,05) + (400 × 0,06) = 42 + 20 + 24 = **Rp86 juta** (Rp17.200 per eksemplar).
+- Harga jual = 86 × 1,4 = **Rp120,4 juta**.
+</Toggle>
+
+**Tingkat 2.** Hitung ulang overhead pesanan **H-101** dan **K-102** dengan **tarif departemen** (metode bertahap). H-101 memakai 60 jam mesin roasting dan 100 jam TKL pengemasan; K-102 memakai 35 jam mesin roasting dan 25 jam TKL pengemasan. Bandingkan dengan tarif tunggal, dan jelaskan kenapa hasilnya berbeda.
+
+<Toggle title="Pembahasan tingkat 2">
+- H-101: 60 × 0,518 + 100 × 0,10767 = 31,08 + 10,77 = **41,85** (tarif tunggal 49,5). Total biaya **233,05**, laba kotor 96,95 (29,4%).
+- K-102: 35 × 0,518 + 25 × 0,10767 = 18,13 + 2,69 = **20,82** (tarif tunggal 22,0). Total biaya **134,82**, laba kotor 33,18 (19,8%).
+
+Tarif tunggal memperlakukan setiap jam mesin sama, padahal jam mesin pengemasan jauh lebih murah daripada jam mesin roasting yang memakai gas, mesin mahal, dan jasa QC intensif. H-101 memakai banyak jam mesin pengemasan, sehingga tarif tunggal **membebani terlalu besar**. Selisih Rp7,65 juta pada satu pesanan bisa menentukan menang atau kalah tender. Inilah alasan bergerak ke tarif yang lebih rinci, dan kelak ke *activity-based costing*.
+</Toggle>
+
+**Tingkat 3.** Di akhir 2031, kepala pabrik mengusulkan agar overhead lebih dibebankan 65 dicatat sebagai **pendapatan lain-lain** "karena itu keuntungan efisiensi pabrik". Di sisi lain, untuk 2032, manajer penjualan meminta tarif overhead diturunkan dengan memakai kapasitas **teoretis** 10.000 jam mesin (pabrik berjalan nonstop tanpa perawatan) agar harga penawaran lebih kompetitif. Tanggapi kedua usulan.
+
+<Toggle title="Pembahasan tingkat 3">
+**Usulan 1:** Overhead lebih dibebankan **bukan pendapatan**. Ia menandakan biaya produk selama tahun itu dihitung terlalu tinggi, sehingga koreksinya mengurangi HPP (dan persediaan jika material). Mencatatnya sebagai pendapatan lain-lain akan melebih-sajikan laba kotor dan pendapatan lain-lain secara bersamaan, serta menyesatkan analisis margin. Analisis lebih lanjut perlu memisahkan apakah selisih berasal dari **efisiensi pengeluaran** atau dari **volume** di atas anggaran.
+
+**Usulan 2:** Kapasitas teoretis tidak realistis karena mengabaikan perawatan, pergantian produk, dan libur. Tarif menjadi 4.400 ÷ 10.000 = Rp440.000 per jam, sehingga produk dibebani terlalu kecil dan overhead **kurang dibebankan** dalam jumlah besar di akhir tahun. Untuk penetapan harga, penawaran bisa saja kompetitif, tetapi berisiko menjual di bawah biaya penuh secara sistematis. Untuk laporan keuangan, PSAK 202 mengharuskan alokasi overhead tetap pada **kapasitas normal**. Alternatif yang lebih baik: memakai **kapasitas praktis** untuk keputusan internal sambil melaporkan biaya kapasitas menganggur secara terpisah, sehingga manajemen melihat biaya kapasitas yang tidak terpakai.
+</Toggle>
+
+## Benang merah
+
+Biaya pesanan cocok jika setiap pesanan berbeda. Tetapi sebagian besar produksi pabrik roasting adalah kopi merek sendiri yang **seragam**, mengalir terus dari roasting ke pengemasan sepanjang bulan, dan selalu ada kopi yang setengah jadi di akhir periode. Lanjutkan ke [[biaya-proses]].

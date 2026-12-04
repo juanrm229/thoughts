@@ -1,0 +1,286 @@
+---
+title: "Excel untuk Akuntan"
+icon: 📊
+subject: akuntansi
+module: akt-3
+order: 19
+part: d
+summary: "Spreadsheet sebagai alat kerja profesional, bukan kalkulator besar. Catatan ini menelusuri sejarah dari VisiCalc dan Lotus 1-2-3 sampai array dinamis, lalu belajar dari kesalahan spreadsheet terkenal (Reinhart-Rogoff, London Whale, data COVID Inggris). Isinya: prinsip membangun model yang andal, fungsi inti untuk akuntan (SUMIFS, XLOOKUP, IFS, ROUNDDOWN, EOMONTH, FILTER, LET), tujuh kasus kerja PT Kopi Senja Nusantara (umur piutang dan kerugian kredit ekspektasian, rekonsiliasi bank otomatis, PPh 21 TER dan Pasal 17, jadwal penyusutan, amortisasi pinjaman, uji Benford, analisis skenario dan Solver), tabel pivot dan Power Query, serta cara mengaudit spreadsheet."
+tags: [lanjutan, excel, spreadsheet, SUMIFS, XLOOKUP, pivot table, Power Query, model keuangan, umur piutang, rekonsiliasi bank, PMT, penyusutan, Benford, Solver, goal seek, audit spreadsheet]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1979, label: 'Dan Bricklin dan Bob Frankston merilis VisiCalc untuk Apple II, aplikasi spreadsheet elektronik pertama' }
+  - { year: 1983, label: 'Lotus 1-2-3 menjadi aplikasi andalan IBM PC' }
+  - { year: 1985, label: 'Microsoft Excel dirilis untuk Macintosh (Windows pada 1987)' }
+  - { year: 2012, label: 'Kerugian "London Whale" JPMorgan; model risikonya mengandung kesalahan rumus spreadsheet' }
+  - { year: 2013, label: 'Mahasiswa Thomas Herndon menemukan kesalahan rentang sel dalam studi Reinhart-Rogoff tentang utang dan pertumbuhan' }
+  - { year: 2019, label: 'XLOOKUP dan array dinamis (FILTER, UNIQUE, SORT) hadir di Excel' }
+  - { year: 2020, label: 'Sekitar 16.000 kasus COVID-19 di Inggris sempat tidak tercatat karena batas baris format XLS lama' }
+sources:
+  - { title: 'Financial Modeling', author: 'Simon Benninga' }
+  - { title: 'FAST Standard for financial modelling', author: 'FAST Standard Organisation' }
+  - { title: 'Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff', author: 'Thomas Herndon, Michael Ash & Robert Pollin', year: 2013 }
+  - { title: 'Report of JPMorgan Chase & Co. Management Task Force Regarding 2012 CIO Losses', author: 'JPMorgan Chase', year: 2013 }
+  - { title: 'Dokumentasi fungsi Microsoft Excel', author: 'Microsoft Support' }
+cards:
+  - q: Apa tiga bagian model spreadsheet yang baik?
+    a: '**Input** (asumsi, ditandai jelas dan hanya diketik di satu tempat), **perhitungan** (rumus, tanpa angka tertanam), dan **output** (laporan dan grafik). Ditambah **sel cek** yang menunjukkan apakah model seimbang.'
+  - q: Bagaimana XLOOKUP mencari tarif dari tabel lapisan (misalnya TER)?
+    a: 'Pakai kolom **batas bawah** lapisan dan match mode **-1** (cocok persis atau nilai lebih kecil berikutnya): `XLOOKUP(bruto, batas_bawah, tarif, , -1)`.'
+  - q: Bagaimana membulatkan PKP ke bawah ribuan rupiah di Excel?
+    a: '`ROUNDDOWN(PKP, -3)`. Angka negatif pada argumen kedua membulatkan di kiri koma: -3 berarti ribuan.'
+  - q: Fungsi apa untuk cicilan pinjaman tetap?
+    a: '`PMT(bunga_per_periode, jumlah_periode, -pokok)`. `IPMT` dan `PPMT` memisahkan bagian bunga dan pokok untuk periode tertentu.'
+  - q: Kenapa angka tertanam (hardcode) di dalam rumus berbahaya?
+    a: 'Tidak terlihat, tidak ikut berubah saat asumsi diperbarui, dan sulit diaudit. Tarif PPN 11/12 atau 22% yang diketik di ratusan rumus akan menjadi ratusan kesalahan ketika aturan berubah.'
+  - q: Kapan memakai Power Query alih-alih rumus?
+    a: 'Untuk **membersihkan dan menggabungkan data** berulang (mutasi bank CSV setiap bulan, ekspor ERP): langkahnya direkam dan cukup di-refresh, sehingga tidak perlu menyalin-tempel manual.'
+feynman: Jelaskan kepada atasanmu kenapa model anggaran yang "sudah benar tahun lalu" perlu dibangun ulang dengan struktur input-perhitungan-output dan sel cek, walaupun hasil angkanya sama.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membangun model spreadsheet dengan struktur **input–perhitungan–output** dan **sel cek**.
+- Memakai fungsi inti akuntan: **SUMIFS, XLOOKUP, IFS, ROUNDDOWN, EOMONTH, PMT, FILTER, LET**.
+- Menyelesaikan tugas rutin: **umur piutang**, **rekonsiliasi bank**, **PPh 21**, **penyusutan**, **amortisasi pinjaman**.
+- Memakai **tabel pivot**, **Power Query**, **Goal Seek**, dan **Solver**.
+- **Mengaudit** spreadsheet dan mengenali risikonya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kebijakan ekonomi beberapa negara pernah dipengaruhi studi yang ternyata salah memilih rentang sel. Seberapa sering kesalahan spreadsheet terjadi?
+2. Untuk mencari tarif TER dari bruto Rp6.272.400, perlukah menulis IF bersarang 40 lapis?
+3. Rekonsiliasi bank 1.200 transaksi per bulan: dicentang manual atau ada cara lain?
+</Callout>
+
+<Callout icon="ℹ️" color="gray" title="Catatan pemisah argumen">
+Rumus di catatan ini memakai koma sebagai pemisah argumen (pengaturan regional Inggris/AS). Pada Excel dengan pengaturan regional Indonesia, pemisah argumen adalah **titik koma** (`;`) dan pemisah desimal adalah koma. Contoh: `=ROUND(A1,2)` ditulis `=ROUND(A1;2)`.
+</Callout>
+
+## 📜 Asal-usul: kertas kerja yang menghitung sendiri
+
+Akuntan sudah lama bekerja dengan **kertas kerja** bergaris yang lebar (*spread sheet*), seperti yang kita pakai di Level 1 ([[kertas-kerja]]). Setiap perubahan satu angka berarti menghapus dan menghitung ulang seluruh kolom. Pada 1978, **Dan Bricklin**, mahasiswa Harvard Business School, membayangkan kalkulator di layar yang menghitung ulang otomatis. Bersama **Bob Frankston**, ia merilis **VisiCalc** (1979) untuk Apple II. Banyak orang membeli komputer seharga ribuan dolar hanya untuk menjalankan VisiCalc: aplikasi pertama yang menjual perangkat kerasnya.
+
+**Lotus 1-2-3** (1983) mendominasi era IBM PC, lalu **Excel** (1985 untuk Mac, 1987 untuk Windows) mengambil alih dan menjadi alat kerja universal keuangan. Excel terus berkembang: tabel pivot (1993), Power Query dan Power Pivot (2010-an), **array dinamis** dan **XLOOKUP** (2019), LAMBDA, hingga Python di Excel.
+
+Kekuatan spreadsheet, siapa pun bisa membangun model, juga kelemahannya. Pada **2013**, mahasiswa pascasarjana **Thomas Herndon** mencoba mereplikasi studi terkenal Reinhart dan Rogoff tentang utang publik dan pertumbuhan, yang dikutip politisi untuk membenarkan penghematan anggaran. Ia menemukan rumus rata-rata yang **tidak mencakup lima negara** karena rentang sel salah, di samping masalah metodologi lain. Pada **2012**, laporan internal JPMorgan atas kerugian sekitar USD6 miliar ("London Whale") menyebut model risiko berbasis spreadsheet yang disalin-tempel manual dan mengandung kesalahan rumus. Pada **2020**, otoritas kesehatan Inggris sempat kehilangan sekitar 16.000 kasus COVID-19 karena data disimpan dalam format XLS lama yang terbatas sekitar 65.000 baris.
+
+Jawaban "Tebak dulu" nomor 1: berbagai studi audit spreadsheet menemukan **sebagian besar** spreadsheet operasional yang diperiksa mengandung setidaknya satu kesalahan. Bukan karena penggunanya ceroboh, melainkan karena spreadsheet mudah diubah dan jarang diuji seperti perangkat lunak.
+
+## Prinsip model yang andal
+
+| Prinsip | Praktik |
+|---|---|
+| **Pisahkan input, perhitungan, output** | Lembar *Asumsi* (tarif PPN, PPh, kurs, harga), lembar *Hitung*, lembar *Laporan* |
+| **Input hanya di satu tempat** | Tarif PPh badan 22% diketik sekali di sel bernama `Tarif_PPh`, dirujuk di mana-mana |
+| **Tanpa angka tertanam** | Tulis `=B5*Tarif_PPh`, bukan `=B5*0.22` |
+| **Satu rumus per baris** | Rumus konsisten di sepanjang baris; pengecualian ditandai |
+| **Format pembeda** | Input berwarna biru atau berlatar kuning; rumus hitam; tautan ke lembar lain hijau |
+| **Tabel terstruktur** | Ctrl+T membuat tabel yang meluas otomatis; rumus memakai nama kolom (`Piutang[Saldo]`) |
+| **Sel cek** | Neraca seimbang? Total subbuku besar = buku besar? Cek menampilkan "OK" atau selisih |
+| **Dokumentasi** | Lembar *Catatan*: tujuan, sumber data, asumsi, versi, penyusun, peninjau |
+
+Jawaban pertanyaan Feynman: model yang hasilnya benar hari ini belum tentu benar besok. Struktur yang jelas membuat asumsi mudah diperbarui (misalnya tarif berubah), kesalahan mudah ditemukan, dan model dapat ditinjau orang lain atau auditor tanpa bergantung pada penyusunnya. Sel cek memberi peringatan dini; tanpa itu, kesalahan baru ketahuan saat angka sudah dipakai mengambil keputusan.
+
+## Fungsi inti
+
+| Kebutuhan | Fungsi | Contoh |
+|---|---|---|
+| Jumlah bersyarat | `SUMIFS`, `COUNTIFS`, `AVERAGEIFS` | Total penjualan kedai Sunter bulan Maret |
+| Mencari | `XLOOKUP` (atau `INDEX`+`MATCH`) | Tarif TER, nama pelanggan dari kode |
+| Logika | `IF`, `IFS`, `IFERROR`, `AND`, `OR` | Kategori umur piutang |
+| Pembulatan | `ROUND`, `ROUNDDOWN`, `ROUNDUP`, `MROUND` | PKP dibulatkan ke bawah ribuan |
+| Tanggal | `EOMONTH`, `EDATE`, `YEARFRAC`, `NETWORKDAYS` | Akhir bulan, bulan penyusutan, jatuh tempo |
+| Teks | `TRIM`, `LEFT`, `TEXT`, `TEXTJOIN`, `VALUE` | Membersihkan nomor NPWP, mengambil digit pertama |
+| Array dinamis | `FILTER`, `UNIQUE`, `SORT`, `SEQUENCE` | Daftar faktur yang lewat 90 hari |
+| Keuangan | `PMT`, `IPMT`, `PPMT`, `NPV`, `XNPV`, `IRR`, `SLN`, `DDB` | Cicilan pinjaman, penyusutan |
+| Keterbacaan | `LET`, `LAMBDA` | Memberi nama pada bagian rumus panjang |
+
+## Kasus 1: umur piutang dan kerugian kredit ekspektasian
+
+Tabel `Piutang` berisi kolom Pelanggan, NoFaktur, TglJatuhTempo, Saldo. Sel `TglLaporan` = 31/12/2032. Tabel `Matriks` berisi kolom BatasHari (0, 1, 31, 61, 91), Kategori, dan TarifECL (lihat [[piutang-dan-kerugian-kredit]]).
+
+```text
+HariLewat   =MAX(0, TglLaporan - [@TglJatuhTempo])
+Kategori    =XLOOKUP([@HariLewat], Matriks[BatasHari], Matriks[Kategori], , -1)
+TarifECL    =XLOOKUP([@HariLewat], Matriks[BatasHari], Matriks[TarifECL], , -1)
+ECL         =ROUND([@Saldo] * [@TarifECL], 0)
+```
+
+Ringkasan per kategori dengan `SUMIFS(Piutang[Saldo], Piutang[Kategori], "61-90 hari")` atau tabel pivot. Sel cek: `=SUM(Piutang[Saldo]) - Saldo_BukuBesar` harus nol.
+
+## Kasus 2: rekonsiliasi bank otomatis
+
+Data: tabel `Buku` (kas di buku besar) dan tabel `Bank` (mutasi dari Power Query), masing-masing dengan kolom Tanggal, Referensi, Jumlah.
+
+```text
+Di tabel Buku:
+AdaDiBank   =COUNTIFS(Bank[Referensi], [@Referensi], Bank[Jumlah], [@Jumlah]) > 0
+
+Di tabel Bank:
+AdaDiBuku   =COUNTIFS(Buku[Referensi], [@Referensi], Buku[Jumlah], [@Jumlah]) > 0
+
+Daftar setoran dalam perjalanan / cek beredar:
+=FILTER(Buku, Buku[AdaDiBank] = FALSE)
+
+Daftar biaya bank, bunga, transfer yang belum dicatat:
+=FILTER(Bank, Bank[AdaDiBuku] = FALSE)
+```
+
+Jawaban "Tebak dulu" nomor 3: dengan pencocokan otomatis, sebagian besar dari 1.200 transaksi cocok sendiri; akuntan hanya menangani pengecualian. Untuk transaksi tanpa referensi yang sama, cocokkan berdasarkan jumlah dan selisih tanggal (misalnya maksimal 3 hari), lalu tinjau manual. Prinsip rekonsiliasinya tetap sama dengan [[rekonsiliasi-bank]].
+
+## Kasus 3: PPh 21 TER dan Pasal 17
+
+Tabel `TER_A` berisi BatasBawah dan Tarif untuk kategori A (lengkap dari lampiran PP 58/2023).
+
+```text
+Tarif TER bulanan:
+=XLOOKUP(Bruto, TER_A[BatasBawah], TER_A[Tarif], , -1)
+
+PPh 21 bulanan:
+=ROUNDDOWN(Bruto * TarifTER, 0)
+```
+
+Jawaban "Tebak dulu" nomor 2: **tidak perlu** IF bersarang. XLOOKUP dengan match mode `-1` mencari batas bawah terbesar yang tidak melebihi bruto. Untuk Bayu dari [[pph-21-dan-penggajian]], bruto 6.272.400 jatuh di batas bawah 5.950.001 → 0,75%.
+
+PPh setahun dengan tarif progresif Pasal 17 dapat dihitung dengan teknik **selisih tarif**:
+
+```text
+PKP         =ROUNDDOWN(Neto - PTKP, -3)
+PPh setahun =SUMPRODUCT((PKP > {0;60000000;250000000;500000000;5000000000})
+                       * (PKP - {0;60000000;250000000;500000000;5000000000})
+                       * {0.05;0.10;0.10;0.05;0.05})
+```
+
+Logikanya: setiap rupiah di atas batas lapisan dikenai **tambahan** tarif (5%, lalu +10% menjadi 15%, +10% menjadi 25%, +5% menjadi 30%, +5% menjadi 35%). Uji dengan Rina (PKP 148.346.000): 5% × 148.346.000 + 10% × 88.346.000 = 7.417.300 + 8.834.600 = **16.251.900**, sama dengan perhitungan manual. Dalam model nyata, batas dan tarif disimpan di tabel input, bukan konstanta dalam rumus.
+
+## Kasus 4: jadwal penyusutan
+
+Mesin roasting Rp1.200 juta, dibeli 1 Juli 2032.
+
+```text
+Komersial, garis lurus 10 tahun, setahun:   =SLN(1200, 0, 10)          → 120
+Komersial 2032 (6 bulan):                  =SLN(1200, 0, 10) * 6/12    → 60
+Saldo menurun ganda tahun ke-n (setahun):  =DDB(1200, 0, 10, n)
+Fiskal saldo menurun 25% tahun 2032:       =1200 * 25% * 6/12           → 150
+Fiskal tahun berikutnya:                   =NilaiSisaFiskalAwal * 25%
+```
+
+Fungsi `DB` Excel memakai tarif yang dihitung sendiri dari nilai sisa, sehingga untuk penyusutan fiskal Indonesia (tarif tetap 25%, 12,5%, dan seterusnya, dengan sisa disusutkan sekaligus di tahun terakhir) lebih aman membangun jadwal sendiri. Kolom selisih komersial–fiskal langsung menjadi input pajak tangguhan ([[pph-badan-dan-rekonsiliasi-fiskal]]).
+
+## Kasus 5: amortisasi pinjaman
+
+Pinjaman investasi Rp1.200 juta, bunga 12% setahun, cicilan bulanan tetap 36 kali.
+
+```text
+Cicilan          =PMT(12%/12, 36, -1200)          → 39,86 juta per bulan
+Bunga bulan ke-n =IPMT(12%/12, n, 36, -1200)       → bulan 1: 12,00
+Pokok bulan ke-n =PPMT(12%/12, n, 36, -1200)       → bulan 1: 27,86
+Sisa pokok       =Sisa_sebelumnya - Pokok
+```
+
+Total bunga = 36 × 39,86 − 1.200 ≈ **235 juta**. Jadwal ini menjadi dasar pemisahan utang jangka pendek (pokok 12 bulan ke depan) dan jangka panjang di neraca, serta beban bunga dengan metode suku bunga efektif ([[obligasi-dan-suku-bunga-efektif]]).
+
+## Kasus 6: uji Benford
+
+```text
+DigitPertama  =VALUE(LEFT(TEXT(ABS([@Jumlah]), "0"), 1))
+Diharapkan(d) =LOG10(1 + 1/d)
+Aktual(d)     =COUNTIFS(Faktur[DigitPertama], d) / COUNT(Faktur[DigitPertama])
+Selisih       =Aktual - Diharapkan
+```
+
+Tampilkan sebagai grafik kolom berdampingan; digit yang melonjak (seperti digit 4 di [[fraud-dan-akuntansi-forensik]]) menjadi titik awal penelusuran. Saring dulu jumlah di bawah, misalnya, Rp10.000 agar uji tidak terdistorsi.
+
+## Kasus 7: skenario, Goal Seek, dan Solver
+
+- **Goal Seek** (Data → What-If Analysis): berapa cangkir per bulan agar laba kedai baru Rp30 juta? Set sel laba = 30.000.000 dengan mengubah sel volume (bandingkan dengan [[analisis-biaya-volume-laba]]).
+- **Data Table** dua arah: laba pada kombinasi harga jual dan volume, untuk analisis sensitivitas.
+- **Scenario Manager** atau tabel skenario sendiri: pesimis, dasar, optimis untuk anggaran ([[penganggaran]]).
+- **Solver**: bauran produk dengan kendala jam mesin. Variabel: kg *house blend*, *single origin*, *drip bag*; tujuan: maksimalkan total margin kontribusi; kendala: total jam mesin ≤ 1.500, setiap produk ≤ permintaan, ≥ kontrak minimum. Solver akan menemukan solusi yang sama dengan pengurutan margin per jam di [[biaya-relevan-dan-keputusan-jangka-pendek]], dan tetap bekerja ketika ada lebih dari satu kendala, kasus yang tidak bisa diselesaikan dengan pengurutan sederhana.
+
+## Tabel pivot dan Power Query
+
+**Tabel pivot** merangkum ribuan baris dalam hitungan detik: penjualan per kedai per bulan, beban per pusat biaya, umur piutang per pelanggan. Aturan: sumber data berbentuk tabel rapi (satu baris satu transaksi, satu kolom satu atribut, tanpa baris total di tengah), lalu refresh setiap data diperbarui.
+
+**Power Query** (Data → Get Data) merekam langkah membersihkan data: menghapus baris judul mutasi bank, memisahkan kolom, mengubah teks menjadi tanggal, menggabungkan file 12 bulan dari satu folder, *unpivot* anggaran yang tersusun melebar. Bulan depan, cukup letakkan file baru dan klik **Refresh**. Untuk model yang lebih besar, **Power Pivot** dan model data menghubungkan beberapa tabel (penjualan, data induk produk, kalender) seperti basis data kecil, dan menjadi jembatan ke Power BI.
+
+## Mengaudit spreadsheet
+
+| Alat/teknik | Gunanya |
+|---|---|
+| **Trace Precedents/Dependents** (Formulas) | Melihat sel mana yang memengaruhi atau dipengaruhi |
+| **Evaluate Formula** | Menjalankan rumus langkah demi langkah |
+| **Show Formulas** (Ctrl+`) | Melihat semua rumus sekaligus untuk menemukan rumus yang tidak konsisten atau angka tertanam |
+| **Go To Special** → Constants | Menemukan angka yang diketik di area perhitungan |
+| **Sel cek dan total silang** | Total baris = total kolom; subbuku besar = buku besar |
+| **Uji dengan angka sederhana** | Masukkan input yang hasilnya diketahui (misalnya kasus Rina) |
+| **Proteksi dan versi** | Kunci sel rumus, simpan versi bertanggal, catat perubahan |
+
+Spreadsheet yang dipakai untuk angka laporan keuangan (misalnya perhitungan pajak tangguhan, imbalan kerja, alokasi) disebut **end-user computing** dan semestinya diperlakukan sebagai bagian pengendalian internal: ada pemilik, peninjau, dan pengendalian perubahan ([[pengendalian-internal-dan-coso]]).
+
+<Recall q="Kenapa referensi absolut ($A$1) dan F4 penting dalam model akuntansi?">
+Saat rumus disalin, referensi relatif bergeser. Sel asumsi (tarif pajak, kurs, tanggal laporan) harus tetap ditunjuk walaupun rumus disalin ke ribuan baris, sehingga memakai referensi absolut (`$B$2`, tekan F4 untuk mengubahnya) atau, lebih baik, **nama sel** (`Tarif_PPh`) dan referensi tabel terstruktur yang tidak bergeser.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Tes Excel sering menjadi bagian rekrutmen staf akuntansi, FP&A, dan audit: VLOOKUP/XLOOKUP, SUMIFS, pivot, dan pembulatan.
+- Analis FP&A membangun model anggaran dan proyeksi; auditor memakai Excel dan alat analitik untuk menguji populasi data; staf pajak membuat rekonsiliasi fiskal dan kertas kerja PPh/PPN.
+- Excel kini berdampingan dengan **Power BI**, **SQL**, dan **Python**; namun konsep data rapi, pencarian, agregasi, dan sel cek berlaku di semua alat.
+- Pintasan yang paling sering dipakai: Ctrl+T (tabel), Ctrl+Shift+L (filter), Alt+= (jumlah otomatis), F4 (referensi absolut), F2 (edit sel), Ctrl+[ (ke sel sumber).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengetik angka tertanam di rumus (`*0.22`, `*11/12`).
+- Rentang `SUM` yang tidak ikut meluas saat baris ditambahkan (gunakan tabel terstruktur).
+- Memakai `VLOOKUP` dengan pencocokan perkiraan pada data yang tidak diurutkan, atau lupa argumen pencocokan persis.
+- Pembulatan yang tidak konsisten sehingga total tidak sama dengan jumlah rinciannya.
+- Menyalin-tempel nilai dari sistem setiap bulan tanpa jejak sumber (gunakan Power Query).
+- Tidak ada sel cek, tidak ada peninjau.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tulis rumus untuk: (a) total penjualan kedai "KD-SNT" bulan Maret 2032 dari tabel `Jual` (kolom Kedai, Tanggal, Jumlah); (b) PKP dibulatkan ke bawah ribuan dari sel `Neto` dan `PTKP`; (c) tanggal akhir bulan dari sel `Tgl`.
+
+<Toggle title="Pembahasan tingkat 1">
+```text
+(a) =SUMIFS(Jual[Jumlah], Jual[Kedai], "KD-SNT",
+            Jual[Tanggal], ">=" & DATE(2032,3,1),
+            Jual[Tanggal], "<=" & DATE(2032,3,31))
+(b) =ROUNDDOWN(MAX(0, Neto - PTKP), -3)
+(c) =EOMONTH(Tgl, 0)
+```
+Pada (b), `MAX(0, ...)` mencegah PKP negatif untuk pegawai berpenghasilan di bawah PTKP.
+</Toggle>
+
+**Tingkat 2.** Buat rumus PPN keluaran untuk tabel `Faktur` dengan kolom Harga dan JenisBarang ("Mewah" atau "Umum"), dengan tarif PPN di sel bernama `Tarif_PPN` (12%). Lalu rumus total PPN bulan Oktober dari kolom Tanggal.
+
+<Toggle title="Pembahasan tingkat 2">
+```text
+PPN  =ROUND(IF([@JenisBarang] = "Mewah",
+               [@Harga],
+               [@Harga] * 11/12) * Tarif_PPN, 0)
+
+Total Oktober:
+=SUMIFS(Faktur[PPN], Faktur[Tanggal], ">=" & DATE(2032,10,1),
+                     Faktur[Tanggal], "<=" & EOMONTH(DATE(2032,10,1), 0))
+```
+Lebih baik lagi, simpan pengali DPP (11/12) di sel input bernama `Pengali_DPP` agar mudah diubah jika ketentuan berubah ([[ppn-dan-faktur-pajak]]).
+</Toggle>
+
+**Tingkat 3.** Kamu mewarisi model anggaran kedai dari pendahulu. Saat ditinjau: (i) baris pendapatan Mei memakai rumus `=C10*1.05`, bulan lain `=C10*(1+Tumbuh)`; (ii) total biaya memakai `=SUM(C15:C28)` padahal baris biaya sekarang sampai C30; (iii) tarif PBJT 10% diketik di 12 rumus; (iv) laba bulan Desember diketik manual karena "rumusnya error"; (v) tidak ada cek bahwa total 12 bulan sama dengan kolom total tahunan. Jelaskan risiko masing-masing dan cara memperbaikinya.
+
+<Toggle title="Pembahasan tingkat 3">
+- (i) **Rumus tidak konsisten** dengan angka tertanam: jika asumsi pertumbuhan diubah, Mei tidak ikut. Perbaikan: samakan rumus sepanjang baris; jika Mei memang berbeda, buat baris asumsi per bulan.
+- (ii) **Rentang tidak lengkap**: dua baris biaya tidak terjumlah, laba terlalu tinggi. Perbaikan: ubah data menjadi tabel terstruktur atau gunakan rentang yang mencakup baris total dengan pemeriksaan; tambahkan cek total.
+- (iii) **Angka tertanam ganda**: perubahan tarif perda harus dicari di 12 tempat. Perbaikan: satu sel input `Tarif_PBJT`.
+- (iv) **Nilai menimpa rumus**: Desember tidak lagi mengikuti asumsi dan menyembunyikan error asli. Perbaikan: telusuri penyebab error (misalnya pembagian dengan nol, rujukan terhapus), kembalikan rumus.
+- (v) **Tanpa sel cek**: kesalahan seperti (ii) lolos. Perbaikan: sel cek `=SUM(Bulan) - Total` dan ringkasan "Semua cek OK" di lembar output.
+
+Dokumentasikan perubahan di lembar catatan dan minta rekan meninjau sebelum anggaran dipakai.
+</Toggle>
+
+## Benang merah
+
+Kamu kini punya hampir semua alat Level 3: biaya dan keputusan, pajak, pengendalian dan audit, sistem, dan spreadsheet. Saatnya memakai semuanya sekaligus dalam satu proyek nyata: PT KSN membangun roastery kedua. Lanjutkan ke [[studi-kasus-roastery-kedua]].

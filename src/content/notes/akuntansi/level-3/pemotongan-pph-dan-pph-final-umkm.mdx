@@ -1,0 +1,248 @@
+---
+title: "Pemotongan PPh & PPh Final UMKM"
+icon: ✂️
+subject: akuntansi
+module: akt-3
+order: 11
+part: b
+summary: "Keluarga pemotongan dan pemungutan PPh di luar gaji, dari dua sisi: saat PT Kopi Senja Nusantara membayar (memotong) dan saat dibayar (dipotong). Isinya: PPh 23 atas jasa, sewa, bunga, dan royalti; PPh 4 ayat (2) final atas sewa tanah dan bangunan, jasa konstruksi, dan dividen; PPh 22 impor dan pemungut tertentu; PPh 26 dan perjanjian penghindaran pajak berganda; gross up; bukti potong unifikasi dan SPT Masa; jurnal untuk setiap kasus; serta rezim PPh final 0,5% UMKM (PP 55/2022), siapa yang boleh memakainya, batas waktu, dan perbandingannya dengan tarif umum."
+tags: [lanjutan, perpajakan, PPh 23, PPh 4 ayat 2, PPh 22, PPh 26, P3B, tax treaty, gross up, bukti potong, kredit pajak, UMKM, PP 55/2022, PPh final, jasa konstruksi]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1983, label: 'UU PPh mengatur PPh Pasal 22, 23, dan 26' }
+  - { year: 2013, label: 'PP 46/2013: PPh final 1% dari omzet untuk usaha dengan peredaran bruto sampai Rp4,8 miliar' }
+  - { year: 2018, label: 'PP 23/2018: tarif UMKM turun menjadi 0,5% dengan batas waktu' }
+  - { year: 2022, label: 'PP 55/2022: bagian omzet sampai Rp500 juta setahun bagi UMKM orang pribadi tidak dikenai pajak; bukti potong unifikasi berlaku nasional' }
+  - { year: 2025, label: 'Bukti potong dan SPT Masa dibuat di Coretax' }
+sources:
+  - { title: 'UU 7/1983 tentang Pajak Penghasilan beserta perubahannya, terakhir UU 7/2021 (HPP)', author: 'Republik Indonesia' }
+  - { title: 'PP 55/2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan', author: 'Republik Indonesia', year: 2022 }
+  - { title: 'PP 34/2017 tentang PPh atas Penghasilan dari Persewaan Tanah dan/atau Bangunan', author: 'Republik Indonesia', year: 2017 }
+  - { title: 'PP 9/2022 tentang PPh atas Penghasilan dari Usaha Jasa Konstruksi', author: 'Republik Indonesia', year: 2022 }
+  - { title: 'PMK 141/2015 tentang Jenis Jasa Lain sebagaimana dimaksud dalam Pasal 23 UU PPh', author: 'Kementerian Keuangan', year: 2015 }
+cards:
+  - q: Berapa tarif PPh 23?
+    a: '**15%** atas dividen (yang menjadi objek), bunga, royalti, dan hadiah; **2%** atas sewa harta selain tanah dan bangunan serta jasa tertentu. Tarif lebih tinggi 100% jika penerima tidak memiliki NPWP.'
+  - q: Apa perbedaan PPh final dan tidak final?
+    a: 'PPh **final** melunasi pajak atas penghasilan itu (tidak digabung dengan penghasilan lain di SPT dan tidak dapat dikreditkan). PPh **tidak final** (misalnya PPh 23, 22) menjadi **kredit pajak** yang mengurangi PPh terutang setahun.'
+  - q: Berapa PPh 4 ayat (2) atas sewa tanah dan/atau bangunan?
+    a: '**10% final** dari jumlah bruto nilai sewa, dipotong penyewa yang merupakan pemotong (badan) atau dibayar sendiri oleh pemilik.'
+  - q: Bagaimana PPh 26 dapat diturunkan sesuai P3B?
+    a: 'Penerima luar negeri menyerahkan **Surat Keterangan Domisili** (formulir DGT) yang memenuhi syarat dan bukan penyalahgunaan perjanjian; pemotong lalu memakai tarif dalam **P3B**, bukan 20%.'
+  - q: Apa syarat utama memakai PPh final UMKM 0,5% (PP 55/2022)?
+    a: 'Peredaran bruto **tidak melebihi Rp4,8 miliar** setahun, bukan jasa sehubungan dengan pekerjaan bebas, dan masih dalam **jangka waktu** (orang pribadi 7 tahun; koperasi, CV, firma, perseroan perorangan 4 tahun; PT 3 tahun). Orang pribadi: omzet sampai Rp500 juta setahun tidak dikenai pajak.'
+  - q: Bagaimana rumus gross up untuk pemotongan dengan tarif tunggal?
+    a: '**Bruto = Neto ÷ (1 − tarif)**. Pajak = bruto × tarif.'
+feynman: Jelaskan kepada pemilik CV servis mesin kenapa PT KSN membayar tagihan mereka Rp200.000 kurang dari nilai faktur, dan kenapa itu bukan kerugian bagi CV tersebut.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan jenis dan tarif PPh potong/pungut untuk setiap pembayaran: **PPh 23, 4 ayat (2), 22, 26**.
+- Membuat jurnal dari sisi **pemotong** dan sisi **yang dipotong** (kredit pajak).
+- Menerapkan **P3B** dan menghitung **gross up**.
+- Menjelaskan alur **bukti potong** dan SPT Masa PPh Unifikasi.
+- Menghitung PPh final **UMKM 0,5%** dan membandingkannya dengan tarif umum.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN menyewa ruko dari perorangan dan menyewa mobil boks dari perusahaan rental. Apakah tarif pajaknya sama?
+2. Hotel memotong PPh 23 Rp1 juta dari pembayaran jasa servis kepada PT KSN. Apakah uang Rp1 juta itu hilang?
+3. Warung kopi milik Ibu Sari beromzet Rp720 juta setahun. Berapa pajaknya menurut PP 55/2022?
+</Callout>
+
+## 📜 Asal-usul: memungut di sumber, menyederhanakan untuk yang kecil
+
+Sejak UU PPh 1983, Indonesia mengandalkan pemotongan dan pemungutan di sumber: pembayar yang lebih mudah diawasi (perusahaan, instansi pemerintah, importir) memotong pajak penerima. Hasilnya, sebagian besar penerimaan PPh nonmigas berasal dari pemotongan, bukan setoran sukarela. Tarif dan objeknya berkali-kali diubah, dan sejak **2022** hampir semua bukti potong PPh selain PPh 21 disatukan dalam **bukti potong unifikasi** dan satu SPT Masa.
+
+Untuk usaha kecil, pembukuan lengkap sering terlalu mahal. **PP 46/2013** menawarkan jalan pintas: bayar **1% dari omzet**, final, tanpa menghitung laba. Kritiknya: usaha dengan margin tipis membayar pajak tinggi relatif terhadap labanya, dan usaha tidak terdorong membuat pembukuan. **PP 23/2018** menurunkan tarif menjadi **0,5%** dan memberi **batas waktu**, agar UMKM "naik kelas" ke pembukuan. **PP 55/2022** menambahkan fasilitas: omzet orang pribadi sampai **Rp500 juta** setahun tidak dikenai pajak.
+
+## Peta pemotongan selain PPh 21
+
+| Pajak | Objek utama | Tarif | Sifat |
+|---|---|---|---|
+| **PPh 23** | Dividen (yang menjadi objek), bunga, royalti, hadiah | 15% | Tidak final |
+| | Sewa harta selain tanah/bangunan; jasa teknik, manajemen, konsultan, dan jasa lain (PMK 141/2015) | 2% | Tidak final |
+| **PPh 4 ayat (2)** | Sewa tanah dan/atau bangunan | 10% | **Final** |
+| | Jasa konstruksi (PP 9/2022) | 1,75%–6% sesuai kualifikasi | **Final** |
+| | Bunga deposito dan tabungan | 20% | **Final** |
+| | Dividen kepada orang pribadi dalam negeri | 10% (dikecualikan jika diinvestasikan kembali di Indonesia sesuai syarat) | **Final** |
+| | Usaha UMKM (PP 55/2022) | 0,5% | **Final** |
+| **PPh 22** | Impor (dipungut DJBC) | 2,5% dengan API, 7,5% tanpa API, 10% barang tertentu | Tidak final |
+| | Pembelian oleh instansi pemerintah dan BUMN tertentu | 1,5% | Tidak final |
+| **PPh 26** | Penghasilan kepada wajib pajak luar negeri (dividen, bunga, royalti, jasa) | 20% atau tarif P3B | Final bagi penerima |
+
+Dasar pemotongan PPh 23 dan 4 ayat (2) adalah jumlah **bruto tidak termasuk PPN**. Jawaban "Tebak dulu" nomor 1: **berbeda**. Sewa ruko (bangunan) dikenai **PPh 4 ayat (2) 10% final**; sewa mobil boks (harta selain tanah/bangunan) dikenai **PPh 23 2%**.
+
+## Sisi pemotong: PT KSN membayar
+
+### 1. Sewa ruko kedai Bandung
+
+Januari 2032, PT KSN membayar sewa ruko dari pemilik perorangan untuk **2 tahun** sebesar **Rp240 juta**.
+
+<Jurnal date="2 Jan 2032" title="Sewa ruko 2 tahun (Rp juta)" rows={[['Aset hak guna', 240, 0], ['Utang PPh 4 ayat (2)', 0, 24], ['Kas', 0, 216]]} note="Sewa 2 tahun dibayar di muka diakui sebagai aset hak guna (PSAK 116, lihat catatan sewa) tanpa liabilitas sewa karena tidak ada pembayaran masa depan. Pajak 10% dipotong dari seluruh nilai sewa saat dibayar." />
+
+Pemilik ruko menerima Rp216 juta dan bukti potong; pajaknya **lunas** (final). Jika kontrak menyebut "harga sewa bersih Rp240 juta untuk pemilik", PT KSN harus melakukan gross up (bagian akhir).
+
+### 2. Jasa servis mesin dari CV
+
+CV Teknik Jaya (PKP) menagih jasa servis mesin roasting **Rp10.000.000** + PPN.
+
+| Rp | |
+|---|---|
+| Nilai jasa (DPP) | 10.000.000 |
+| PPN: 12% × 11/12 × 10.000.000 | 1.100.000 |
+| PPh 23: 2% × 10.000.000 | (200.000) |
+| **Dibayar ke CV** | **10.900.000** |
+
+<Jurnal date="Feb 2032" title="Servis mesin (Rp)" rows={[['Beban pemeliharaan', 10000000, 0], ['PPN masukan', 1100000, 0], ['Utang PPh 23', 0, 200000], ['Kas', 0, 10900000]]} />
+
+Jawaban pertanyaan Feynman: Rp200.000 itu **bukan potongan harga**. PT KSN menyetorkannya ke negara atas nama CV Teknik Jaya dan memberi **bukti potong**. CV mengkreditkannya saat menghitung PPh badan setahun: jika PPh terutangnya Rp50 juta dan sudah dipotong pihak lain Rp8 juta, CV hanya perlu membayar sisanya. Pemotongan hanyalah **cicilan pajak di muka** yang dibayarkan melalui pelanggan.
+
+### 3. Renovasi kedai Makassar (jasa konstruksi)
+
+Kontraktor berkualifikasi **kecil** dengan sertifikat badan usaha merenovasi kedai senilai **Rp300 juta** + PPN Rp33 juta. Tarif PP 9/2022 untuk pelaksana konstruksi kualifikasi kecil bersertifikat: **1,75%** (tanpa sertifikat 4%, kualifikasi menengah/besar 2,65%; konsultansi 3,5% atau 6%).
+
+<Jurnal date="Mei 2032" title="Renovasi kedai (Rp juta)" rows={[['Aset tetap: renovasi bangunan sewa', 300, 0], ['PPN masukan', 33, 0], ['Utang PPh 4 ayat (2)', 0, 5.25], ['Kas', 0, 327.75]]} />
+
+### 4. Bunga pinjaman dari pemegang saham
+
+PT Senja Holding (pemegang saham badan dalam negeri) memberi pinjaman kepada PT KSN; bunga setahun **Rp400 juta**. PPh 23 15% = **Rp60 juta**. (Bunga kepada **bank** tidak dipotong.) Perhatikan juga **batas rasio utang terhadap modal** 4:1 (PMK 169/2015): bunga atas utang yang melampaui rasio itu tidak dapat dikurangkan, dan bunga kepada pihak berelasi harus wajar sesuai prinsip **kewajaran dan kelaziman usaha** (*arm's length*).
+
+### 5. Royalti ke luar negeri dan P3B
+
+PT KSN memakai lisensi perangkat lunak profil sangrai dari **RoastLab B.V.** (fiktif, Belanda), royalti **Rp500 juta** setahun.
+
+- Tanpa P3B: PPh 26 = 20% × 500 = **Rp100 juta**.
+- Dengan P3B: jika RoastLab menyerahkan **Surat Keterangan Domisili** yang sah dan perjanjian antara Indonesia dan negara itu menetapkan tarif royalti lebih rendah (misalnya **10%**), PPh 26 = **Rp50 juta**. Syaratnya: penerima adalah **pemilik manfaat** (*beneficial owner*), bukan perusahaan perantara yang didirikan hanya untuk menikmati perjanjian (*treaty shopping*).
+- Atas pemanfaatan barang kena pajak tidak berwujud dari luar negeri, PT KSN juga **menyetor sendiri PPN** dan dapat mengkreditkannya sebagai pajak masukan ([[ppn-dan-faktur-pajak]]).
+
+## Sisi yang dipotong: PT KSN dibayar
+
+Hotel Bintang Samudra membayar jasa servis mesin espresso kepada PT KSN: **Rp50 juta** + PPN Rp5,5 juta, dipotong PPh 23 2% = **Rp1 juta**.
+
+<Jurnal date="Mar 2032" title="Penerimaan jasa servis (Rp juta)" rows={[['Kas', 54.5, 0], ['PPh 23 dibayar di muka', 1, 0], ['Pendapatan jasa servis', 0, 50], ['PPN keluaran', 0, 5.5]]} note="PPh 23 dibayar di muka adalah aset (kredit pajak) yang mengurangi PPh badan terutang di akhir tahun." />
+
+Jawaban "Tebak dulu" nomor 2: uang itu **tidak hilang**, asalkan PT KSN **memperoleh bukti potong** dan bukti potong itu tercatat atas NPWP PT KSN. Tim pajak perlu merekonsiliasi setiap bulan: daftar pelanggan yang memotong vs bukti potong yang sudah diterima (di Coretax bukti potong yang dibuat pemotong langsung terlihat oleh pihak yang dipotong). Tanpa bukti potong, kredit pajak ditolak dan Rp1 juta itu menjadi biaya.
+
+Hal yang sama berlaku untuk **PPh 22 impor** yang dibayar saat mengimpor biji kopi atau mesin, dan PPh 22 yang dipungut **BUMN** atau instansi pemerintah ketika membeli dari PT KSN: semuanya kredit pajak.
+
+<Recall q="Apa perbedaan perlakuan PPh 23 dibayar di muka dan PPh 4 ayat (2) yang dipotong pihak lain atas pendapatan PT KSN?">
+PPh 23 **tidak final**: menjadi kredit pajak (aset) yang mengurangi PPh badan terutang. PPh 4 ayat (2) **final** (misalnya jika PT KSN menyewakan sebagian gudangnya): pajak itu melunasi kewajiban atas penghasilan tersebut, dicatat sebagai **beban pajak final** atau pengurang pendapatan, tidak dapat dikreditkan, dan penghasilannya dikeluarkan dari perhitungan PPh badan tarif umum (koreksi fiskal negatif), beserta biaya terkaitnya (koreksi positif).
+</Recall>
+
+## Gross up
+
+Jika kontrak menyatakan penerima mendapat jumlah **bersih**, pajak harus dihitung dari bruto yang "dinaikkan":
+
+> **Bruto = Neto ÷ (1 − tarif)**
+
+RoastLab meminta menerima bersih Rp500 juta, tarif P3B 10%:
+- Bruto = 500 ÷ 0,90 = **Rp555,56 juta**
+- PPh 26 = 10% × 555,56 = **Rp55,56 juta**
+- Beban royalti di laporan laba rugi = **555,56**
+
+Jika PT KSN membayar Rp500 juta dan "menanggung" pajak Rp50 juta tanpa gross up, pajak yang ditanggung itu menjadi biaya yang **tidak dapat dikurangkan**; dengan gross up, seluruh bruto dapat dikurangkan sebagai beban royalti (sepanjang wajar).
+
+## Bukti potong dan pelaporan
+
+| Langkah | Kapan |
+|---|---|
+| Buat **bukti potong unifikasi** (PPh 23, 26, 4 ayat (2), 22, 15) di Coretax | Saat pembayaran atau saat terutang (akhir bulan jika lebih awal dicatat sebagai utang) |
+| Setor dengan kode billing | Tanggal 15 bulan berikutnya |
+| Lapor **SPT Masa PPh Unifikasi** | Tanggal 20 bulan berikutnya |
+| Berikan bukti potong kepada penerima | Tersedia otomatis bagi penerima di Coretax |
+
+Utang PPh di neraca akhir bulan harus sama dengan total bukti potong masa itu; rekonsiliasi buku besar dengan SPT Masa adalah pekerjaan rutin tim pajak.
+
+## PPh final UMKM (PP 55/2022)
+
+| Ketentuan | Isi (gambaran umum, cek perubahan terbaru) |
+|---|---|
+| Siapa | Orang pribadi, koperasi, CV, firma, BUMDes, perseroan perorangan, PT dengan peredaran bruto **sampai Rp4,8 miliar** setahun |
+| Dikecualikan | Penghasilan dari jasa pekerjaan bebas (dokter, notaris, akuntan, konsultan, pengacara, artis), penghasilan yang sudah dikenai PPh final lain, dan beberapa jenis lain |
+| Tarif | **0,5%** dari peredaran bruto bulanan, **final** |
+| Fasilitas orang pribadi | Bagian peredaran bruto **sampai Rp500 juta** setahun tidak dikenai pajak |
+| Jangka waktu | Orang pribadi **7 tahun**; koperasi, CV, firma, BUMDes, perseroan perorangan **4 tahun**; PT **3 tahun**. Batas waktu untuk orang pribadi beberapa kali menjadi bahan kebijakan perpanjangan; selalu cek aturan terbaru |
+| Pilihan | Boleh memilih keluar dan memakai tarif umum (pembukuan atau norma penghitungan) |
+| Pembayaran | Disetor sendiri, atau **dipotong/dipungut** oleh pembeli yang merupakan pemotong jika wajib pajak memiliki surat keterangan UMKM |
+
+### Kasus: warung kopi Ibu Sari
+
+Ibu Sari (orang pribadi, K/2) menjalankan warung kopi dengan omzet **Rp60 juta** setiap bulan, Rp720 juta setahun.
+
+| Bulan | Omzet kumulatif | Bagian kena pajak | PPh final 0,5% |
+|---|---|---|---|
+| Januari–Agustus | 480 juta | 0 | 0 |
+| September | 540 juta | 40 juta | 200.000 |
+| Oktober–Desember | 720 juta | 60 juta per bulan | 300.000 per bulan |
+| **Setahun** | | **220 juta** | **Rp1.100.000** |
+
+Jawaban "Tebak dulu" nomor 3: **Rp1,1 juta**, yaitu 0,5% × (720 − 500) juta.
+
+**Apakah lebih murah daripada tarif umum?** Misalkan margin laba bersih warung 10%: laba Rp72 juta. Dengan pembukuan: PKP = 72 − PTKP 67,5 = 4,5 juta → PPh 5% = **Rp225.000**. Untuk usaha bermargin tipis, tarif umum justru lebih murah; untuk usaha bermargin tebal (misalnya margin 40%, laba Rp288 juta), tarif umum menghasilkan PPh sekitar Rp21,6 juta, jauh di atas Rp1,1 juta. Pilihan tergantung margin dan kesiapan pembukuan.
+
+### Kasus: pemasok UMKM
+
+CV Kemas Kreatif (memiliki surat keterangan PP 55/2022) menagih jasa desain kemasan **Rp20 juta**. Alih-alih PPh 23 2% (Rp400.000), PT KSN memotong **PPh final 0,5%** = **Rp100.000**. Tanpa surat keterangan yang valid, PT KSN wajib memotong PPh 23 biasa; tim pembelian perlu meminta dan mengarsipkan dokumen itu.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tim AP (utang usaha)** menerapkan kode pajak saat memproses tagihan vendor: jenis PPh, tarif, dan status vendor (NPWP, surat keterangan UMKM, P3B).
+- **Tax analyst** merekonsiliasi utang PPh di buku besar dengan SPT Masa, dan kredit pajak (PPh 22, 23 dibayar di muka) dengan bukti potong yang diterima.
+- Pembayaran ke luar negeri memerlukan kajian **P3B**, pemilik manfaat, dan *transfer pricing* bila pihak berelasi.
+- Banyak pelaku UMKM kopi (kedai rumahan, roaster kecil) memakai PPh final 0,5%; konsultan membantu memilih kapan beralih ke pembukuan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memotong PPh 23 dari nilai **termasuk PPN**.
+- Memotong PPh 23 2% atas sewa **bangunan** (seharusnya PPh 4 ayat (2) 10%).
+- Memotong PPh dari bunga yang dibayar kepada **bank**.
+- Tidak menagih atau mengarsipkan **bukti potong** dari pelanggan, sehingga kredit pajak hilang.
+- Memakai tarif P3B tanpa surat keterangan domisili yang sah.
+- Menganggap PPh final UMKM selalu lebih murah.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan jenis PPh dan tarif: (a) sewa gudang dari PT Logistik; (b) jasa *cleaning service* kedai; (c) bunga deposito yang diterima PT KSN; (d) dividen dari PT KSN kepada PT Senja Holding; (e) jasa konsultan IT dari Singapura.
+
+<Toggle title="Pembahasan tingkat 1">
+- (a) PPh 4 ayat (2) 10% final (sewa bangunan), dipotong PT KSN.
+- (b) PPh 23 2% (jasa kebersihan termasuk jasa lain).
+- (c) PPh 4 ayat (2) 20% final, dipotong bank; bunga dikeluarkan dari PPh badan tarif umum.
+- (d) Dividen antarbadan dalam negeri **bukan objek** PPh (sejak UU Cipta Kerja), tidak dipotong.
+- (e) PPh 26 20% atau tarif P3B Indonesia–Singapura; untuk jasa, P3B umumnya hanya memberi Indonesia hak memajaki jika ada bentuk usaha tetap, sehingga dengan surat keterangan domisili yang sah pemotongan dapat menjadi 0%. PPN atas pemanfaatan jasa dari luar negeri disetor sendiri.
+</Toggle>
+
+**Tingkat 2.** Buat jurnal PT KSN: (a) membayar sewa mobil boks Rp15 juta + PPN ke perusahaan rental PKP; (b) menjual biji kopi Rp200 juta + PPN ke hotel BUMN yang menjadi pemungut PPN dan PPh 22 (1,5%).
+
+<Toggle title="Pembahasan tingkat 2">
+(a) PPN = 12% × 11/12 × 15 = 1,65; PPh 23 = 2% × 15 = 0,30.
+
+<Jurnal title="Sewa mobil boks (Rp juta)" rows={[['Beban sewa kendaraan', 15, 0], ['PPN masukan', 1.65, 0], ['Utang PPh 23', 0, 0.3], ['Kas', 0, 16.35]]} />
+
+(b) PPN 22 dipungut dan disetor BUMN; PPh 22 = 1,5% × 200 = 3.
+
+<Jurnal title="Penjualan ke BUMN (Rp juta)" rows={[['Kas', 197, 0], ['PPh 22 dibayar di muka', 3, 0], ['Penjualan', 0, 200]]} note="PT KSN tetap membuat faktur pajak dengan keterangan PPN dipungut oleh pemungut; tidak ada PPN keluaran yang disetor PT KSN." />
+</Toggle>
+
+**Tingkat 3.** Adik pendiri PT KSN ingin membuka roastery kecil di Malang (orang pribadi), proyeksi omzet tahun pertama Rp1,2 miliar dengan margin laba bersih 25%, dan tahun ketiga Rp4 miliar dengan margin 20%. Bandingkan PPh final UMKM dengan tarif umum (status K/1), lalu berikan rekomendasi termasuk pertimbangan nonpajak.
+
+<Toggle title="Pembahasan tingkat 3">
+**Tahun 1:**
+- Final: 0,5% × (1.200 − 500) = **Rp3,5 juta**.
+- Umum: laba 300; PKP = 300 − 63 = 237 → 5% × 60 + 15% × 177 = 3 + 26,55 = **Rp29,55 juta**.
+
+**Tahun 3:**
+- Final: 0,5% × (4.000 − 500) = **Rp17,5 juta**.
+- Umum: laba 800; PKP = 737 → 3 + 15% × 190 + 25% × 250 + 30% × 237 = 3 + 28,5 + 62,5 + 71,1 = **Rp165,1 juta**.
+
+PPh final jauh lebih murah selama jangka waktunya. **Pertimbangan lain:**
+- Omzet Rp4 miliar mendekati batas **Rp4,8 miliar**; melewati batas berarti tarif umum mulai tahun berikutnya, dan menjadi **PKP** (wajib memungut PPN), yang memengaruhi harga jual.
+- Tetap buat **pembukuan** sederhana sejak awal: diperlukan untuk bank, investor, dan transisi saat jangka waktu habis.
+- Jika bisnis akan tumbuh dan menerima investor, mendirikan **PT** sejak awal memberi tanggung jawab terbatas, tetapi jangka waktu UMKM PT hanya 3 tahun dan laba PT dikenai PPh badan (dengan fasilitas Pasal 31E).
+</Toggle>
+
+## Benang merah
+
+PPh menyentuh penghasilan. Ada satu pajak lain yang menempel di hampir setiap faktur penjualan dan pembelian PT KSN, dipungut di setiap tahap rantai pasok, dan sering membuat arus kas perusahaan tertahan: Pajak Pertambahan Nilai. Lanjutkan ke [[ppn-dan-faktur-pajak]].

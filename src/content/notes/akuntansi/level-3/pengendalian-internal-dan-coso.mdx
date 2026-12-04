@@ -1,0 +1,231 @@
+---
+title: "Pengendalian Internal & COSO"
+icon: 🛡️
+subject: akuntansi
+module: akt-3
+order: 14
+part: c
+summary: "Pengendalian internal sebagai sistem, bukan sekadar daftar aturan. Catatan ini menelusuri sejarah dari skandal McKesson & Robbins, FCPA, Komisi Treadway, hingga COSO 2013 dan Sarbanes-Oxley, lalu membahas 5 komponen dan 17 prinsip COSO, penilaian risiko dengan matriks dampak-kemungkinan, jenis pengendalian (preventif, detektif, manual, otomatis, kunci), matriks risiko dan pengendalian untuk siklus pendapatan, pengadaan, persediaan, dan kas kedai PT Kopi Senja Nusantara, pengendalian umum TI, model tiga lini, pengujian pengendalian, serta cara menilai tingkat keparahan defisiensi."
+tags: [lanjutan, pengendalian internal, COSO, 17 prinsip, penilaian risiko, risk control matrix, segregation of duties, ITGC, three lines model, SOX, ICOFR, defisiensi, material weakness, SPIP]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1938, label: 'Skandal McKesson & Robbins: persediaan fiktif sekitar USD19 juta, memicu standar audit tentang pengendalian dan observasi persediaan' }
+  - { year: 1977, label: 'Foreign Corrupt Practices Act (AS) mewajibkan perusahaan publik memelihara pengendalian akuntansi internal' }
+  - { year: 1985, label: 'Komisi Treadway dibentuk untuk meneliti kecurangan pelaporan keuangan; disponsori lima organisasi yang kemudian dikenal sebagai COSO' }
+  - { year: 1992, label: 'COSO menerbitkan Internal Control: Integrated Framework' }
+  - { year: 2002, label: 'Sarbanes-Oxley Act: Section 404 mewajibkan penilaian dan atestasi pengendalian internal atas pelaporan keuangan' }
+  - { year: 2008, label: 'PP 60/2008 tentang Sistem Pengendalian Intern Pemerintah (SPIP) mengadopsi kerangka COSO' }
+  - { year: 2013, label: 'COSO memperbarui kerangka: 17 prinsip dan perhatian lebih pada teknologi' }
+  - { year: 2020, label: 'IIA memperkenalkan Three Lines Model' }
+sources:
+  - { title: 'Internal Control: Integrated Framework', author: 'COSO', year: 2013 }
+  - { title: 'Report of the National Commission on Fraudulent Financial Reporting', author: 'Treadway Commission', year: 1987 }
+  - { title: "The IIA's Three Lines Model", author: 'The Institute of Internal Auditors', year: 2020 }
+  - { title: 'PP 60/2008 tentang Sistem Pengendalian Intern Pemerintah', author: 'Republik Indonesia', year: 2008 }
+  - { title: 'Auditing and Assurance Services', author: 'Arens, Elder, Beasley & Hogan', note: 'Bab internal control and COSO; bab audit siklus transaksi.' }
+cards:
+  - q: Apa tiga tujuan pengendalian internal menurut COSO?
+    a: 'Tujuan **operasi** (efektif dan efisien), **pelaporan** (andal, tepat waktu, transparan), dan **kepatuhan** (terhadap hukum dan peraturan).'
+  - q: Sebutkan lima komponen COSO.
+    a: '**Lingkungan pengendalian**, **penilaian risiko**, **aktivitas pengendalian**, **informasi dan komunikasi**, **aktivitas pemantauan**.'
+  - q: Apa beda pengendalian preventif dan detektif?
+    a: '**Preventif** mencegah kesalahan atau kecurangan terjadi (otorisasi, pemisahan tugas, validasi input). **Detektif** menemukan setelah terjadi (rekonsiliasi, reviu, stock opname). Sistem yang baik memadukan keduanya.'
+  - q: Apa itu pengendalian umum TI (ITGC)?
+    a: 'Pengendalian atas **lingkungan** TI yang menopang semua aplikasi: **akses** (siapa boleh masuk dan melakukan apa), **manajemen perubahan** (program diubah dengan uji dan persetujuan), **operasi komputer** (backup, penjadwalan, insiden), dan pengembangan sistem.'
+  - q: Apa urutan tingkat keparahan defisiensi pengendalian?
+    a: '**Defisiensi** → **defisiensi signifikan** → **kelemahan material** (ada kemungkinan wajar salah saji material tidak dicegah atau dideteksi tepat waktu).'
+  - q: Apa tiga lini dalam Three Lines Model?
+    a: 'Lini **pertama**: manajemen operasional yang memiliki dan mengelola risiko. Lini **kedua**: fungsi risiko, kepatuhan, kontroler yang memberi keahlian dan pemantauan. Lini **ketiga**: audit internal yang memberi asurans independen kepada dewan.'
+feynman: Jelaskan kepada pemilik PT KSN kenapa menambah lebih banyak tanda tangan persetujuan tidak otomatis membuat pengendalian lebih kuat.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **sejarah** pengendalian internal dan kerangka **COSO 2013** (5 komponen, 17 prinsip).
+- Melakukan **penilaian risiko** dan menyusun **matriks risiko dan pengendalian** untuk siklus bisnis.
+- Membedakan jenis pengendalian: **preventif/detektif**, **manual/otomatis**, **kunci**, dan **ITGC**.
+- Menjelaskan **model tiga lini** dan cara menguji pengendalian.
+- Menilai tingkat keparahan **defisiensi** pengendalian.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN mewajibkan tiga tanda tangan untuk setiap pembayaran di atas Rp5 juta. Apakah itu menjamin tidak ada pembayaran fiktif?
+2. Di level 1 kita belajar pemisahan tugas. Di perusahaan dengan ERP, siapa yang sebenarnya "memisahkan" tugas?
+3. Satu dari 40 sampel faktur pembelian ternyata dibayar tanpa pencocokan tiga arah. Seriuskah?
+</Callout>
+
+## 📜 Asal-usul: dari persediaan fiktif ke Section 404
+
+Pada **1938**, publik Amerika terkejut: **McKesson & Robbins**, perusahaan farmasi besar, ternyata mencatat persediaan dan piutang fiktif sekitar **USD19 juta** dari gudang di Kanada yang tidak pernah ada. Presiden direkturnya, yang memakai nama samaran F. Donald Coster, ternyata penipu berulang bernama Philip Musica. Auditor hanya memeriksa dokumen, tidak pernah melihat gudang. Skandal ini memaksa profesi mewajibkan **observasi persediaan** dan **konfirmasi piutang**, dan pada **1949** AICPA mendefinisikan pengendalian internal secara resmi.
+
+Empat dekade kemudian, skandal suap perusahaan Amerika di luar negeri melahirkan **Foreign Corrupt Practices Act 1977**, yang mewajibkan perusahaan publik memelihara pengendalian akuntansi internal yang memadai. Gelombang kecurangan laporan keuangan di awal 1980-an mendorong pembentukan **Komisi Treadway** (1985), yang disponsori lima organisasi profesi: AICPA, AAA, IIA, FEI, dan IMA. Kelima sponsor itu, **Committee of Sponsoring Organizations (COSO)**, menerbitkan **Internal Control: Integrated Framework** pada **1992**, yang menjadi bahasa bersama dunia.
+
+Setelah runtuhnya Enron dan WorldCom, **Sarbanes-Oxley Act 2002** Section 404 mewajibkan manajemen perusahaan publik AS menilai efektivitas **pengendalian internal atas pelaporan keuangan** (ICOFR) dan auditor memberi pendapat atasnya. Indonesia mengadopsi COSO untuk pemerintahan melalui **SPIP (PP 60/2008)**, dan untuk BUMN serta emiten melalui ketentuan tata kelola. COSO memperbarui kerangkanya pada **2013** dengan **17 prinsip**.
+
+## Definisi dan batasan
+
+COSO mendefinisikan pengendalian internal sebagai **proses** yang dijalankan dewan, manajemen, dan personel lain, dirancang untuk memberi **keyakinan memadai** atas pencapaian tujuan **operasi**, **pelaporan**, dan **kepatuhan**.
+
+Kata kuncinya **keyakinan memadai**, bukan mutlak. Batasan bawaan:
+- **Pertimbangan manusia** bisa keliru; kelelahan dan salah paham terjadi.
+- **Kolusi**: dua orang yang bersekongkol dapat menembus pemisahan tugas.
+- **Pengabaian oleh manajemen** (*management override*): direksi bisa memerintahkan pengecualian.
+- **Biaya vs manfaat**: pengendalian yang biayanya melebihi risiko yang dikurangi tidak layak.
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Tiga tanda tangan tidak berguna jika penanda tangan tidak memeriksa dokumen pendukung (tanda tangan "stempel karet"), jika ketiganya bersekongkol, atau jika direktur mengabaikan prosedur. Lebih banyak tanda tangan juga dapat menciptakan **tanggung jawab yang kabur** ("pasti sudah diperiksa yang lain"). Inilah jawaban pertanyaan Feynman: kekuatan pengendalian ditentukan oleh **ketepatan desain terhadap risiko** dan **konsistensi pelaksanaannya**, bukan banyaknya langkah.
+
+## Lima komponen dan 17 prinsip
+
+| Komponen | Prinsip |
+|---|---|
+| **1. Lingkungan pengendalian** | (1) Komitmen pada integritas dan nilai etika; (2) dewan independen mengawasi; (3) struktur, wewenang, dan tanggung jawab; (4) komitmen pada kompetensi; (5) akuntabilitas |
+| **2. Penilaian risiko** | (6) Tujuan yang jelas; (7) identifikasi dan analisis risiko; (8) mempertimbangkan potensi **kecurangan**; (9) mengidentifikasi perubahan signifikan |
+| **3. Aktivitas pengendalian** | (10) Memilih dan mengembangkan aktivitas pengendalian; (11) pengendalian umum atas **teknologi**; (12) diterapkan melalui kebijakan dan prosedur |
+| **4. Informasi dan komunikasi** | (13) Informasi yang relevan dan berkualitas; (14) komunikasi internal; (15) komunikasi eksternal |
+| **5. Aktivitas pemantauan** | (16) Evaluasi berkelanjutan dan terpisah; (17) mengevaluasi dan mengomunikasikan defisiensi |
+
+Kelima komponen saling terkait. Lingkungan pengendalian adalah **fondasi** (*tone at the top*): prosedur secanggih apa pun gagal jika direksi memberi contoh mengabaikannya.
+
+## Penilaian risiko
+
+Risiko dinilai dari **kemungkinan** dan **dampak**. Contoh peta risiko PT KSN:
+
+| Risiko | Kemungkinan | Dampak | Prioritas |
+|---|---|---|---|
+| Kas penjualan kedai tidak disetor (*skimming*) | Tinggi | Sedang | **Tinggi** |
+| Pemasok fiktif atau pembayaran ganda | Sedang | Tinggi | **Tinggi** |
+| Persediaan biji kopi hilang atau rusak di gudang | Sedang | Tinggi | **Tinggi** |
+| Pendapatan B2B dicatat di periode yang salah (pisah batas) | Sedang | Sedang | Sedang |
+| Kesalahan tarif PPh dan PPN di sistem | Sedang | Sedang | Sedang |
+| Perubahan harga di ERP tanpa otorisasi | Rendah | Tinggi | Sedang |
+| Kesalahan perhitungan imbalan kerja | Rendah | Sedang | Rendah |
+
+Respons terhadap risiko: **menerima**, **menghindari**, **mengurangi** (dengan pengendalian), atau **mengalihkan** (asuransi, maklun). Prinsip 8 menuntut manajemen secara eksplisit memikirkan **kecurangan**: insentif, peluang, dan rasionalisasi di setiap proses ([[fraud-dan-akuntansi-forensik]]).
+
+## Jenis pengendalian
+
+| Dimensi | Jenis | Contoh di PT KSN |
+|---|---|---|
+| Waktu | **Preventif** | ERP menolak pembayaran tanpa pesanan pembelian dan penerimaan barang yang cocok |
+| | **Detektif** | Rekonsiliasi bank harian, stock opname bulanan, reviu laporan *void* kasir |
+| Pelaksana | **Manual** | Kepala gudang menandatangani berita acara penerimaan |
+| | **Otomatis** (aplikasi) | Sistem kasir menghitung PBJT otomatis; ERP memblokir harga jual di bawah harga minimum |
+| | **Manual bergantung TI** | Kontroler mereviu laporan umur piutang yang dihasilkan sistem (keandalannya bergantung pada laporan itu) |
+| Kepentingan | **Pengendalian kunci** | Pengendalian yang paling diandalkan untuk mencegah atau mendeteksi salah saji material; inilah yang diuji |
+
+Pengendalian otomatis, sekali dirancang dan diuji dengan benar, berjalan konsisten **selama ITGC efektif**. Pengendalian manual rentan terhadap kelelahan dan pengabaian, tetapi luwes menangani pengecualian.
+
+## Matriks risiko dan pengendalian
+
+Alat kerja utama auditor internal dan tim pengendalian adalah **risk-control matrix** (RCM). Kutipan untuk PT KSN:
+
+| Siklus | Risiko | Pengendalian | Jenis | Asersi |
+|---|---|---|---|---|
+| **Pendapatan B2B** | Penjualan kepada pelanggan dengan risiko kredit tinggi | Batas kredit per pelanggan di ERP; pesanan yang melampaui ditahan dan perlu persetujuan manajer kredit | Preventif, otomatis | Penilaian piutang |
+| | Barang dikirim tetapi tidak ditagih | ERP membuat faktur otomatis dari surat jalan; laporan surat jalan tanpa faktur direviu harian | Preventif + detektif | Kelengkapan |
+| | Pendapatan dicatat sebelum barang diterima pelanggan | Reviu pisah batas surat jalan 5 hari sebelum dan sesudah akhir bulan | Detektif, manual | Pisah batas |
+| **Pengadaan** | Pembayaran kepada pemasok fiktif | Penambahan/perubahan data induk pemasok hanya oleh tim *master data*, dengan verifikasi NPWP dan rekening; pembuat pesanan tidak bisa mengubah data pemasok | Preventif | Keterjadian |
+| | Membayar barang yang tidak diterima atau harga salah | **Pencocokan tiga arah** (PO, penerimaan, faktur) dengan toleransi 1%; selisih memerlukan persetujuan | Preventif, otomatis | Keterjadian, akurasi |
+| | Pembayaran ganda | ERP memblokir nomor faktur pemasok yang sama | Preventif, otomatis | Keterjadian |
+| **Persediaan** | Biji kopi hilang | Gudang terkunci, akses kartu, CCTV; stock opname bulanan oleh tim independen; selisih di atas 0,5% diinvestigasi | Preventif + detektif | Keberadaan |
+| | Persediaan kedaluwarsa tidak diturunkan nilainya | Laporan umur persediaan per lot; reviu NRV kuartalan oleh kontroler | Detektif | Penilaian |
+| **Kas kedai** | Kasir tidak mencatat penjualan atau membatalkan transaksi setelah dibayar | *Void* memerlukan PIN supervisor; laporan *void* dan diskon per kasir direviu harian; pembayaran nontunai didorong; pelanggan diberi struk | Preventif + detektif | Kelengkapan |
+| | Setoran kas kurang | Setoran harian ke bank; rekonsiliasi otomatis POS dengan mutasi bank oleh tim kantor pusat | Detektif | Keberadaan |
+| **Penggajian** | Pegawai fiktif | Data pegawai hanya diubah HR dengan dokumen; payroll diproses oleh tim berbeda; rekonsiliasi daftar gaji dengan absensi | Preventif + detektif | Keterjadian |
+
+### Pemisahan tugas di era ERP
+
+Prinsip dasarnya tetap: pisahkan **otorisasi**, **pencatatan**, **penyimpanan aset**, dan **rekonsiliasi**. Bedanya, di ERP pemisahan diwujudkan melalui **hak akses** (*role*). Jawaban "Tebak dulu" nomor 2: yang memisahkan tugas adalah **desain peran dan hak akses** di sistem, dikelola oleh pemilik proses dan tim TI, dan diuji secara berkala. Peran yang menggabungkan "membuat pemasok" dan "memproses pembayaran" adalah **konflik pemisahan tugas** yang harus dideteksi dengan analisis SoD dan ditangani (diubah atau diberi pengendalian kompensasi, misalnya reviu log perubahan oleh pihak independen).
+
+## Pengendalian umum TI
+
+| Area | Risiko | Contoh pengendalian |
+|---|---|---|
+| **Akses logis** | Pengguna tidak berwenang mengubah data | Akun unik, kata sandi kuat dan autentikasi multifaktor, akses berdasarkan peran, pencabutan akses pegawai keluar di hari terakhir, reviu akses kuartalan |
+| **Manajemen perubahan** | Program diubah tanpa uji, misalnya rumus PPh 21 salah | Permintaan perubahan tertulis, uji di lingkungan terpisah, persetujuan pemilik proses, pemisahan pengembang dan yang memindahkan ke produksi |
+| **Operasi TI** | Data hilang, *batch* gagal | Backup harian dan uji pemulihan, pemantauan *job*, manajemen insiden |
+| **Akses istimewa** | Admin sistem dapat mengubah apa saja | Akun admin dibatasi, aktivitasnya direkam dan direviu |
+
+Jika ITGC lemah, auditor tidak dapat mengandalkan pengendalian otomatis dan laporan sistem, sehingga harus melakukan lebih banyak pengujian substantif ([[sistem-informasi-akuntansi-dan-erp]]).
+
+## Model tiga lini
+
+| Lini | Siapa | Peran |
+|---|---|---|
+| **Pertama** | Manajer operasional: kepala pabrik, manajer kedai, AP/AR | Memiliki risiko, menjalankan pengendalian sehari-hari |
+| **Kedua** | Kontroler, manajemen risiko, kepatuhan, tim pajak | Menetapkan kebijakan, memberi keahlian, memantau |
+| **Ketiga** | **Audit internal** | Memberi asurans **independen** kepada komite audit dan dewan |
+
+Auditor eksternal dan regulator berada **di luar** organisasi. Kunci model ini: audit internal melapor secara fungsional kepada **komite audit**, bukan kepada direktur keuangan yang diauditnya.
+
+## Menguji dan menilai pengendalian
+
+1. **Memahami dan mendokumentasikan**: narasi, bagan alir, RCM.
+2. **Walkthrough**: menelusuri satu transaksi dari awal sampai akhir untuk memastikan desain dipahami dan diterapkan.
+3. **Menguji efektivitas desain**: apakah pengendalian, jika berjalan sesuai rancangan, mampu mencegah atau mendeteksi risiko?
+4. **Menguji efektivitas operasi**: memilih sampel dan memeriksa bukti pelaksanaan (permintaan keterangan, observasi, inspeksi, pelaksanaan ulang). Ukuran sampel bergantung frekuensi: pengendalian harian sering diuji 20–40 sampel, bulanan 2–5, tahunan 1.
+5. **Menilai defisiensi**.
+
+| Tingkat | Arti |
+|---|---|
+| **Defisiensi** | Desain atau operasi pengendalian tidak memungkinkan pencegahan/deteksi salah saji tepat waktu |
+| **Defisiensi signifikan** | Cukup penting untuk mendapat perhatian pihak yang bertanggung jawab atas tata kelola |
+| **Kelemahan material** | Ada **kemungkinan wajar** salah saji **material** tidak dicegah atau dideteksi tepat waktu |
+
+Jawaban "Tebak dulu" nomor 3: **tergantung**. Satu pengecualian dari 40 untuk pengendalian otomatis yang seharusnya tidak pernah gagal menunjukkan ada jalan untuk **mengabaikan sistem**, sehingga perlu diselidiki akar masalahnya. Penilai mempertimbangkan: berapa nilai transaksi yang melewati pengendalian, apakah ada **pengendalian kompensasi** (misalnya reviu bulanan selisih harga), dan berapa salah saji potensial dibandingkan materialitas ([[audit-proses-bukti-dan-opini]]).
+
+<Recall q="Kenapa pengujian pengendalian otomatis cukup satu sampel, sedangkan pengendalian manual harian butuh puluhan?">
+Pengendalian otomatis berjalan dengan logika yang sama untuk setiap transaksi; jika ITGC (terutama manajemen perubahan) efektif dan logikanya tidak berubah, menguji satu kasus untuk setiap kondisi sudah cukup membuktikan pengendalian bekerja sepanjang periode. Pengendalian manual bisa dijalankan berbeda setiap hari oleh orang berbeda, sehingga perlu sampel untuk menyimpulkan konsistensinya.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Auditor internal** dan tim **ICOFR/SOX** di emiten, BUMN, dan anak perusahaan multinasional mendokumentasikan RCM, melakukan *walkthrough*, dan menguji pengendalian setiap tahun.
+- **Konsultan risk advisory** di KAP membantu klien merancang pengendalian, terutama saat implementasi ERP.
+- **BPKP** dan APIP (aparat pengawasan intern pemerintah) menilai maturitas SPIP di kementerian dan pemda.
+- Profesi terkait: **CIA** (Certified Internal Auditor), **CISA** (audit sistem informasi), **QIA** (Qualified Internal Auditor, Indonesia), **CRMP** (manajemen risiko).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menyamakan pengendalian dengan **banyaknya tanda tangan**.
+- Mendesain pengendalian tanpa memetakan **risiko** dan asersi yang ingin dilindungi.
+- Mengabaikan **lingkungan pengendalian**: prosedur kuat, budaya lemah.
+- Mengandalkan laporan sistem tanpa memastikan **ITGC** efektif.
+- Membiarkan konflik **pemisahan tugas** dalam peran ERP karena "timnya kecil" tanpa pengendalian kompensasi.
+- Menganggap satu pengecualian sepele tanpa menyelidiki akar masalahnya.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan pengendalian berikut (preventif/detektif, manual/otomatis): (a) rekonsiliasi bank bulanan; (b) ERP menolak faktur pemasok dengan nomor yang sudah ada; (c) supervisor memasukkan PIN untuk *void*; (d) reviu laporan *void* harian; (e) stock opname.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Detektif, manual (bergantung TI). (b) Preventif, otomatis. (c) Preventif, manual dengan dukungan sistem. (d) Detektif, manual bergantung TI. (e) Detektif, manual.
+</Toggle>
+
+**Tingkat 2.** Di kedai Bandung, satu orang (kepala kedai) membuka toko, menjadi kasir saat ramai, menghitung kas akhir hari, menyetor ke bank, dan mengisi laporan penjualan harian di spreadsheet yang dikirim ke kantor pusat. Identifikasi risikonya dan rancang pengendalian yang realistis untuk kedai kecil dengan lima pegawai.
+
+<Toggle title="Pembahasan tingkat 2">
+**Risiko:** kepala kedai bisa tidak mencatat penjualan tunai, membatalkan transaksi, menyetor kurang, lalu menyesuaikan spreadsheet sehingga tidak terdeteksi (otorisasi, pencatatan, penyimpanan, dan pelaporan di satu tangan).
+
+**Pengendalian realistis:**
+- Laporan penjualan diambil **langsung dari POS** oleh kantor pusat, bukan spreadsheet manual.
+- **Rekonsiliasi otomatis** POS dengan mutasi bank dan laporan penyedia pembayaran digital setiap hari oleh tim kantor pusat (pemisahan tugas jarak jauh).
+- Setiap kasir punya **akun sendiri**; *void* dan diskon butuh PIN dan dilaporkan per kasir; pola *void* dianalisis.
+- Dorong **pembayaran nontunai**; struk wajib dicetak/dikirim; program loyalti mendorong pelanggan meminta struk.
+- **Rasio bahan ke penjualan** (gram kopi, susu per cangkir) dipantau: penjualan tidak tercatat terlihat sebagai pemakaian bahan yang tinggi.
+- **Kunjungan mendadak** dan hitung kas oleh area manager; rotasi dan cuti wajib.
+</Toggle>
+
+**Tingkat 3.** Audit internal menguji pencocokan tiga arah atas 40 sampel pembayaran pemasok 2032 (populasi 6.000 pembayaran, total Rp38 miliar). Ditemukan 2 pembayaran yang dibayar tanpa dokumen penerimaan barang karena seorang staf AP memakai akun manajer yang sedang cuti untuk "menyetujui" pengecualian. Nilai kedua pembayaran Rp45 juta dan Rp12 juta; barangnya ternyata memang diterima. Materialitas laporan keuangan Rp325 juta. Nilai temuan ini.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Tingkat pengecualian** sampel = 2/40 = 5%. Proyeksi kasar ke populasi = 5% × 38.000 = **Rp1,9 miliar** pembayaran yang mungkin melewati pencocokan, di atas materialitas.
+- Barang memang diterima, sehingga **tidak ada salah saji aktual** dalam sampel; tetapi pengendalian **gagal beroperasi**, dan akar masalahnya serius: **berbagi akun** (pelanggaran ITGC akses dan akuntabilitas) memungkinkan siapa pun mengabaikan pengendalian.
+- Apakah ada **pengendalian kompensasi**? Misalnya rekonsiliasi bulanan utang usaha dengan laporan penerimaan barang, atau reviu pembayaran di atas Rp10 juta oleh kontroler. Jika tidak ada atau tidak efektif, ada kemungkinan wajar salah saji material (pembayaran untuk barang yang tidak diterima) tidak terdeteksi.
+
+**Kesimpulan:** minimal **defisiensi signifikan**, berpotensi **kelemahan material** jika tidak ada pengendalian kompensasi. Rekomendasi: larang berbagi akun dan cabut akses saat cuti (delegasi resmi di sistem), reviu semua pengecualian tiga arah tahun berjalan (bukan hanya sampel), tindakan disiplin sesuai kebijakan, dan laporkan ke komite audit.
+</Toggle>
+
+## Benang merah
+
+Pengendalian internal dirancang dan dijalankan manajemen. Tetapi bagaimana pihak luar, misalnya bank yang memberi pinjaman Rp2,8 miliar ([[penganggaran]]) atau calon investor, bisa yakin bahwa laporan keuangan PT KSN wajar? Mereka mengandalkan auditor independen. Lanjutkan ke [[audit-proses-bukti-dan-opini]].

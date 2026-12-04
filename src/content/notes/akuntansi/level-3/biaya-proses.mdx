@@ -1,0 +1,288 @@
+---
+title: "Sistem Biaya Proses, Unit Ekuivalen & Produk Bersama"
+icon: 🔄
+subject: akuntansi
+module: akt-3
+order: 3
+part: a
+summary: "Cara menghitung biaya produk seragam yang mengalir terus-menerus melalui beberapa departemen, seperti kopi sangrai merek sendiri, semen, gula, atau air minum kemasan. Catatan ini membahas unit ekuivalen, laporan biaya produksi lima langkah dengan metode rata-rata tertimbang dan FIFO, biaya yang ditransfer dari departemen sebelumnya, produk rusak normal dan abnormal, serta alokasi biaya bersama untuk produk bersama dan produk sampingan (metode unit fisik, nilai jual pada titik pisah, dan nilai realisasi neto), memakai departemen roasting dan pengemasan PT Kopi Senja Nusantara dan pengolahan buah kopi di Toraja."
+tags: [lanjutan, akuntansi biaya, biaya proses, process costing, unit ekuivalen, laporan biaya produksi, rata-rata tertimbang, FIFO, biaya transfer, produk rusak, produk bersama, produk sampingan, biaya bersama, titik pisah]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1814, label: 'Boston Manufacturing Company di Waltham membangun pabrik tekstil terintegrasi dengan catatan biaya per proses' }
+  - { year: 1860, label: 'Kilang minyak dan pabrik kimia mengembangkan alokasi biaya untuk banyak produk dari satu bahan baku' }
+  - { year: 1920, label: 'Konsep unit ekuivalen menjadi standar di buku teks akuntansi biaya untuk industri berproses' }
+  - { year: 2000, label: 'Sistem MRP dan ERP menghitung biaya proses per pesanan produksi dan per periode secara otomatis' }
+sources:
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab process costing, spoilage, dan joint costs.' }
+  - { title: 'Akuntansi Biaya', author: 'Mulyadi', note: 'Metode harga pokok proses, produk hilang, produk bersama dan sampingan.' }
+  - { title: 'Relevance Lost: The Rise and Fall of Management Accounting', author: 'H. Thomas Johnson & Robert S. Kaplan', year: 1987, note: 'Sejarah pabrik tekstil Waltham.' }
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB', note: 'Alokasi biaya produk bersama dan produk sampingan.' }
+cards:
+  - q: Apa itu unit ekuivalen?
+    a: 'Jumlah unit **selesai** yang setara dengan pekerjaan yang sudah dilakukan atas unit selesai dan unit dalam proses. Contoh: 1.000 kg yang 50% selesai untuk biaya konversi = **500 unit ekuivalen** konversi.'
+  - q: Apa lima langkah laporan biaya produksi?
+    a: '(1) Arus unit fisik, (2) unit ekuivalen per unsur biaya, (3) total biaya yang harus dipertanggungjawabkan, (4) biaya per unit ekuivalen, (5) pembebanan biaya ke unit selesai dan BDP akhir.'
+  - q: Apa beda rata-rata tertimbang dan FIFO dalam biaya proses?
+    a: '**Rata-rata tertimbang** menggabungkan biaya BDP awal dengan biaya periode ini; unit ekuivalen = unit selesai + ekuivalen BDP akhir. **FIFO** memisahkan BDP awal; unit ekuivalen hanya pekerjaan **periode ini** (menyelesaikan BDP awal + unit dimulai dan selesai + ekuivalen BDP akhir), sehingga biaya per unit mencerminkan kinerja periode ini.'
+  - q: Bagaimana perlakuan produk rusak normal dan abnormal?
+    a: '**Normal** (melekat pada proses yang efisien): biayanya dibebankan ke **produk baik**. **Abnormal** (di atas batas normal, dapat dikendalikan): dibebankan sebagai **rugi periode**, tidak ke persediaan.'
+  - q: Apa beda produk bersama dan produk sampingan?
+    a: '**Produk bersama**: beberapa produk dengan nilai jual **signifikan** dari satu proses dan bahan yang sama. **Produk sampingan**: produk dengan nilai jual **relatif kecil**. Biaya bersama dialokasikan ke produk bersama; nilai realisasi neto produk sampingan umumnya **dikurangkan** dari biaya bersama.'
+  - q: Apa kelemahan metode unit fisik dalam alokasi biaya bersama?
+    a: 'Mengabaikan **kemampuan produk menghasilkan pendapatan**, sehingga produk bermutu rendah bisa tampak merugi dan produk bermutu tinggi tampak sangat menguntungkan, padahal keduanya lahir dari proses yang sama dan tidak bisa diproduksi terpisah.'
+feynman: Jelaskan kepada direktur produksi kenapa biaya per kilogram kopi bulan ini berbeda jika dihitung dengan metode rata-rata tertimbang dan FIFO, dan metode mana yang lebih baik untuk menilai kinerja kepala departemen roasting bulan ini.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan kapan memakai **biaya proses** dan konsep **unit ekuivalen**.
+- Menyusun **laporan biaya produksi** dengan metode **rata-rata tertimbang** dan **FIFO**.
+- Menangani **biaya yang ditransfer** dari departemen sebelumnya.
+- Memperlakukan **produk rusak normal dan abnormal**.
+- Mengalokasikan **biaya bersama** ke produk bersama dan memperlakukan **produk sampingan**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Di akhir November ada 3.000 kg biji kopi yang sudah masuk mesin roasting tetapi baru setengah jalan. Apakah biayanya dihitung sama dengan 3.000 kg kopi yang sudah selesai?
+2. 280 kg kopi dalam kemasan bocor terdeteksi saat inspeksi akhir. Siapa yang menanggung biayanya?
+3. Satu proses pengolahan buah kopi menghasilkan biji kualitas 1, biji kualitas 2, dan kulit kopi (*cascara*). Berapa biaya masing-masing?
+</Callout>
+
+## 📜 Asal-usul: pabrik tekstil Waltham dan kilang minyak
+
+Pada **1814**, **Boston Manufacturing Company** membangun pabrik tekstil terintegrasi pertama di Amerika Serikat di Waltham, Massachusetts: kapas mentah masuk di satu ujung, kain jadi keluar di ujung lain, melewati pemintalan, penenunan, dan pewarnaan dalam satu gedung. Karena produknya seragam dan mengalir terus-menerus, mustahil menghitung biaya per "pesanan". Para manajernya mencatat biaya **per proses** dan per periode, lalu membaginya dengan output untuk mendapat biaya per yard kain, dan memakainya untuk membandingkan efisiensi antarpabrik. Johnson dan Kaplan dalam *Relevance Lost* menyebut pabrik-pabrik ini contoh awal akuntansi manajemen modern.
+
+Industri **minyak dan kimia** akhir abad ke-19 menghadapi masalah tambahan: satu barel minyak mentah menghasilkan bensin, minyak tanah, pelumas, dan aspal sekaligus. Biaya kilang adalah **biaya bersama**; tidak ada cara "benar" untuk membaginya, hanya cara yang lebih atau kurang berguna. Di Indonesia, masalah ini dihadapi setiap hari oleh pabrik kelapa sawit (CPO dan inti sawit), pabrik gula (gula dan tetes tebu), dan penggilingan padi (beras dan dedak).
+
+## Pesanan vs proses: perbedaan teknis
+
+| | Biaya pesanan | Biaya proses |
+|---|---|---|
+| Akumulasi biaya | Per pesanan | Per **departemen**, per **periode** |
+| Biaya per unit | Total biaya pesanan ÷ unit pesanan | Biaya departemen ÷ **unit ekuivalen** |
+| Akun BDP | Satu akun dengan buku pembantu per pesanan | **Satu akun BDP per departemen** |
+| Laporan | Kartu harga pokok pesanan | **Laporan biaya produksi** per departemen |
+
+Aliran biaya di pabrik roasting: BBL (biji kopi) masuk di awal departemen **Roasting**, kopi sangrai ditransfer ke departemen **Pengemasan**, kemasan ditambahkan di **akhir** proses pengemasan, lalu barang jadi ke gudang.
+
+<Jurnal date="Nov 2031" title="Aliran biaya proses (ringkas)" rows={[['BDP: Roasting', 1578, 0], ['Persediaan bahan baku, utang gaji, overhead dibebankan', 0, 1578], ['BDP: Pengemasan', 1486.86, 0], ['BDP: Roasting', 0, 1486.86], ['BDP: Pengemasan', 205.68, 0], ['Persediaan kemasan, utang gaji, overhead dibebankan', 0, 205.68], ['Barang jadi', 1689.52, 0], ['BDP: Pengemasan', 0, 1689.52]]} note="Angka berasal dari laporan biaya produksi di bawah (metode rata-rata tertimbang)." />
+
+## Unit ekuivalen
+
+Biaya bahan dan biaya konversi sering ditambahkan pada **titik berbeda** dalam proses. Di departemen Roasting, seluruh biji kopi masuk di **awal** (bahan 100% untuk semua unit yang sudah masuk), sedangkan gas, tenaga kerja, dan overhead mesin terjadi **sepanjang** proses.
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. 3.000 kg yang baru setengah jalan sudah menyerap **seluruh** biaya bahan, tetapi baru **setengah** biaya konversi. Untuk konversi, mereka setara dengan 1.500 kg selesai.
+
+## Departemen Roasting, November 2031
+
+Satuan: **kg biji kopi** (input). Susut sangrai terjadi saat ditransfer ke Pengemasan (lihat di bawah).
+
+| Data | |
+|---|---|
+| BDP awal | 2.000 kg (bahan 100%, konversi 40%); biaya bahan Rp140 juta, konversi Rp6,4 juta |
+| Masuk proses November | 18.000 kg; biaya bahan Rp1.278 juta |
+| Biaya konversi November (TKL + overhead dibebankan) | Rp300 juta |
+| Selesai dan ditransfer ke Pengemasan | 17.000 kg |
+| BDP akhir | 3.000 kg (bahan 100%, konversi 50%) |
+
+### Metode rata-rata tertimbang
+
+**Langkah 1–2: arus unit fisik dan unit ekuivalen**
+
+| | Unit fisik | UE bahan | UE konversi |
+|---|---|---|---|
+| Selesai dan ditransfer | 17.000 | 17.000 | 17.000 |
+| BDP akhir | 3.000 | 3.000 (100%) | 1.500 (50%) |
+| **Total** | **20.000** | **20.000** | **18.500** |
+
+**Langkah 3–4: biaya dan biaya per unit ekuivalen**
+
+| Rp juta | Bahan | Konversi | Total |
+|---|---|---|---|
+| BDP awal | 140,0 | 6,4 | 146,4 |
+| Ditambahkan November | 1.278,0 | 300,0 | 1.578,0 |
+| **Total biaya** | **1.418,0** | **306,4** | **1.724,4** |
+| ÷ Unit ekuivalen | 20.000 | 18.500 | |
+| **Biaya per UE** | **Rp70.900** | **Rp16.562** | **Rp87.462** |
+
+**Langkah 5: pembebanan**
+
+| Rp juta | |
+|---|---|
+| Selesai dan ditransfer: 17.000 × Rp87.462 | **1.486,86** |
+| BDP akhir: bahan 3.000 × 70.900 = 212,70; konversi 1.500 × 16.562 = 24,84 | **237,54** |
+| **Total dipertanggungjawabkan** | **1.724,40** |
+
+### Metode FIFO
+
+FIFO menganggap BDP awal diselesaikan **lebih dulu**, sehingga unit ekuivalen hanya mengukur pekerjaan **November**.
+
+| | Unit fisik | UE bahan | UE konversi |
+|---|---|---|---|
+| Menyelesaikan BDP awal | 2.000 | 0 (bahan sudah 100%) | 1.200 (60% sisanya) |
+| Dimulai dan selesai November | 15.000 | 15.000 | 15.000 |
+| BDP akhir | 3.000 | 3.000 | 1.500 |
+| **Total** | **20.000** | **18.000** | **17.700** |
+
+Biaya per UE (hanya biaya November): bahan 1.278 ÷ 18.000 = **Rp71.000**; konversi 300 ÷ 17.700 = **Rp16.949**.
+
+| Rp juta | |
+|---|---|
+| BDP awal: biaya bulan lalu | 146,40 |
+| Menyelesaikan BDP awal: konversi 1.200 × 16.949 | 20,34 |
+| Dimulai dan selesai: 15.000 × (71.000 + 16.949) | 1.319,24 |
+| **Selesai dan ditransfer** | **1.485,98** |
+| BDP akhir: 3.000 × 71.000 + 1.500 × 16.949 | **238,42** |
+| **Total dipertanggungjawabkan** | **1.724,40** |
+
+### Mana yang lebih baik?
+
+| | Rata-rata tertimbang | FIFO |
+|---|---|---|
+| Biaya per UE | Mencampur biaya bulan lalu dan bulan ini | Murni biaya **bulan ini** |
+| Kemudahan | Lebih sederhana | Lebih rumit |
+| Penilaian kinerja | Kinerja bulan ini tercampur | **Lebih tepat** untuk menilai efisiensi periode berjalan |
+| Selisih hasil | Kecil jika BDP sedikit dan harga stabil | Signifikan jika harga input berubah cepat |
+
+Inilah jawaban pertanyaan Feynman: selisihnya timbul karena 2.000 kg BDP awal membawa biaya Oktober yang sedikit lebih murah. FIFO mengisolasi biaya November, sehingga lebih adil untuk menilai kepala departemen roasting bulan ini, karena ia tidak bertanggung jawab atas biaya bulan lalu. Untuk laporan keuangan, kedua metode diizinkan PSAK 202 asalkan konsisten.
+
+<Recall q="Kenapa UE bahan untuk BDP awal dalam FIFO adalah 0?">
+Bahan ditambahkan di **awal** proses, dan BDP awal sudah 100% menerima bahannya di bulan Oktober. Di November, menyelesaikan unit-unit itu hanya membutuhkan sisa **konversi** (60%), tidak ada bahan tambahan.
+</Recall>
+
+## Departemen Pengemasan: biaya transfer dan produk rusak
+
+Departemen kedua menerima **biaya yang ditransfer** (*transferred-in cost*) dari departemen sebelumnya. Biaya ini diperlakukan seperti bahan yang ditambahkan di **awal** proses: 100% untuk semua unit.
+
+**Perubahan satuan.** Selama roasting, biji kehilangan sekitar 16% bobotnya (air menguap). 17.000 kg biji menjadi **14.280 kg kopi sangrai**. Biaya ditransfer tetap utuh (1.486,86); yang berubah hanya jumlah unitnya, sehingga biaya per kg naik. Susut normal ini adalah bagian biaya produk yang wajar.
+
+**Data Pengemasan November 2031** (satuan: kg kopi sangrai, metode rata-rata tertimbang):
+
+| Data | |
+|---|---|
+| BDP awal | 1.000 kg (transfer 100%, kemasan 0%, konversi 30%); biaya transfer Rp104 juta, konversi Rp1,2 juta |
+| Diterima dari Roasting | 14.280 kg; Rp1.486,86 juta |
+| Kemasan (ditambahkan di **akhir**) | Rp6.000 per kg dikemas |
+| Biaya konversi November | Rp120 juta |
+| Selesai, lolos inspeksi, ke gudang | 14.000 kg |
+| **Rusak normal** (kemasan bocor, terdeteksi saat inspeksi akhir) | 280 kg |
+| BDP akhir | 1.000 kg (transfer 100%, kemasan 0%, konversi 50%) |
+
+| | Unit fisik | UE transfer | UE kemasan | UE konversi |
+|---|---|---|---|---|
+| Selesai baik | 14.000 | 14.000 | 14.000 | 14.000 |
+| Rusak normal (100% selesai) | 280 | 280 | 280 | 280 |
+| BDP akhir | 1.000 | 1.000 | 0 | 500 |
+| **Total** | **15.280** | **15.280** | **14.280** | **14.780** |
+
+| Rp juta | Transfer | Kemasan | Konversi | Total |
+|---|---|---|---|---|
+| BDP awal | 104,00 | 0 | 1,20 | 105,20 |
+| Ditambahkan | 1.486,86 | 85,68 | 120,00 | 1.692,54 |
+| **Total** | **1.590,86** | **85,68** | **121,20** | **1.797,74** |
+| **Biaya per UE** | **Rp104.114** | **Rp6.000** | **Rp8.200** | **Rp118.314** |
+
+| Pembebanan (Rp juta) | |
+|---|---|
+| Produk baik: 14.000 × Rp118.314 | 1.656,40 |
+| Ditambah biaya produk rusak normal: 280 × Rp118.314 | 33,13 |
+| **Ditransfer ke barang jadi** (Rp120.680 per kg) | **1.689,52** |
+| BDP akhir: 1.000 × 104.114 + 500 × 8.200 | **108,21** |
+| **Total** | **1.797,74** |
+
+Jawaban "Tebak dulu" nomor 2: karena kerusakan 280 kg (2% dari yang diinspeksi) berada dalam **batas normal** yang ditetapkan, biayanya **ditanggung produk baik**, sehingga biaya per kg naik dari Rp118.314 menjadi Rp120.680.
+
+### Produk rusak abnormal
+
+Batas normal kemasan bocor adalah 2% dari unit yang lolos inspeksi. Jika bulan itu terjadi kerusakan **700 kg** karena mesin sealer salah setel, maka normal 280 kg dan **abnormal 420 kg**. Biaya abnormal (420 × biaya per UE) dibebankan sebagai **rugi produk rusak abnormal** di laba rugi periode berjalan, tidak masuk persediaan. Logikanya sama dengan biaya kapasitas menganggur abnormal di PSAK 202: inefisiensi tidak boleh "disimpan" di neraca.
+
+Jika produk rusak masih bisa dijual sebagai produk afkir (misalnya kopi untuk karyawan atau pakan), nilai sisanya mengurangi biaya produk rusak.
+
+| Jenis | Contoh | Perlakuan biaya |
+|---|---|---|
+| **Susut atau hilang normal** | Penguapan saat roasting | Melekat ke produk baik (unit berkurang, biaya tetap) |
+| **Rusak normal** | Kerusakan dalam batas toleransi | Dibebankan ke produk baik |
+| **Rusak abnormal** | Mesin salah setel, kelalaian | **Rugi periode** |
+| **Pengerjaan ulang** (*rework*) | Kemasan dibuka dan dikemas ulang | Normal: overhead; abnormal: rugi |
+| **Sisa bahan** (*scrap*) | Sisa kemasan | Nilai jualnya mengurangi overhead atau HPP |
+
+## Produk bersama dan produk sampingan
+
+Di unit pengolahan kebun Toraja ([[properti-investasi-aset-biologis-dan-hibah]]), buah kopi merah diproses (dikupas, difermentasi, dicuci, dijemur, dan disortir). Dari satu proses itu keluar:
+
+| Produk | Jumlah | Harga jual pada titik pisah | Nilai jual |
+|---|---|---|---|
+| Biji kualitas 1 (*specialty*) | 3.000 kg | Rp140.000 | 420 |
+| Biji kualitas 2 (komersial) | 1.500 kg | Rp70.000 | 105 |
+| *Cascara* (kulit kopi kering, untuk teh) | 2.000 kg | Rp10.000 | 20 |
+
+**Biaya bersama** sampai titik pisah (buah kopi dari panen, tenaga kerja, pengeringan): **Rp300 juta**. *Cascara* nilainya kecil dibanding produk lain, sehingga diperlakukan sebagai **produk sampingan**: nilai realisasi netonya (Rp20 juta, tidak ada biaya pemrosesan lanjutan) **mengurangi** biaya bersama. Biaya bersama yang dialokasikan ke produk bersama = 300 − 20 = **280**.
+
+| Rp juta | Metode unit fisik | Metode nilai jual pada titik pisah |
+|---|---|---|
+| Alokasi ke kualitas 1 | 280 × 3.000/4.500 = **186,67** | 280 × 420/525 = **224,00** |
+| Alokasi ke kualitas 2 | 280 × 1.500/4.500 = **93,33** | 280 × 105/525 = **56,00** |
+| Laba kotor kualitas 1 | 233,33 (55,6%) | 196,00 (46,7%) |
+| Laba kotor kualitas 2 | 11,67 (11,1%) | 49,00 (46,7%) |
+
+**Metode nilai realisasi neto** dipakai jika produk tidak dijual pada titik pisah tetapi diproses lebih lanjut: dasar alokasinya adalah nilai jual akhir dikurangi biaya pemrosesan lanjutan dan biaya menjual. **Metode marjin kotor konstan** menyamakan persentase laba kotor produk setelah pemrosesan lanjutan.
+
+Jawaban "Tebak dulu" nomor 3: **tidak ada jawaban "benar"**; alokasi biaya bersama adalah konvensi. Metode unit fisik membuat biji kualitas 2 tampak hampir tidak menguntungkan, padahal kualitas 2 **tidak bisa dihindari**: setiap kali memproduksi kualitas 1, kualitas 2 ikut keluar. Karena itu:
+- Untuk **persediaan** (PSAK 202), alokasi harus rasional dan konsisten; metode berbasis nilai jual paling umum.
+- Untuk **keputusan**, biaya bersama **tidak relevan** dalam memutuskan apakah suatu produk bersama dijual pada titik pisah atau diproses lebih lanjut. Yang relevan hanya tambahan pendapatan dan tambahan biaya setelah titik pisah ([[biaya-relevan-dan-keputusan-jangka-pendek]]).
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Di pabrik semen, pupuk, gula, kelapa sawit, dan minuman, **cost accountant** menyusun laporan biaya produksi per departemen setiap bulan dari data produksi (laporan *shift*, persentase penyelesaian dari supervisor) dan data biaya dari ERP.
+- Estimasi **tingkat penyelesaian BDP** sering menjadi titik lemah: akuntan berkoordinasi dengan tim produksi untuk menetapkan kebijakan yang konsisten.
+- **Kontrol mutu** menetapkan batas kerusakan normal; laporan kerusakan abnormal dikirim ke kepala pabrik setiap minggu.
+- Di pabrik kelapa sawit, alokasi biaya bersama antara **CPO** dan **inti sawit** memengaruhi margin per produk dan keputusan menjual inti sawit atau mengolahnya menjadi minyak inti sawit.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menghitung unit ekuivalen tanpa membedakan **titik penambahan** bahan dan konversi.
+- Dalam FIFO, lupa menambahkan **biaya BDP awal** ke biaya unit yang ditransfer.
+- Dalam departemen kedua, lupa bahwa **biaya transfer** selalu 100% untuk BDP akhir.
+- Memasukkan biaya **produk rusak abnormal** ke barang jadi.
+- Memakai alokasi biaya bersama untuk memutuskan menghentikan produk bersama yang "merugi".
+- Mengalokasikan biaya bersama ke **produk sampingan** seperti produk utama, sehingga margin produk utama terdistorsi.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Departemen Pencampuran PT Seduh Raya (bahan di awal, konversi merata). BDP awal 4.000 unit (konversi 25%): bahan Rp20 juta, konversi Rp2 juta. Dimulai 36.000 unit; bahan Rp190 juta, konversi Rp92 juta. Selesai 34.000 unit; BDP akhir 6.000 unit (konversi 40%). Susun laporan biaya produksi dengan metode rata-rata tertimbang.
+
+<Toggle title="Pembahasan tingkat 1">
+- UE bahan = 34.000 + 6.000 = 40.000; UE konversi = 34.000 + 2.400 = 36.400.
+- Biaya per UE: bahan (20 + 190) ÷ 40.000 = **Rp5.250**; konversi (2 + 92) ÷ 36.400 = **Rp2.582,42**.
+- Selesai: 34.000 × 7.832,42 = **Rp266,30 juta**.
+- BDP akhir: 6.000 × 5.250 + 2.400 × 2.582,42 = 31,50 + 6,20 = **Rp37,70 juta**.
+- Total 304 = 22 + 190 + 92 ✓.
+</Toggle>
+
+**Tingkat 2.** Kerjakan soal tingkat 1 dengan metode **FIFO**. Kenapa biaya per unit konversi berbeda dari rata-rata tertimbang?
+
+<Toggle title="Pembahasan tingkat 2">
+- UE bahan = 0 + 30.000 (dimulai dan selesai) + 6.000 = 36.000; UE konversi = 4.000 × 75% + 30.000 + 2.400 = 35.400.
+- Biaya per UE: bahan 190 ÷ 36.000 = **Rp5.277,78**; konversi 92 ÷ 35.400 = **Rp2.598,87**.
+- Selesai: BDP awal 22 + konversi 3.000 × 2.598,87 (7,80) + 30.000 × 7.876,65 (236,30) = **266,10**.
+- BDP akhir: 6.000 × 5.277,78 + 2.400 × 2.598,87 = 31,67 + 6,24 = **37,90**.
+- Total 304 ✓.
+
+Biaya konversi per unit periode ini (Rp2.599) lebih tinggi daripada BDP awal (Rp2 juta ÷ 1.000 UE = Rp2.000). Rata-rata tertimbang mencampurkan biaya BDP awal yang lebih murah, sehingga biaya per UE-nya lebih rendah dan menyamarkan kenaikan biaya konversi bulan ini.
+</Toggle>
+
+**Tingkat 3.** Lanjutan produk bersama Toraja. Pembeli dari Jepang menawarkan membeli biji kualitas 2 setelah disortir ulang secara manual (*hand-picked*) seharga Rp95.000 per kg. Penyortiran ulang menambah biaya Rp18 juta dan mengurangi bobot 10% (biji cacat dibuang tanpa nilai). Manajer kebun berargumen: "Kualitas 2 hanya laba Rp11,67 juta menurut alokasi unit fisik, jadi sebaiknya kita hentikan saja produksinya dan fokus ke kualitas 1." Analisis kedua isu ini.
+
+<Toggle title="Pembahasan tingkat 3">
+**Proses lebih lanjut?** Hanya pendapatan dan biaya **tambahan** yang relevan:
+- Pendapatan jika diproses: 1.500 × 90% × 95.000 = **Rp128,25 juta**; tanpa proses: Rp105 juta.
+- Tambahan pendapatan 23,25 − tambahan biaya 18 = **+5,25** → **proses lebih lanjut**, selama kapasitas penyortir tidak lebih berharga untuk pekerjaan lain.
+- Biaya bersama 280 (atau berapa pun alokasinya) **tidak relevan**; jumlahnya sama dalam kedua alternatif.
+
+**Menghentikan kualitas 2?** Mustahil secara teknis: biji kualitas 2 **pasti keluar** dari proses yang sama yang menghasilkan kualitas 1. "Menghentikan" berarti membuang biji yang masih bernilai Rp105 juta (atau Rp128 juta jika disortir ulang) tanpa menghemat sepeser pun biaya bersama. Laba Rp11,67 juta hanyalah hasil **konvensi alokasi unit fisik**. Dengan metode nilai jual, kualitas 2 memiliki margin yang sama dengan kualitas 1 (46,7%). Pelajaran: angka biaya per produk yang mengandung alokasi biaya bersama tidak boleh dipakai untuk keputusan menghentikan produk bersama.
+</Toggle>
+
+## Benang merah
+
+Biaya pesanan dan biaya proses sama-sama membebankan overhead dengan satu atau beberapa tarif berbasis volume (jam mesin, jam kerja). Namun di pabrik modern, banyak overhead tidak digerakkan oleh volume: pergantian setelan mesin untuk setiap varian, uji laboratorium untuk setiap lot, dan desain kemasan untuk setiap pelanggan. Produk kecil dan rumit diam-diam disubsidi produk besar dan sederhana. Lanjutkan ke [[activity-based-costing]].

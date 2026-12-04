@@ -1,0 +1,279 @@
+---
+title: "Biaya Standar, Analisis Selisih & Pengukuran Kinerja"
+icon: 🎯
+subject: akuntansi
+module: akt-3
+order: 7
+part: a
+summary: "Biaya standar adalah biaya yang seharusnya terjadi jika produksi berjalan efisien. Catatan ini menyusun kartu biaya standar kopi sangrai, lalu menguraikan selisih biaya sesungguhnya dari standar: selisih harga dan kuantitas bahan (termasuk selisih bauran dan hasil), selisih tarif dan efisiensi tenaga kerja, selisih pengeluaran dan efisiensi overhead variabel, selisih anggaran dan volume overhead tetap, serta selisih harga dan volume penjualan. Dilengkapi jurnal sistem biaya standar, penutupan selisih, kriteria investigasi, keterkaitan antar-selisih, kritik terhadap biaya standar di era lean, dan pengukuran kinerja pusat pertanggungjawaban serta balanced scorecard."
+tags: [lanjutan, akuntansi manajemen, biaya standar, analisis selisih, varians, selisih harga bahan, selisih kuantitas bahan, selisih efisiensi, selisih volume, selisih bauran, pusat pertanggungjawaban, balanced scorecard, kaizen, pengendalian biaya]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1911, label: 'Gerakan manajemen ilmiah Taylor menetapkan waktu standar untuk setiap tugas' }
+  - { year: 1918, label: 'G. Charter Harrison menerbitkan artikel-artikel tentang biaya standar dan rumus selisih yang masih dipakai hingga kini' }
+  - { year: 1970, label: 'Toyota mengembangkan kaizen costing dan target costing sebagai alternatif biaya standar statis' }
+  - { year: 1992, label: 'Kaplan dan Norton memperkenalkan balanced scorecard di Harvard Business Review' }
+sources:
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab flexible budgets, direct-cost variances, overhead variances.' }
+  - { title: 'Managerial Accounting', author: 'Garrison, Noreen & Brewer', note: 'Bab standard costs and variances.' }
+  - { title: 'Cost Accounting to Aid Production', author: 'G. Charter Harrison', year: 1921 }
+  - { title: 'The Balanced Scorecard: Measures That Drive Performance', author: 'Robert S. Kaplan & David P. Norton', year: 1992, note: 'Harvard Business Review.' }
+  - { title: 'Akuntansi Biaya', author: 'Mulyadi', note: 'Sistem biaya standar dan analisis selisih.' }
+cards:
+  - q: Apa rumus selisih harga dan selisih kuantitas bahan?
+    a: '**Selisih harga** = (harga sesungguhnya − harga standar) × kuantitas sesungguhnya (dibeli atau dipakai). **Selisih kuantitas** = (kuantitas sesungguhnya dipakai − kuantitas standar untuk output sesungguhnya) × harga standar. Positif = tidak menguntungkan (TM), negatif = menguntungkan (M).'
+  - q: Apa rumus selisih tarif dan efisiensi tenaga kerja?
+    a: '**Selisih tarif** = (tarif sesungguhnya − tarif standar) × jam sesungguhnya. **Selisih efisiensi** = (jam sesungguhnya − jam standar untuk output sesungguhnya) × tarif standar.'
+  - q: Apa dua selisih overhead tetap?
+    a: '**Selisih anggaran (pengeluaran)** = overhead tetap sesungguhnya − overhead tetap dianggarkan. **Selisih volume** = overhead tetap dianggarkan − overhead tetap dibebankan (jam standar untuk output sesungguhnya × tarif tetap). Selisih volume mencerminkan pemanfaatan kapasitas, bukan pengendalian biaya.'
+  - q: Siapa yang biasanya bertanggung jawab atas selisih harga bahan dan selisih kuantitas bahan?
+    a: 'Selisih **harga**: bagian **pembelian** (negosiasi, pemilihan pemasok, waktu pembelian). Selisih **kuantitas**: bagian **produksi** (pemborosan, mesin, keterampilan operator). Tetapi keduanya bisa saling terkait: bahan murah bermutu rendah menimbulkan selisih kuantitas.'
+  - q: Apa empat perspektif balanced scorecard?
+    a: '**Keuangan**, **pelanggan**, **proses bisnis internal**, dan **pembelajaran dan pertumbuhan**, dihubungkan oleh peta strategi sebab-akibat.'
+  - q: Apa jenis-jenis pusat pertanggungjawaban?
+    a: '**Pusat biaya** (dinilai dari biaya), **pusat pendapatan** (pendapatan), **pusat laba** (pendapatan dan biaya), dan **pusat investasi** (laba dibanding modal yang dipakai: ROI, residual income, EVA).'
+feynman: Jelaskan kepada kepala pembelian kenapa ia tidak boleh merasa berhasil hanya karena berhasil membeli biji kopi Rp2.000 lebih murah per kilogram dari standar, padahal secara angka itu "selisih menguntungkan".
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menyusun **kartu biaya standar** dan menjelaskan standar ideal vs dapat dicapai.
+- Menghitung selisih **bahan** (harga, kuantitas, bauran, hasil), **tenaga kerja** (tarif, efisiensi), dan **overhead** (pengeluaran, efisiensi, anggaran, volume).
+- Menghitung selisih **harga dan volume penjualan**.
+- Mencatat **jurnal sistem biaya standar** dan menutup selisih.
+- Memutuskan selisih mana yang perlu **diinvestigasi**, dan menilai kinerja dengan **pusat pertanggungjawaban** serta **balanced scorecard**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Biaya bahan sesungguhnya kuartal ini lebih besar Rp216 juta dari standar. Apakah bagian produksi boros?
+2. Overhead tetap sesungguhnya Rp940 juta, anggarannya Rp925 juta, tetapi akun overhead menunjukkan "lebih dibebankan" hampir Rp190 juta. Bagaimana mungkin?
+3. Selisih menguntungkan selalu kabar baik?
+</Callout>
+
+## 📜 Asal-usul: insinyur, stopwatch, dan rumus Harrison
+
+Frederick Taylor dan pengikutnya berdiri di lantai pabrik dengan **stopwatch**, mengukur berapa detik seharusnya dibutuhkan untuk setiap gerakan. Dari situ lahir **waktu standar**, dan para insinyur seperti Harrington Emerson berargumen: jika kita tahu berapa seharusnya biaya sebuah produk, kita bisa membandingkannya dengan biaya sesungguhnya dan mencari penyebab pemborosan **sebelum** akhir tahun.
+
+Akuntan Inggris-Amerika **G. Charter Harrison**, sekitar **1918–1921**, menerjemahkan gagasan itu menjadi sistem akuntansi lengkap: biaya standar dicatat di buku besar, dan selisihnya dipecah menjadi selisih harga dan kuantitas dengan rumus yang masih kita pakai. Sistem biaya standar menyebar luas di pabrik-pabrik massal abad ke-20.
+
+Namun sejak 1970-an, **Toyota** dan perusahaan Jepang lain menunjukkan pendekatan berbeda: **target costing** (biaya ditentukan dari harga pasar dikurangi laba yang diinginkan, sejak tahap desain) dan **kaizen costing** (standar terus diturunkan melalui perbaikan berkelanjutan). Kritikus menilai biaya standar tradisional mendorong produksi berlebih dan pembelian dalam jumlah besar demi selisih yang "menguntungkan". Pada **1992**, Kaplan dan Norton memperkenalkan **balanced scorecard** agar kinerja tidak dinilai dari angka keuangan saja.
+
+## Kartu biaya standar
+
+**Standar ideal** mengasumsikan kondisi sempurna (tanpa mesin berhenti, tanpa susut berlebih); jarang tercapai dan bisa menurunkan motivasi. **Standar yang dapat dicapai** (*practical/attainable*) memperhitungkan susut normal, istirahat, dan perawatan; ketat tetapi realistis, dan inilah yang umum dipakai.
+
+**Kartu biaya standar per kg kopi sangrai (2032):**
+
+| Unsur | Kuantitas standar | Harga/tarif standar | Biaya standar per kg |
+|---|---|---|---|
+| Biji kopi (campuran) | 1,2 kg | Rp70.000 per kg | Rp84.000 |
+| Kemasan | 1 kemasan | Rp3.000 | Rp3.000 |
+| Tenaga kerja langsung | 0,1 jam | Rp70.000 per jam | Rp7.000 |
+| Overhead variabel | 0,03 jam mesin | Rp133.333 per jam mesin | Rp4.000 |
+| Overhead tetap | 0,03 jam mesin | Rp616.667 per jam mesin | Rp18.500 |
+| **Total** | | | **Rp116.500** |
+
+Tarif overhead tetap = anggaran overhead tetap Rp3.700 juta ÷ kapasitas normal 6.000 jam mesin. Anggaran overhead tetap per kuartal Rp925 juta, setara 1.500 jam mesin atau 50 ton.
+
+## Realisasi kuartal I 2032
+
+Produksi sesungguhnya **61 ton** (anggaran 53 ton, lihat [[penganggaran]]).
+
+| Data sesungguhnya | |
+|---|---|
+| Biji dibeli | 80 ton @ Rp72.000 = Rp5.760 juta |
+| Biji dipakai | 74 ton (standar untuk 61 ton: 61 × 1,2 = **73,2 ton**) |
+| Tenaga kerja langsung | 6.300 jam @ Rp68.000 = Rp428,4 juta (standar: 61.000 × 0,1 = **6.100 jam**) |
+| Jam mesin | 1.900 jam (standar: 61.000 × 0,03 = **1.830 jam**) |
+| Overhead variabel sesungguhnya | Rp262 juta |
+| Overhead tetap sesungguhnya | Rp940 juta |
+
+**Biaya standar untuk produksi sesungguhnya** = 61 ton × Rp116.500 = **Rp7.106,5 juta**. Kemasan diabaikan dalam analisis (tidak ada selisih).
+
+## Selisih bahan
+
+**Selisih harga** (dihitung saat **pembelian**, agar diketahui secepatnya):
+> (72.000 − 70.000) × 80.000 kg = **Rp160 juta TM**
+
+**Selisih kuantitas** (saat pemakaian):
+> (74 − 73,2) ton × Rp70 juta per ton = **Rp56 juta TM**
+
+Jawaban "Tebak dulu" nomor 1: bahan yang **dipakai** pada harga sesungguhnya = 74 ton × 72.000 = 5.328, dibanding standar 73,2 × 70.000 = 5.124 → selisih 204, ditambah selisih harga atas 6 ton yang masih di gudang (12). Dari total 216, hanya **56** yang menjadi tanggung jawab produksi (pemakaian berlebih). Sisanya **160** adalah urusan pembelian dan harga pasar biji kopi.
+
+### Selisih bauran dan hasil
+
+Biji "campuran" sebenarnya terdiri atas **arabika** (standar 60%, Rp90.000) dan **robusta** (standar 40%, Rp40.000). Kuartal ini dipakai 42 ton arabika dan 32 ton robusta (57%:43%).
+
+| | Arabika | Robusta | Total |
+|---|---|---|---|
+| Kuantitas sesungguhnya | 42,0 | 32,0 | 74,0 |
+| Kuantitas sesungguhnya dalam bauran standar | 44,4 | 29,6 | 74,0 |
+| **Selisih bauran** (× harga standar) | (2,4) × 90 = (216) | 2,4 × 40 = 96 | **(120) M** |
+| **Selisih hasil** (74 − 73,2) × harga rata-rata standar 70 | | | **56 TM** |
+
+Bauran yang lebih banyak robusta menghemat Rp120 juta, tetapi bisa **mengubah cita rasa** *house blend* yang dijanjikan kepada hotel. Selisih "menguntungkan" ini perlu diperiksa bersama tim QC dan penjualan.
+
+## Selisih tenaga kerja langsung
+
+> **Selisih tarif** = (68.000 − 70.000) × 6.300 = **Rp12,6 juta M**
+>
+> **Selisih efisiensi** = (6.300 − 6.100) × 70.000 = **Rp14 juta TM**
+
+Tarif lebih rendah karena memakai operator baru dengan upah lebih kecil; tetapi mereka bekerja lebih lambat sehingga jam kerja melebihi standar. Kedua selisih **saling terkait**.
+
+## Selisih overhead variabel
+
+> **Selisih pengeluaran** = 262 − (1.900 jam × Rp133.333) = 262 − 253,33 = **Rp8,67 juta TM**
+>
+> **Selisih efisiensi** = (1.900 − 1.830) × Rp133.333 = **Rp9,33 juta TM**
+
+Total **Rp18 juta TM**, sama dengan selisih anggaran fleksibel di [[penganggaran]]. Selisih efisiensi overhead variabel sebenarnya mengukur efisiensi **jam mesin** (dasar pembebanan), bukan efisiensi pemakaian listrik atau gas itu sendiri.
+
+## Selisih overhead tetap
+
+> **Selisih anggaran** = 940 − 925 = **Rp15 juta TM**
+>
+> **Overhead tetap dibebankan** = 1.830 jam standar × Rp616.667 = **Rp1.128,5 juta**
+>
+> **Selisih volume** = 925 − 1.128,5 = **Rp203,5 juta M**
+
+Jawaban "Tebak dulu" nomor 2: overhead tetap dibebankan dengan tarif yang dihitung untuk 1.500 jam per kuartal, padahal output setara 1.830 jam standar. Produk menyerap lebih banyak overhead tetap daripada yang dianggarkan, sehingga terjadi **lebih dibebankan** (selisih volume menguntungkan 203,5), walaupun pengeluarannya melebihi anggaran 15. Selisih volume **bukan** ukuran pengendalian biaya; ia mencerminkan **pemanfaatan kapasitas**. Kuartal I ramai karena Ramadan, sehingga kapasitas terpakai di atas normal; kuartal II–III kemungkinan sebaliknya.
+
+## Ringkasan selisih kuartal I
+
+| Selisih | Rp juta | Penanggung jawab utama |
+|---|---|---|
+| Harga bahan | 160,00 TM | Pembelian |
+| Kuantitas bahan (bauran 120 M, hasil 56 TM) | 56,00 TM (rincian: lihat di atas) | Produksi, QC |
+| Tarif TKL | 12,60 M | HR, produksi |
+| Efisiensi TKL | 14,00 TM | Produksi |
+| Pengeluaran overhead variabel | 8,67 TM | Produksi, pemeliharaan |
+| Efisiensi overhead variabel | 9,33 TM | Produksi |
+| Anggaran overhead tetap | 15,00 TM | Kepala pabrik |
+| Volume overhead tetap | 203,50 M | Perencanaan produksi, penjualan |
+| **Total** | **46,90 TM** | |
+
+Total selisih neto hanya Rp46,9 juta tidak menguntungkan, tampak kecil. Tetapi angka itu tertolong selisih volume yang menguntungkan Rp203,5 juta, yang mencerminkan ramainya Ramadan, bukan pengendalian biaya. Tanpa selisih volume, selisih pengendalian biaya neto **Rp250,4 juta TM**, dengan selisih harga bahan sebagai penyumbang terbesar. Melihat angka total saja menyesatkan.
+
+<Recall q="Kenapa selisih harga bahan sebaiknya dihitung saat pembelian, bukan saat pemakaian?">
+Agar informasi tersedia **secepatnya** bagi bagian pembelian untuk bertindak, dan agar persediaan bahan dapat dicatat pada **harga standar** sehingga pencatatan pemakaian lebih sederhana. Kelemahannya, pembelian besar-besaran demi harga murah langsung tampak "menguntungkan" walaupun bahan menumpuk di gudang.
+</Recall>
+
+## Jurnal sistem biaya standar
+
+Dalam sistem biaya standar penuh, persediaan bahan, BDP, dan barang jadi dicatat pada **standar**; selisih dicatat di akun tersendiri.
+
+<Jurnal date="Q1 2032" title="Pembelian dan pemakaian biji kopi (Rp juta)" rows={[['Persediaan bahan (80 ton × standar 70)', 5600, 0], ['Selisih harga bahan', 160, 0], ['Utang usaha', 0, 5760], ['BDP (standar 73,2 ton × 70)', 5124, 0], ['Selisih kuantitas bahan', 56, 0], ['Persediaan bahan (74 ton × 70)', 0, 5180]]} />
+
+<Jurnal date="Q1 2032" title="Tenaga kerja langsung" rows={[['BDP (6.100 jam standar × 0,07)', 427, 0], ['Selisih efisiensi TKL', 14, 0], ['Selisih tarif TKL', 0, 12.6], ['Utang gaji', 0, 428.4]]} />
+
+<Jurnal date="Q1 2032" title="Overhead dibebankan pada standar" rows={[['BDP (1.830 jam × (0,13333 + 0,61667))', 1372.5, 0], ['Overhead variabel dibebankan', 0, 244], ['Overhead tetap dibebankan', 0, 1128.5]]} />
+
+<Jurnal date="Q1 2032" title="Analisis selisih overhead" rows={[['Overhead variabel dibebankan', 244, 0], ['Selisih pengeluaran overhead variabel', 8.67, 0], ['Selisih efisiensi overhead variabel', 9.33, 0], ['Overhead variabel sesungguhnya', 0, 262], ['Overhead tetap dibebankan', 1128.5, 0], ['Selisih anggaran overhead tetap', 15, 0], ['Overhead tetap sesungguhnya', 0, 940], ['Selisih volume overhead tetap', 0, 203.5]]} />
+
+**Penutupan selisih akhir tahun:** jika tidak material, ditutup ke **HPP**; jika material, dialokasikan ke persediaan dan HPP (seperti overhead lebih atau kurang dibebankan di [[biaya-pesanan]]), sehingga persediaan di laporan keuangan mendekati **biaya sesungguhnya** sesuai PSAK 202. Standar boleh dipakai untuk laporan keuangan jika hasilnya mendekati biaya sesungguhnya dan **ditinjau berkala**. Selisih volume karena kapasitas menganggur abnormal tetap menjadi beban periode.
+
+## Selisih penjualan
+
+Kuartal I, penjualan sesungguhnya **60 ton** @ Rp148.000 (anggaran 55 ton @ Rp150.000). Margin kontribusi standar = 150.000 − (84.000 + 3.000 + 7.000 + 4.000) − 5.000 = **Rp47.000 per kg**.
+
+> **Selisih harga jual** = (148.000 − 150.000) × 60.000 kg = **Rp120 juta TM**
+>
+> **Selisih volume penjualan** (dalam margin kontribusi) = (60 − 55) ton × Rp47 juta = **Rp235 juta M**
+
+Tim penjualan memberi diskon untuk mendorong volume Lebaran. Hasil neto positif, tetapi pertanyaannya: apakah volume tambahan bisa didapat tanpa diskon?
+
+## Kapan selisih diinvestigasi?
+
+| Kriteria | Contoh |
+|---|---|
+| **Besarnya** (absolut atau persentase dari standar) | Lebih dari 5% atau lebih dari Rp25 juta |
+| **Tren** | Selisih kecil tetapi terus membesar selama 4 bulan |
+| **Dapat dikendalikan** | Kenaikan tarif listrik PLN tidak bisa dikendalikan kepala pabrik |
+| **Biaya vs manfaat investigasi** | Investigasi hanya jika potensi penghematan lebih besar dari biayanya |
+| **Selisih menguntungkan yang besar** | Juga diinvestigasi: bisa tanda standar terlalu longgar, mutu dikorbankan, atau pencatatan keliru |
+
+Jawaban "Tebak dulu" nomor 3 dan pertanyaan Feynman: **tidak**. Biji yang Rp2.000 lebih murah mungkin bermutu lebih rendah, sehingga susutnya lebih besar (selisih hasil TM), cita rasanya berubah (keluhan pelanggan), atau pembelian dilakukan dalam jumlah besar sehingga kas terikat dan risiko biji menua meningkat. Kepala pembelian harus dinilai dengan memperhitungkan dampak di seluruh rantai, bukan hanya selisih harga.
+
+## Pusat pertanggungjawaban dan pengukuran kinerja
+
+| Pusat | Dinilai dari | Contoh di PT KSN |
+|---|---|---|
+| **Pusat biaya** | Biaya terkendali vs anggaran fleksibel dan standar | Departemen roasting, laboratorium QC |
+| **Pusat pendapatan** | Pendapatan, selisih harga dan volume penjualan | Tim penjualan B2B |
+| **Pusat laba** | Laba yang dapat dikendalikan | Setiap kedai, segmen mesin dan peralatan |
+| **Pusat investasi** | Laba dibanding modal: **ROI**, **residual income**, **EVA** | Pabrik roasting, entitas anak Toraja |
+
+**ROI** = laba operasi ÷ aset operasi rata-rata = **margin** × **perputaran aset** (rumus DuPont). **Residual income** = laba operasi − (tingkat pengembalian minimum × aset), yang mendorong investasi selama hasilnya di atas biaya modal. Contoh: pabrik dengan aset Rp25 miliar dan laba operasi Rp3,9 miliar memiliki ROI 15,6%; jika biaya modal 12%, residual income = 3,9 − 3,0 = **Rp0,9 miliar**. Manajer yang dinilai dengan ROI mungkin menolak proyek dengan ROI 14% (karena menurunkan rata-rata), padahal proyek itu menambah nilai bagi perusahaan karena di atas 12%.
+
+**Harga transfer.** Kopi sangrai dari pabrik (pusat laba) ke kedai (pusat laba) memerlukan **harga transfer**: berbasis biaya (biaya variabel, biaya penuh, biaya plus markup), berbasis pasar, atau hasil negosiasi. Harga transfer memengaruhi laba masing-masing pusat dan, untuk transaksi antarnegara atau antar-entitas, juga **pajak** ([[pengungkapan-pihak-berelasi-segmen-dan-interim]]).
+
+### Balanced scorecard
+
+| Perspektif | Tujuan | Ukuran untuk pabrik roasting |
+|---|---|---|
+| **Keuangan** | Biaya per kg kompetitif, ROI di atas biaya modal | Biaya per kg vs standar, ROI, residual income |
+| **Pelanggan** | Pelanggan B2B puas dan setia | Ketepatan pengiriman, keluhan per 1.000 kg, retensi pelanggan |
+| **Proses internal** | Mutu konsisten, efisien | Skor *cupping*, susut sangrai, waktu setelan mesin, tingkat produk rusak |
+| **Pembelajaran dan pertumbuhan** | Operator terampil, sistem andal | Jam pelatihan per operator, operator bersertifikat *roaster*, tingkat keluar karyawan |
+
+**Peta strategi** menghubungkan keempatnya: operator terlatih → setelan lebih cepat dan mutu konsisten → pengiriman tepat waktu dan pelanggan setia → volume dan margin naik → ROI naik.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Cost controller** pabrik menyusun laporan selisih bulanan dengan penjelasan dari setiap kepala bagian, dan memperbarui standar setiap tahun (atau saat harga biji kopi berubah drastis).
+- ERP seperti SAP menghitung selisih harga pembelian, selisih kuantitas, dan selisih produksi otomatis per *production order*.
+- Banyak pabrik **lean** mengurangi pelaporan selisih rinci dan menggantinya dengan ukuran operasional harian (OEE, *throughput*, mutu) di papan visual lantai pabrik.
+- Kantor pusat memakai **balanced scorecard** atau KPI terpadu untuk menilai direksi dan kepala unit; BUMN memakai sistem KPI yang ditetapkan pemegang saham.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menghitung selisih kuantitas dengan **kuantitas standar untuk output dianggarkan**, bukan output sesungguhnya.
+- Menilai kepala produksi dari **selisih volume** overhead tetap.
+- Menganggap setiap selisih menguntungkan sebagai keberhasilan.
+- Mengabaikan **keterkaitan** antar-selisih (bahan murah ↔ pemakaian boros; operator murah ↔ efisiensi rendah).
+- Tidak memperbarui standar sehingga selisih menjadi kebiasaan dan diabaikan.
+- Memasukkan selisih material ke persediaan tanpa memastikan persediaan mendekati biaya sesungguhnya.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Standar per unit botol kopi siap minum PT Seduh Raya: susu 0,2 liter @ Rp20.000 per liter. Bulan ini diproduksi 50.000 botol; dibeli dan dipakai 10.600 liter susu @ Rp19.000. Hitung selisih harga dan kuantitas.
+
+<Toggle title="Pembahasan tingkat 1">
+- Kuantitas standar = 50.000 × 0,2 = 10.000 liter.
+- Selisih harga = (19.000 − 20.000) × 10.600 = **Rp10,6 juta M**.
+- Selisih kuantitas = (10.600 − 10.000) × 20.000 = **Rp12 juta TM**.
+- Total Rp1,4 juta TM: susu lebih murah, tetapi pemakaian lebih boros, mungkin karena mutu susu atau tumpahan.
+</Toggle>
+
+**Tingkat 2.** Kuartal II 2032 pabrik roasting memproduksi **42 ton**. Jam mesin sesungguhnya 1.320 jam; overhead variabel sesungguhnya Rp170 juta; overhead tetap sesungguhnya Rp910 juta. Hitung keempat selisih overhead dan jelaskan selisih volumenya.
+
+<Toggle title="Pembahasan tingkat 2">
+- Jam standar = 42.000 × 0,03 = 1.260 jam.
+- Pengeluaran overhead variabel = 170 − 1.320 × 0,13333 = 170 − 176 = **6 M**.
+- Efisiensi overhead variabel = (1.320 − 1.260) × 0,13333 = **8 TM**.
+- Anggaran overhead tetap = 910 − 925 = **15 M**.
+- Overhead tetap dibebankan = 1.260 × 0,61667 = 777; selisih volume = 925 − 777 = **148 TM**.
+
+Produksi kuartal II di bawah kapasitas normal (42 ton vs 50 ton), sehingga sebagian kapasitas menganggur dan overhead tetap kurang dibebankan. Di tahun penuh, selisih volume kuartal I (203,5 M) dan II (148 TM) sebagian saling menutup; itulah alasan tarif dihitung dari kapasitas normal **tahunan**.
+</Toggle>
+
+**Tingkat 3.** Kepala pembelian menerima bonus berdasarkan selisih harga bahan, kepala produksi berdasarkan selisih kuantitas dan efisiensi. Di kuartal III, kepala pembelian membeli 150 ton biji robusta kualitas rendah (cukup untuk 6 bulan) seharga Rp8.000 di bawah standar, dan selisih harganya menguntungkan Rp1,2 miliar. Kepala produksi mengeluh susut naik dan pelanggan hotel mulai mengeluhkan rasa. Analisis masalah sistem insentif ini dan rancang perbaikannya.
+
+<Toggle title="Pembahasan tingkat 3">
+**Masalah:**
+1. Bonus berbasis selisih harga mendorong **suboptimasi**: penghematan pembelian dipindahkan menjadi biaya di produksi (susut, efisiensi), pemasaran (keluhan, kehilangan pelanggan), dan keuangan (kas terikat 6 bulan, biji kehilangan kesegaran, risiko NRV ([[persediaan-nrv-dan-estimasi]])).
+2. Selisih harga yang dihitung saat pembelian langsung "dipanen" untuk seluruh 150 ton, sedangkan kerugiannya muncul bertahap.
+3. Standar mutu bahan tidak diikat dalam spesifikasi pembelian.
+
+**Perbaikan:**
+- Tetapkan **spesifikasi mutu** (skor *cupping*, kadar air, tingkat cacat) sebagai syarat sebelum pembelian dianggap memenuhi standar.
+- Nilai pembelian dengan **total biaya kepemilikan**: harga + dampak susut dan efisiensi + biaya penyimpanan dan modal + keluhan mutu.
+- Batasi pembelian di atas kebutuhan (misalnya maksimal 2 bulan) kecuali disetujui komite dengan alasan lindung nilai harga.
+- Gunakan ukuran **bersama** (biaya per kg kopi jadi dan skor kepuasan pelanggan) untuk sebagian bonus pembelian dan produksi, plus ukuran balanced scorecard lain.
+- Investigasi selisih menguntungkan yang besar secara rutin, bukan hanya yang tidak menguntungkan.
+</Toggle>
+
+## Benang merah
+
+Biaya standar dan anggaran membantu mengendalikan operasi rutin. Namun manajemen juga menghadapi keputusan sekali waktu: menerima pesanan khusus dari maskapai dengan harga di bawah biaya penuh, membuat sendiri kemasan atau membelinya, menutup kedai yang merugi. Untuk itu, yang dibutuhkan bukan biaya rata-rata, melainkan biaya yang **relevan**. Lanjutkan ke [[biaya-relevan-dan-keputusan-jangka-pendek]].

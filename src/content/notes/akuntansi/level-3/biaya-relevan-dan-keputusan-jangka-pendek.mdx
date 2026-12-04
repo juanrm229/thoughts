@@ -1,0 +1,259 @@
+---
+title: "Biaya Relevan & Keputusan Jangka Pendek"
+icon: 🧭
+subject: akuntansi
+module: akt-3
+order: 8
+part: a
+summary: "Biaya yang berbeda untuk tujuan yang berbeda. Catatan ini membahas kerangka biaya relevan (biaya masa depan yang berbeda antaralternatif), biaya tertanam, biaya kesempatan, dan biaya tetap yang dialokasikan, lalu menerapkannya pada enam keputusan klasik di PT Kopi Senja Nusantara: menerima pesanan khusus maskapai, membuat sendiri atau membeli (maklun drip bag), menutup kedai yang merugi, mengatur bauran produk saat kapasitas mesin terbatas (margin kontribusi per sumber daya langka dan teori kendala), menjual atau memproses lebih lanjut, dan mengganti mesin roasting lama. Ditutup dengan penetapan harga: biaya plus, target costing, dan pertimbangan kualitatif."
+tags: [lanjutan, akuntansi manajemen, biaya relevan, biaya tertanam, biaya kesempatan, pesanan khusus, make or buy, maklun, menutup segmen, sumber daya terbatas, teori kendala, throughput, jual atau proses lanjut, penggantian aset, penetapan harga, target costing]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1914, label: 'Friedrich von Wieser merumuskan konsep biaya kesempatan dalam ekonomi' }
+  - { year: 1923, label: 'J. Maurice Clark menerbitkan Studies in the Economics of Overhead Costs: "biaya yang berbeda untuk tujuan yang berbeda"' }
+  - { year: 1984, label: 'Eliyahu Goldratt menerbitkan The Goal, memperkenalkan teori kendala dan akuntansi throughput' }
+  - { year: 1990, label: 'Target costing ala Toyota menyebar ke perusahaan Barat' }
+sources:
+  - { title: 'Studies in the Economics of Overhead Costs', author: 'J. Maurice Clark', year: 1923 }
+  - { title: 'The Goal: A Process of Ongoing Improvement', author: 'Eliyahu M. Goldratt & Jeff Cox', year: 1984 }
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab decision making and relevant information; pricing decisions.' }
+  - { title: 'Managerial Accounting', author: 'Garrison, Noreen & Brewer', note: 'Bab differential analysis.' }
+cards:
+  - q: Apa syarat sebuah biaya disebut relevan?
+    a: 'Biaya itu (1) terjadi di **masa depan**, dan (2) **berbeda** di antara alternatif yang dipertimbangkan. Biaya masa lalu (tertanam) dan biaya masa depan yang sama di semua alternatif tidak relevan.'
+  - q: Kenapa biaya tertanam tidak relevan?
+    a: 'Karena sudah terjadi dan **tidak dapat diubah** oleh keputusan apa pun. Harga beli mesin lama tidak memengaruhi apakah lebih baik mengganti mesin; yang relevan adalah nilai jual mesin lama sekarang dan biaya operasi masa depan.'
+  - q: Kapan biaya kesempatan relevan dalam keputusan pesanan khusus?
+    a: 'Ketika kapasitas **penuh**: menerima pesanan khusus berarti mengorbankan penjualan reguler. Margin kontribusi yang hilang dari penjualan reguler adalah biaya kesempatan yang harus ditambahkan.'
+  - q: Bagaimana memprioritaskan produk saat ada satu sumber daya langka?
+    a: 'Urutkan berdasarkan **margin kontribusi per unit sumber daya langka** (misalnya per jam mesin), bukan margin kontribusi per unit produk.'
+  - q: Dalam keputusan menutup segmen, biaya apa yang biasanya tidak relevan?
+    a: 'Biaya **bersama yang dialokasikan** (kantor pusat) yang tetap terjadi walaupun segmen ditutup, dan **penyusutan** aset yang tidak bisa dijual atau dipindahkan. Yang relevan: margin kontribusi yang hilang, biaya tetap langsung yang dapat dihindari, dampak ke segmen lain, dan biaya penutupan.'
+  - q: Apa itu target costing?
+    a: '**Biaya target = harga pasar target − laba yang diinginkan**. Produk dirancang sejak awal agar biayanya tidak melampaui biaya target, kebalikan dari biaya plus.'
+feynman: Jelaskan kepada direktur keuangan kenapa menerima pesanan maskapai dengan harga Rp115.000 per kg menambah laba perusahaan, padahal biaya produksi penuh kopi itu Rp116.500 per kg.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengidentifikasi **biaya relevan**, **biaya tertanam**, dan **biaya kesempatan**.
+- Menganalisis keputusan **pesanan khusus**, **membuat atau membeli**, dan **menutup segmen**.
+- Menentukan **bauran produk** saat ada **sumber daya terbatas**.
+- Menganalisis keputusan **jual atau proses lebih lanjut** dan **penggantian aset**.
+- Membandingkan pendekatan **penetapan harga** dan menimbang faktor kualitatif.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Biaya penuh kopi Rp116.500 per kg. Maskapai menawar Rp115.000. Tolak?
+2. Kedai Kelapa Gading melaporkan rugi Rp96 juta setahun. Tutup?
+3. Mesin roasting lama dibeli Rp1,8 miliar lima tahun lalu dan nilai bukunya masih Rp600 juta. Apakah rugi Rp450 juta jika dijual Rp150 juta menjadi alasan untuk tidak mengganti mesin?
+</Callout>
+
+## 📜 Asal-usul: biaya yang berbeda untuk tujuan yang berbeda
+
+Pada awal abad ke-20, perusahaan kereta api dan pabrik besar Amerika bergulat dengan pertanyaan: kenapa menerima pengiriman tambahan dengan tarif di bawah "biaya rata-rata" justru menambah laba? Ekonom **J. Maurice Clark** menjawabnya dalam *Studies in the Economics of Overhead Costs* (**1923**) dengan frasa yang terkenal: **"different costs for different purposes"**. Biaya rata-rata penuh berguna untuk menilai persediaan dan harga jangka panjang, tetapi untuk keputusan tertentu, yang penting adalah biaya yang **berubah** karena keputusan itu. Satu dekade sebelumnya, ekonom Austria **Friedrich von Wieser** merumuskan **biaya kesempatan**: biaya sebenarnya dari sesuatu adalah alternatif terbaik yang dikorbankan.
+
+Pada **1984**, fisikawan Israel **Eliyahu Goldratt** menerbitkan novel bisnis *The Goal*. Tokohnya, manajer pabrik bernama Alex Rogo, menyadari bahwa kinerja seluruh pabrik ditentukan oleh **satu kendala** (mesin paling lambat), dan bahwa akuntansi biaya tradisional yang membebankan overhead ke setiap jam kerja mendorong keputusan yang keliru. Lahirlah **teori kendala** dan **akuntansi throughput**.
+
+## Kerangka biaya relevan
+
+| Jenis | Relevan? | Contoh |
+|---|---|---|
+| Biaya masa depan yang **berbeda** antaralternatif | **Ya** | Biji kopi untuk pesanan tambahan |
+| Pendapatan masa depan yang berbeda | **Ya** | Harga pesanan khusus |
+| **Biaya kesempatan** | **Ya** (jika ada alternatif yang dikorbankan) | Margin kontribusi pesanan reguler yang terpaksa ditolak |
+| **Biaya tertanam** | **Tidak** | Harga beli mesin lama, biaya riset yang sudah dikeluarkan |
+| Biaya masa depan yang **sama** di semua alternatif | **Tidak** | Gaji kepala pabrik yang tetap dibayar apa pun keputusannya |
+| **Biaya tetap yang dialokasikan** | Biasanya **tidak** | Alokasi biaya kantor pusat |
+
+Langkah analisis: (1) definisikan alternatif, (2) kumpulkan pendapatan dan biaya relevan saja, (3) hitung selisih laba, (4) timbang faktor **kualitatif**, (5) putuskan. Biaya relevan bisa **variabel maupun tetap**: biaya tetap yang **dapat dihindari** (misalnya sewa yang berakhir jika kedai ditutup) relevan.
+
+## 1. Pesanan khusus
+
+**Nusa Air** (maskapai fiktif) meminta 8 ton *house blend* untuk penerbangan selama setahun, dengan kemasan khusus, seharga **Rp115.000 per kg**. Pesanan ini tidak memengaruhi harga ke pelanggan lain (pasar terpisah). Pabrik punya kapasitas menganggur di kuartal II–III ([[biaya-standar-dan-analisis-varians]]).
+
+| Per kg (Rp) | Biaya penuh (kartu standar) | Relevan untuk pesanan khusus |
+|---|---|---|
+| Biji kopi | 84.000 | 84.000 |
+| Kemasan reguler / khusus | 3.000 | 5.000 |
+| TKL (operator borongan, dibayar per kg) | 7.000 | 7.000 |
+| Overhead variabel | 4.000 | 4.000 |
+| Overhead tetap | 18.500 | **0** (tidak berubah) |
+| **Total** | **116.500** | **100.000** |
+
+| Analisis diferensial (Rp juta) | |
+|---|---|
+| Pendapatan: 8.000 kg × 115.000 | 920 |
+| Biaya variabel: 8.000 kg × 100.000 | (800) |
+| Desain kemasan khusus (sekali) | (10) |
+| **Tambahan laba** | **110** |
+
+Jawaban "Tebak dulu" nomor 1 dan pertanyaan Feynman: **terima**, selama kapasitas menganggur. Overhead tetap Rp18.500 per kg dalam biaya penuh **tetap terjadi** apakah pesanan diterima atau tidak; menolak pesanan tidak menghemat sepeser pun dari overhead itu. Setiap kg pesanan menyumbang Rp15.000 margin kontribusi.
+
+**Jika kapasitas penuh** (misalnya pesanan untuk kuartal IV yang sibuk), menerima pesanan berarti menolak 8 ton penjualan reguler dengan margin kontribusi standar Rp47.000 per kg → biaya kesempatan **376**. Tambahan laba menjadi 110 − 376 = **−266**: tolak, atau minta harga minimal 100.000 + 47.000 + 1.250 (desain per kg) = **Rp148.250**.
+
+**Pertimbangan kualitatif:** apakah pelanggan reguler akan menuntut harga yang sama jika tahu? Apakah ada ketentuan antidiskriminasi harga atau persaingan usaha? Apakah pesanan membuka peluang (merek tampil di pesawat)? Apakah kapasitas benar-benar menganggur sepanjang tahun?
+
+## 2. Membuat sendiri atau membeli (maklun)
+
+Lini *drip bag* (20.000 kg setahun) saat ini dikemas sendiri. Perusahaan maklun menawarkan jasa mengisi dan mengemas *drip bag* (termasuk filter dan sachet) seharga **Rp30.000 per kg** kopi.
+
+| Per tahun (Rp juta) | Buat sendiri | Relevan? |
+|---|---|---|
+| Filter dan sachet (Rp8.000 per kg) | 160 | Ya (hilang jika maklun) |
+| TKL pengemasan (Rp15.000 per kg) | 300 | Ya (operator kontrak dapat diakhiri) |
+| Overhead variabel mesin (Rp4.000 per kg) | 80 | Ya |
+| Sewa mesin *drip bag* (kontrak tahunan, dapat diakhiri) | 120 | Ya (dapat dihindari) |
+| Gaji supervisor lini *drip bag* | 60 | Ya (dipindahkan ke posisi kosong di lini lain) |
+| Overhead pabrik dialokasikan (gedung, kepala pabrik) | 300 | **Tidak** (tetap terjadi) |
+| **Total biaya penuh** | **1.020** (Rp51.000 per kg) | |
+| **Biaya relevan buat sendiri** | **720** (Rp36.000 per kg) | |
+| Biaya beli (maklun): 20.000 × 30.000 | **600** | |
+
+**Membeli menghemat Rp120 juta** per tahun. Jika ruang yang dibebaskan dapat dipakai menambah produksi *single origin* dengan margin kontribusi tambahan Rp80 juta, keuntungan membeli menjadi Rp200 juta (biaya kesempatan buat sendiri).
+
+**Pertimbangan kualitatif:** mutu dan kesegaran (kopi dikirim ke maklun lalu kembali), kerahasiaan resep campuran, ketergantungan pada satu pemasok, kapasitas maklun saat musim ramai, dan dampak pada karyawan. Banyak perusahaan menempuh jalan tengah: maklun untuk volume dasar, kapasitas sendiri untuk pesanan khusus.
+
+## 3. Menutup segmen yang merugi
+
+Laporan segmen tahunan **Kedai Kelapa Gading**:
+
+| Rp juta | Laporan saat ini | Hilang jika ditutup? |
+|---|---|---|
+| Penjualan | 1.800 | Ya |
+| Biaya variabel | (650) | Ya |
+| **Margin kontribusi** | **1.150** | Hilang |
+| Sewa (dapat diakhiri, denda Rp150 juta sekali) | (300) | Dihemat |
+| Gaji kepala kedai dan barista | (480) | Dihemat (kontrak tidak diperpanjang) |
+| Listrik, internet, kebersihan | (96) | Dihemat |
+| **Margin segmen (sebelum penyusutan)** | **274** | |
+| Penyusutan peralatan (dipindahkan ke kedai baru jika ditutup) | (120) | Tidak dihemat |
+| Alokasi biaya kantor pusat | (250) | Tidak dihemat |
+| **Laba (rugi) dilaporkan** | **(96)** | |
+
+| Analisis jika ditutup (Rp juta, tahun pertama) | |
+|---|---|
+| Margin kontribusi yang hilang | (1.150) |
+| Biaya tetap langsung yang dihemat | 876 |
+| 20% pelanggan pindah ke kedai Sunter dan Pulomas (margin kontribusi diperoleh kembali) | 230 |
+| Denda pemutusan sewa | (150) |
+| **Dampak pada laba perusahaan** | **(194)** |
+
+Jawaban "Tebak dulu" nomor 2: **jangan tutup** berdasarkan laporan itu. Kedai Kelapa Gading masih menyumbang Rp274 juta untuk menutup biaya bersama kantor pusat dan penyusutan. Menutupnya menurunkan laba perusahaan Rp194 juta di tahun pertama (dan Rp44 juta per tahun setelahnya, tanpa denda). Alokasi Rp250 juta tidak hilang; ia akan dibebankan ke kedai-kedai lain. Yang perlu dilakukan: memperbaiki margin kontribusi (harga, menu, jam buka) atau negosiasi sewa.
+
+<Recall q="Kapan penutupan kedai menjadi keputusan yang tepat?">
+Jika margin kontribusi ditambah dampak ke kedai lain **lebih kecil** dari biaya tetap yang dapat dihindari, atau jika ruang, peralatan, dan tim dapat dipakai untuk alternatif yang menghasilkan lebih banyak (misalnya pindah ke lokasi yang lebih ramai). Dalam jangka panjang, hampir semua biaya dapat dihindari, sehingga analisis harus memperhitungkan horizon waktu.
+</Recall>
+
+## 4. Sumber daya terbatas
+
+Kuartal IV, permintaan melampaui kapasitas **mesin roasting** (1.500 jam). Data per kg berikut adalah rata-rata **seluruh SKU** tiap lini dari [[activity-based-costing]] (harga *house blend* Rp130.000 adalah rata-rata lini, berbeda dari kartu standar satu SKU premium Rp150.000 di atas). Biaya variabel = biaya langsung + overhead variabel Rp4.000; jam mesin sudah termasuk waktu setelan rata-rata:
+
+| | *House blend* | *Single origin* | *Drip bag* |
+|---|---|---|---|
+| Harga | 130.000 | 210.000 | 220.000 |
+| Biaya variabel | 93.000 | 146.000 | 139.000 |
+| **Margin kontribusi per kg** | **37.000** | **64.000** | **81.000** |
+| Jam mesin roasting per kg | 0,0285 | 0,0425 | 0,0475 |
+| **Margin kontribusi per jam mesin** | **Rp1,30 juta** | **Rp1,51 juta** | **Rp1,71 juta** |
+| Permintaan kuartal IV | 42.000 kg | 9.000 kg | 6.000 kg |
+| Jam yang dibutuhkan | 1.197 | 382,5 | 285 |
+
+Total kebutuhan 1.864,5 jam > kapasitas 1.500. Prioritas berdasarkan margin kontribusi **per jam mesin**: *drip bag* (285 jam), *single origin* (382,5 jam), sisanya 832,5 jam untuk *house blend* → **29.211 kg** (dari permintaan 42.000 kg).
+
+Margin kontribusi total = 6.000 × 81.000 + 9.000 × 64.000 + 29.211 × 37.000 = 486 + 576 + 1.080,8 = **Rp2.142,8 juta**.
+
+**Peringatan:** kontrak B2B *house blend* dengan hotel mungkin mewajibkan pasokan; memotongnya bisa merusak hubungan jangka panjang. Hasil ini juga tampak bertentangan dengan ABC, yang menunjukkan *house blend* menyumbang laba kotor total terbesar dan jauh lebih sehat daripada kesan sistem tradisional. Keduanya benar untuk horizon dan pertanyaan yang berbeda: dalam jangka pendek dengan kendala mesin, biaya batch dan pendukung bersifat tetap.
+
+### Teori kendala
+
+1. **Identifikasi** kendala (mesin roasting).
+2. **Eksploitasi** kendala: jangan biarkan mesin roasting menganggur (jadwal istirahat bergiliran, setelan cepat, bahan selalu siap).
+3. **Subordinasikan** semua proses lain pada kendala: pengemasan tidak perlu berproduksi lebih cepat dari roasting.
+4. **Tingkatkan** kendala: shift tambahan, mesin kedua, maklun roasting.
+5. **Ulangi**: kendala pindah ke tempat lain.
+
+**Akuntansi throughput** menganggap hanya bahan baku sebagai biaya variabel sungguhan; *throughput* = penjualan − bahan, dan semua biaya lain adalah biaya operasi tetap. Ukuran kuncinya *throughput* per jam di kendala.
+
+## 5. Jual atau proses lebih lanjut
+
+Analisisnya sudah kita temui pada produk bersama Toraja ([[biaya-proses]]): **biaya bersama sebelum titik pisah tidak relevan**; yang relevan hanya tambahan pendapatan dan tambahan biaya setelah titik pisah. Contoh lain: menjual biji kopi beras kualitas 1 ke eksportir seharga Rp140.000 per kg, atau menyangrai dan mengemasnya sebagai *single origin* Toraja (setelah susut 16%, 1 kg biji menjadi 0,84 kg kopi sangrai seharga Rp210.000 per kg, dengan biaya tambahan sangrai dan kemas Rp30.000 per kg kopi sangrai):
+- Pendapatan tambahan per kg biji = 0,84 × 210.000 − 140.000 = 176.400 − 140.000 = **36.400**
+- Biaya tambahan = 0,84 × 30.000 = **25.200**
+- **Proses lebih lanjut** menambah Rp11.200 per kg biji, selama kapasitas sangrai dan pasar *single origin* tersedia.
+
+## 6. Penggantian mesin
+
+Mesin roasting lama: dibeli Rp1,8 miliar lima tahun lalu, nilai buku **Rp600 juta**, bisa dijual sekarang **Rp150 juta**, biaya operasi (gas, perawatan) **Rp800 juta** per tahun, sisa umur 5 tahun tanpa nilai sisa. Mesin baru: **Rp1.200 juta**, biaya operasi **Rp500 juta** per tahun, umur 5 tahun tanpa nilai sisa. (Nilai waktu uang dan pajak diabaikan di sini; analisis investasi dengan NPV dibahas di Level 4.)
+
+| Lima tahun (Rp juta) | Pertahankan | Ganti |
+|---|---|---|
+| Biaya operasi | 4.000 | 2.500 |
+| Pembelian mesin baru | 0 | 1.200 |
+| Penjualan mesin lama | 0 | (150) |
+| **Total biaya relevan** | **4.000** | **3.550** |
+
+Ganti mesin menghemat **Rp450 juta**. Nilai buku Rp600 juta adalah **biaya tertanam**: angka itu akan menjadi beban (penyusutan atau rugi pelepasan) dalam kedua alternatif. Jawaban "Tebak dulu" nomor 3: rugi pelepasan Rp450 juta di laporan laba rugi tahun ini **bukan** alasan menolak penggantian. Namun manajer yang dinilai dari laba tahun berjalan mungkin enggan mencatat rugi itu, salah satu contoh konflik antara **evaluasi kinerja** dan **keputusan yang benar**.
+
+## Penetapan harga
+
+| Pendekatan | Inti | Kapan dipakai |
+|---|---|---|
+| **Biaya plus** | Harga = biaya (variabel atau penuh) + markup | Pesanan khusus, kontrak pemerintah, produk unik tanpa pembanding |
+| **Berbasis pasar** | Mengikuti harga pesaing dan nilai bagi pelanggan | Produk dengan banyak pesaing (kopi kemasan ritel) |
+| **Target costing** | Biaya target = harga target − laba yang diinginkan; desain produk menyesuaikan | Produk baru di pasar kompetitif |
+| **Harga minimum jangka pendek** | Biaya relevan + biaya kesempatan | Pesanan khusus saat kapasitas menganggur atau penuh |
+
+**Target costing untuk *cold brew* kaleng** (rencana 2033): riset pasar menunjukkan harga yang dapat diterima Rp18.000 per kaleng (di luar PPN) untuk saluran ritel modern, margin ritel 25%, sehingga harga jual pabrik Rp13.500. Laba yang diinginkan 20% dari harga jual pabrik (Rp2.700) → **biaya target Rp10.800 per kaleng**. Jika estimasi awal Rp12.400, tim lintas fungsi (R&D, pembelian, produksi, akuntansi) mencari penghematan Rp1.600 lewat desain kaleng, pemasok, dan proses sebelum produk diluncurkan, bukan setelahnya.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Analis FP&A** dan **business controller** menyiapkan analisis diferensial untuk keputusan direksi: tender pesanan besar, penutupan gerai, maklun, investasi mesin.
+- Di ritel F&B, tim **store performance** mengevaluasi setiap gerai berdasarkan margin kontribusi dan margin segmen, bukan laba setelah alokasi.
+- Tim **procurement** dan **supply chain** memakai analisis *make or buy* dan total biaya kepemilikan untuk memilih pemasok dan maklun.
+- Pabrik dengan kendala kapasitas memakai perencanaan produksi berbasis margin per jam kendala, sering dengan bantuan *solver* di Excel atau modul perencanaan ERP.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memakai **biaya penuh per unit** (termasuk overhead tetap) untuk keputusan pesanan khusus saat kapasitas menganggur.
+- Memasukkan **biaya tertanam** (nilai buku mesin lama, biaya riset yang sudah keluar) ke dalam analisis.
+- Menutup segmen berdasarkan **laba setelah alokasi** biaya bersama.
+- Mengurutkan produk berdasarkan margin kontribusi **per unit**, bukan per sumber daya langka.
+- Mengabaikan **biaya kesempatan** saat kapasitas penuh.
+- Mengabaikan faktor **kualitatif** dan jangka panjang (hubungan pelanggan, mutu, karyawan, reaksi pesaing).
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Identifikasi biaya relevan untuk keputusan apakah kedai Bandung buka 2 jam lebih lama setiap malam: (a) sewa bulanan tetap, (b) upah lembur barista, (c) listrik tambahan, (d) penyusutan mesin espresso garis lurus, (e) bahan untuk penjualan tambahan, (f) biaya renovasi tahun lalu, (g) pendapatan tambahan.
+
+<Toggle title="Pembahasan tingkat 1">
+Relevan: (b), (c), (e), (g). Tidak relevan: (a) sama di kedua alternatif, (d) penyusutan garis lurus tidak berubah (kecuali keausan tambahan signifikan, yang bisa dipertimbangkan sebagai biaya pemeliharaan tambahan), (f) tertanam.
+</Toggle>
+
+**Tingkat 2.** Kembali ke pesanan Nusa Air. Kali ini maskapai meminta 8 ton tetapi pabrik hanya punya **5 ton** kapasitas menganggur; 3 ton sisanya harus diambil dari penjualan reguler (margin kontribusi Rp47.000 per kg). Berapa harga minimum per kg agar pesanan tidak menurunkan laba?
+
+<Toggle title="Pembahasan tingkat 2">
+- Biaya variabel: 8.000 × 100.000 = 800; desain 10.
+- Biaya kesempatan: 3.000 × 47.000 = 141.
+- Total biaya relevan = **951** → harga minimum = 951 ÷ 8.000 = **Rp118.875 per kg**.
+
+Harga Rp115.000 kini menurunkan laba Rp31 juta (920 − 951). Negosiasi: tawarkan Rp119.000 ke atas, atau terima hanya 5 ton dengan harga Rp115.000 (tambahan laba 5.000 × 15.000 − 10 = Rp65 juta).
+</Toggle>
+
+**Tingkat 3.** Direksi mempertimbangkan menutup seluruh lini **mesin dan peralatan** (penjualan mesin espresso ke kafe, [[pengungkapan-pihak-berelasi-segmen-dan-interim]]): pendapatan 3.500, biaya variabel 2.700, biaya tetap langsung yang dapat dihindari 350, alokasi kantor pusat 300, laba dilaporkan 150. Survei menunjukkan 30% pelanggan B2B kopi membeli mesin dari PT KSN dan 40% dari mereka mungkin pindah ke pemasok kopi lain jika PT KSN tidak lagi menyediakan mesin dan servis. Margin kontribusi tahunan pelanggan B2B kopi itu Rp6.000 juta. Analisis keputusannya.
+
+<Toggle title="Pembahasan tingkat 3">
+**Dampak langsung lini mesin:**
+- Margin kontribusi hilang: (800); biaya tetap langsung dihemat: 350 → **(450)**. Alokasi 300 tidak hilang.
+
+**Dampak tidak langsung pada penjualan kopi B2B:**
+- Pelanggan yang berisiko pindah = 30% × 40% = 12% dari margin kontribusi B2B → 12% × 6.000 = **(720)**.
+
+**Total dampak** ≈ **(1.170)** per tahun. Menutup lini mesin menurunkan laba perusahaan secara signifikan, walaupun laporan segmen hanya menunjukkan laba 150.
+
+Pelajaran: lini mesin adalah **produk pelengkap** yang mengikat pelanggan kopi (seperti printer dan tinta). Analisis biaya relevan harus mencakup dampak ke segmen lain. Alternatif yang lebih baik: menaikkan harga servis, bermitra dengan distributor mesin, atau menawarkan mesin dengan skema sewa yang dikaitkan dengan kontrak pembelian kopi (dengan memperhatikan perlakuan pendapatannya di [[pendapatan-dari-kontrak]] dan [[sewa]]).
+</Toggle>
+
+## Benang merah
+
+Dengan catatan ini, bagian A Level 3 selesai: kamu bisa menghitung biaya produk, menganggarkan, mengendalikan, dan memutuskan. Setiap keputusan bisnis di Indonesia juga punya sisi lain yang tidak bisa dihindari: **pajak**. Siapa yang wajib memotong, memungut, menyetor, dan melaporkan pajak atas gaji barista, pembelian biji kopi, sewa ruko, dan penjualan ke hotel? Lanjutkan ke [[dasar-perpajakan-indonesia]].

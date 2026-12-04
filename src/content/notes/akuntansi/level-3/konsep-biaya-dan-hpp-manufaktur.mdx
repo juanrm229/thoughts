@@ -1,0 +1,301 @@
+---
+title: "Konsep Biaya & Harga Pokok Produksi Perusahaan Manufaktur"
+icon: 🏭
+subject: akuntansi
+module: akt-3
+order: 1
+part: a
+summary: "Pintu masuk akuntansi biaya dan manajerial. Catatan ini membedakan akuntansi keuangan dan manajerial, lalu membedah biaya dari berbagai sudut: objek biaya, biaya langsung dan tidak langsung, unsur biaya produksi (bahan baku langsung, tenaga kerja langsung, overhead pabrik), biaya produk dan biaya periode, perilaku biaya (variabel, tetap, semivariabel) beserta metode tinggi-rendah dan rentang relevan, serta biaya untuk pengambilan keputusan. Bagian utamanya adalah aliran biaya di perusahaan manufaktur melalui tiga persediaan (bahan baku, barang dalam proses, barang jadi) dan penyusunan laporan harga pokok produksi pabrik roasting PT Kopi Senja Nusantara."
+tags: [lanjutan, akuntansi biaya, akuntansi manajerial, biaya produksi, overhead pabrik, biaya produk, biaya periode, perilaku biaya, biaya tetap, biaya variabel, metode tinggi-rendah, harga pokok produksi, barang dalam proses, manufaktur]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1772, label: 'Josiah Wedgwood menganalisis biaya pabrik keramiknya saat resesi dan menemukan pentingnya biaya tetap' }
+  - { year: 1870, label: 'Andrew Carnegie memakai laporan biaya rinci per proses di pabrik baja untuk menekan biaya' }
+  - { year: 1911, label: 'Frederick Taylor menerbitkan The Principles of Scientific Management' }
+  - { year: 1914, label: 'Donaldson Brown di DuPont mengembangkan rumus ROI yang memisahkan margin dan perputaran' }
+  - { year: 1987, label: 'Johnson dan Kaplan menerbitkan Relevance Lost: akuntansi manajemen dinilai tertinggal dari kebutuhan bisnis' }
+sources:
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Rujukan standar akuntansi biaya.' }
+  - { title: 'Managerial Accounting', author: 'Garrison, Noreen & Brewer' }
+  - { title: 'Akuntansi Biaya', author: 'Mulyadi', note: 'Buku teks akuntansi biaya berbahasa Indonesia yang banyak dipakai.' }
+  - { title: 'Relevance Lost: The Rise and Fall of Management Accounting', author: 'H. Thomas Johnson & Robert S. Kaplan', year: 1987 }
+  - { title: 'Josiah Wedgwood: From Cost Accounting to Industrial Revolution', author: 'Anthony Hopwood (artikel tentang praktik biaya Wedgwood)', note: 'Accounting, Organizations and Society, 1987.' }
+cards:
+  - q: Apa beda akuntansi keuangan dan akuntansi manajerial?
+    a: 'Akuntansi **keuangan** melayani pihak **eksternal**, wajib mengikuti PSAK, berfokus pada entitas secara keseluruhan dan masa lalu. Akuntansi **manajerial** melayani **manajemen**, tidak terikat standar, berfokus pada segmen, produk, dan keputusan masa depan, dan menekankan relevansi serta ketepatan waktu.'
+  - q: Apa tiga unsur biaya produksi?
+    a: '**Bahan baku langsung**, **tenaga kerja langsung**, dan **overhead pabrik** (semua biaya produksi lain: bahan penolong, tenaga kerja tidak langsung, energi, penyusutan pabrik, pemeliharaan, asuransi pabrik). Biaya utama = bahan baku langsung + tenaga kerja langsung; biaya konversi = tenaga kerja langsung + overhead.'
+  - q: Apa beda biaya produk dan biaya periode?
+    a: '**Biaya produk** melekat pada persediaan dan baru menjadi beban (HPP) saat produk dijual. **Biaya periode** (beban penjualan dan administrasi) langsung dibebankan pada periode terjadinya.'
+  - q: Bagaimana biaya variabel dan biaya tetap berperilaku per unit dan secara total?
+    a: '**Variabel**: total berubah sebanding dengan aktivitas, per unit **tetap**. **Tetap**: total tidak berubah dalam rentang relevan, per unit **turun** saat aktivitas naik.'
+  - q: Bagaimana metode tinggi-rendah memisahkan biaya semivariabel?
+    a: 'Biaya variabel per unit = (biaya pada aktivitas tertinggi − biaya pada aktivitas terendah) ÷ (aktivitas tertinggi − terendah). Biaya tetap = total biaya − (biaya variabel per unit × aktivitas), memakai salah satu titik.'
+  - q: Bagaimana rumus harga pokok produksi?
+    a: 'Bahan baku langsung dipakai + tenaga kerja langsung + overhead pabrik = **total biaya produksi**; ditambah barang dalam proses awal, dikurangi barang dalam proses akhir = **harga pokok produksi**. Lalu ditambah barang jadi awal, dikurangi barang jadi akhir = **harga pokok penjualan**.'
+feynman: Jelaskan kepada kepala pabrik roasting kenapa biaya per kilogram kopi sangrai bulan lalu naik padahal harga biji kopi, gaji, dan tarif listrik tidak berubah sama sekali.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membedakan **akuntansi keuangan** dan **akuntansi manajerial**.
+- Mengklasifikasikan biaya menurut **objek biaya**, **unsur produksi**, **produk atau periode**, dan **perilaku**.
+- Memisahkan biaya semivariabel dengan **metode tinggi-rendah** dan menjelaskan **rentang relevan**.
+- Menelusuri **aliran biaya** melalui persediaan bahan baku, barang dalam proses, dan barang jadi, beserta jurnalnya.
+- Menyusun **laporan harga pokok produksi** dan **harga pokok penjualan** perusahaan manufaktur.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Gaji satpam pabrik roasting dan gaji satpam kantor pusat. Mana yang masuk ke biaya kopi sangrai?
+2. Produksi turun dari 20 ton menjadi 12 ton sebulan. Apa yang terjadi pada biaya penyusutan mesin **per kilogram**?
+3. Biaya bahan baku yang dibeli bulan ini, apakah sama dengan biaya bahan baku dalam harga pokok penjualan bulan ini?
+</Callout>
+
+## 📜 Asal-usul: dari keramik Wedgwood sampai DuPont
+
+Pada **1772**, Inggris dilanda resesi dan permintaan keramik anjlok. **Josiah Wedgwood**, pemilik pabrik keramik paling terkenal di zamannya, kebingungan: harga sudah diturunkan, tetapi laba terus merosot. Ia lalu melakukan sesuatu yang jarang dilakukan pengusaha masa itu: menghitung biaya setiap tahap produksi secara rinci, dari mengaduk tanah liat sampai membakar dan menghias. Temuannya mengejutkan: sebagian besar biaya pabriknya **tidak berubah** walaupun produksi turun, seperti sewa, gaji pengawas, dan bunga. Ketika volume turun, biaya per piring melonjak. Wedgwood kemudian memproduksi dalam jumlah besar untuk "menyebar" biaya tetap itu dan mengejar volume. Para sejarawan akuntansi menyebutnya salah satu contoh awal **akuntansi biaya** sebagai alat keputusan.
+
+Abad ke-19 membawa perusahaan yang jauh lebih besar. **Rel kereta api** Amerika membutuhkan ukuran seperti biaya per ton-mil untuk mengendalikan ribuan karyawan yang tersebar. **Andrew Carnegie** menuntut laporan biaya per proses di pabrik bajanya setiap hari, dan memakainya untuk menekan biaya sampai pesaingnya tersingkir. Awal abad ke-20, gerakan **manajemen ilmiah Frederick Taylor** (1911) melahirkan **biaya standar**: berapa seharusnya biaya sebuah produk jika dikerjakan dengan efisien. Di **DuPont** (1914), Donaldson Brown merumuskan **ROI** sebagai margin dikali perputaran aset, alat yang masih dipakai sampai sekarang.
+
+Namun pada **1987**, H. Thomas Johnson dan Robert Kaplan menulis *Relevance Lost*: praktik akuntansi manajemen nyaris tidak berubah sejak 1925 dan terlalu didikte kebutuhan laporan keuangan eksternal. Kritik itu memicu inovasi seperti *activity-based costing* dan *balanced scorecard*, yang akan kita temui di catatan-catatan berikutnya.
+
+## Akuntansi keuangan vs akuntansi manajerial
+
+| | Akuntansi keuangan (Level 1–2) | Akuntansi manajerial (Level 3 bagian A) |
+|---|---|---|
+| Pengguna | Investor, kreditur, regulator | Manajer, direksi, kepala pabrik |
+| Aturan | Wajib mengikuti PSAK | Bebas, mengikuti kebutuhan keputusan |
+| Fokus | Entitas secara keseluruhan | Produk, pelanggan, segmen, departemen, mesin |
+| Waktu | Historis, periodik | Masa depan dan historis, kapan pun dibutuhkan |
+| Kriteria utama | Andal, terverifikasi, dapat dibandingkan | Relevan, tepat waktu, cukup akurat |
+| Contoh keluaran | Laporan keuangan tahunan | Laporan biaya produksi, anggaran, analisis varians, analisis profitabilitas produk |
+
+**Akuntansi biaya** menjembatani keduanya: ia menghitung biaya produk untuk **persediaan dan HPP** di laporan keuangan (wajib mengikuti PSAK 202, [[persediaan-biaya-dan-arus-biaya]]) sekaligus menyediakan informasi biaya untuk **keputusan** manajemen.
+
+Di Indonesia, profesi akuntan manajemen diwadahi antara lain oleh **IAI Kompartemen Akuntan Manajemen**, dan banyak praktisi mengejar sertifikasi internasional seperti **CMA** (*Certified Management Accountant*) dari IMA atau **CIMA**.
+
+## Klasifikasi biaya
+
+### Objek biaya, langsung dan tidak langsung
+
+**Objek biaya** adalah apa pun yang ingin diukur biayanya: satu kemasan kopi, satu pesanan hotel, satu mesin roasting, satu kedai, satu pelanggan. Terhadap suatu objek biaya:
+- **Biaya langsung** dapat **ditelusuri** secara ekonomis (misalnya biji kopi yang masuk ke satu lot produksi).
+- **Biaya tidak langsung** tidak dapat ditelusuri secara ekonomis dan harus **dialokasikan** (misalnya gaji kepala pabrik untuk semua produk).
+
+Langsung atau tidak bergantung pada objek biayanya: gaji kepala kedai Kemang **langsung** terhadap kedai Kemang, tetapi **tidak langsung** terhadap setiap cangkir latte yang dijual di sana.
+
+### Unsur biaya produksi
+
+| Unsur | Pengertian | Contoh di pabrik roasting PT KSN |
+|---|---|---|
+| **Bahan baku langsung** (BBL) | Bahan yang menjadi bagian utama produk dan dapat ditelusuri | Biji kopi beras (*green bean*), kemasan berkatup |
+| **Tenaga kerja langsung** (TKL) | Upah pekerja yang langsung mengerjakan produk | Operator mesin roasting, operator pengemasan |
+| **Overhead pabrik** (BOP) | Semua biaya produksi selain BBL dan TKL | **Bahan penolong** (pembersih mesin, label kecil), **tenaga kerja tidak langsung** (supervisor, QC, teknisi), gas dan listrik pabrik, penyusutan mesin dan gedung pabrik, pemeliharaan, asuransi dan PBB pabrik |
+
+**Biaya utama** (*prime cost*) = BBL + TKL. **Biaya konversi** = TKL + BOP. Di pabrik modern yang sangat otomatis, TKL semakin kecil sehingga banyak perusahaan menggabungkan TKL ke dalam biaya konversi.
+
+### Biaya produk dan biaya periode
+
+| | Biaya produk (*inventoriable*) | Biaya periode |
+|---|---|---|
+| Isi | BBL, TKL, BOP | Beban penjualan (iklan, gaji tenaga penjual, ongkos kirim ke pelanggan), beban administrasi (gaji direksi, kantor pusat) |
+| Perlakuan | Melekat pada persediaan, menjadi **HPP saat dijual** | **Beban** pada periode terjadinya |
+
+Jawaban "Tebak dulu" nomor 1: gaji satpam **pabrik** adalah overhead pabrik, sehingga menjadi bagian biaya kopi sangrai dan tersimpan di persediaan sampai kopi terjual. Gaji satpam **kantor pusat** adalah beban administrasi (biaya periode). Pekerjaannya sama, tetapi fungsinya berbeda. Perbedaan ini memengaruhi laba: jika produksi menumpuk di gudang, sebagian gaji satpam pabrik "tertahan" di neraca.
+
+## Perilaku biaya
+
+| Jenis | Total biaya saat aktivitas naik | Biaya per unit saat aktivitas naik | Contoh |
+|---|---|---|---|
+| **Variabel** | Naik sebanding | **Tetap** | Biji kopi, kemasan, komisi penjualan |
+| **Tetap** | Tidak berubah (dalam rentang relevan) | **Turun** | Penyusutan mesin garis lurus, sewa gedung, gaji supervisor |
+| **Semivariabel** (campuran) | Naik, tetapi tidak sebanding | Turun | Listrik (abonemen + pemakaian), pemeliharaan |
+| **Bertahap** (*step*) | Naik melompat di titik tertentu | Bergelombang | Supervisor tambahan untuk setiap shift baru |
+
+**Rentang relevan.** Biaya tetap hanya tetap dalam rentang aktivitas tertentu. Pabrik roasting Bekasi berkapasitas sekitar 400 ton setahun dengan dua shift; jika produksi harus 500 ton, perusahaan perlu shift ketiga, mesin baru, atau gudang tambahan, sehingga "biaya tetap" melompat.
+
+Jawaban "Tebak dulu" nomor 2: total penyusutan mesin tetap, tetapi **per kilogram naik** karena dibagi produksi yang lebih sedikit: dari 20 ton ke 12 ton, biaya penyusutan per kg naik **67%**. Inilah jawaban pertanyaan Feynman: harga input tidak berubah, tetapi volume turun sehingga biaya tetap per kilogram naik, persis yang ditemukan Wedgwood pada 1772.
+
+### Memisahkan biaya semivariabel: metode tinggi-rendah
+
+Biaya energi (gas dan listrik) pabrik roasting 2031 per bulan:
+
+| Bulan | Produksi (ton) | Biaya energi (Rp juta) |
+|---|---|---|
+| Januari | 14 | 87 |
+| Maret | 20 | **105** (tertinggi) |
+| Juni | 12 | **81** (terendah) |
+| September | 17 | 97 |
+| Desember | 19 | 101 |
+
+- Biaya variabel per ton = (105 − 81) ÷ (20 − 12) = 24 ÷ 8 = **Rp3 juta per ton**
+- Biaya tetap per bulan = 105 − (3 × 20) = **Rp45 juta**
+- Rumus biaya: **Y = 45 + 3X** (Rp juta, X = ton)
+
+Metode tinggi-rendah sederhana tetapi hanya memakai dua titik, yang bisa saja tidak mewakili (misalnya bulan dengan perbaikan mesin besar). **Regresi kuadrat terkecil** memakai semua data dan biasanya lebih andal; di Excel cukup dengan fungsi `SLOPE` dan `INTERCEPT` atau analisis regresi ([[excel-untuk-akuntan]]). Ingat juga bahwa korelasi bukan sebab-akibat: pilih penggerak biaya yang secara logis menyebabkan biaya.
+
+<Recall q="Biaya energi untuk produksi 16 ton menurut rumus di atas?">
+Y = 45 + 3 × 16 = **Rp93 juta**. Biaya per ton = 93 ÷ 16 = Rp5,8 juta. Pada 20 ton, biaya per ton hanya 105 ÷ 20 = Rp5,25 juta, karena biaya tetap Rp45 juta tersebar ke lebih banyak ton.
+</Recall>
+
+### Biaya untuk pengambilan keputusan
+
+| Istilah | Arti | Contoh |
+|---|---|---|
+| **Biaya relevan** | Biaya masa depan yang **berbeda** antaralternatif | Biaya bahan untuk pesanan khusus |
+| **Biaya tertanam** (*sunk cost*) | Sudah terjadi, tidak dapat diubah; **tidak relevan** | Harga mesin lama yang sudah dibeli |
+| **Biaya kesempatan** | Manfaat yang dikorbankan dari alternatif terbaik berikutnya | Laba dari pesanan lain yang ditolak karena kapasitas penuh |
+| **Biaya diferensial** | Selisih biaya antara dua alternatif | |
+| **Biaya terkendali** | Dapat dipengaruhi secara signifikan oleh manajer tertentu dalam periode tertentu | Lembur untuk supervisor produksi; bukan penyusutan gedung |
+
+Konsep-konsep ini dibahas mendalam di [[biaya-relevan-dan-keputusan-jangka-pendek]].
+
+## Aliran biaya di perusahaan manufaktur
+
+Perusahaan dagang ([[perusahaan-dagang]]) hanya punya satu persediaan. Perusahaan manufaktur punya **tiga**:
+
+| Persediaan | Isi |
+|---|---|
+| **Bahan baku** | Biji kopi beras dan kemasan yang belum dipakai |
+| **Barang dalam proses** (BDP) | Kopi yang sedang diproses: sudah disangrai tetapi belum dikemas, atau masih dalam proses *degassing* |
+| **Barang jadi** | Kopi sangrai dalam kemasan, siap dijual |
+
+Aliran biayanya:
+
+| Tahap | Debit | Kredit |
+|---|---|---|
+| Membeli bahan | Persediaan bahan baku | Utang usaha |
+| Memakai bahan langsung | **Barang dalam proses** | Persediaan bahan baku |
+| Memakai bahan penolong | Overhead pabrik sesungguhnya | Persediaan bahan baku |
+| Mencatat upah langsung | Barang dalam proses | Utang gaji |
+| Mencatat upah tidak langsung dan overhead lain | Overhead pabrik sesungguhnya | Utang gaji, akumulasi penyusutan, utang usaha |
+| Membebankan overhead ke produksi | Barang dalam proses | Overhead pabrik dibebankan |
+| Produk selesai | **Barang jadi** | Barang dalam proses |
+| Produk dijual | **Harga pokok penjualan** | Barang jadi |
+
+Pembebanan overhead memakai **tarif ditentukan di muka** dan selisihnya (lebih atau kurang dibebankan) dibahas di [[biaya-pesanan]]. Pada catatan ini, untuk menyusun laporan, kita anggap overhead dibebankan sebesar yang sesungguhnya.
+
+## Laporan harga pokok produksi
+
+Data pabrik roasting PT Kopi Senja Nusantara tahun 2031 (Rp juta). Angka disederhanakan dan berdiri sendiri.
+
+| Pos | Rp juta |
+|---|---|
+| Persediaan bahan baku (biji kopi dan kemasan), 1 Jan | 1.500 |
+| Pembelian bahan baku (termasuk ongkos angkut masuk) | 17.800 |
+| Persediaan bahan baku, 31 Des | 1.700 |
+| Dari bahan yang dipakai, bahan penolong | 400 |
+| Upah operator roasting dan pengemasan | 1.400 |
+| Gaji supervisor, QC, dan teknisi pabrik | 900 |
+| Gas dan listrik pabrik | 1.100 |
+| Penyusutan mesin dan gedung pabrik | 1.500 |
+| Pemeliharaan dan suku cadang | 400 |
+| Asuransi, PBB, dan lain-lain pabrik | 200 |
+| Barang dalam proses, 1 Jan / 31 Des | 400 / 500 |
+| Barang jadi, 1 Jan / 31 Des | 1.800 / 2.000 |
+| Produksi selesai | 200 ton |
+
+**Laporan harga pokok produksi tahun 2031**
+
+| | Rp juta | Rp juta |
+|---|---|---|
+| Persediaan bahan baku awal | 1.500 | |
+| Pembelian bahan baku | 17.800 | |
+| Bahan baku tersedia | 19.300 | |
+| Persediaan bahan baku akhir | (1.700) | |
+| Bahan baku dipakai | 17.600 | |
+| Dikurangi bahan penolong (masuk overhead) | (400) | |
+| **Bahan baku langsung** | | **17.200** |
+| **Tenaga kerja langsung** | | **1.400** |
+| Overhead pabrik: | | |
+| Bahan penolong | 400 | |
+| Tenaga kerja tidak langsung | 900 | |
+| Energi | 1.100 | |
+| Penyusutan pabrik | 1.500 | |
+| Pemeliharaan | 400 | |
+| Asuransi, PBB, lain-lain | 200 | |
+| **Total overhead pabrik** | | **4.500** |
+| **Total biaya produksi** | | **23.100** |
+| Barang dalam proses awal | | 400 |
+| Barang dalam proses akhir | | (500) |
+| **Harga pokok produksi** | | **23.000** |
+
+**Harga pokok penjualan** = barang jadi awal 1.800 + harga pokok produksi 23.000 − barang jadi akhir 2.000 = **22.800**.
+
+Harga pokok produksi per kg = 23.000 ÷ 200 ton = **Rp115.000 per kg**: BBL Rp86.000, TKL Rp7.000, overhead Rp22.500, dikoreksi perubahan BDP (−Rp500).
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Pembelian 17.800 harus melewati tiga "gerbang" persediaan: sebagian masih tersimpan sebagai bahan baku, sebagian di BDP, sebagian di barang jadi. Yang masuk HPP hanyalah biaya produk yang sudah **terjual**.
+
+<Jurnal date="2031" title="Ringkasan aliran biaya tahun 2031 (Rp juta)" rows={[['Persediaan bahan baku', 17800, 0], ['Utang usaha', 0, 17800], ['Barang dalam proses', 17200, 0], ['Overhead pabrik', 400, 0], ['Persediaan bahan baku', 0, 17600], ['Barang dalam proses', 1400, 0], ['Overhead pabrik', 900, 0], ['Utang gaji', 0, 2300], ['Overhead pabrik', 3200, 0], ['Akumulasi penyusutan', 0, 1500], ['Utang usaha dan biaya lain', 0, 1700], ['Barang dalam proses', 4500, 0], ['Overhead pabrik', 0, 4500], ['Barang jadi', 23000, 0], ['Barang dalam proses', 0, 23000], ['Harga pokok penjualan', 22800, 0], ['Barang jadi', 0, 22800]]} />
+
+### Laporan laba rugi perusahaan manufaktur
+
+Di laporan laba rugi, HPP disajikan sebagai satu angka (atau dirinci menurut sifat jika entitas memilih penyajian menurut sifat, [[kerangka-konseptual-dan-penyajian]]). Laporan harga pokok produksi adalah laporan **internal** yang mendukungnya. Rincian biaya produksi juga dipakai untuk analisis margin per produk dan pengendalian biaya.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Cost accountant** di pabrik menutup buku biaya setiap bulan: menghitung pemakaian bahan dari sistem gudang, upah dari sistem penggajian, dan overhead dari buku besar, lalu menghitung biaya per kg setiap produk.
+- Di ERP seperti SAP, Oracle, atau Odoo ([[sistem-informasi-akuntansi-dan-erp]]), aliran biaya ini terjadi otomatis lewat *work order* atau *production order*; akuntan memeriksa selisih dan menganalisis penyebabnya.
+- **Plant controller** menghadiri rapat produksi harian dan menjelaskan kepada kepala pabrik kenapa biaya per kg naik atau turun.
+- Data biaya juga dipakai tim penjualan B2B untuk menetapkan harga kontrak dengan hotel dan kafe.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memasukkan **beban penjualan dan administrasi** ke harga pokok produksi, atau sebaliknya memperlakukan biaya pabrik sebagai biaya periode.
+- Menghitung bahan baku langsung dari **pembelian**, bukan pemakaian.
+- Lupa memindahkan **bahan penolong** dari bahan baku dipakai ke overhead.
+- Menganggap biaya tetap per unit itu tetap, lalu memakainya untuk memprediksi biaya di volume lain.
+- Memakai metode tinggi-rendah dengan titik yang **tidak wajar** (bulan dengan kejadian luar biasa).
+- Lupa memperhitungkan **perubahan BDP dan barang jadi** saat menghitung HPP.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan biaya berikut di pabrik roasting: BBL, TKL, overhead (variabel atau tetap), atau biaya periode.
+a. Biji kopi arabika Gayo.
+b. Gaji operator mesin roasting (dibayar per kg).
+c. Penyusutan gedung pabrik (garis lurus).
+d. Gaji manajer pemasaran.
+e. Gas untuk mesin roasting.
+f. Ongkos kirim kopi ke pelanggan hotel.
+g. Gaji kepala pabrik.
+
+<Toggle title="Pembahasan tingkat 1">
+- **a.** BBL (variabel).
+- **b.** TKL (variabel karena dibayar per kg).
+- **c.** Overhead tetap.
+- **d.** Biaya periode (penjualan).
+- **e.** Overhead variabel (sebagian bisa semivariabel karena pemanasan awal mesin).
+- **f.** Biaya periode (penjualan); ongkos angkut **masuk** bahan baku justru bagian biaya bahan.
+- **g.** Overhead tetap.
+</Toggle>
+
+**Tingkat 2.** Data biaya pemeliharaan mesin enam bulan: jam mesin 800, 1.200, 1.000, 1.500, 900, 1.300; biaya (Rp juta) 26, 34, 30, 41, 28, 36. Dengan metode tinggi-rendah, tentukan rumus biaya dan estimasi biaya pada 1.100 jam mesin. Lalu jelaskan kapan estimasi ini tidak bisa dipakai.
+
+<Toggle title="Pembahasan tingkat 2">
+- Tertinggi 1.500 jam → 41; terendah 800 jam → 26.
+- Variabel = (41 − 26) ÷ (1.500 − 800) = 15 ÷ 700 = **Rp0,0214 juta per jam** (≈ Rp21.429).
+- Tetap = 41 − 0,0214 × 1.500 = **Rp8,86 juta**.
+- Estimasi 1.100 jam = 8,86 + 0,0214 × 1.100 ≈ **Rp32,4 juta**.
+
+Tidak bisa dipakai di luar **rentang relevan** (misalnya 2.500 jam, yang mungkin membutuhkan teknisi tambahan), jika pola pemeliharaan berubah (mesin baru, kontrak servis baru), atau jika data tinggi atau rendah terpengaruh kejadian luar biasa.
+</Toggle>
+
+**Tingkat 3.** Kepala pabrik melaporkan bahwa pada 2032 produksi akan naik menjadi 260 ton (masih dalam rentang relevan) dengan harga input yang sama. Dengan data 2031, anggap: BBL dan TKL variabel; bahan penolong dan energi semivariabel dengan komponen variabel masing-masing Rp1 juta dan Rp3 juta per ton (sisanya tetap); overhead lainnya tetap.
+a. Estimasi total biaya produksi dan biaya produksi per kg tahun 2032 (anggap tidak ada perubahan BDP).
+b. Manajer penjualan mengusulkan menurunkan harga jual karena "biaya per kg kita turun". Apa yang perlu kamu ingatkan?
+
+<Toggle title="Pembahasan tingkat 3">
+**a.** Biaya variabel per ton 2031:
+- BBL 17.200 ÷ 200 = 86; TKL 1.400 ÷ 200 = 7; bahan penolong 1; energi 3 → **Rp97 juta per ton**.
+
+Biaya tetap:
+- Bahan penolong 400 − 200 = 200; energi 1.100 − 600 = 500; TKTL 900; penyusutan 1.500; pemeliharaan 400; lain-lain 200 → **3.700**.
+
+2032: total = 3.700 + 97 × 260 = 3.700 + 25.220 = **28.920**. Per kg = 28.920 ÷ 260.000 kg ≈ **Rp111.231**, turun dari Rp115.500 (23.100 ÷ 200 ton).
+
+**b.** Penurunan biaya per kg **sepenuhnya** berasal dari biaya tetap yang tersebar ke volume lebih besar; biaya variabel per kg tetap Rp97.000. Jika harga diturunkan berdasarkan biaya per kg yang "baru" lalu volume ternyata tidak tercapai, biaya per kg akan naik kembali dan margin tergerus. Keputusan harga sebaiknya memakai **margin kontribusi** dan analisis titik impas ([[analisis-biaya-volume-laba]]), serta mempertimbangkan harga pesaing dan nilai bagi pelanggan, bukan biaya rata-rata penuh.
+</Toggle>
+
+## Benang merah
+
+Laporan harga pokok produksi menjumlahkan biaya setahun untuk seluruh produksi. Tetapi berapa biaya untuk **satu pesanan** 2 ton kopi *private label* sebuah jaringan hotel, dengan campuran biji dan kemasan khusus? Untuk itu kita perlu menelusuri biaya per pesanan dan membebankan overhead dengan tarif. Lanjutkan ke [[biaya-pesanan]].

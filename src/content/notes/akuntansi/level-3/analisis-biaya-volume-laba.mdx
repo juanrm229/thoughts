@@ -1,0 +1,260 @@
+---
+title: "Analisis Biaya-Volume-Laba, Leverage Operasi & Biaya Variabel vs Absorpsi"
+icon: ⚖️
+subject: akuntansi
+module: akt-3
+order: 5
+part: a
+summary: "Berapa cangkir yang harus terjual setiap hari agar kedai baru tidak rugi? Catatan ini membahas margin kontribusi, titik impas dalam unit dan rupiah, target laba sebelum dan setelah pajak, margin keamanan, leverage operasi dan pilihan struktur biaya (sewa tetap vs bagi hasil), analisis multiproduk dengan bauran penjualan, analisis sensitivitas, asumsi dan keterbatasan CVP, serta perbedaan laba menurut perhitungan biaya variabel dan biaya absorpsi beserta godaan menimbun persediaan."
+tags: [lanjutan, akuntansi manajemen, CVP, biaya volume laba, margin kontribusi, titik impas, break even, margin keamanan, leverage operasi, bauran penjualan, sensitivitas, biaya variabel, biaya absorpsi, direct costing]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1903, label: 'Henry Hess menerbitkan grafik titik impas (break-even chart) dalam Engineering Magazine' }
+  - { year: 1930, label: 'Walter Rautenstrauch mempopulerkan grafik titik impas untuk perencanaan laba perusahaan' }
+  - { year: 1936, label: 'Jonathan Harris menerbitkan "What Did We Earn Last Month?", cikal bakal perhitungan biaya variabel (direct costing)' }
+  - { year: 1960, label: 'Perdebatan direct costing vs absorption costing ramai di kalangan akuntan; standar pelaporan eksternal tetap mewajibkan absorpsi' }
+sources:
+  - { title: 'Managerial Accounting', author: 'Garrison, Noreen & Brewer', note: 'Bab cost-volume-profit relationships dan variable costing.' }
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan' }
+  - { title: 'What Did We Earn Last Month?', author: 'Jonathan N. Harris', year: 1936, note: 'NACA Bulletin.' }
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB', note: 'Kewajiban menyerap overhead tetap ke persediaan untuk pelaporan eksternal.' }
+cards:
+  - q: Apa itu margin kontribusi?
+    a: '**Penjualan − biaya variabel** (termasuk biaya variabel penjualan). Per unit: harga − biaya variabel per unit. Margin kontribusi pertama-tama menutup biaya tetap; sisanya laba.'
+  - q: Bagaimana rumus titik impas?
+    a: 'Dalam unit: **biaya tetap ÷ margin kontribusi per unit**. Dalam rupiah: **biaya tetap ÷ rasio margin kontribusi** (margin kontribusi ÷ penjualan).'
+  - q: Bagaimana menghitung volume untuk target laba setelah pajak?
+    a: 'Ubah dulu ke laba sebelum pajak: target setelah pajak ÷ (1 − tarif pajak). Lalu volume = (biaya tetap + target laba sebelum pajak) ÷ margin kontribusi per unit.'
+  - q: Apa itu margin keamanan?
+    a: 'Selisih penjualan yang dianggarkan atau sesungguhnya dengan penjualan titik impas, dalam unit, rupiah, atau persentase penjualan. Menunjukkan seberapa jauh penjualan boleh turun sebelum rugi.'
+  - q: Apa itu derajat leverage operasi?
+    a: '**Margin kontribusi ÷ laba operasi**. Jika DOL = 3,67, kenaikan penjualan 10% menaikkan laba operasi sekitar 36,7%, dan sebaliknya. Semakin besar porsi biaya tetap, semakin besar leverage operasi dan risikonya.'
+  - q: Kenapa laba menurut biaya absorpsi bisa lebih tinggi daripada biaya variabel?
+    a: 'Jika **produksi melebihi penjualan**, sebagian overhead tetap periode ini tersimpan di persediaan akhir menurut biaya absorpsi, sedangkan menurut biaya variabel seluruh overhead tetap dibebankan. Selisih laba = perubahan persediaan × overhead tetap per unit.'
+feynman: Jelaskan kepada calon mitra pengelola kedai kenapa kedai yang menjual 4.000 cangkir sebulan tidak untung sama sekali, tetapi kedai yang menjual 5.500 cangkir sudah untung Rp34,5 juta, padahal penjualannya hanya berbeda 1.500 cangkir.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **margin kontribusi**, **titik impas**, volume untuk **target laba**, dan **margin keamanan**.
+- Mengukur **leverage operasi** dan membandingkan **struktur biaya** alternatif.
+- Menganalisis titik impas **multiproduk** dengan bauran penjualan.
+- Melakukan **analisis sensitivitas** dan menyebutkan **asumsi** CVP.
+- Menyusun laporan laba rugi dengan **biaya variabel** dan **biaya absorpsi**, serta merekonsiliasi selisihnya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kedai baru menjual kopi Rp35.000 per cangkir. Bahan dan gelas Rp12.000. Biaya tetap Rp92 juta sebulan. Berapa cangkir per hari agar impas?
+2. Mal menawarkan dua pilihan sewa: tetap Rp25 juta per bulan atau bagi hasil 15% dari omzet. Mana yang lebih baik?
+3. Pabrik memproduksi lebih banyak dari yang terjual. Apakah laba di laporan keuangan bisa naik karenanya?
+</Callout>
+
+## 📜 Asal-usul: grafik titik impas dan "apa yang kita hasilkan bulan lalu?"
+
+Pada **1903**, insinyur Henry Hess menerbitkan sebuah grafik sederhana di *Engineering Magazine*: garis pendapatan dan garis biaya total yang berpotongan di satu titik. Di kiri titik itu rugi, di kanan untung. Grafik **titik impas** ini kemudian dipopulerkan **Walter Rautenstrauch**, profesor teknik industri di Columbia, sekitar **1930** sebagai alat perencanaan laba perusahaan. Di tengah Depresi Besar, pertanyaan "berapa volume minimum agar pabrik tidak rugi?" menjadi soal hidup-mati.
+
+Pada **1936**, Jonathan Harris dari Dewey and Almy Chemical Company menulis artikel berjudul **"What Did We Earn Last Month?"**. Ia frustrasi karena laba bulanan perusahaannya bisa **naik saat penjualan turun**, hanya karena produksi menumpuk dan overhead tetap "tersimpan" di persediaan. Usulannya: bebankan biaya tetap sebagai biaya periode, dan hanya biaya variabel yang masuk persediaan. Lahirlah **perhitungan biaya variabel** (*direct costing*). Standar pelaporan eksternal di seluruh dunia, termasuk PSAK 202, tetap mewajibkan **biaya absorpsi**, tetapi banyak perusahaan memakai biaya variabel untuk laporan internal.
+
+## Margin kontribusi
+
+**Kedai Bandung** PT Kopi Senja Nusantara (rencana 2031). Untuk penyederhanaan, semua produk dianggap "cangkir" dengan harga rata-rata.
+
+| Per cangkir | Rp |
+|---|---|
+| Harga jual rata-rata (setelah PPN dikeluarkan) | 35.000 |
+| Biaya variabel: kopi, susu, sirup, gelas, tutup, sedotan | (12.000) |
+| **Margin kontribusi** | **23.000** |
+| **Rasio margin kontribusi** | **65,7%** |
+
+| Biaya tetap per bulan | Rp juta |
+|---|---|
+| Sewa ruang | 25 |
+| Gaji kepala kedai dan barista (tetap) | 45 |
+| Penyusutan mesin espresso, *grinder*, interior | 10 |
+| Listrik dan air (bagian tetap), internet | 8 |
+| Lain-lain | 4 |
+| **Total** | **92** |
+
+**Laporan laba rugi kontribusi** (format internal) untuk penjualan 5.500 cangkir:
+
+| | Total (Rp juta) | Per cangkir (Rp) | % |
+|---|---|---|---|
+| Penjualan | 192,5 | 35.000 | 100% |
+| Biaya variabel | (66,0) | (12.000) | 34,3% |
+| **Margin kontribusi** | **126,5** | **23.000** | **65,7%** |
+| Biaya tetap | (92,0) | | |
+| **Laba operasi** | **34,5** | | |
+
+## Titik impas
+
+> **Titik impas (unit)** = biaya tetap ÷ margin kontribusi per unit = 92.000.000 ÷ 23.000 = **4.000 cangkir per bulan**
+>
+> **Titik impas (rupiah)** = biaya tetap ÷ rasio margin kontribusi = 92 ÷ 65,7% = **Rp140 juta**
+
+Jawaban "Tebak dulu" nomor 1: 4.000 cangkir sebulan ≈ **134 cangkir per hari** (30 hari). Dengan jam buka 12 jam, sekitar 11 cangkir per jam.
+
+**Grafik titik impas** (deskripsi): sumbu horizontal jumlah cangkir, sumbu vertikal rupiah. Garis biaya total dimulai dari Rp92 juta (biaya tetap) dan naik Rp12.000 per cangkir; garis pendapatan dimulai dari nol dan naik Rp35.000 per cangkir. Keduanya berpotongan di 4.000 cangkir dan Rp140 juta. Jarak antara kedua garis di kanan titik itu adalah laba.
+
+<Recall q="Kenapa kenaikan dari 4.000 ke 5.500 cangkir langsung menghasilkan laba Rp34,5 juta?">
+Di titik impas, biaya tetap sudah tertutup seluruhnya. Setiap cangkir tambahan menyumbang **seluruh** margin kontribusinya (Rp23.000) menjadi laba: 1.500 × 23.000 = Rp34,5 juta. Inilah jawaban pertanyaan Feynman.
+</Recall>
+
+## Target laba dan margin keamanan
+
+**Target laba sebelum pajak Rp30 juta per bulan:**
+> Volume = (92 + 30) ÷ 0,023 = **5.304 cangkir**
+
+**Target laba setelah pajak Rp23,4 juta** (tarif 22%): laba sebelum pajak = 23,4 ÷ (1 − 0,22) = **30** → volume sama, 5.304 cangkir.
+
+**Margin keamanan** jika penjualan dianggarkan 5.500 cangkir:
+- Unit: 5.500 − 4.000 = **1.500 cangkir**
+- Persentase: 1.500 ÷ 5.500 = **27,3%**: penjualan boleh turun 27,3% sebelum kedai rugi.
+
+## Leverage operasi dan struktur biaya
+
+> **Derajat leverage operasi (DOL)** = margin kontribusi ÷ laba operasi = 126,5 ÷ 34,5 = **3,67**
+
+Artinya, pada tingkat penjualan 5.500 cangkir, kenaikan penjualan **10%** menaikkan laba operasi sekitar **36,7%** (dari 34,5 menjadi 47,2 juta). Sebaliknya, penurunan 10% memangkas laba 36,7%. DOL juga sama dengan 1 ÷ margin keamanan (1 ÷ 27,3% = 3,67). Semakin dekat ke titik impas, semakin besar DOL dan semakin rentan laba.
+
+### Sewa tetap atau bagi hasil?
+
+Mal menawarkan **bagi hasil 15% omzet** sebagai pengganti sewa tetap Rp25 juta.
+
+| | Sewa tetap | Bagi hasil 15% |
+|---|---|---|
+| Biaya variabel per cangkir | 12.000 | 12.000 + 5.250 = 17.250 |
+| Margin kontribusi per cangkir | 23.000 | 17.750 |
+| Biaya tetap per bulan | 92 juta | 67 juta |
+| **Titik impas** | **4.000 cangkir** | **3.775 cangkir** |
+| Laba pada 5.500 cangkir | 34,5 juta | 30,6 juta |
+| Laba pada 3.500 cangkir | (11,5) juta | (4,9) juta |
+
+**Titik indiferen**: 23.000Q − 92 juta = 17.750Q − 67 juta → Q = 25.000.000 ÷ 5.250 = **4.762 cangkir**.
+
+Jawaban "Tebak dulu" nomor 2: **bergantung pada keyakinan atas volume**. Jika penjualan diyakini di atas 4.762 cangkir, sewa tetap lebih menguntungkan. Jika lokasinya belum teruji, bagi hasil memindahkan sebagian risiko ke mal: titik impas lebih rendah, rugi lebih kecil saat sepi, tetapi laba lebih kecil saat ramai. Ini pilihan **struktur biaya** dan **leverage operasi**, bukan sekadar soal mana yang lebih murah.
+
+Prinsip yang sama berlaku untuk pilihan barista bergaji tetap atau berbasis komisi, membeli atau menyewa mesin espresso, dan memakai armada sendiri atau jasa kurir.
+
+## Analisis multiproduk
+
+Kedai juga menjual **pastry**: harga Rp25.000, biaya variabel Rp15.000 (beli dari pemasok roti), margin kontribusi **Rp10.000**. Bauran penjualan yang diharapkan: **70% kopi, 30% pastry** (dalam unit).
+
+> **Margin kontribusi rata-rata tertimbang** = 70% × 23.000 + 30% × 10.000 = **Rp19.100 per unit**
+>
+> **Titik impas** = 92.000.000 ÷ 19.100 = **4.817 unit**: kopi 3.372 cangkir, pastry 1.445 potong
+
+Titik impas multiproduk **hanya berlaku untuk bauran yang diasumsikan**. Jika pelanggan lebih banyak membeli pastry (margin kontribusi lebih rendah), titik impas naik. Itulah sebabnya banyak kedai mendorong paket kopi dan pastry, dan mendorong menu dengan margin kontribusi tinggi lewat penataan menu dan rekomendasi barista.
+
+## Analisis sensitivitas
+
+| Skenario | Margin kontribusi per cangkir | Biaya tetap | Titik impas | Laba pada 5.500 |
+|---|---|---|---|---|
+| Dasar | 23.000 | 92 | 4.000 | 34,5 |
+| Harga biji kopi naik, biaya variabel +Rp2.000 | 21.000 | 92 | 4.381 | 23,5 |
+| Harga naik Rp3.000 tanpa kehilangan pelanggan | 26.000 | 92 | 3.538 | 51,0 |
+| 40% penjualan lewat aplikasi pesan antar (komisi 20%) | 23.000 − 40% × 7.000 = 20.200 | 92 | 4.554 | 19,1 |
+| Tambah 1 barista (Rp6 juta) | 23.000 | 98 | 4.261 | 28,5 |
+
+Analisis seperti ini mudah dibangun di Excel dengan tabel data dua arah atau *Goal Seek* ([[excel-untuk-akuntan]]). Skenario aplikasi pesan antar menunjukkan kenapa banyak kedai menetapkan harga lebih tinggi di aplikasi: komisi platform memotong margin kontribusi.
+
+### Asumsi dan keterbatasan CVP
+
+1. Pendapatan dan biaya **linear** dalam rentang relevan (tidak ada diskon volume atau biaya bertahap).
+2. Biaya dapat dipisahkan dengan tegas menjadi tetap dan variabel.
+3. **Bauran penjualan konstan** untuk analisis multiproduk.
+4. Di manufaktur, **produksi sama dengan penjualan** (persediaan tidak berubah).
+5. Satu pemicu biaya (volume) menjelaskan biaya variabel; [[activity-based-costing]] menunjukkan bahwa ini sering tidak benar.
+
+## Biaya variabel vs biaya absorpsi
+
+Kembali ke pabrik roasting ([[konsep-biaya-dan-hpp-manufaktur]]). Data 2032 yang dianggarkan:
+
+| | |
+|---|---|
+| Produksi | 220 ton |
+| Penjualan | 200 ton (persediaan awal nol) |
+| Harga jual | Rp150.000 per kg |
+| Biaya produksi variabel | Rp97.000 per kg |
+| Overhead pabrik tetap | Rp3.700 juta → Rp16.818 per kg diproduksi |
+| Biaya penjualan variabel | Rp5.000 per kg terjual |
+| Biaya penjualan dan administrasi tetap | Rp2.000 juta |
+
+| **Biaya absorpsi** (Rp juta) | | **Biaya variabel** (Rp juta) | |
+|---|---|---|---|
+| Penjualan | 30.000,0 | Penjualan | 30.000,0 |
+| HPP: 200 ton × (97.000 + 16.818) | (22.763,6) | HPP variabel: 200 ton × 97.000 | (19.400,0) |
+| **Laba kotor** | **7.236,4** | Biaya penjualan variabel | (1.000,0) |
+| Biaya penjualan variabel | (1.000,0) | **Margin kontribusi** | **9.600,0** |
+| Biaya penjualan dan administrasi tetap | (2.000,0) | Overhead pabrik tetap | (3.700,0) |
+| | | Biaya penjualan dan administrasi tetap | (2.000,0) |
+| **Laba operasi** | **4.236,4** | **Laba operasi** | **3.900,0** |
+
+**Rekonsiliasi**: selisih 336,4 = kenaikan persediaan 20 ton × overhead tetap Rp16.818 per kg. Menurut biaya absorpsi, overhead tetap itu masih tersimpan di persediaan akhir dan baru menjadi beban saat kopinya terjual tahun depan.
+
+| Hubungan produksi dan penjualan | Perbandingan laba |
+|---|---|
+| Produksi = penjualan | Absorpsi = variabel |
+| Produksi **lebih besar dari** penjualan (persediaan naik) | Absorpsi **lebih tinggi** |
+| Produksi **lebih kecil dari** penjualan (persediaan turun) | Absorpsi **lebih rendah** |
+
+Jawaban "Tebak dulu" nomor 3: **ya**, menurut biaya absorpsi. Manajer pabrik yang dinilai dari laba absorpsi bisa tergoda **memproduksi berlebihan** di akhir tahun untuk menaikkan laba, padahal kas terikat di persediaan dan risiko kopi kedaluwarsa meningkat. Pengendaliannya: menilai manajer dengan laba biaya variabel atau target persediaan, membebankan biaya penyimpanan, dan memakai kapasitas normal untuk tarif overhead.
+
+| | Biaya absorpsi | Biaya variabel |
+|---|---|---|
+| Overhead tetap | Biaya produk (persediaan) | Biaya periode |
+| Pelaporan eksternal | **Wajib** (PSAK 202) | Tidak diizinkan |
+| Keputusan dan CVP | Kurang cocok (biaya tetap per unit berubah dengan volume) | **Cocok** (menunjukkan margin kontribusi) |
+| Risiko perilaku | Insentif menimbun persediaan | Tidak ada insentif itu |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Tim **business development** ritel F&B menghitung titik impas dan periode pengembalian investasi untuk setiap rencana gerai baru sebelum menandatangani sewa.
+- **FP&A** menyusun laporan kontribusi per gerai, per kanal (dine-in, take-away, aplikasi), dan per produk untuk rapat bulanan.
+- Waralaba dan pengelola mal menegosiasikan struktur sewa tetap, bagi hasil, atau kombinasi (sewa minimum ditambah persentase di atas omzet tertentu).
+- Pabrik menyiapkan laporan laba rugi **biaya variabel** untuk direksi, dan laporan **absorpsi** untuk laporan keuangan; akuntan menyusun rekonsiliasi keduanya.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memasukkan **biaya tetap per unit** ke dalam biaya variabel, sehingga margin kontribusi terlalu kecil.
+- Menghitung titik impas multiproduk dengan rata-rata sederhana, bukan **rata-rata tertimbang bauran**.
+- Lupa mengubah target laba **setelah pajak** menjadi sebelum pajak.
+- Memakai CVP di luar **rentang relevan**.
+- Menganggap laba absorpsi yang naik karena produksi berlebih sebagai **perbaikan kinerja**.
+- Lupa **PPN**: harga di menu sudah termasuk pajak, sedangkan margin kontribusi harus dihitung dari harga **di luar** pajak.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kedai Senja Express di stasiun: harga rata-rata Rp28.000, biaya variabel Rp10.000, biaya tetap Rp54 juta per bulan. Hitung titik impas dalam cangkir dan rupiah, serta jumlah cangkir untuk laba setelah pajak Rp14,04 juta (tarif 22%).
+
+<Toggle title="Pembahasan tingkat 1">
+- Margin kontribusi Rp18.000; rasio 64,29%.
+- Titik impas = 54.000.000 ÷ 18.000 = **3.000 cangkir**; rupiah = 3.000 × 28.000 = **Rp84 juta**.
+- Laba sebelum pajak = 14,04 ÷ 0,78 = **18**; volume = (54 + 18) ÷ 0,018 = **4.000 cangkir**.
+</Toggle>
+
+**Tingkat 2.** Kedai Bandung mempertimbangkan program loyalitas: setiap pelanggan mendapat potongan Rp3.000 per cangkir melalui aplikasi Senja App, dan manajemen memperkirakan volume naik 15% dari 5.500 cangkir. Biaya tetap aplikasi bertambah Rp2 juta per bulan. Apakah program ini menguntungkan? Berapa kenaikan volume minimum agar laba tidak turun?
+
+<Toggle title="Pembahasan tingkat 2">
+- Margin kontribusi baru: 23.000 − 3.000 = **20.000** (anggap semua pelanggan memakai potongan).
+- Volume baru: 5.500 × 1,15 = 6.325 cangkir → margin kontribusi 126,5 juta; biaya tetap 94 juta → laba **32,5 juta**, turun dari 34,5 juta. **Tidak menguntungkan.**
+- Volume minimum agar laba tetap 34,5: (94 + 34,5) ÷ 0,020 = **6.425 cangkir**, naik 16,8%.
+
+Jika hanya sebagian pelanggan memakai potongan (misalnya 50%), margin kontribusi rata-rata 21.500 dan kesimpulannya bisa berubah. Analisis ini juga mengabaikan manfaat data pelanggan dari aplikasi, yang mungkin bernilai strategis.
+</Toggle>
+
+**Tingkat 3.** Pada 2032, pabrik roasting ternyata hanya menjual **180 ton** (bukan 200), tetapi manajer pabrik tetap memproduksi **240 ton** karena bonusnya dihitung dari laba operasi absorpsi. Data biaya lain sama. Hitung laba operasi menurut kedua metode, jelaskan apa yang terjadi, dan usulkan perbaikan sistem penilaian kinerja.
+
+<Toggle title="Pembahasan tingkat 3">
+- Overhead tetap per kg = 3.700 ÷ 240 ton = **Rp15.417**.
+- **Absorpsi**: penjualan 27.000; HPP 180 ton × (97.000 + 15.417) = 20.235; laba kotor 6.765; biaya penjualan variabel 900; tetap 2.000 → laba operasi **3.865**.
+- **Variabel**: penjualan 27.000; HPP variabel 17.460; biaya penjualan variabel 900; margin kontribusi 8.640; biaya tetap 5.700 → laba operasi **2.940**.
+- Selisih 925 = persediaan naik 60 ton × Rp15.417.
+
+Penjualan turun 10%, tetapi laba absorpsi hanya turun dari 4.236 menjadi 3.865 karena 925 juta overhead tetap "diparkir" di 60 ton persediaan. Laba variabel menunjukkan penurunan yang sebenarnya (3.900 → 2.940). Kas yang terikat di persediaan: 60 ton × Rp112.417 ≈ Rp6,7 miliar, dengan risiko kopi kehilangan kesegaran.
+
+**Perbaikan**: nilai manajer dengan laba biaya variabel atau laba setelah **biaya modal atas persediaan**; tetapkan target hari persediaan; hitung tarif overhead dengan kapasitas normal sehingga produksi berlebih tidak menurunkan biaya per unit; kaitkan bonus dengan ukuran non-keuangan (kesegaran stok, ketepatan pengiriman).
+</Toggle>
+
+## Benang merah
+
+CVP menjawab pertanyaan "berapa volume yang kita butuhkan". Rencana itu perlu diterjemahkan menjadi angka-angka setiap bulan untuk setiap bagian: berapa kopi yang harus disangrai, berapa biji yang harus dibeli, kapan kas cukup untuk membayar pemasok. Lanjutkan ke [[penganggaran]].

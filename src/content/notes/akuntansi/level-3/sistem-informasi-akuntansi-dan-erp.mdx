@@ -1,0 +1,241 @@
+---
+title: "Sistem Informasi Akuntansi & ERP"
+icon: 🖥️
+subject: akuntansi
+module: akt-3
+order: 18
+part: d
+summary: "Bagaimana transaksi menjadi angka di laporan keuangan di era sistem. Catatan ini menelusuri sejarah dari mesin tabulasi Hollerith, LEO, MRP, hingga SAP dan ERP awan; membahas komponen SIA, data induk dan data transaksi, desain bagan akun bersegmen (pusat biaya dan pusat laba), proses bisnis order-to-cash, procure-to-pay, plan-to-produce, hire-to-retire, dan record-to-report beserta jurnal otomatis di setiap langkah, integrasi POS kedai, model REA, pengendalian aplikasi dan jejak audit, implementasi ERP (fit-gap, migrasi data, cutover, hypercare) dengan pelajaran dari kegagalan Hershey, XBRL, serta otomasi, API, dan keamanan data."
+tags: [lanjutan, sistem informasi akuntansi, ERP, SAP, Odoo, bagan akun, data induk, order to cash, procure to pay, record to report, POS, REA, pengendalian aplikasi, jejak audit, migrasi data, cutover, XBRL, RPA, keamanan data]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1890, label: 'Mesin tabulasi kartu berlubang Herman Hollerith dipakai untuk sensus AS' }
+  - { year: 1951, label: 'LEO I milik perusahaan katering J. Lyons & Co menjalankan pekerjaan bisnis rutin pertama di komputer' }
+  - { year: 1972, label: 'Lima mantan insinyur IBM mendirikan SAP di Jerman' }
+  - { year: 1982, label: 'William McCarthy memperkenalkan model REA (resources, events, agents)' }
+  - { year: 1990, label: 'Gartner mempopulerkan istilah Enterprise Resource Planning (ERP)' }
+  - { year: 1999, label: 'Implementasi ERP Hershey bermasalah: pesanan permen Halloween senilai sekitar USD100 juta tidak terkirim' }
+  - { year: 2015, label: 'Bursa Efek Indonesia mulai menerapkan pelaporan XBRL; SAP meluncurkan S/4HANA' }
+sources:
+  - { title: 'Accounting Information Systems', author: 'Marshall Romney & Paul Steinbart' }
+  - { title: 'The REA Accounting Model: A Generalized Framework for Accounting Systems in a Shared Data Environment', author: 'William E. McCarthy', year: 1982 }
+  - { title: 'LEO: The Incredible Story of the World’s First Business Computer', author: 'Georgina Ferry', year: 2003 }
+  - { title: 'Enterprise Systems for Management', author: 'Luvai Motiwalla & Jeff Thompson' }
+cards:
+  - q: Apa beda data induk dan data transaksi?
+    a: '**Data induk** (master data) relatif tetap dan dipakai berulang: pelanggan, pemasok, barang, akun, pegawai, aset. **Data transaksi** mencatat kejadian: pesanan, pengiriman, faktur, pembayaran. Kesalahan data induk menular ke ribuan transaksi.'
+  - q: Apa urutan langkah order-to-cash?
+    a: '**Pesanan penjualan** → pengecekan kredit → **pengiriman** (persediaan berkurang, HPP diakui) → **penagihan** (piutang dan pendapatan) → **penerimaan kas** → pelaporan.'
+  - q: Kenapa bagan akun di ERP memakai segmen?
+    a: 'Agar satu akun (misalnya beban listrik) bisa dianalisis menurut **pusat biaya**, **pusat laba** (kedai, pabrik, lini produk), proyek, dan entitas tanpa membuat ribuan akun terpisah.'
+  - q: Apa itu cutover dalam implementasi ERP?
+    a: 'Masa peralihan dari sistem lama ke sistem baru: membekukan transaksi di sistem lama, memigrasikan saldo dan transaksi terbuka, merekonsiliasi, lalu memulai operasi di sistem baru (go-live).'
+  - q: Apa tiga tujuan pengendalian aplikasi?
+    a: 'Memastikan **input** lengkap dan valid, **pemrosesan** akurat, dan **output** benar serta hanya sampai ke pihak berwenang.'
+  - q: Apa itu model REA?
+    a: 'Model data akuntansi McCarthy yang mencatat **resources** (sumber daya), **events** (kejadian ekonomi), dan **agents** (pihak yang terlibat), bukan debit dan kredit; laporan keuangan diturunkan dari basis data kejadian.'
+feynman: Jelaskan kepada staf akuntansi senior yang terbiasa membuat jurnal manual kenapa di ERP hampir tidak ada yang "membuat jurnal" untuk penjualan, tetapi pemahaman debit-kredit justru makin penting.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **komponen** dan **sejarah** sistem informasi akuntansi dan ERP.
+- Merancang **bagan akun bersegmen** dan memahami peran **data induk**.
+- Menelusuri proses **order-to-cash**, **procure-to-pay**, **plan-to-produce**, dan **record-to-report** beserta jurnal otomatisnya.
+- Mengidentifikasi **pengendalian aplikasi** dan **jejak audit**.
+- Merencanakan **migrasi data** dan **cutover** implementasi ERP.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Di ERP, saat gudang mengonfirmasi pengiriman, jurnal apa yang otomatis terbentuk?
+2. Kenapa PT KSN tidak cukup membuat akun "Beban listrik kedai Sunter", "Beban listrik kedai Pulomas", dan seterusnya?
+3. Hershey memasang ERP terkemuka dan tetap gagal mengirim pesanan Halloween. Apa yang salah?
+</Callout>
+
+## 📜 Asal-usul: dari kartu berlubang ke awan
+
+Sensus Amerika 1880 butuh hampir delapan tahun untuk ditabulasi. **Herman Hollerith** menciptakan mesin yang membaca **kartu berlubang** secara listrik, dan sensus **1890** selesai jauh lebih cepat. Perusahaannya kelak menjadi **IBM**, dan selama setengah abad, departemen akuntansi perusahaan besar dipenuhi mesin tabulasi kartu untuk penggajian dan penagihan.
+
+Komputer bisnis pertama justru lahir di perusahaan katering Inggris. **J. Lyons & Co**, pengelola ratusan kedai teh, membangun **LEO I** (*Lyons Electronic Office*); pada **1951** komputer itu menjalankan pekerjaan rutin pertama, menghitung nilai produksi roti, lalu penggajian. Pada 1960-an, pabrik memakai **MRP** (*material requirements planning*) untuk menghitung kebutuhan bahan, berkembang menjadi **MRP II** yang mencakup kapasitas dan keuangan. Pada **1972**, lima mantan insinyur IBM di Jerman mendirikan **SAP** dengan gagasan perangkat lunak standar yang memproses data **secara waktu nyata** dan terintegrasi. Pada **1990**, Gartner mempopulerkan istilah **ERP**: satu basis data untuk penjualan, pembelian, produksi, persediaan, SDM, dan keuangan.
+
+Kini ERP tersedia sebagai layanan awan (SAP S/4HANA Cloud, Oracle NetSuite, Microsoft Dynamics 365, Odoo), dan UMKM Indonesia memakai aplikasi akuntansi awan lokal. Faktur pajak, bukti potong, dan SPT pun terhubung ke **Coretax** DJP.
+
+## Komponen SIA
+
+| Komponen | Contoh di PT KSN |
+|---|---|
+| **Orang** | Staf AR/AP, kontroler, gudang, kasir kedai, TI |
+| **Prosedur dan instruksi** | SOP penerimaan barang, tutup buku bulanan |
+| **Data** | Data induk (pelanggan, pemasok, barang, akun) dan transaksi |
+| **Perangkat lunak** | ERP pusat, POS kedai, aplikasi payroll, Coretax |
+| **Infrastruktur TI** | Server awan, jaringan, perangkat |
+| **Pengendalian internal** | Hak akses, validasi, rekonsiliasi, backup |
+
+## Data induk dan bagan akun bersegmen
+
+Data induk adalah fondasi: satu kesalahan tarif pajak di data induk pemasok akan salah di setiap faktur pemasok itu. Karena itu pembuatan dan perubahan data induk dibatasi, disetujui, dan dicatat (lihat [[pengendalian-internal-dan-coso]]).
+
+Bagan akun di Level 1 ([[bagan-akun]]) memberi nomor akun. ERP menambahkan **segmen** (dimensi):
+
+| Segmen | Contoh kode | Arti |
+|---|---|---|
+| Entitas | 100 | PT KSN (200 = anak usaha kedai, jika ada) |
+| **Akun alami** | 6-2100 | Beban listrik |
+| **Pusat biaya** | PRD-RST | Departemen roasting |
+| **Pusat laba** | KD-SNT | Kedai Sunter |
+| Lini produk | HB / SO / DB | *House blend*, *single origin*, *drip bag* |
+| Proyek | CB-2033 | Peluncuran *cold brew* |
+
+Jawaban "Tebak dulu" nomor 2: membuat akun terpisah untuk setiap kedai dan setiap jenis beban akan meledakkan bagan akun menjadi ribuan akun yang sulit dirawat, dan analisis lintas dimensi (misalnya total listrik semua kedai, atau semua beban kedai Sunter) menjadi rumit. Dengan segmen, akun alami tetap sedikit dan konsisten, sedangkan dimensi memungkinkan laporan segmen ([[pengungkapan-pihak-berelasi-segmen-dan-interim]]), laporan per kedai ([[biaya-relevan-dan-keputusan-jangka-pendek]]), dan biaya per produk ([[activity-based-costing]]) dari satu sumber data.
+
+## Proses bisnis dan jurnal otomatis
+
+Di ERP, pengguna operasional mencatat **kejadian bisnis**; sistem membentuk jurnal berdasarkan **penentuan akun otomatis** (*account determination*) yang dikonfigurasi tim keuangan.
+
+### Order-to-cash (penjualan B2B)
+
+| Langkah | Pengguna | Jurnal otomatis |
+|---|---|---|
+| Pesanan penjualan | Tim penjualan | Tidak ada (komitmen), cek batas kredit |
+| Pengiriman (*goods issue*) | Gudang | Dr Harga pokok penjualan / Cr Persediaan barang jadi |
+| Penagihan (faktur) | Tim AR | Dr Piutang / Cr Penjualan, Cr PPN keluaran; faktur pajak ke Coretax |
+| Penerimaan kas | Tim AR / otomatis dari bank | Dr Bank / Cr Piutang (dan PPh 23 dibayar di muka jika dipotong) |
+
+Jawaban "Tebak dulu" nomor 1: konfirmasi pengiriman membentuk jurnal **harga pokok penjualan pada persediaan**, dengan nilai menurut metode penilaian persediaan di sistem (misalnya rata-rata bergerak atau standar).
+
+### Procure-to-pay
+
+| Langkah | Jurnal otomatis |
+|---|---|
+| Permintaan dan pesanan pembelian (PO) | Tidak ada |
+| Penerimaan barang (*goods receipt*) | Dr Persediaan / Cr Penerimaan barang belum ditagih (GR/IR) |
+| Faktur pemasok (cocok tiga arah) | Dr GR/IR, Dr PPN masukan / Cr Utang usaha (dan Cr Utang PPh 23 untuk jasa) |
+| Pembayaran | Dr Utang usaha / Cr Bank |
+
+Akun **GR/IR** adalah akun penampung: saldo akhirnya menunjukkan barang diterima tetapi belum ditagih (liabilitas akrual) atau ditagih tetapi belum diterima. Analisis saldo GR/IR adalah pekerjaan rutin tutup buku dan prosedur audit kelengkapan liabilitas.
+
+### Plan-to-produce
+
+Perintah produksi menarik bahan baku (Dr Barang dalam proses / Cr Persediaan bahan), membebankan tenaga kerja dan overhead dengan tarif ([[biaya-pesanan]]), lalu memindahkan hasil ke barang jadi. ERP dengan **biaya standar** menghitung varians otomatis saat perintah produksi ditutup ([[biaya-standar-dan-analisis-varians]]).
+
+### Hire-to-retire dan record-to-report
+
+Payroll menghasilkan jurnal gaji, BPJS, dan PPh 21 ([[pph-21-dan-penggajian]]). **Record-to-report** mencakup jurnal penyesuaian, alokasi, rekonsiliasi, konsolidasi, dan pelaporan: tahap ketika akuntan paling banyak membuat jurnal manual.
+
+### Integrasi POS kedai
+
+Kedai menghasilkan ribuan transaksi kecil per hari. POS mengirim **ringkasan harian** per kedai ke ERP melalui API:
+
+<Jurnal date="12 Mar 2032" title="Ringkasan harian POS kedai Sunter (Rp)" rows={[['Kas di kedai', 2145000, 0], ['Piutang penyedia pembayaran digital (QRIS, kartu)', 8420000, 0], ['Beban komisi pembayaran digital', 58000, 0], ['Pendapatan kedai: minuman dan makanan', 0, 9100000], ['Penjualan barang kemasan', 0, 500000], ['Utang PBJT', 0, 910000], ['PPN keluaran', 0, 55000], ['Piutang penyedia pembayaran digital (QRIS, kartu)', 0, 58000]]} note="Penjualan barang kemasan Rp500.000 sebelum PPN; PPN 11% efektif = 55.000. PBJT 10% atas pendapatan minuman dan makanan. Pemakaian bahan dihitung dari resep standar per menu dan dicatat terpisah." />
+
+Kas di kedai disetor esok hari; piutang penyedia pembayaran dilunasi H+1 atau H+2 setelah dikurangi komisi. Rekonsiliasi otomatis ringkasan POS dengan mutasi bank adalah pengendalian kunci terhadap skimming ([[fraud-dan-akuntansi-forensik]]).
+
+Jawaban pertanyaan Feynman: di ERP, jurnal penjualan dibuat **mesin**, tetapi mesin hanya mengikuti konfigurasi penentuan akun yang dirancang manusia. Jika konfigurasi salah (misalnya PBJT dipetakan ke PPN, atau barang kemasan tidak dikenai PPN), kesalahan terjadi **ribuan kali** secara konsisten. Akuntan yang memahami debit-kredit dan standar dibutuhkan untuk merancang, menguji, dan mereviu konfigurasi itu, serta untuk membaca jejak transaksi ketika angka tidak masuk akal.
+
+## Model REA
+
+**William McCarthy** (1982) mengusulkan agar sistem tidak menyimpan debit dan kredit, melainkan **kejadian ekonomi**: sumber daya apa (*resources*: biji kopi, kas), kejadian apa (*events*: pembelian, pembayaran), dan siapa (*agents*: pemasok, staf pembelian). Laporan keuangan menjadi salah satu **tampilan** dari basis data kejadian, sementara data yang sama melayani operasi, pemasaran, dan manajemen. ERP modern dengan basis data terpusat (misalnya tabel jurnal universal di S/4HANA) bergerak ke arah gagasan ini.
+
+## Pengendalian aplikasi dan jejak audit
+
+| Jenis | Contoh |
+|---|---|
+| **Input** | Validasi format NPWP/NIK, pilihan dari daftar (bukan ketik bebas), batas nilai, wajib isi, pencegahan duplikasi nomor faktur pemasok |
+| **Pemrosesan** | Pencocokan tiga arah, perhitungan pajak otomatis, *batch total*, pengecekan urutan nomor dokumen |
+| **Output** | Laporan hanya untuk peran berwenang, rekonsiliasi subbuku besar dengan buku besar |
+| **Alur persetujuan** | PO di atas Rp50 juta disetujui direktur operasi; jurnal manual di atas Rp100 juta disetujui kontroler |
+| **Jejak audit** | Setiap catatan menyimpan siapa membuat, mengubah, menyetujui, dan kapan; log tidak dapat diubah pengguna biasa |
+
+## Implementasi ERP
+
+| Fase | Kegiatan | Peran akuntan |
+|---|---|---|
+| **Persiapan** | Tujuan, ruang lingkup, anggaran, tim, pemilihan vendor | Menyusun kasus bisnis dan anggaran |
+| **Desain (blueprint, fit-gap)** | Memetakan proses saat ini dan yang diinginkan; mengidentifikasi kesenjangan dengan fungsi standar | Merancang bagan akun, penentuan akun, pajak, metode persediaan, laporan |
+| **Pembangunan** | Konfigurasi, kustomisasi seperlunya, antarmuka (POS, bank, Coretax) | Menguji skenario akuntansi |
+| **Pengujian** | Uji unit, uji integrasi, **uji penerimaan pengguna** (UAT) | Membuktikan jurnal dan laporan benar |
+| **Migrasi data dan cutover** | Membersihkan dan memindahkan data, rekonsiliasi | Menandatangani rekonsiliasi saldo |
+| **Go-live dan hypercare** | Dukungan intensif beberapa minggu pertama | Tutup buku pertama di sistem baru |
+
+Jawaban "Tebak dulu" nomor 3: kegagalan **Hershey (1999)** bukan karena perangkat lunaknya buruk. Perusahaan memadatkan jadwal implementasi beberapa sistem sekaligus, memotong waktu pengujian, dan memilih go-live tepat sebelum musim paling sibuk (Halloween). Data persediaan dan alur pesanan tidak berjalan; gudang penuh permen tetapi pesanan tidak terkirim. Pelajaran: implementasi ERP adalah proyek **perubahan proses dan orang**, bukan sekadar memasang perangkat lunak; pilih waktu go-live di musim sepi dan jangan mengorbankan pengujian.
+
+### Migrasi data PT KSN (cutover 1 Januari 2033)
+
+| Data | Cara migrasi | Rekonsiliasi |
+|---|---|---|
+| Neraca saldo 31 Desember 2032 | Saldo per akun dan segmen | Total debit = kredit, cocok dengan laporan keuangan teraudit |
+| Piutang terbuka | **Per faktur** (bukan saldo per pelanggan), agar umur piutang dan pelunasan bisa dilacak | Total faktur terbuka = saldo piutang di buku besar |
+| Utang terbuka | Per faktur pemasok | Total = saldo utang usaha |
+| Persediaan | Per barang, lokasi, dan lot (tanggal sangrai, kedaluwarsa) | Kuantitas = hasil stock opname; nilai = saldo persediaan |
+| Aset tetap | Per aset: harga perolehan, akumulasi penyusutan komersial **dan fiskal**, umur sisa | Total = saldo aset tetap dan akumulasi |
+| Data induk | Dibersihkan dulu: duplikasi pelanggan, pemasok tidak aktif, NPWP salah | Sampel diverifikasi pemilik data |
+
+<Recall q="Kenapa piutang dimigrasikan per faktur, bukan cukup saldo per pelanggan?">
+Karena pelunasan berikutnya dicocokkan dengan faktur tertentu, umur piutang (dasar kerugian kredit ekspektasian) dihitung per faktur, konfirmasi dan penagihan memerlukan rincian, dan pemotongan PPh 23 oleh pelanggan merujuk faktur tertentu. Saldo per pelanggan saja membuat sistem baru tidak bisa menjalankan fungsi-fungsi itu.
+</Recall>
+
+## Pelaporan, otomasi, dan keamanan
+
+- **XBRL** (*eXtensible Business Reporting Language*): format data terstruktur untuk laporan keuangan; emiten di BEI melaporkan dalam XBRL sehingga data bisa dibandingkan otomatis.
+- **Otomasi**: RPA (robot perangkat lunak) untuk tugas berulang seperti mengunduh mutasi bank dan mencocokkan; tutup buku berkelanjutan (*continuous close*); AI untuk membaca faktur dan menandai anomali. Akuntan beralih dari memasukkan data ke merancang, mengendalikan, dan menganalisis.
+- **API**: menghubungkan ERP dengan bank (mutasi otomatis), POS, *e-commerce*, dan Coretax.
+- **Keamanan dan privasi**: data pegawai dan pelanggan dilindungi UU Pelindungan Data Pribadi; autentikasi multifaktor, enkripsi, backup terpisah, dan rencana pemulihan bencana. Serangan ransomware dapat melumpuhkan tutup buku dan pelaporan pajak.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Konsultan ERP fungsional keuangan** (SAP FI/CO, Oracle Financials, Odoo Accounting) adalah karier yang banyak dicari dan menuntut pemahaman akuntansi yang kuat.
+- **Business analyst** dan **finance transformation** di perusahaan menjembatani kebutuhan keuangan dan tim TI.
+- **IT auditor** (CISA) menguji ITGC dan pengendalian aplikasi untuk audit laporan keuangan.
+- Banyak lowongan staf akuntansi mensyaratkan pengalaman memakai ERP tertentu; konsep yang dipelajari di catatan ini berlaku lintas merek.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memindahkan proses lama yang buruk ke ERP baru tanpa perbaikan ("mengaspal jalan sapi").
+- Kustomisasi berlebihan sehingga sistem sulit diperbarui.
+- Meremehkan **pembersihan data induk** dan **rekonsiliasi migrasi**.
+- Go-live di musim tersibuk atau dengan pengujian yang dipangkas.
+- Menganggap jurnal otomatis pasti benar tanpa mereviu konfigurasi penentuan akun.
+- Memberi pengguna peran yang terlalu luas "supaya tidak repot".
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan proses (O2C, P2P, P2P produksi, H2R, R2R) dan jurnal otomatisnya: (a) gudang menerima 5 ton biji kopi dari koperasi; (b) faktur jasa servis dari CV Teknik Jaya dicocokkan dan disetujui; (c) pelanggan hotel membayar via *virtual account*; (d) kontroler mencatat akrual bonus tahunan.
+
+<Toggle title="Pembahasan tingkat 1">
+- (a) P2P, *goods receipt*: Dr Persediaan bahan baku / Cr GR/IR.
+- (b) P2P untuk jasa (tanpa penerimaan barang, atau dengan konfirmasi jasa): Dr Beban pemeliharaan (atau GR/IR), Dr PPN masukan / Cr Utang usaha, Cr Utang PPh 23.
+- (c) O2C: Dr Bank / Cr Piutang (dicocokkan otomatis dengan faktur melalui nomor *virtual account*).
+- (d) R2R: jurnal manual Dr Beban bonus / Cr Akrual bonus, melalui alur persetujuan.
+</Toggle>
+
+**Tingkat 2.** Rancang kombinasi segmen untuk mencatat: (a) gaji barista kedai Pulomas; (b) biaya iklan media sosial untuk peluncuran *cold brew* 2033; (c) listrik departemen pengemasan pabrik.
+
+<Toggle title="Pembahasan tingkat 2">
+- (a) Entitas 100 · akun Beban gaji · pusat laba KD-PLM · (pusat biaya operasional kedai).
+- (b) Entitas 100 · akun Beban iklan · pusat biaya MKT · lini produk CB · proyek CB-2033.
+- (c) Entitas 100 · akun Beban listrik (atau overhead pabrik yang dibebankan ke produk) · pusat biaya PRD-PKG.
+
+Kunci desain: akun alami menjawab "apa", segmen menjawab "di mana, untuk apa, untuk siapa".
+</Toggle>
+
+**Tingkat 3.** Saat migrasi, saldo piutang di buku besar lama 31 Desember 2032 adalah Rp4.250 juta, sedangkan total faktur terbuka yang dimigrasikan Rp4.246 juta. Selisihnya hanya Rp4 juta, dan seorang anggota tim mengusulkan "dihapus saja sebagai selisih pembulatan". Investigasi menemukan: (i) pembayaran Rp20 juta dari satu hotel diterima 31 Desember dan dicatat di buku besar tetapi belum dicocokkan ke faktur di subbuku besar (sehingga faktur masih tampil terbuka); (ii) nota kredit retur Rp9 juta dicatat di subbuku besar tetapi tidak di buku besar; (iii) faktur Rp15 juta ke pelanggan baru tidak ikut termigrasi karena data induk pelanggannya gagal diunggah. Rekonsiliasikan dan tentukan tindakannya.
+
+<Toggle title="Pembahasan tingkat 3">
+| Rp juta | |
+|---|---|
+| Faktur terbuka dimigrasikan | 4.246 |
+| (iii) Faktur gagal termigrasi | +15 |
+| (i) Faktur yang sebenarnya sudah dibayar tetapi masih tampil terbuka | −20 |
+| **Subbuku besar yang benar** | **4.241** |
+| Buku besar lama | 4.250 |
+| (ii) Nota kredit retur yang belum dicatat di buku besar | −9 |
+| **Buku besar yang benar** | **4.241** |
+
+Setelah tiga koreksi, keduanya cocok di **4.241**. Pelajaran pentingnya: selisih **bersih** Rp4 juta menyembunyikan tiga kesalahan **bruto** senilai total Rp44 juta. Menghapus selisih kecil tanpa investigasi berarti membiarkan saldo awal sistem baru salah, misalnya hotel yang sudah membayar akan ditagih lagi.
+
+**Tindakan:** unggah ulang data induk pelanggan baru dan fakturnya; cocokkan pembayaran Rp20 juta ke faktur di sistem baru; koreksi buku besar lama untuk nota kredit (jurnal retur) sebelum saldo awal ditetapkan, dan pastikan laporan teraudit memperhitungkannya (jika material, dibahas dengan auditor); tanda tangan rekonsiliasi oleh kontroler sebagai syarat go-live.
+</Toggle>
+
+## Benang merah
+
+ERP menyimpan data; analisis sehari-hari, model anggaran, rekonsiliasi cepat, dan pemeriksaan ad hoc sebagian besar tetap dilakukan di satu alat yang sama sejak 1980-an: spreadsheet. Bagaimana memakai Excel secara profesional, cepat, dan aman dari kesalahan yang pernah memalukan bank dan ekonom ternama? Lanjutkan ke [[excel-untuk-akuntan]].

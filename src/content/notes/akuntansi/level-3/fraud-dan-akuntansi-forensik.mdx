@@ -1,0 +1,214 @@
+---
+title: "Fraud & Akuntansi Forensik"
+icon: 🕵️
+subject: akuntansi
+module: akt-3
+order: 16
+part: c
+summary: "Kecurangan dari teori sampai investigasi. Catatan ini membahas segitiga fraud Cressey dan berlian fraud, pohon fraud ACFE (penyalahgunaan aset, korupsi, kecurangan laporan keuangan) beserta statistik Report to the Nations, skandal besar dunia dan Indonesia (Enron, WorldCom, Satyam, Toshiba, Wirecard, Kimia Farma, Garuda, Jiwasraya), skema yang mengintai PT Kopi Senja Nusantara (skimming dan void kasir, pemasok fiktif, suap pemasok, lapping, channel stuffing), tanda bahaya, analitik data termasuk hukum Benford, langkah investigasi forensik dan wawancara, aspek hukum di Indonesia, serta perlakuan akuntansi atas kerugian fraud."
+tags: [lanjutan, fraud, kecurangan, akuntansi forensik, segitiga fraud, fraud diamond, ACFE, skimming, lapping, pemasok fiktif, korupsi, kecurangan laporan keuangan, hukum Benford, investigasi, whistleblowing, red flags]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1881, label: 'Simon Newcomb mengamati halaman awal buku logaritma lebih lusuh: angka berawalan 1 lebih sering dipakai' }
+  - { year: 1938, label: 'Frank Benford menguji pola digit pertama pada 20.000 data: lahir hukum Benford' }
+  - { year: 1953, label: "Donald Cressey menerbitkan Other People's Money: cikal bakal segitiga fraud" }
+  - { year: 1988, label: 'Association of Certified Fraud Examiners (ACFE) didirikan' }
+  - { year: 2001, label: 'Enron bangkrut; di Indonesia, laba Kimia Farma terbukti digelembungkan' }
+  - { year: 2002, label: 'WorldCom: auditor internal Cynthia Cooper mengungkap biaya miliaran dolar yang dikapitalisasi' }
+  - { year: 2004, label: 'Wolfe dan Hermanson memperkenalkan fraud diamond (menambahkan kapabilitas)' }
+  - { year: 2019, label: 'OJK dan Kementerian Keuangan menjatuhkan sanksi terkait laporan keuangan Garuda Indonesia 2018' }
+  - { year: 2020, label: 'Wirecard mengakui dana EUR1,9 miliar kemungkinan besar tidak pernah ada' }
+sources:
+  - { title: "Other People's Money: A Study in the Social Psychology of Embezzlement", author: 'Donald R. Cressey', year: 1953 }
+  - { title: 'Occupational Fraud 2024: A Report to the Nations', author: 'Association of Certified Fraud Examiners', year: 2024 }
+  - { title: 'The Fraud Diamond: Considering the Four Elements of Fraud', author: 'David T. Wolfe & Dana R. Hermanson', year: 2004 }
+  - { title: "Benford's Law: Applications for Forensic Accounting, Auditing, and Fraud Detection", author: 'Mark J. Nigrini', year: 2012 }
+  - { title: 'SA 240 Tanggung Jawab Auditor Terkait dengan Kecurangan dalam Suatu Audit atas Laporan Keuangan', author: 'IAPI' }
+cards:
+  - q: Apa tiga unsur segitiga fraud?
+    a: '**Tekanan** (insentif, kebutuhan keuangan, target), **peluang** (pengendalian lemah), dan **rasionalisasi** ("saya hanya meminjam", "perusahaan berutang pada saya"). Fraud diamond menambahkan **kapabilitas**.'
+  - q: Apa tiga cabang pohon fraud ACFE?
+    a: '**Penyalahgunaan aset** (paling sering, kerugian median terkecil), **korupsi** (suap, konflik kepentingan, gratifikasi), dan **kecurangan laporan keuangan** (paling jarang, kerugian median terbesar).'
+  - q: Apa itu skimming dan apa bedanya dengan larceny?
+    a: '**Skimming**: kas diambil **sebelum** dicatat (penjualan tidak dimasukkan ke kasir). **Larceny** (cash larceny): kas diambil **setelah** dicatat. Skimming lebih sulit dideteksi karena tidak meninggalkan jejak di pembukuan.'
+  - q: Apa itu lapping?
+    a: 'Menutupi pencurian penerimaan piutang pelanggan A dengan penerimaan pelanggan B, lalu B dengan C, dan seterusnya. Skema ini harus terus dijalankan, sehingga pelaku biasanya enggan cuti.'
+  - q: Berapa proporsi angka 1 sebagai digit pertama menurut hukum Benford?
+    a: 'Sekitar **30,1%**; angka 9 hanya sekitar **4,6%**. Rumus: P(d) = log10(1 + 1/d).'
+  - q: Apa cara deteksi fraud yang paling sering menurut ACFE?
+    a: '**Tip** atau laporan (sekitar 43% kasus pada laporan 2024), jauh di atas audit internal dan reviu manajemen. Karena itu sistem **whistleblowing** sangat penting.'
+feynman: Jelaskan kepada kepala kedai yang jujur kenapa perusahaan tetap memantau laporan void setiap kasir, dan kenapa itu justru melindungi pegawai yang jujur.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **segitiga** dan **berlian fraud**, serta **pohon fraud** ACFE.
+- Menarik pelajaran dari **skandal besar** dunia dan Indonesia.
+- Mengenali **skema** dan **tanda bahaya** di siklus kas, pengadaan, piutang, dan pelaporan.
+- Memakai **analitik data**, termasuk **hukum Benford**, untuk mendeteksi anomali.
+- Menjelaskan langkah **investigasi forensik**, aspek hukum, dan perlakuan akuntansi kerugian fraud.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Siapa yang paling mungkin melakukan fraud: pegawai baru dengan gaji kecil atau pegawai lama yang sangat dipercaya?
+2. Banyak faktur pemasok bernilai Rp4,8–4,95 juta, padahal batas persetujuan manajer Rp5 juta. Kebetulan?
+3. Fraud paling sering terungkap lewat apa: audit eksternal, audit internal, atau laporan orang dalam?
+</Callout>
+
+## 📜 Asal-usul: kenapa orang tepercaya mencuri
+
+Pada 1950-an, kriminolog **Donald Cressey** mewawancarai sekitar 200 narapidana penggelapan di penjara Amerika. Ia menemukan pola: mereka adalah orang **tepercaya** yang menghadapi **masalah keuangan yang tidak bisa diceritakan** (*non-shareable financial problem*), melihat **peluang** untuk menyelesaikannya diam-diam lewat posisi kepercayaan, dan mampu **merasionalisasi** perbuatannya ("hanya meminjam"). Bukunya, *Other People's Money* (**1953**), menjadi dasar **segitiga fraud**. Pada **2004**, Wolfe dan Hermanson menambahkan unsur keempat, **kapabilitas**: posisi, kecerdasan, kepercayaan diri, dan kemampuan menekan orang lain untuk ikut.
+
+Jawaban "Tebak dulu" nomor 1: data ACFE konsisten menunjukkan kerugian membesar seiring **masa kerja** dan **jabatan**. Pegawai lama yang sangat dipercaya punya akses luas, memahami celah pengendalian, dan jarang dicurigai. Kepercayaan bukan pengendalian.
+
+## Skandal yang mengubah aturan
+
+| Kasus | Apa yang terjadi | Pelajaran |
+|---|---|---|
+| **Enron** (AS, 2001) | Utang disembunyikan di ribuan entitas bertujuan khusus, laba dibesarkan dengan *mark-to-market* agresif; auditor Arthur Andersen menghancurkan dokumen | Substansi di atas bentuk; independensi auditor; lahirnya SOX |
+| **WorldCom** (AS, 2002) | Biaya jaringan (*line costs*) dikapitalisasi sebagai aset; total salah saji sekitar USD11 miliar; diungkap auditor internal **Cynthia Cooper** | Pentingnya audit internal yang independen dan berani |
+| **Kimia Farma** (Indonesia, 2001) | Laba bersih dibesarkan sekitar **Rp32,7 miliar** melalui penggelembungan persediaan dan penjualan | Kecurangan laporan keuangan juga terjadi di BUMN tercatat |
+| **Satyam** (India, 2009) | Pendiri mengaku kas dan saldo bank sekitar USD1 miliar fiktif | Konfirmasi bank langsung ke bank, bukan lewat klien |
+| **Toshiba** (Jepang, 2015) | Laba dibesarkan sekitar ¥150 miliar selama tujuh tahun akibat tekanan target "challenge" dari pimpinan | Budaya tekanan target adalah faktor risiko utama |
+| **Garuda Indonesia** (2018) | Pendapatan dari kontrak dengan Mahata sekitar USD240 juta diakui sekaligus walaupun belum diterima; laba kecil disajikan ulang menjadi rugi sekitar USD175 juta; auditor dan KAP disanksi | Pengakuan pendapatan yang terlalu dini; dua komisaris menolak menandatangani laporan |
+| **Jiwasraya** (Indonesia, 2018–2020) | Investasi pada saham berkualitas rendah dan rekayasa laporan; kerugian negara menurut BPK sekitar Rp16,8 triliun | Penilaian investasi dan tata kelola asuransi |
+| **Wirecard** (Jerman, 2020) | Saldo kas EUR1,9 miliar di rekening wali amanat di Asia ternyata tidak ada | Skeptisisme profesional, konfirmasi independen, pengawasan regulator |
+
+Di Indonesia, kasus startup yang laporan internalnya diduga menggelembungkan pendapatan secara besar-besaran (misalnya laporan investigasi awal atas eFishery yang ramai diberitakan pada awal 2025) menunjukkan risiko serupa di perusahaan rintisan yang tumbuh cepat dengan tata kelola yang belum matang.
+
+## Pohon fraud dan statistiknya
+
+| Cabang | Contoh skema | Gambaran ACFE 2024 |
+|---|---|---|
+| **Penyalahgunaan aset** | Skimming, *cash larceny*, skema tagihan (pemasok fiktif), penggantian biaya palsu, penggajian fiktif, pencurian persediaan | Sekitar 89% kasus, kerugian median sekitar USD120 ribu |
+| **Korupsi** | Suap dan *kickback* dari pemasok, konflik kepentingan, gratifikasi, pemerasan | Sekitar 48% kasus, kerugian median sekitar USD200 ribu |
+| **Kecurangan laporan keuangan** | Pendapatan fiktif atau terlalu dini, menyembunyikan liabilitas, penilaian aset berlebihan | Sekitar 5% kasus, kerugian median sekitar USD766 ribu |
+
+Satu kasus bisa masuk lebih dari satu cabang. Laporan yang sama memperkirakan organisasi kehilangan sekitar **5% pendapatan** setahun karena fraud, dengan durasi median sekitar **12 bulan** sebelum terungkap. Jawaban "Tebak dulu" nomor 3: cara deteksi paling umum adalah **tip** (sekitar 43%), lebih dari separuhnya dari pegawai, jauh di atas audit internal (sekitar 14%) dan audit eksternal (sekitar 3%).
+
+## Skema yang mengintai PT KSN
+
+| Skema | Cara kerja | Tanda bahaya | Pengendalian/deteksi |
+|---|---|---|---|
+| **Skimming dan void kasir** | Kasir menerima tunai, tidak memasukkan atau membatalkan transaksi setelah pelanggan pergi | Rasio *void* per kasir tinggi, *void* banyak pada transaksi tunai menjelang tutup, pemakaian bahan per penjualan tinggi | PIN supervisor, analitik *void*, struk wajib, rasio bahan |
+| **Pemasok fiktif** | Staf pembelian membuat pemasok bayangan dan menagih jasa yang tidak pernah ada | Alamat atau rekening pemasok sama dengan pegawai, faktur angka bulat atau tepat di bawah batas persetujuan, tidak ada NPWP/PKP | Pemisahan *master data*, pencocokan data pemasok dengan data pegawai, Benford |
+| **Suap pemasok biji kopi** | Pembeli menerima komisi untuk memilih pemasok dengan harga lebih tinggi atau mutu lebih rendah | Harga di atas pasar, satu pemasok selalu menang, pembeli menolak rotasi, gaya hidup berlebihan | Tender kompetitif, rotasi, pernyataan konflik kepentingan, analisis harga |
+| **Lapping** | Penagih menggelapkan pembayaran pelanggan A dan menutupinya dengan pembayaran B | Keluhan pelanggan soal saldo, penerimaan dicatat terlambat, penagih tidak pernah cuti | Pemisahan penagihan dan pencatatan, pembayaran langsung ke rekening perusahaan, konfirmasi saldo |
+| **Penggantian biaya palsu** | Kuitansi makan dan perjalanan fiktif atau dinaikkan | Kuitansi berurutan dari tempat sama, akhir pekan, angka bulat | Kartu korporat, kebijakan dan reviu acak |
+| **Channel stuffing** | Mengirim barang berlebihan ke distributor di akhir tahun untuk mencapai target pendapatan, dengan perjanjian retur tersembunyi | Lonjakan penjualan Desember, retur besar di Januari, piutang membengkak | Reviu pisah batas, analisis retur pascaperiode, konfirmasi syarat penjualan |
+
+Jawaban "Tebak dulu" nomor 2: **bukan kebetulan**. Konsentrasi faktur tepat di bawah batas persetujuan adalah tanda klasik **pemecahan transaksi** (*split purchase*) untuk menghindari persetujuan berjenjang, atau pemasok fiktif yang sengaja menjaga nilai agar tidak menarik perhatian.
+
+### Lapping dalam jurnal
+
+1. Pelanggan **A** membayar Rp20 juta tunai; penagih mengambilnya, tidak dicatat. Piutang A masih Rp20 juta.
+2. Minggu berikutnya pelanggan **B** membayar Rp25 juta; penagih mencatat Rp20 juta sebagai pembayaran **A** dan menyimpan Rp5 juta. Piutang B masih Rp25 juta.
+3. Pelanggan **C** membayar Rp30 juta; dicatat Rp25 juta untuk **B**...
+
+Saldo piutang total di buku besar tetap "benar", tetapi umur piutang pelanggan bergeser dan selisih terus membesar. Konfirmasi saldo langsung ke pelanggan dan pembayaran via *virtual account* per pelanggan memutus skema ini.
+
+## Analitik data
+
+### Analisis void kasir
+
+Tiga bulan data POS kedai Sunter:
+
+| Kasir | Transaksi | Void | Rasio void | Void tunai setelah pembayaran |
+|---|---|---|---|---|
+| A | 8.400 | 46 | 0,55% | 4 |
+| B | 7.900 | 51 | 0,65% | 6 |
+| **C** | **9.000** | **432** | **4,80%** | **389** |
+
+Rasio normal sekitar 0,6%. Kasir C seharusnya hanya sekitar 54 *void*; kelebihan **378** *void* × rata-rata nilai transaksi Rp42.000 ≈ **Rp15,9 juta** potensi kerugian. Ini **predikasi**, bukan bukti: perlu dicocokkan dengan rekaman CCTV, jam *void*, dan apakah PIN supervisor dipakai. Jawaban pertanyaan Feynman: pemantauan yang konsisten memisahkan pegawai jujur dari pelaku dengan **data**, sehingga ketika ada selisih kas, kecurigaan tidak jatuh ke semua orang. Ia juga mengurangi **peluang**, sehingga orang yang sedang tertekan tidak tergoda.
+
+### Hukum Benford
+
+Pada banyak kumpulan data alami (tagihan, transaksi, populasi), digit pertama tidak tersebar merata. Proporsi yang diharapkan: P(d) = log10(1 + 1/d).
+
+| Digit pertama | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| Diharapkan | 30,1% | 17,6% | 12,5% | 9,7% | 7,9% | 6,7% | 5,8% | 5,1% | 4,6% |
+| Faktur pemasok jasa PT KSN 2032 | 27,9% | 16,2% | 11,8% | **21,4%** | 6,1% | 5,0% | 4,4% | 3,9% | 3,3% |
+
+Lonjakan digit **4** (21,4% vs 9,7%) konsisten dengan temuan faktur Rp4,8–4,95 juta. Uji Benford **menunjukkan di mana mencari**, bukan membuktikan fraud. Syarat data: cukup banyak, mencakup beberapa orde besaran, dan tidak dibatasi angka minimum/maksimum yang ditetapkan manusia.
+
+Analitik lain: duplikasi (nomor faktur, nilai, tanggal), angka bulat, transaksi akhir pekan atau hari libur, jurnal manual oleh pengguna tidak biasa, pencocokan rekening pemasok dengan rekening pegawai, kesenjangan nomor urut dokumen.
+
+## Investigasi forensik
+
+| Langkah | Isi |
+|---|---|
+| **1. Predikasi** | Dasar yang wajar untuk memulai (tip, hasil analitik, temuan audit); tentukan ruang lingkup dan tim (audit internal, hukum, HR, TI, kadang akuntan forensik eksternal) |
+| **2. Pengamanan bukti** | Salin data secara forensik (*forensic imaging*), amankan dokumen asli, catat **rantai penguasaan** (*chain of custody*); jangan beri tahu terduga terlalu dini |
+| **3. Analisis dokumen dan data** | Menelusuri arus uang, mencocokkan dokumen, membangun garis waktu |
+| **4. Wawancara** | Dari saksi netral, ke saksi yang mungkin terlibat, terakhir terduga; mulai dengan pertanyaan informasi, lalu pertanyaan konfirmasi, baru wawancara yang mengarah ke pengakuan; hormati hak-hak dan hindari intimidasi |
+| **5. Kuantifikasi kerugian** | Berdasarkan bukti, dengan asumsi yang terdokumentasi |
+| **6. Laporan** | Fakta dan temuan, bukan vonis bersalah (yang menjadi wewenang pengadilan) |
+| **7. Tindak lanjut** | Tindakan disiplin, laporan ke penegak hukum, klaim asuransi, perbaikan pengendalian |
+
+**Aspek hukum di Indonesia:** penggelapan dalam jabatan, penipuan, dan pemalsuan diatur KUHP (KUHP baru, UU 1/2023, berlaku sejak Januari 2026); korupsi yang merugikan keuangan negara diatur UU Tindak Pidana Korupsi; penggunaan data pribadi pegawai dalam investigasi harus memperhatikan UU Pelindungan Data Pribadi. Akuntan forensik kerap menjadi **ahli** di pengadilan untuk menghitung kerugian.
+
+<Recall q="Bagaimana perlakuan akuntansi kerugian fraud yang ditemukan dan klaim asuransinya?">
+Kerugian diakui sebagai **beban** saat terjadi (atau sebagai koreksi kesalahan periode lalu jika material dan terkait periode sebelumnya, sesuai [[kebijakan-estimasi-dan-kesalahan]]). Klaim asuransi atau pengembalian dari pelaku adalah **aset kontinjensi**: baru diakui ketika penerimaannya **hampir pasti** (misalnya perusahaan asuransi sudah menyetujui klaim), sesuai [[liabilitas-provisi-dan-kontinjensi]]. Kecurangan laporan keuangan yang material menuntut **penyajian kembali** laporan periode lalu.
+</Recall>
+
+## Tanggung jawab auditor (SA 240)
+
+Manajemen dan pihak tata kelola bertanggung jawab utama mencegah dan mendeteksi fraud. Auditor bertanggung jawab memperoleh keyakinan memadai bahwa laporan keuangan bebas dari salah saji material akibat fraud, dengan:
+- Menjaga **skeptisisme profesional** sepanjang audit;
+- Diskusi tim tentang di mana laporan keuangan rentan;
+- **Praduga** risiko fraud dalam pengakuan pendapatan;
+- Prosedur wajib atas **pengabaian pengendalian oleh manajemen**: menguji jurnal manual, mereviu estimasi untuk bias, mengevaluasi transaksi signifikan di luar kebiasaan;
+- Unsur **ketidakterdugaan** dalam prosedur (lokasi stock opname mendadak, sampel tidak biasa).
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Akuntan forensik** bekerja di divisi *forensic & investigation* KAP besar, firma konsultan, bank (tim anti-fraud), atau lembaga negara (BPK, BPKP, KPK, PPATK).
+- Sertifikasi: **CFE** (Certified Fraud Examiner, ACFE) dan **CFrA** (Certified Forensic Auditor, Indonesia).
+- Perusahaan menerapkan **whistleblowing system** yang dikelola pihak independen, dengan perlindungan pelapor, sejalan dengan pedoman tata kelola dan ISO 37001 (anti-penyuapan).
+- Bank dan fintech memakai **analitik dan pembelajaran mesin** untuk mendeteksi transaksi anomali secara waktu nyata.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menganggap pegawai lama dan tepercaya tidak perlu diawasi.
+- Menyimpulkan seseorang bersalah dari **satu** indikator analitik.
+- Mengonfrontasi terduga sebelum bukti diamankan.
+- Mengabaikan sinyal **budaya**: target tidak realistis, direktur dominan, pegawai takut menyampaikan masalah.
+- Mengakui klaim asuransi sebagai aset sebelum hampir pasti diterima.
+- Menganggap opini WTP berarti tidak ada fraud.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan ke cabang pohon fraud: (a) barista membawa pulang biji kopi; (b) manajer pembelian menerima "uang terima kasih" dari pemasok kemasan; (c) direktur meminta penjualan Januari dicatat di Desember; (d) staf keuangan membuat klaim perjalanan fiktif; (e) staf HR menambahkan pegawai fiktif ke daftar gaji.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Penyalahgunaan aset (pencurian persediaan). (b) Korupsi (*kickback*). (c) Kecurangan laporan keuangan (pendapatan terlalu dini). (d) Penyalahgunaan aset (penggantian biaya). (e) Penyalahgunaan aset (skema penggajian).
+</Toggle>
+
+**Tingkat 2.** Petakan unsur segitiga fraud dan rancang satu pengendalian untuk setiap unsur yang bisa dipengaruhi perusahaan, untuk kasus: kepala gudang yang sedang terlilit utang judi daring menjual biji kopi Toraja ke pengepul, karena stock opname hanya setahun sekali dan ia merasa gajinya tidak sebanding dengan tanggung jawabnya.
+
+<Toggle title="Pembahasan tingkat 2">
+- **Tekanan**: utang judi daring. Perusahaan tidak dapat menghilangkannya, tetapi dapat menyediakan **program bantuan pegawai** dan saluran konseling.
+- **Peluang**: stock opname setahun sekali, kepala gudang menguasai fisik dan catatan. Pengendalian: **stock opname bulanan dan mendadak** oleh tim independen, pemisahan pencatatan persediaan dari penjaga gudang, CCTV dan akses kartu, rekonsiliasi rendemen sangrai.
+- **Rasionalisasi**: merasa dibayar kurang. Pengendalian: **budaya etika**, kode etik yang ditandatangani, komunikasi tegas tentang konsekuensi, sistem remunerasi yang adil dan transparan.
+
+Peluang adalah unsur yang paling dapat dikendalikan perusahaan.
+</Toggle>
+
+**Tingkat 3.** Analitik 2032 menemukan pemasok jasa "CV Prima Servis" dengan 38 faktur bernilai Rp4,7–4,95 juta (total Rp183 juta), semua disetujui manajer pembelian yang sama, alamat CV sama dengan alamat yang pernah dipakai salah satu staf pembelian di data HR, dan tidak ada laporan pekerjaan servis dari teknisi pabrik. Susun rencana investigasi dan jelaskan perlakuan akuntansinya jika terbukti.
+
+<Toggle title="Pembahasan tingkat 3">
+**Rencana investigasi:**
+1. **Predikasi** sudah cukup (beberapa indikator independen). Bentuk tim: audit internal, hukum, HR, TI; pertimbangkan akuntan forensik eksternal karena manajer terlibat.
+2. **Amankan bukti** tanpa memberi tahu: salin data ERP (*master data* pemasok, log perubahan, alur persetujuan), surel, dokumen fisik; batasi akses staf terkait secara diam-diam jika perlu.
+3. **Analisis**: siapa yang membuat dan mengubah data CV Prima Servis; pemilik CV dan rekeningnya (akta, data AHU, NPWP); apakah ada penerimaan barang atau laporan pekerjaan; pola tanggal; apakah ada pemasok lain dengan pola sama; apakah manajer dan staf berhubungan dengan pemilik CV.
+4. **Wawancara**: teknisi pabrik dan kepala pemeliharaan (netral), staf AP, lalu staf pembelian, terakhir manajer pembelian.
+5. **Kuantifikasi**: Rp183 juta ditambah PPN masukan yang dikreditkan (jika faktur pajak fiktif, harus dikoreksi dan berisiko sanksi) dan biaya investigasi.
+6. **Laporan** kepada komite audit; tindak lanjut hukum dan perbaikan pengendalian (pemisahan *master data*, persetujuan berdasarkan total per pemasok per bulan, bukan per faktur).
+
+**Akuntansi:** jika pembayaran terjadi pada 2032 dan laporan belum diterbitkan, beban jasa fiktif direklasifikasi menjadi **kerugian fraud** (atau piutang kepada pelaku jika ada dasar kuat dan kemungkinan tertagih, biasanya dengan penyisihan penuh). PPN masukan atas faktur fiktif dibatalkan pengkreditannya. Klaim asuransi kejahatan (*crime/fidelity insurance*) baru diakui saat hampir pasti. Jika ada pembayaran di tahun-tahun sebelumnya dan material, lakukan koreksi kesalahan periode lalu.
+</Toggle>
+
+## Benang merah
+
+Fraud selalu melibatkan manusia yang memilih untuk tidak jujur, dan sering juga akuntan yang memilih diam. Apa yang seharusnya dilakukan akuntan ketika direktur meminta pendapatan dicatat lebih awal, atau pemasok menawarkan hadiah? Profesi akuntan punya kode etik dengan kerangka berpikir yang jelas. Lanjutkan ke [[etika-profesi-akuntan]].

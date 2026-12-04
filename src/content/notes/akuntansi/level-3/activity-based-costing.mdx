@@ -1,0 +1,248 @@
+---
+title: "Activity-Based Costing, Manajemen Aktivitas & Profitabilitas Pelanggan"
+icon: 🧩
+subject: akuntansi
+module: akt-3
+order: 4
+part: a
+summary: "Kenapa produk kecil dan rumit sering tampak menguntungkan padahal diam-diam disubsidi produk besar dan sederhana. Catatan ini membahas kelemahan tarif overhead berbasis volume, hierarki biaya (tingkat unit, batch, produk, fasilitas), empat langkah activity-based costing, perbandingan biaya tradisional dan ABC untuk tiga lini produk pabrik roasting PT Kopi Senja Nusantara, manajemen berbasis aktivitas dan aktivitas yang tidak bernilai tambah, time-driven ABC dan biaya kapasitas tak terpakai, serta analisis profitabilitas pelanggan (cost-to-serve dan kurva paus)."
+tags: [lanjutan, akuntansi manajemen, activity-based costing, ABC, pemicu biaya, cost driver, hierarki biaya, aktivitas tingkat batch, manajemen berbasis aktivitas, time-driven ABC, kapasitas tak terpakai, profitabilitas pelanggan, cost to serve, kurva paus]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1985, label: 'John Deere dan Hewlett-Packard mulai bereksperimen dengan biaya berbasis aktivitas di pabrik mereka' }
+  - { year: 1988, label: 'Robin Cooper dan Robert Kaplan menerbitkan "Measure Costs Right: Make the Right Decisions" di Harvard Business Review' }
+  - { year: 1990, label: 'Cooper memperkenalkan hierarki biaya: tingkat unit, batch, produk, dan fasilitas' }
+  - { year: 2004, label: 'Kaplan dan Anderson memperkenalkan time-driven ABC untuk mengatasi mahalnya ABC tradisional' }
+sources:
+  - { title: 'Measure Costs Right: Make the Right Decisions', author: 'Robin Cooper & Robert S. Kaplan', year: 1988, note: 'Harvard Business Review.' }
+  - { title: 'Time-Driven Activity-Based Costing', author: 'Robert S. Kaplan & Steven R. Anderson', year: 2004, note: 'Harvard Business Review; kemudian menjadi buku (2007).' }
+  - { title: 'Cost and Effect', author: 'Robert S. Kaplan & Robin Cooper', year: 1998 }
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab activity-based costing and customer profitability.' }
+cards:
+  - q: Kenapa tarif overhead berbasis volume mendistorsi biaya produk?
+    a: 'Banyak overhead digerakkan oleh **jumlah batch, setelan mesin, pengujian, dan kompleksitas produk**, bukan volume. Tarif berbasis volume membebankan overhead itu sebanding volume, sehingga produk **bervolume besar dan sederhana** dibebani terlalu besar dan produk **bervolume kecil dan rumit** dibebani terlalu kecil (subsidi silang).'
+  - q: Apa empat tingkat hierarki biaya?
+    a: '**Tingkat unit** (setiap unit: energi mesin), **tingkat batch** (setiap batch: setelan mesin, uji lot), **tingkat penopang produk** (setiap produk: desain, pengelolaan SKU), **tingkat penopang fasilitas** (seluruh pabrik: sewa, keamanan).'
+  - q: Apa langkah-langkah ABC?
+    a: '(1) Identifikasi **aktivitas** dan kelompokkan biayanya ke **kelompok biaya aktivitas**, (2) pilih **pemicu biaya** (*cost driver*) tiap aktivitas, (3) hitung **tarif aktivitas** = biaya aktivitas ÷ jumlah pemicu, (4) bebankan ke produk = tarif × pemicu yang dikonsumsi.'
+  - q: Apa itu aktivitas tidak bernilai tambah?
+    a: 'Aktivitas yang **tidak menambah nilai** di mata pelanggan dan dapat dikurangi tanpa mengurangi mutu: menunggu, memindahkan bahan, inspeksi ulang, pengerjaan ulang, menyimpan persediaan berlebih.'
+  - q: Apa inti time-driven ABC?
+    a: 'Hanya dua estimasi: **tarif biaya kapasitas** per menit (biaya departemen ÷ kapasitas praktis dalam menit) dan **waktu** yang dibutuhkan setiap transaksi. Biaya kapasitas tak terpakai terlihat terpisah, bukan disebar ke produk.'
+  - q: Apa itu kurva paus dalam profitabilitas pelanggan?
+    a: 'Grafik laba kumulatif pelanggan yang diurutkan dari paling menguntungkan. Biasanya sebagian kecil pelanggan menghasilkan lebih dari 100% laba, lalu kurva turun karena pelanggan yang merugikan, sehingga bentuknya seperti punggung paus.'
+feynman: Jelaskan kepada direktur pemasaran kenapa lini kopi drip bag yang selama ini dibanggakan sebagai produk "paling untung" ternyata marginnya jauh lebih tipis daripada house blend kemasan 1 kg yang dianggap "produk murahan".
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **distorsi** biaya akibat tarif overhead berbasis volume.
+- Mengklasifikasikan biaya menurut **hierarki biaya**.
+- Menerapkan **empat langkah ABC** dan membandingkan hasilnya dengan biaya tradisional.
+- Memakai informasi aktivitas untuk **manajemen berbasis aktivitas**.
+- Menghitung **time-driven ABC** dan **profitabilitas pelanggan**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Mesin roasting harus dibersihkan dan disetel ulang setiap kali berganti dari *house blend* ke *single origin*. Apakah biaya setelan itu sebanding dengan berapa kilogram yang disangrai?
+2. Produk yang terjual paling banyak, apakah otomatis produk yang paling menguntungkan?
+3. Pelanggan dengan omzet terbesar, apakah otomatis pelanggan yang paling menguntungkan?
+</Callout>
+
+## 📜 Asal-usul: Relevance Lost dan pabrik yang berubah
+
+Pada 1980-an, pabrik-pabrik Amerika kalah bersaing dengan Jepang. Mereka menambah variasi produk, otomatisasi, dan tim pendukung (perencanaan produksi, kontrol mutu, logistik), sehingga **overhead membengkak** dan tenaga kerja langsung menyusut. Namun sistem biaya masih membebankan overhead berdasarkan jam kerja langsung, warisan era ketika tenaga kerja adalah biaya terbesar. Di beberapa pabrik, tarif overhead mencapai **ratusan persen** dari upah langsung.
+
+Setelah *Relevance Lost* (1987), **Robin Cooper dan Robert Kaplan** mempelajari perusahaan seperti **John Deere** dan **Hewlett-Packard** yang mulai bereksperimen. Dalam artikel Harvard Business Review **"Measure Costs Right: Make the Right Decisions" (1988)**, mereka menunjukkan bahwa sistem tradisional membuat produk khusus bervolume kecil tampak menguntungkan, padahal justru menyedot sumber daya pendukung. Perusahaan yang memakai angka itu menambah produk kecil, memangkas produk besar, dan laba justru turun. Solusinya: membebankan overhead berdasarkan **aktivitas** yang benar-benar dikonsumsi setiap produk.
+
+ABC menyebar luas pada 1990-an, tetapi banyak implementasi gagal karena **mahal dan rumit**: ratusan aktivitas, survei waktu karyawan setiap kuartal, dan model yang sulit diperbarui. Pada **2004**, Kaplan dan Steven Anderson memperkenalkan **time-driven ABC** yang jauh lebih sederhana. Hari ini, logika ABC dipakai luas di manufaktur, bank, rumah sakit, logistik, dan untuk analisis profitabilitas pelanggan.
+
+## Masalah tarif berbasis volume
+
+Pabrik roasting PT Kopi Senja Nusantara memproduksi tiga lini produk pada 2031:
+
+| | *House blend* 1 kg | *Single origin* 250 g | *Drip bag* 10 g |
+|---|---|---|---|
+| Pelanggan utama | Hotel, kafe, kantor (B2B) | Ritel, *e-commerce* | Ritel, oleh-oleh, maskapai |
+| Volume | 150.000 kg | 30.000 kg | 20.000 kg |
+| Jumlah SKU | 5 | 40 (banyak asal dan profil sangrai) | 15 |
+| Ukuran batch | Besar | Kecil (sering ganti) | Sedang, kemasan rumit |
+| Harga jual per kg | Rp130.000 | Rp210.000 | Rp220.000 |
+| Biaya langsung per kg (BBL, kemasan, TKL) | Rp89.000 | Rp142.000 | Rp135.000 |
+
+Overhead pabrik **Rp4.400 juta** selama ini dibebankan dengan **jam mesin roasting** (6.000 jam) → tarif **Rp733.333 per jam**.
+
+| | *House blend* | *Single origin* | *Drip bag* |
+|---|---|---|---|
+| Jam mesin roasting | 4.200 | 1.000 | 800 |
+| Overhead dibebankan (Rp juta) | 3.080,00 | 733,33 | 586,67 |
+| Overhead per kg | Rp20.533 | Rp24.444 | Rp29.333 |
+| **Laba kotor per kg** | **Rp20.467 (15,7%)** | **Rp43.556 (20,7%)** | **Rp55.667 (25,3%)** |
+
+Menurut sistem ini, *drip bag* adalah bintang dan *house blend* adalah produk dengan margin terendah. Direktur pemasaran mengusulkan memperbanyak SKU *drip bag* dan *single origin*.
+
+## Hierarki biaya
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Biaya setelan mesin sama besarnya apakah batch berikutnya 50 kg atau 1.000 kg. Biaya itu digerakkan oleh **jumlah batch**, bukan volume.
+
+| Tingkat | Digerakkan oleh | Contoh di pabrik roasting | Pemicu biaya |
+|---|---|---|---|
+| **Unit** | Setiap kg diproduksi | Energi mesin roasting, keausan mesin | Jam mesin, kg |
+| **Batch** | Setiap batch | Pembersihan dan setelan mesin, *cupping* dan uji laboratorium per lot, pemindahan bahan | Jumlah setelan, jumlah lot |
+| **Penopang produk** | Keberadaan setiap produk | Desain kemasan, registrasi BPOM dan halal per SKU, pengelolaan data produk | Jumlah SKU |
+| **Penopang fasilitas** | Keberadaan pabrik | Sewa atau penyusutan gedung, keamanan, manajemen pabrik | Sulit ditelusuri; sering tidak dialokasikan |
+
+Tarif tradisional memperlakukan **semua** overhead seolah tingkat unit.
+
+## Empat langkah ABC
+
+**Langkah 1–3: aktivitas, pemicu, dan tarif**
+
+| Aktivitas | Biaya (Rp juta) | Pemicu biaya | Jumlah pemicu | **Tarif** |
+|---|---|---|---|---|
+| Setelan dan pembersihan mesin | 600 | Jumlah setelan | 1.000 | Rp600.000 per setelan |
+| Uji mutu dan *cupping* per lot | 500 | Jumlah lot diuji | 2.500 | Rp200.000 per lot |
+| Pengoperasian mesin pengemasan | 1.200 | Jam mesin pengemasan | 4.000 | Rp300.000 per jam |
+| Pengoperasian mesin roasting | 1.500 | Jam mesin roasting | 6.000 | Rp250.000 per jam |
+| Pengelolaan SKU (desain, registrasi, data) | 300 | Jumlah SKU | 60 | Rp5 juta per SKU |
+| Fasilitas pabrik | 300 | Jam mesin roasting (pendekatan) | 6.000 | Rp50.000 per jam |
+| **Total** | **4.400** | | | |
+
+**Konsumsi pemicu per lini produk**
+
+| | *House blend* | *Single origin* | *Drip bag* | Total |
+|---|---|---|---|---|
+| Setelan | 150 | 550 | 300 | 1.000 |
+| Lot diuji | 600 | 1.300 | 600 | 2.500 |
+| Jam mesin pengemasan | 1.500 | 1.000 | 1.500 | 4.000 |
+| Jam mesin roasting | 4.200 | 1.000 | 800 | 6.000 |
+| SKU | 5 | 40 | 15 | 60 |
+
+**Langkah 4: pembebanan (Rp juta)**
+
+| Aktivitas | *House blend* | *Single origin* | *Drip bag* |
+|---|---|---|---|
+| Setelan | 90 | 330 | 180 |
+| Uji mutu | 120 | 260 | 120 |
+| Mesin pengemasan | 450 | 300 | 450 |
+| Mesin roasting | 1.050 | 250 | 200 |
+| Pengelolaan SKU | 25 | 200 | 75 |
+| Fasilitas | 210 | 50 | 40 |
+| **Total overhead** | **1.945** | **1.390** | **1.065** |
+| Overhead per kg | Rp12.967 | Rp46.333 | Rp53.250 |
+
+### Perbandingan
+
+| Per kg | *House blend* | *Single origin* | *Drip bag* |
+|---|---|---|---|
+| Overhead tradisional | 20.533 | 24.444 | 29.333 |
+| **Overhead ABC** | **12.967** | **46.333** | **53.250** |
+| Laba kotor tradisional | 20.467 (15,7%) | 43.556 (20,7%) | 55.667 (25,3%) |
+| **Laba kotor ABC** | **28.033 (21,6%)** | **21.667 (10,3%)** | **31.750 (14,4%)** |
+| Total laba kotor ABC (Rp juta) | 4.205 | 650 | 635 |
+
+Inilah jawaban pertanyaan Feynman dan "Tebak dulu" nomor 2. *House blend* diproduksi dalam batch besar dengan sedikit SKU, sehingga hampir tidak memakai aktivitas setelan, uji lot, dan pengelolaan SKU. Tarif jam mesin membebaninya dengan overhead yang sebenarnya dipakai produk lain. *Drip bag* dan *single origin* sebaliknya: volume kecil, banyak batch, banyak SKU, kemasan rumit. Total overhead tetap 4.400; ABC tidak mengubah total biaya, hanya **memindahkan** beban ke produk yang memicunya. Perhatikan juga bahwa *drip bag* tetap sedikit lebih tinggi marginnya per kg dibandingkan *single origin*, tetapi jauh di bawah klaim 25%.
+
+<Recall q="Kenapa ABC tidak otomatis berarti menghentikan single origin yang marginnya kini paling rendah?">
+Banyak biaya ABC (setelan, uji mutu, pengelolaan SKU, fasilitas) tidak hilang seketika jika produk dihentikan; teknisi dan laboratorium tetap ada kecuali kapasitasnya dikurangi. Selain itu, *single origin* mungkin penting untuk citra merek dan menarik pelanggan B2B. ABC menunjukkan di mana sumber daya dipakai; keputusannya memerlukan analisis biaya relevan ([[biaya-relevan-dan-keputusan-jangka-pendek]]) dan strategi. Pilihannya bisa menaikkan harga, mengurangi SKU, memperbesar ukuran batch, atau menetapkan pesanan minimum.
+</Recall>
+
+## Manajemen berbasis aktivitas
+
+ABC menghitung biaya; **manajemen berbasis aktivitas** (*activity-based management*, ABM) memakainya untuk **memperbaiki proses**.
+
+| Pertanyaan | Tindakan di pabrik roasting |
+|---|---|
+| Aktivitas mana yang **tidak bernilai tambah**? | Menunggu hasil laboratorium, memindahkan karung antargudang, mengemas ulang karena label salah |
+| Bagaimana mengurangi **jumlah pemicu**? | Menjadwalkan produksi berurutan dari sangrai terang ke gelap untuk mengurangi pembersihan; menggabungkan pesanan kecil |
+| Bagaimana menurunkan **biaya per pemicu**? | Teknik SMED (*single-minute exchange of die*) untuk mempercepat setelan; uji cepat dengan spektrometer |
+| Produk atau pelanggan mana yang perlu **harga atau syarat berbeda**? | Pesanan minimum untuk *single origin* B2B; biaya tambahan untuk kemasan khusus |
+| SKU mana yang perlu **dirasionalisasi**? | 40 SKU *single origin* dikurangi menjadi 25 yang paling laris |
+
+## Time-driven ABC
+
+ABC tradisional memerlukan survei: "berapa persen waktumu untuk setiap aktivitas?" Jawaban karyawan cenderung menjumlahkan 100%, sehingga **kapasitas menganggur tersembunyi** dalam biaya aktivitas. Time-driven ABC hanya butuh dua estimasi.
+
+**Contoh: departemen layanan pelanggan B2B** (pemrosesan pesanan, penanganan keluhan, pengaturan pengiriman).
+- Biaya departemen setahun: **Rp540 juta** (5 staf, sistem, ruang kerja).
+- Kapasitas praktis: 5 staf × 220 hari × 6 jam efektif × 60 menit = **396.000 menit**.
+- **Tarif biaya kapasitas** = 540.000.000 ÷ 396.000 = **Rp1.364 per menit**.
+
+| Aktivitas | Waktu per transaksi | Jumlah setahun | Menit terpakai | Biaya (Rp juta) |
+|---|---|---|---|---|
+| Memproses pesanan standar | 15 menit | 12.000 | 180.000 | 245,5 |
+| Memproses pesanan khusus (kemasan *private label*) | 60 menit | 1.500 | 90.000 | 122,7 |
+| Menangani keluhan | 45 menit | 1.200 | 54.000 | 73,6 |
+| Mengatur pengiriman ekspres | 20 menit | 1.800 | 36.000 | 49,1 |
+| **Total terpakai** | | | **360.000** | **491,0** |
+| **Kapasitas tak terpakai** | | | **36.000** | **49,1** |
+
+Kapasitas tak terpakai (9%) **tidak dibebankan** ke produk atau pelanggan; ia dilaporkan terpisah sebagai biaya yang menjadi tanggung jawab manajemen. Jika volume naik 10%, departemen ini belum perlu menambah staf. Sebaliknya, jika permintaan melebihi kapasitas, terlihat kapan staf baru diperlukan. Persamaan waktu juga bisa dibuat rinci: waktu pesanan = 15 menit + 10 menit jika ekspor + 30 menit jika kemasan khusus.
+
+## Profitabilitas pelanggan
+
+Logika ABC berlaku untuk **pelanggan**: berapa biaya melayani (*cost to serve*) setiap pelanggan?
+
+| Rp juta per tahun | Jaringan hotel A | Kafe independen B | Distributor C |
+|---|---|---|---|
+| Pendapatan | 2.400 | 180 | 3.000 |
+| HPP (biaya produk berbasis ABC) | (1.700) | (115) | (2.300) |
+| Laba kotor | 700 | 65 | 700 |
+| Biaya pemrosesan pesanan (jumlah pesanan × tarif) | (8) | (12) | (3) |
+| Pengiriman (frekuensi, lokasi, ekspres) | (60) | (35) | (20) |
+| Diskon, promosi bersama, dan rabat | (240) | 0 | (450) |
+| Kunjungan tenaga penjual dan pelatihan barista | (50) | (20) | (10) |
+| Piutang (biaya modal atas termin pembayaran 60 hari vs 14 hari) | (40) | (1) | (25) |
+| **Laba pelanggan** | **302** | **(3)** | **192** |
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Distributor C memiliki omzet terbesar, tetapi diskon besar dan termin pembayaran panjang membuat labanya lebih kecil dari jaringan hotel A. Kafe B kecil dan sering memesan dalam jumlah sedikit dengan pengiriman ekspres, sehingga **merugi**.
+
+**Kurva paus.** Jika semua pelanggan diurutkan dari yang paling menguntungkan dan laba kumulatifnya digambar, banyak perusahaan menemukan bahwa 20% pelanggan teratas menghasilkan 150–300% laba, lalu sisanya menggerus sebagian besar kelebihan itu. Tindakannya bukan memutus pelanggan yang merugi, melainkan mengubah cara melayani: pesanan minimum, biaya pengiriman, menjual melalui distributor, atau layanan digital mandiri.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Controller** dan analis FP&A membangun model ABC atau *cost-to-serve* di Excel atau Power BI ([[excel-untuk-akuntan]]) dengan data dari ERP, sistem gudang, dan CRM.
+- **Bank** memakai ABC untuk menghitung biaya per transaksi (teller, ATM, mobile banking) dan profitabilitas nasabah.
+- **Rumah sakit** di Indonesia memakai perhitungan biaya satuan berbasis aktivitas untuk membandingkan biaya layanan dengan tarif INA-CBG program JKN.
+- Perusahaan **logistik dan e-commerce** menghitung biaya per pesanan berdasarkan jumlah barang, berat, dan lokasi untuk menetapkan tarif dan pesanan minimum.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menganggap ABC menghasilkan biaya yang **relevan untuk semua keputusan**; banyak biaya aktivitas bersifat tetap dalam jangka pendek.
+- Membuat model dengan **terlalu banyak aktivitas** sehingga mahal dan tidak pernah diperbarui.
+- Mengalokasikan biaya **penopang fasilitas** secara sewenang-wenang lalu menyimpulkan produk tertentu merugi.
+- Menyebarkan **kapasitas tak terpakai** ke produk, sehingga biaya produk naik saat volume turun (spiral kematian: harga dinaikkan, volume turun lagi).
+- Memutus pelanggan "merugi" tanpa memeriksa apakah biaya melayaninya benar-benar hilang.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan aktivitas berikut ke tingkat unit, batch, penopang produk, atau penopang fasilitas: (a) gas untuk menyangrai, (b) pembuatan desain kemasan musim Ramadan, (c) satpam pabrik, (d) *cupping* setiap lot, (e) pengiriman bahan dari gudang ke mesin setiap batch, (f) sertifikasi halal per produk.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) unit, (b) penopang produk, (c) penopang fasilitas, (d) batch, (e) batch, (f) penopang produk.
+</Toggle>
+
+**Tingkat 2.** Pabrik ingin mengurangi SKU *single origin* dari 40 menjadi 25 dan menggabungkan batch sehingga setelan *single origin* turun dari 550 menjadi 400 dan lot diuji dari 1.300 menjadi 1.000. Volume dan harga tetap. Dengan tarif ABC yang sama, berapa overhead per kg *single origin* yang baru dan laba kotor per kg? Apa syaratnya agar penghematan ini benar-benar terjadi?
+
+<Toggle title="Pembahasan tingkat 2">
+Overhead baru: setelan 400 × 0,6 = 240; uji 1.000 × 0,2 = 200; pengemasan 300; roasting 250; SKU 25 × 5 = 125; fasilitas 50 → **1.165** (turun 225).
+- Per kg = 1.165 ÷ 30.000 = **Rp38.833**; laba kotor = 210.000 − 142.000 − 38.833 = **Rp29.167 (13,9%)**.
+
+Syaratnya: sumber daya yang dibebaskan (waktu teknisi, kapasitas laboratorium, staf pengelola SKU) harus **dipakai untuk pekerjaan lain yang menghasilkan pendapatan** atau **dikurangi** (misalnya tidak memperpanjang kontrak teknisi lepas). Jika tidak, biaya total pabrik tidak turun; yang terjadi hanyalah kapasitas tak terpakai bertambah.
+</Toggle>
+
+**Tingkat 3.** Setelah melihat hasil ABC, direktur pemasaran berkata: "Model ini dibuat bagian akuntansi untuk menjatuhkan produk saya. Kalau dasar alokasi fasilitas diganti jumlah SKU, *house blend* yang paling rugi." Hitung ulang alokasi biaya fasilitas (Rp300 juta) dengan dasar jumlah SKU, lalu tanggapi argumennya secara profesional.
+
+<Toggle title="Pembahasan tingkat 3">
+Dengan dasar SKU (Rp5 juta per SKU): *house blend* 25, *single origin* 200, *drip bag* 75 (bukan 210, 50, 40). Overhead total: *house blend* 1.760 (Rp11.733 per kg), *single origin* 1.540 (Rp51.333), *drip bag* 1.100 (Rp55.000). Klaimnya keliru: dasar SKU justru **memperburuk** posisi *single origin* dan *drip bag*.
+
+Tanggapan profesional:
+1. Biaya fasilitas hanya 7% dari overhead; kesimpulan utama datang dari aktivitas tingkat batch dan produk yang pemicunya **terukur** (jumlah setelan, lot, SKU). Lakukan **analisis sensitivitas** untuk menunjukkan kesimpulan tidak bergantung pada alokasi fasilitas.
+2. Banyak organisasi memilih **tidak mengalokasikan** biaya fasilitas ke produk agar diskusi fokus pada biaya yang benar-benar dipicu produk.
+3. Undang pemasaran memvalidasi data pemicu (jumlah setelan, SKU) dan bersama-sama membahas tindakan (harga, ukuran batch, rasionalisasi SKU). Model biaya yang dibangun bersama lebih dipercaya dan dipakai.
+4. Tujuannya bukan menjatuhkan produk, tetapi mengetahui berapa biaya kompleksitas, sehingga harga dan portofolio produk mencerminkannya.
+</Toggle>
+
+## Benang merah
+
+Sampai di sini kita menghitung biaya **per unit**, termasuk biaya tetap yang dialokasikan. Namun untuk keputusan seperti "berapa kedai yang harus terjual setiap hari agar kedai baru tidak rugi?" kita perlu memisahkan biaya tetap dan variabel secara tegas dan melihat hubungan biaya, volume, dan laba. Lanjutkan ke [[analisis-biaya-volume-laba]].

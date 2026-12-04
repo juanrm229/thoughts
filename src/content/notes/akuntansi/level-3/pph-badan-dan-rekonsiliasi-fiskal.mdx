@@ -1,0 +1,262 @@
+---
+title: "PPh Badan & Rekonsiliasi Fiskal"
+icon: 🏢
+subject: akuntansi
+module: akt-3
+order: 13
+part: b
+summary: "Dari laba akuntansi ke SPT Tahunan PPh Badan. Catatan ini membahas biaya yang boleh dan tidak boleh dikurangkan (Pasal 6 dan 9 UU PPh), penghasilan bukan objek dan yang dikenai PPh final, penyusutan fiskal per kelompok, natura, jamuan dan daftar nominatif, sumbangan, piutang tak tertagih, kompensasi kerugian lima tahun, tarif 22% dan fasilitas Pasal 31E, kredit pajak dan PPh 29, PPh 25 tahun berikutnya, serta rekonsiliasi fiskal lengkap PT Kopi Senja Nusantara 2032 yang disambungkan dengan pajak tangguhan dan rekonsiliasi tarif efektif dari Level 2."
+tags: [lanjutan, perpajakan, PPh badan, rekonsiliasi fiskal, koreksi fiskal, beda tetap, beda temporer, penyusutan fiskal, Pasal 31E, kompensasi kerugian, PPh 25, PPh 29, SPT Tahunan, daftar nominatif, natura, tarif efektif]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1925, label: 'Ordonansi Pajak Perseroan (Vennootschapsbelasting) di Hindia Belanda' }
+  - { year: 1983, label: 'UU PPh menyatukan pajak atas penghasilan orang pribadi dan badan' }
+  - { year: 2009, label: 'Tarif tunggal PPh badan 28%, lalu 25% sejak 2010' }
+  - { year: 2020, label: 'Perppu 1/2020 (UU 2/2020) menurunkan tarif menjadi 22%' }
+  - { year: 2021, label: 'UU HPP menetapkan tarif 22% secara permanen dan menjadikan natura dapat dibiayakan' }
+  - { year: 2025, label: 'Pajak minimum global (Pilar Dua OECD) mulai diterapkan untuk grup multinasional besar (PMK 136/2024)' }
+sources:
+  - { title: 'UU 7/1983 tentang Pajak Penghasilan beserta perubahannya, terakhir UU 7/2021 (HPP)', author: 'Republik Indonesia' }
+  - { title: 'PMK 72/2023 tentang Penyusutan Harta Berwujud dan/atau Amortisasi Harta Tak Berwujud untuk Keperluan Perpajakan', author: 'Kementerian Keuangan', year: 2023 }
+  - { title: 'PP 93/2010 tentang Sumbangan yang Dapat Dikurangkan dari Penghasilan Bruto', author: 'Republik Indonesia', year: 2010 }
+  - { title: 'PSAK 212 Pajak Penghasilan', author: 'Ikatan Akuntan Indonesia' }
+cards:
+  - q: Apa itu koreksi fiskal positif dan negatif?
+    a: '**Positif**: menambah laba fiskal (beban komersial yang tidak boleh dikurangkan, atau pendapatan fiskal yang belum diakui komersial). **Negatif**: mengurangi laba fiskal (pendapatan yang bukan objek atau sudah final, atau biaya fiskal yang lebih besar dari komersial).'
+  - q: Sebutkan lima contoh biaya yang tidak dapat dikurangkan (Pasal 9).
+    a: 'Sanksi pajak (bunga, denda), PPh itu sendiri, sumbangan yang tidak memenuhi syarat, biaya untuk kepentingan pribadi pemegang saham, pembentukan cadangan (kecuali industri tertentu), dan biaya untuk mendapatkan penghasilan yang dikenai PPh final atau bukan objek.'
+  - q: Bagaimana fasilitas Pasal 31E bekerja?
+    a: 'Untuk badan dengan peredaran bruto **sampai Rp50 miliar**: bagian PKP yang berasal dari peredaran bruto **sampai Rp4,8 miliar** dikenai tarif **50% × 22% = 11%**; sisanya 22%.'
+  - q: Berapa lama kerugian fiskal dapat dikompensasikan?
+    a: '**5 tahun** berturut-turut sejak tahun berikutnya (lebih lama untuk wajib pajak tertentu yang mendapat fasilitas).'
+  - q: Bagaimana PPh 29 dihitung?
+    a: '**PPh terutang setahun − kredit pajak** (PPh 22, PPh 23, PPh 24, PPh 25 yang sudah dibayar). Positif disetor sebelum SPT Tahunan dilaporkan; negatif = lebih bayar.'
+  - q: Bagaimana PPh 25 tahun berikutnya dihitung (kasus normal)?
+    a: '(PPh terutang tahun lalu − PPh 22, 23, dan 24 yang dipotong/dipungut pihak lain) **÷ 12**.'
+feynman: Jelaskan kepada direktur utama kenapa perusahaan membayar PPh badan lebih dari 22% laba akuntansi tahun ini padahal tarifnya 22%, atau sebaliknya kurang dari 22%.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengidentifikasi biaya yang **dapat** dan **tidak dapat dikurangkan**, serta penghasilan **bukan objek** dan **final**.
+- Menghitung **penyusutan fiskal** dan **kompensasi kerugian**.
+- Menyusun **rekonsiliasi fiskal** dan menghitung PPh badan dengan **Pasal 31E**.
+- Menghitung **PPh 29** dan **PPh 25** tahun berikutnya.
+- Menghubungkan rekonsiliasi fiskal dengan **pajak tangguhan** dan **rekonsiliasi tarif efektif**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN menyumbang Rp40 juta ke yayasan sosial dan membayar denda pajak Rp12 juta. Apakah keduanya mengurangi PPh?
+2. Mesin roasting dibeli Juli. Akuntansi menyusutkan 10 tahun, pajak menyusutkan 8 tahun dengan saldo menurun. Apakah perusahaan "menghemat" pajak?
+3. Peredaran bruto PT KSN Rp46 miliar. Apakah ada tarif yang lebih rendah dari 22%?
+</Callout>
+
+## 📜 Asal-usul: memajaki perusahaan
+
+Pajak atas laba perusahaan berkembang seiring munculnya perseroan modern. Amerika Serikat mengenakan *corporate excise tax* pada **1909**, Inggris memajaki laba perusahaan dalam *Excess Profits Duty* masa Perang Dunia I, dan Hindia Belanda memberlakukan **Ordonansi Pajak Perseroan 1925**. Perdebatan klasiknya: apakah laba perusahaan seharusnya dipajaki dua kali (di perusahaan, lalu sebagai dividen di tangan pemegang saham)? Negara-negara memilih jawaban berbeda; Indonesia memajaki di tingkat perusahaan dan mengenakan PPh final rendah atas dividen orang pribadi (atau membebaskannya jika diinvestasikan kembali).
+
+Tarif PPh badan Indonesia turun bertahap: progresif hingga 30% sebelum 2009, tarif tunggal **28%** (2009), **25%** (2010), lalu **22%** sejak 2020 di tengah pandemi, dikukuhkan UU HPP. Di tingkat global, perlombaan menurunkan tarif dibendung oleh **pajak minimum global 15%** (Pilar Dua OECD), yang di Indonesia berlaku untuk grup multinasional beromzet konsolidasi minimal EUR750 juta sejak 2025.
+
+## Kerangka perhitungan
+
+| Langkah | |
+|---|---|
+| **Laba sebelum pajak (komersial)** | |
+| ± koreksi fiskal | beda tetap dan beda temporer |
+| = **Penghasilan neto fiskal** | |
+| − kompensasi kerugian fiskal | rugi 5 tahun terakhir |
+| = **Penghasilan Kena Pajak (PKP)** | × tarif = **PPh terutang** |
+| − kredit pajak | PPh 22, 23, 24, 25 |
+| = **PPh 29** | kurang bayar (atau lebih bayar) |
+
+## Biaya yang dapat dikurangkan (Pasal 6) dan tidak (Pasal 9)
+
+Prinsip dasar: biaya dapat dikurangkan jika untuk **mendapatkan, menagih, dan memelihara** penghasilan yang merupakan objek pajak dan **tidak dikenai PPh final** (sering disingkat 3M).
+
+| Pos | Perlakuan fiskal |
+|---|---|
+| Gaji, tunjangan, bonus, THR | Dapat dikurangkan |
+| **Natura** dan kenikmatan untuk pegawai | **Dapat** dikurangkan sejak UU HPP (penerima dikenai PPh 21, dengan pengecualian) |
+| **PPh 21 ditanggung** perusahaan | Tidak dapat (kecuali sebagai tunjangan pajak) |
+| **Jamuan** (entertainment), promosi | Dapat jika dibuat **daftar nominatif** (tanggal, tempat, nama, jabatan relasi, jumlah) |
+| **Sumbangan** | Umumnya tidak; kecuali sumbangan tertentu (bencana nasional, penelitian dan pengembangan, infrastruktur sosial, fasilitas pendidikan, pembinaan olahraga) dengan batas 5% neto tahun sebelumnya; zakat melalui lembaga resmi dapat dikurangkan |
+| **Sanksi** pajak (bunga, denda) | Tidak dapat |
+| **PPh** badan dan PPh final | Tidak dapat |
+| **Cadangan / penyisihan** (kerugian kredit ekspektasian, garansi, persediaan usang, imbalan kerja) | Tidak dapat sampai benar-benar terjadi atau dibayar (kecuali industri tertentu seperti bank) |
+| **Piutang tak tertagih** | Dapat jika dibebankan, diserahkan ke pengadilan/DJKN, atau ada perjanjian penghapusan, dan nama debitur dilaporkan |
+| Biaya untuk penghasilan **final** atau **bukan objek** | Tidak dapat |
+| Biaya pribadi pemegang saham | Tidak dapat (dapat dianggap dividen terselubung) |
+| Bunga atas utang yang melebihi rasio utang/modal 4:1 | Tidak dapat (bagian yang melebihi) |
+
+## Penghasilan bukan objek dan final
+
+| Penghasilan | Perlakuan |
+|---|---|
+| Dividen dari PT dalam negeri | **Bukan objek** (koreksi negatif) |
+| Bunga deposito, tabungan | **Final** 20% (koreksi negatif) |
+| Sewa tanah dan/atau bangunan | **Final** 10% (koreksi negatif; biaya terkait koreksi positif) |
+| Keuntungan pengalihan tanah dan bangunan | **Final** 2,5% dari nilai bruto (pengalihan biasa) |
+| Bagian laba entitas asosiasi (metode ekuitas) | Bukan penghasilan fiskal sampai dividen diterima (koreksi negatif) |
+
+## Penyusutan fiskal
+
+| Kelompok harta | Masa manfaat | Garis lurus | Saldo menurun |
+|---|---|---|---|
+| Kelompok 1 (komputer, perabot, peralatan kecil) | 4 tahun | 25% | 50% |
+| Kelompok 2 (kendaraan, banyak mesin industri) | 8 tahun | 12,5% | 25% |
+| Kelompok 3 (mesin industri berat tertentu) | 16 tahun | 6,25% | 12,5% |
+| Kelompok 4 (alat berat konstruksi tertentu) | 20 tahun | 5% | 10% |
+| Bangunan permanen | 20 tahun (atau sesuai masa manfaat yang lebih panjang) | 5% | — |
+| Bangunan tidak permanen | 10 tahun | 10% | — |
+
+Penyusutan dimulai pada **bulan perolehan** (bukan bulan berikutnya), dihitung proporsional bulan. Tanah tidak disusutkan. Penggolongan harta mengikuti lampiran PMK 72/2023.
+
+**Contoh:** mesin roasting baru Rp1.200 juta dibeli **1 Juli 2032** ([[biaya-relevan-dan-keputusan-jangka-pendek]]). Akuntansi: garis lurus 10 tahun → 2032 = 1.200 ÷ 10 × 6/12 = **60**. Pajak (anggap kelompok 2, saldo menurun 25%) → 2032 = 1.200 × 25% × 6/12 = **150**. Selisih 90 adalah **beda temporer** (koreksi negatif). Jawaban "Tebak dulu" nomor 2: **tidak menghemat**, hanya **menunda**. Total penyusutan selama umur aset sama (1.200), hanya waktunya berbeda; selisih ini memunculkan **liabilitas pajak tangguhan** ([[pajak-penghasilan-dan-pajak-tangguhan]]).
+
+## Kompensasi kerugian
+
+Kerugian fiskal dikompensasikan dengan PKP tahun-tahun berikutnya selama **5 tahun**, urutan **pertama masuk pertama keluar** (rugi tertua dipakai dulu). Rugi yang tidak terpakai setelah 5 tahun **hangus**. Inilah alasan aset pajak tangguhan atas rugi fiskal hanya diakui jika **kemungkinan besar** ada laba fiskal yang cukup sebelum kedaluwarsa.
+
+## Tarif dan Pasal 31E
+
+Tarif PPh badan **22%** (perusahaan terbuka dengan minimal 40% saham beredar di bursa dan syarat lain dapat memperoleh tarif 3% lebih rendah). Badan dengan **peredaran bruto sampai Rp50 miliar** memperoleh fasilitas **Pasal 31E**:
+
+> PKP yang memperoleh fasilitas = (Rp4,8 miliar ÷ peredaran bruto) × PKP, dikenai tarif **11%**; sisa PKP dikenai **22%**.
+
+Jawaban "Tebak dulu" nomor 3: **ya**, karena peredaran bruto Rp46 miliar di bawah Rp50 miliar, sebagian kecil PKP dikenai 11%.
+
+## Rekonsiliasi fiskal PT KSN 2032
+
+Data (Rp juta): laba sebelum pajak **6.500**; peredaran bruto usaha **46.000**. Laba itu sudah memasukkan pendapatan sewa sebagian gudang Rp120 juta (dipotong PPh final 10%), bunga deposito Rp30 juta (dipotong final 20%), dan beban PPh final atas keduanya Rp18 juta.
+
+| Rp juta | Beda tetap | Beda temporer | Jumlah |
+|---|---|---|---|
+| **Laba sebelum pajak** | | | **6.500** |
+| *Koreksi positif* | | | |
+| Sumbangan ke yayasan sosial (tidak memenuhi syarat) | 40 | | |
+| Sanksi bunga dan denda pajak | 12 | | |
+| Jamuan tanpa daftar nominatif | 25 | | |
+| PPh 21 direksi ditanggung perusahaan | 60 | | |
+| Penyusutan bagian gudang yang disewakan (terkait penghasilan final) | 18 | | |
+| Beban PPh final atas sewa dan bunga | 18 | | |
+| Kerugian kredit ekspektasian (penyisihan) | | 80 | |
+| Provisi imbalan kerja | | 120 | |
+| *Koreksi negatif* | | | |
+| Pendapatan sewa gudang (final) | (120) | | |
+| Bunga deposito (final) | (30) | | |
+| Selisih penyusutan fiskal di atas komersial (1.650 − 1.400) | | (250) | |
+| Pembayaran imbalan kerja (pesangon) tahun ini | | (30) | |
+| **Total koreksi** | **23** | **(80)** | **(57)** |
+| **Penghasilan neto fiskal = PKP** (tidak ada rugi fiskal) | | | **6.443** |
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Sumbangan yang tidak memenuhi syarat dan sanksi pajak adalah koreksi positif (beda tetap).
+
+### PPh terutang
+
+| Rp juta | |
+|---|---|
+| PKP fasilitas 31E: 4.800 ÷ 46.000 × 6.443 | 672,31 |
+| PPh: 11% × 672,31 | 73,95 |
+| PKP non-fasilitas: 6.443 − 672,31 | 5.770,69 |
+| PPh: 22% × 5.770,69 | 1.269,55 |
+| **PPh terutang (pajak kini)** | **1.343,51** |
+
+### Kredit pajak dan PPh 29
+
+| Rp juta | |
+|---|---|
+| PPh terutang | 1.343,51 |
+| PPh 22 impor | (90,00) |
+| PPh 22 dipungut BUMN | (15,00) |
+| PPh 23 dipotong pelanggan | (60,00) |
+| PPh 25 dibayar: 12 × 85 | (1.020,00) |
+| **PPh 29 kurang bayar** | **158,51** |
+
+PPh 29 disetor sebelum SPT Tahunan dilaporkan (paling lambat **30 April 2033**). **PPh 25 untuk 2033** = (1.343,51 − 90 − 15 − 60) ÷ 12 = **Rp98,21 juta per bulan**.
+
+<Jurnal date="31 Des 2032" title="Pajak kini 2032 (Rp juta)" rows={[['Beban pajak kini', 1343.51, 0], ['Pajak dibayar di muka: PPh 22, 23, 25', 0, 1185], ['Utang PPh badan (PPh 29)', 0, 158.51]]} note="Selama tahun berjalan, setoran PPh 25 dan PPh 22/23 yang dipotong dicatat sebagai pajak dibayar di muka." />
+
+### Pajak tangguhan
+
+| Beda temporer 2032 | Arah | Pajak tangguhan (22%) |
+|---|---|---|
+| Penyusutan fiskal lebih besar 250 | Liabilitas bertambah | 55,0 beban |
+| Penyisihan kerugian kredit 80 | Aset bertambah | (17,6) manfaat |
+| Imbalan kerja: provisi 120 − dibayar 30 = 90 | Aset bertambah | (19,8) manfaat |
+| **Beban pajak tangguhan bersih** | | **17,6** |
+
+<Jurnal date="31 Des 2032" title="Pajak tangguhan 2032 (Rp juta)" rows={[['Beban pajak tangguhan', 17.6, 0], ['Aset pajak tangguhan', 37.4, 0], ['Liabilitas pajak tangguhan', 0, 55]]} note="Penyederhanaan: pajak tangguhan diukur dengan 22%. Dalam praktik, entitas yang memperoleh fasilitas 31E perlu mempertimbangkan tarif yang diperkirakan berlaku saat beda temporer berbalik." />
+
+**Beban pajak penghasilan** di laporan laba rugi = 1.343,51 + 17,6 = **1.361,11**, tarif efektif **20,94%**.
+
+### Rekonsiliasi tarif efektif
+
+| Rp juta | |
+|---|---|
+| Laba sebelum pajak × 22% (6.500 × 22%) | 1.430,00 |
+| Pengaruh beban yang tidak dapat dikurangkan (173 × 22%) | 38,06 |
+| Pengaruh penghasilan yang dikenai PPh final (150 × 22%) | (33,00) |
+| Pengaruh fasilitas Pasal 31E (672,31 × 11%) | (73,95) |
+| **Beban pajak penghasilan** | **1.361,11** |
+
+Jawaban pertanyaan Feynman: tarif efektif berbeda dari 22% karena **beda tetap** dan **fasilitas**. Beban yang tidak dapat dikurangkan menaikkan tarif efektif; penghasilan final, penghasilan bukan objek, dan fasilitas menurunkannya. Beda temporer **tidak** mengubah tarif efektif karena pajak tangguhan menyeimbangkannya, persis seperti yang kita lihat di Level 2.
+
+<Recall q="Kenapa beban PPh final atas sewa dan bunga tidak muncul sebagai pos di rekonsiliasi tarif efektif?">
+Dalam contoh ini, PPh final disajikan sebagai beban tersendiri di atas laba sebelum pajak (praktik umum di Indonesia, karena PPh final dikenakan atas bruto, bukan atas laba). Dalam rekonsiliasi fiskal, beban PPh final itu dikoreksi positif dan termasuk dalam "beban yang tidak dapat dikurangkan" (173 = 40 + 12 + 25 + 60 + 18 + 18). Yang terpenting: kebijakan penyajiannya konsisten dan diungkapkan.
+</Recall>
+
+## SPT Tahunan PPh Badan
+
+SPT Tahunan dilaporkan melalui Coretax dengan lampiran: laporan keuangan (diaudit jika diwajibkan), rekonsiliasi fiskal, daftar penyusutan fiskal, daftar kredit pajak, daftar nominatif jamuan dan promosi, ikhtisar dokumentasi *transfer pricing* jika memiliki transaksi pihak berelasi di atas ambang tertentu, dan informasi pemegang saham serta pemilik manfaat. Pembetulan SPT masih dapat dilakukan sebelum pemeriksaan dimulai.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tax manager** menyusun rekonsiliasi fiskal dan SPT Tahunan, sering dengan *tax provision* kuartalan untuk laporan keuangan.
+- **Auditor** memeriksa perhitungan pajak kini, pajak tangguhan, dan rekonsiliasi tarif efektif karena area ini rawan salah saji.
+- Daftar nominatif, dokumentasi *transfer pricing*, dan bukti penghapusan piutang adalah dokumen yang paling sering diminta pemeriksa pajak.
+- Perencanaan pajak yang sah (memanfaatkan fasilitas, memilih metode penyusutan, waktu pembelian aset) berbeda dari **penghindaran pajak agresif** dan **penggelapan pajak**; batasnya dibahas di [[etika-profesi-akuntan]].
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Lupa mengeluarkan penghasilan yang sudah **final** (sewa, bunga deposito) dan biaya terkaitnya.
+- Mengurangkan **penyisihan** (kerugian kredit, garansi, imbalan kerja) sebelum terjadi atau dibayar.
+- Membiayakan jamuan tanpa **daftar nominatif**.
+- Memulai penyusutan fiskal pada bulan berikutnya, bukan bulan perolehan.
+- Mengira beda temporer mengubah tarif efektif.
+- Menghitung PPh 25 tahun berikutnya dengan mengurangkan PPh 25 tahun ini.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan sebagai koreksi positif/negatif dan beda tetap/temporer: (a) biaya sumbangan bencana nasional melalui lembaga resmi; (b) laba bagian entitas asosiasi; (c) penyisihan persediaan usang; (d) biaya pengobatan direktur yang dibayar perusahaan (natura, bukan pengecualian); (e) dividen dari PT dalam negeri.
+
+<Toggle title="Pembahasan tingkat 1">
+- (a) Dapat dikurangkan (dalam batas), **tidak ada koreksi**.
+- (b) **Negatif**, beda tetap dari sisi laba fiskal (bukan penghasilan sampai dividen diterima; dividennya pun bukan objek).
+- (c) **Positif**, **temporer** (dapat dikurangkan saat persediaan benar-benar dimusnahkan dengan berita acara).
+- (d) Sejak UU HPP, natura **dapat** dikurangkan oleh pemberi kerja, **tidak ada koreksi**; direktur dikenai PPh 21 atas nilainya.
+- (e) **Negatif**, beda tetap (bukan objek).
+</Toggle>
+
+**Tingkat 2.** Anak usaha kedai PT KSN (PT Senja Kedai) mengalami rugi fiskal 2030 sebesar 400 dan 2031 sebesar 150, lalu laba fiskal 2032 sebesar 300, 2033 sebesar 200, dan 2034 sebesar 250. Berapa PKP setiap tahun?
+
+<Toggle title="Pembahasan tingkat 2">
+- 2032: kompensasi rugi 2030 sebesar 300 → PKP **0**; sisa rugi 2030 = 100, rugi 2031 = 150.
+- 2033: kompensasi sisa rugi 2030 sebesar 100, lalu rugi 2031 sebesar 100 → PKP **0**; sisa rugi 2031 = 50.
+- 2034: kompensasi sisa rugi 2031 sebesar 50 → PKP **200**.
+
+Rugi 2030 dapat dikompensasikan sampai 2035, rugi 2031 sampai 2036, sehingga tidak ada yang hangus.
+</Toggle>
+
+**Tingkat 3.** Pada 2033, PT KSN memperkirakan peredaran bruto naik menjadi Rp55 miliar dan laba sebelum pajak 7.800, dengan beda tetap bersih +60 dan beda temporer bersih −100. Hitung PPh terutang, kemudian jelaskan: apakah ada insentif bagi manajemen untuk "menahan" penjualan agar tetap di bawah Rp50 miliar? Bagaimana menilainya secara etis dan bisnis?
+
+<Toggle title="Pembahasan tingkat 3">
+PKP = 7.800 + 60 − 100 = **7.760**. Peredaran bruto Rp55 miliar di atas Rp50 miliar → **tidak ada fasilitas 31E** → PPh = 22% × 7.760 = **1.707,2**.
+
+Jika fasilitas masih berlaku (misalnya omzet tepat Rp50 miliar dengan PKP sama), PKP fasilitas = 4,8/50 × 7.760 = 744,96 → hemat 11% × 744,96 ≈ **81,9**. Menahan penjualan senilai Rp5 miliar dengan margin kontribusi, katakanlah, 30% berarti kehilangan margin Rp1,5 miliar demi menghemat pajak Rp82 juta: **tidak rasional**.
+
+Lebih buruk lagi, "memecah" usaha menjadi beberapa badan atau **menunda pengakuan** pendapatan secara artifisial untuk tetap di bawah ambang adalah penghindaran pajak yang dapat dikoreksi pemeriksa (substansi di atas bentuk), dan menunda pengakuan pendapatan melanggar PSAK 115. Fasilitas dimaksudkan untuk usaha kecil-menengah yang sedang tumbuh, bukan untuk direkayasa.
+</Toggle>
+
+## Benang merah
+
+Dengan ini, bagian B selesai: kamu bisa menghitung pajak atas gaji, pembayaran, penjualan, dan laba. Pajak hanyalah salah satu risiko kepatuhan. Bagaimana perusahaan memastikan transaksinya tercatat lengkap, asetnya aman, dan laporannya bisa dipercaya, sebelum auditor dan pemeriksa pajak datang? Lanjutkan ke [[pengendalian-internal-dan-coso]].
