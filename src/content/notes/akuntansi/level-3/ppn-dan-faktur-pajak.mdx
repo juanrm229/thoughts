@@ -5,8 +5,8 @@ subject: akuntansi
 module: akt-3
 order: 12
 part: b
-summary: "Pajak Pertambahan Nilai dari ide Maurice Lauré sampai faktur pajak di Coretax. Catatan ini membahas mekanisme pajak keluaran dikurangi pajak masukan, siapa yang wajib menjadi PKP, tarif 12% dengan DPP nilai lain 11/12 untuk barang bukan mewah, saat terutang, isi faktur pajak, syarat pengkreditan dan pajak masukan yang tidak dapat dikreditkan, PPN impor dan pemanfaatan dari luar negeri, ekspor 0%, pemungut PPN, retur, kurang bayar dan lebih bayar (kompensasi dan restitusi), PBJT makanan dan minuman di kedai sebagai pembanding, serta SPT Masa PPN satu bulan PT Kopi Senja Nusantara lengkap dengan jurnalnya."
-tags: [lanjutan, perpajakan, PPN, VAT, pajak masukan, pajak keluaran, faktur pajak, PKP, DPP nilai lain, ekspor, impor, pemungut PPN, restitusi, PBJT, Coretax]
+summary: "Pajak Pertambahan Nilai dari ide Maurice Lauré sampai faktur pajak di Coretax. Catatan ini membahas mekanisme pajak keluaran dikurangi pajak masukan, siapa yang wajib menjadi PKP, tarif 12% dengan DPP nilai lain 11/12 untuk barang bukan mewah, saat terutang, isi faktur pajak, syarat pengkreditan dan pajak masukan yang tidak dapat dikreditkan, PPN impor dan pemanfaatan dari luar negeri, ekspor 0%, pemungut PPN, PPnBM atas barang mewah (termasuk PPN sedan yang tidak dapat dikreditkan), retur, kurang bayar dan lebih bayar (kompensasi dan restitusi), PBJT makanan dan minuman di kedai sebagai pembanding, serta SPT Masa PPN satu bulan PT Kopi Senja Nusantara lengkap dengan jurnalnya."
+tags: [lanjutan, perpajakan, PPN, VAT, pajak masukan, pajak keluaran, faktur pajak, PKP, DPP nilai lain, ekspor, impor, pemungut PPN, restitusi, PBJT, PPnBM, barang mewah, Coretax]
 status: growing
 updated: 2026-12-04
 timeline:
@@ -116,6 +116,28 @@ Jawaban pertanyaan Feynman dan "Tebak dulu" nomor 3: kopi susu yang **disajikan*
 
 Instansi pemerintah, BUMN tertentu, dan pihak lain yang ditunjuk (termasuk platform perdagangan melalui sistem elektronik) **memungut sendiri** PPN atas pembelian mereka. PT KSN tetap membuat faktur dengan keterangan dipungut pemungut, tetapi tidak menerima uang PPN dan tidak menyetornya. Akibatnya, penjual yang banyak menjual ke pemungut cenderung **lebih bayar** karena pajak masukannya tetap berjalan.
 
+## PPnBM: pajak tambahan untuk barang mewah
+
+Selain PPN, penyerahan **barang yang tergolong mewah** dikenai **Pajak Penjualan atas Barang Mewah (PPnBM)**. Tujuannya bukan sekadar penerimaan, melainkan **keadilan** (konsumen berpenghasilan tinggi menanggung beban lebih besar) dan **pengendalian konsumsi**; sejak beberapa tahun terakhir, tarif PPnBM kendaraan juga dipakai untuk mendorong kendaraan rendah emisi.
+
+| Ciri | PPN | PPnBM |
+|---|---|---|
+| Dikenakan pada | Setiap tahap rantai penyerahan | **Sekali**: saat penyerahan oleh **pabrikan** atau saat **impor** |
+| Tarif | 12% (DPP 11/12 untuk barang bukan mewah) | **10% sampai 200%** menurut UU; ditetapkan per kelompok barang dengan PP/PMK |
+| DPP | Harga jual | **Sama** dengan DPP PPN (tidak bertingkat: PPnBM tidak dikenai PPN lagi) |
+| Kredit | Pajak masukan dapat dikreditkan | **Tidak dapat dikreditkan** oleh pembeli |
+| Ekspor | Tarif 0% | Tidak dikenakan; PPnBM yang telah dibayar atas perolehan barang yang diekspor dapat diminta kembali |
+
+Contoh kelompok objek (cek PP dan PMK terbaru untuk tarif dan batas nilainya): kendaraan bermotor (tarif dibedakan menurut kapasitas mesin, emisi, dan konsumsi bahan bakar; kendaraan listrik berbasis baterai mendapat tarif sangat rendah atau 0%), hunian mewah di atas batas harga tertentu, pesawat udara dan kapal pesiar pribadi, serta senjata api untuk keperluan non-negara.
+
+**Contoh pabrikan.** Pabrik mobil menjual satu unit ke dealer dengan harga jual Rp400 juta; anggap tarif PPnBM untuk tipe itu 15%. PPN = 12% × 400 = **Rp48 juta** (barang mewah: DPP harga penuh), PPnBM = 15% × 400 = **Rp60 juta**; dealer membayar Rp508 juta. Dealer mengkreditkan PPN Rp48 juta, tetapi PPnBM Rp60 juta menjadi bagian **harga pokok** mobil. Saat dealer menjual ke konsumen, hanya PPN yang dipungut; PPnBM tidak dipungut lagi, tetapi sudah "terbenam" dalam harga.
+
+**Dari sisi PT KSN.** Pada Desember 2032 PT KSN membeli sedan untuk direktur dari dealer seharga Rp650 juta + PPN Rp78 juta (PPnBM sudah terbenam dalam harga dealer). Dua hal penting:
+- PPN masukan atas perolehan **sedan dan station wagon** **tidak dapat dikreditkan**, kecuali mobil itu barang dagangan atau disewakan (Pasal 9 ayat 8 UU PPN). PPN Rp78 juta menjadi bagian harga perolehan.
+- Bea balik nama kendaraan (BBNKB, pajak daerah) juga dikapitalisasi; pajak kendaraan tahunan (PKB) menjadi beban. Lihat [[pbb-bphtb-bea-meterai-dan-pajak-daerah]].
+
+<Jurnal date="Des 2032" title="Pembelian sedan direktur (Rp juta)" rows={[['Kendaraan', 728, 0], ['Kas', 0, 728]]} note="Harga 650 + PPN tidak dapat dikreditkan 78. Dalam rekonsiliasi fiskal, biaya kendaraan yang dipakai pegawai tertentu umumnya hanya boleh dibebankan sebagian (lazim 50%); cek ketentuan terbaru." />
+
 ## SPT Masa PPN Oktober 2032 PT KSN
 
 Data (Rp juta, harga sebelum PPN):
@@ -210,4 +232,4 @@ Pelajaran: untuk bisnis kedai, PPN masukan yang tidak dapat dikreditkan adalah *
 
 ## Benang merah
 
-Semua pemotongan, pemungutan, dan kredit pajak sepanjang tahun bermuara pada satu dokumen: SPT Tahunan PPh Badan. Di sana laba akuntansi diterjemahkan menjadi laba fiskal lewat rekonsiliasi, kredit pajak diperhitungkan, dan kita kembali bertemu pajak tangguhan dari Level 2. Lanjutkan ke [[pph-badan-dan-rekonsiliasi-fiskal]].
+PPN adalah pajak pusat atas konsumsi. Tetapi PPN dan PPnBM bukan satu-satunya pajak atas harta dan transaksi: tanah dan bangunan, dokumen, kendaraan, dan penjualan di kedai juga dipajaki, sebagian oleh pemerintah daerah. Lanjutkan ke [[pbb-bphtb-bea-meterai-dan-pajak-daerah]].

@@ -1,0 +1,250 @@
+---
+title: "Pemeriksaan, Keberatan & Sengketa Pajak"
+icon: 🔎
+subject: akuntansi
+module: akt-3
+order: 19
+part: b
+summary: "Dalam sistem self-assessment, negara menguji SPT melalui pengawasan dan pemeriksaan. Catatan ini mengikuti satu perjalanan sengketa PT Kopi Senja Nusantara: SP2DK dan ekualisasi peredaran usaha, pemeriksaan (hak dan kewajiban, peminjaman dokumen, SPHP, pembahasan akhir), surat ketetapan pajak dan sanksi bunga, analisis keputusan butir mana yang disetujui atau disengketakan, keberatan, banding ke Pengadilan Pajak, peninjauan kembali, sanksi denda 30% dan 60%, imbalan bunga, pembetulan dan pengungkapan ketidakbenaran, restitusi, pemeriksaan bukti permulaan, serta akuntansinya: koreksi tahun lalu, pajak tangguhan yang ikut berubah, dan ketidakpastian pajak menurut ISAK 123."
+tags: [lanjutan, perpajakan, pemeriksaan pajak, SP2DK, ekualisasi, SPHP, pembahasan akhir, SKPKB, SKPLB, sanksi bunga, keberatan, banding, Pengadilan Pajak, peninjauan kembali, imbalan bunga, restitusi, pembetulan SPT, ISAK 123, IFRIC 23, sengketa pajak]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1915, label: 'Raad van Beroep voor Belastingzaken; kelak Majelis Pertimbangan Pajak (MPP)' }
+  - { year: 1983, label: 'UU KUP: self-assessment, pemeriksaan, keberatan, dan banding' }
+  - { year: 1997, label: 'Badan Penyelesaian Sengketa Pajak (BPSP) menggantikan MPP' }
+  - { year: 2002, label: 'UU 14/2002 membentuk Pengadilan Pajak' }
+  - { year: 2021, label: 'UU HPP menurunkan sanksi: denda keberatan 30%, banding 60%' }
+  - { year: 2023, label: 'Putusan MK: pembinaan Pengadilan Pajak dialihkan sepenuhnya ke Mahkamah Agung' }
+  - { year: 2025, label: 'Coretax: SP2DK, pemeriksaan, dan keberatan dikelola dalam satu sistem' }
+sources:
+  - { title: 'UU 6/1983 tentang Ketentuan Umum dan Tata Cara Perpajakan beserta perubahannya, terakhir UU 7/2021 (HPP)', author: 'Republik Indonesia' }
+  - { title: 'UU 14/2002 tentang Pengadilan Pajak', author: 'Republik Indonesia', year: 2002 }
+  - { title: 'PMK tentang Tata Cara Pemeriksaan (PMK 17/2013 sebagaimana diubah, terakhir PMK 18/2021 dan aturan pelaksanaan Coretax)', author: 'Kementerian Keuangan' }
+  - { title: 'ISAK 123 / IFRIC 23: Ketidakpastian dalam Perlakuan Pajak Penghasilan', author: 'DSAK IAI / IFRS Interpretations Committee' }
+cards:
+  - q: Apa bedanya SP2DK dan pemeriksaan?
+    a: '**SP2DK** adalah permintaan penjelasan atas data atau keterangan dalam rangka **pengawasan**; wajib pajak menjelaskan atau membetulkan SPT. **Pemeriksaan** dimulai dengan **SP2** (surat perintah pemeriksaan), berakhir dengan surat ketetapan pajak, dan menutup kesempatan membetulkan SPT secara biasa.'
+  - q: Apa akibat menolak meminjamkan dokumen saat pemeriksaan?
+    a: 'Dokumen yang tidak diberikan saat pemeriksaan **tidak dipertimbangkan** dalam penyelesaian keberatan. Pemeriksa juga dapat menetapkan pajak **secara jabatan**.'
+  - q: Bagaimana sanksi bunga SKPKB dihitung setelah UU HPP?
+    a: '(**Suku bunga acuan** bulanan dari Menteri Keuangan **+ 15%**) ÷ 12, per bulan, **maksimal 24 bulan**. Uplift berjenjang: 5% untuk pembetulan sendiri dan keterlambatan bayar, 10% untuk pengungkapan saat pemeriksaan, 15% untuk SKPKB.'
+  - q: Apa yang harus dibayar sebelum mengajukan keberatan?
+    a: 'Jumlah pajak yang **disetujui** dalam pembahasan akhir hasil pemeriksaan. Penagihan atas jumlah yang disengketakan **ditangguhkan** sampai keputusan keberatan atau putusan banding.'
+  - q: Berapa sanksi jika keberatan atau banding ditolak?
+    a: 'Keberatan ditolak atau dikabulkan sebagian: denda **30%** dari pajak yang belum dibayar sebelum keberatan. Banding ditolak atau dikabulkan sebagian: denda **60%** (dan denda 30% tidak dikenakan lagi).'
+  - q: Kapan liabilitas atas sengketa pajak penghasilan diakui menurut ISAK 123?
+    a: 'Jika **tidak kemungkinan besar** otoritas pajak akan menerima perlakuan yang dipilih entitas. Diukur dengan **jumlah paling mungkin** atau **nilai ekspektasian**, mana yang lebih baik memprediksi penyelesaian.'
+feynman: Jelaskan kepada direktur yang marah karena "dihukum dua kali" kenapa membawa sengketa pajak ke Pengadilan Pajak bisa membuatnya membayar lebih banyak, dan kapan bertarung tetap masuk akal.
+---
+
+<Callout icon="⚠️" color="orange" title="Catatan tentang aturan">
+Prosedur dan tenggat dalam catatan ini mengikuti UU KUP setelah UU HPP dan aturan pelaksanaannya sebagaimana dipahami saat catatan ditulis. Suku bunga acuan untuk sanksi berubah setiap bulan; angka 6% dalam contoh adalah asumsi. Dalam sengketa sungguhan, gunakan konsultan atau kuasa hukum pajak.
+</Callout>
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menanggapi **SP2DK** dan melakukan **ekualisasi** peredaran usaha antar-SPT.
+- Menjalani **pemeriksaan**: hak dan kewajiban, dokumen, SPHP, pembahasan akhir.
+- Menghitung **SKPKB**, sanksi **bunga**, dan risiko **denda** keberatan dan banding.
+- Memutuskan butir mana yang **disetujui** dan mana yang **disengketakan** dengan analisis nilai harapan.
+- Mencatat hasil pemeriksaan dan sengketa: koreksi tahun lalu, **pajak tangguhan**, dan **ISAK 123**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN menerima SP2DK. Apakah itu berarti PT KSN sedang diperiksa?
+2. Bolehkah PT KSN menahan sebagian dokumen saat pemeriksaan dan baru menunjukkannya pada tahap keberatan, sebagai "kartu truf"?
+3. Jika PT KSN tidak setuju dengan SKPKB, apakah ia harus membayar seluruhnya dahulu sebelum mengajukan keberatan?
+</Callout>
+
+## 📜 Asal-usul: dari majelis pertimbangan ke pengadilan
+
+Sengketa pajak di Indonesia sudah punya lembaga sejak masa kolonial: **Raad van Beroep voor Belastingzaken** (1915), yang kemudian dikenal sebagai **Majelis Pertimbangan Pajak (MPP)**. Putusannya final dan tidak bisa diuji lagi, dan prosesnya dikenal sangat lambat: ribuan berkas menumpuk.
+
+UU KUP 1983 menjadikan self-assessment sebagai dasar, dengan **pemeriksaan** sebagai alat uji dan **keberatan** serta **banding** sebagai jalur keadilan bagi wajib pajak. Pada 1997 MPP digantikan **Badan Penyelesaian Sengketa Pajak (BPSP)**, dan pada **2002** dibentuk **Pengadilan Pajak** sebagai pengadilan khusus. Selama bertahun-tahun pembinaan teknis yudisialnya ada di Mahkamah Agung, tetapi organisasi dan keuangannya di Kementerian Keuangan, pihak yang justru bersengketa dengan wajib pajak. **Putusan Mahkamah Konstitusi 2023** memerintahkan pembinaan itu dialihkan sepenuhnya ke Mahkamah Agung.
+
+UU HPP 2021 menurunkan sanksi agar wajib pajak tidak takut membetulkan kesalahan: bunga dihubungkan dengan suku bunga pasar, denda keberatan ditolak turun dari 50% menjadi **30%**, dan denda banding ditolak dari 100% menjadi **60%**.
+
+## Peta perjalanan
+
+| Tahap | Dokumen | Inti |
+|---|---|---|
+| **Pengawasan** | SP2DK | Permintaan penjelasan atas data; wajib pajak menjelaskan atau membetulkan SPT |
+| **Pemeriksaan** | SP2, permintaan dokumen, SPHP, berita acara pembahasan akhir | Menguji kepatuhan; berakhir dengan laporan hasil pemeriksaan |
+| **Ketetapan** | **SKPKB** (kurang bayar), **SKPKBT** (tambahan), **SKPLB** (lebih bayar), **SKPN** (nihil), STP | Menetapkan pajak terutang dan sanksi |
+| **Keberatan** | Surat keberatan ke DJP (paling lambat **3 bulan** sejak SKP dikirim) | DJP memutus dalam **12 bulan**; jika lewat, keberatan dianggap dikabulkan |
+| **Banding** | Ke **Pengadilan Pajak** (paling lambat **3 bulan** sejak keputusan keberatan diterima) | Putusan banding final dan berkekuatan hukum tetap |
+| **Peninjauan kembali** | Ke **Mahkamah Agung** | Upaya hukum luar biasa; tidak menunda pelaksanaan putusan |
+
+Jalur lain: **gugatan** (atas pelaksanaan penagihan atau keputusan tertentu), **pengurangan atau penghapusan sanksi** dan **pembatalan SKP yang tidak benar** (Pasal 36 UU KUP), serta **MAP** untuk sengketa lintas negara ([[transfer-pricing-dan-pajak-internasional]]).
+
+## Babak 1: SP2DK dan ekualisasi
+
+Maret 2034, PT KSN menerima **SP2DK** untuk tahun pajak 2032 berisi tiga hal:
+1. Peredaran usaha di SPT Masa PPN setahun **Rp46.300 juta**, sedangkan di SPT Tahunan PPh **Rp46.000 juta**.
+2. Biaya promosi Rp180 juta tanpa daftar nominatif lengkap.
+3. Pajak masukan Rp40 juta dari pemasok kemasan yang status PKP-nya kemudian dinonaktifkan.
+
+Jawaban "Tebak dulu" nomor 1: SP2DK **bukan** pemeriksaan. Itu kesempatan untuk **menjelaskan** dengan data, atau **membetulkan SPT** (dengan sanksi bunga uplift 5%, jauh lebih ringan daripada hasil pemeriksaan). Tanggapan biasanya diminta dalam 14 hari, dan dapat dilanjutkan dengan kunjungan atau pembahasan.
+
+**Ekualisasi.** Tim pajak PT KSN merekonsiliasi peredaran usaha:
+
+| Ekualisasi peredaran usaha 2032 (Rp juta) | |
+|---|---|
+| Penjualan menurut laporan laba rugi (SPT PPh) | 46.000 |
+| + Uang muka diterima Desember 2032 untuk pengiriman Januari 2033 (PPN terutang saat uang muka diterima; pendapatan diakui saat pengiriman) | 380 |
+| − Uang muka diterima Desember 2031, dikirim Januari 2032 (PPN sudah dilaporkan 2031) | (80) |
+| **Peredaran usaha menurut SPT Masa PPN** | **46.300** |
+
+Selisih 300 **sepenuhnya dijelaskan** oleh perbedaan saat pengakuan: PPN terutang saat pembayaran diterima, pendapatan menurut PSAK 115 saat pengendalian beralih ([[pendapatan-dari-kontrak]], [[ppn-dan-faktur-pajak]]). Ekualisasi lain yang biasa dilakukan: biaya gaji vs SPT PPh 21, pembayaran jasa dan sewa vs SPT PPh 23 dan 4 ayat (2), pembelian vs pajak masukan, serta nilai ekspor vs dokumen kepabeanan.
+
+Untuk butir 2 dan 3, penjelasan PT KSN tidak meyakinkan petugas. Juni 2034, DJP menerbitkan **SP2** untuk pemeriksaan PPh Badan dan PPN tahun 2032.
+
+## Babak 2: pemeriksaan
+
+**Hak wajib pajak**: melihat tanda pengenal pemeriksa dan SP2, menerima penjelasan tujuan pemeriksaan, menerima **SPHP** (pemberitahuan hasil pemeriksaan) dengan rincian koreksi, menyampaikan tanggapan tertulis, menghadiri **pembahasan akhir** (*closing conference*), dan meminta pembahasan dengan **tim quality assurance** jika masih ada perbedaan.
+
+**Kewajiban**: memperlihatkan dan **meminjamkan** buku, catatan, dan dokumen (termasuk data elektronik), memberi akses ke tempat usaha, dan memberi keterangan.
+
+Jawaban "Tebak dulu" nomor 2: **jangan**. Pasal 26A UU KUP menyatakan bahwa buku, catatan, dan dokumen yang **tidak diberikan saat pemeriksaan tidak dipertimbangkan** dalam penyelesaian keberatan (kecuali berasal dari pihak ketiga). Menahan dokumen bukan strategi; ia menghilangkan bukti sendiri. Selain itu, menolak meminjamkan dokumen dapat membuat pajak ditetapkan **secara jabatan** berdasarkan data yang ada pada DJP.
+
+**SPHP** yang diterima PT KSN (koreksi PPh Badan, Rp juta):
+
+| No | Temuan | Koreksi | Sifat |
+|---|---|---|---|
+| 1 | Biaya promosi tanpa daftar nominatif | 180 | Beda tetap |
+| 2 | Jamuan tanpa daftar nominatif | 45 | Beda tetap |
+| 3 | Mesin roasting dimasukkan pemeriksa ke kelompok harta yang umurnya lebih panjang: penyusutan fiskal 2032 turun dari 150 menjadi 75 | 75 | **Beda temporer** |
+| | **Jumlah koreksi PPh** | **300** | |
+
+Ditambah koreksi **PPN masukan Rp40 juta** (faktur dari pemasok yang dinyatakan tidak sah).
+
+## Babak 3: menghitung dampak dan memutuskan
+
+PT KSN memakai **Pasal 31E** (peredaran bruto Rp46 miliar), sehingga tarif efektif marginalnya: 4.800/46.000 × 11% + 41.200/46.000 × 22% = 1,15% + 19,70% = **20,85%**. Sanksi bunga Pasal 13 ayat 2: anggap suku bunga acuan 6% → (6% + 15%) ÷ 12 = **1,75% per bulan**; dari batas akhir SPT (30 April 2033) sampai SKP terbit (Desember 2034) **20 bulan** → **35%**.
+
+| Jika seluruh koreksi diterima (Rp juta) | Pokok | Bunga 35% | Jumlah |
+|---|---|---|---|
+| PPh badan: 20,85% × 300 | 62,56 | 21,89 | 84,45 |
+| PPN: 40, bunga maksimal 24 bulan → 42% | 40,00 | 16,80 | 56,80 |
+| **Total** | **102,56** | **38,69** | **141,25** |
+
+Sebelum pembahasan akhir, manajer pajak PT KSN menilai setiap butir:
+
+| Butir | Bukti PT KSN | Peluang menang (penilaian konsultan) | Keputusan |
+|---|---|---|---|
+| Promosi 180: 70 berupa **potongan harga** yang tercantum di faktur penjualan ke kafe mitra | Faktur, kontrak diskon, bukti tidak ada pembayaran terpisah | ±80% (potongan harga mengurangi penjualan, bukan biaya promosi yang memerlukan nominatif) | **Sengketakan** 70 |
+| Promosi: 110 berupa peminjaman gilingan dan hadiah ke barista tanpa daftar penerima | Lemah | ±15% | **Setujui** |
+| Jamuan 45 | Tidak ada nominatif | ±0% | **Setujui** |
+| Kelompok harta mesin 75 | Interpretasi lampiran PMK; ada argumen kedua belah pihak | ±40% | **Setujui**: lihat analisis di bawah |
+| PPN 40 | Pemasok dinonaktifkan setelah transaksi; faktur formal lengkap | ±30%; PT KSN dapat menagih kerugian ke pemasok sesuai kontrak | **Setujui**, tagih pemasok |
+
+**Kenapa butir penyusutan disetujui walaupun peluangnya 40%?** Karena koreksi itu **beda temporer**: penyusutan fiskal yang hilang tahun 2032 akan kembali di tahun-tahun berikutnya, sehingga pokok pajaknya hanya **bergeser waktu**. Biaya ekonomis menyetujuinya adalah bunga 35% × 15,64 = **5,47** ditambah nilai waktu uang. Jika disengketakan dan kalah (peluang 60%), ada tambahan denda 30% × 15,64 = 4,69, belum biaya konsultan dan waktu manajemen bertahun-tahun. Nilai harapan bertarung kira-kira impas, dengan biaya dan ketidakpastian; menyetujui lebih masuk akal.
+
+**Kenapa potongan harga 70 disengketakan?** Pokok pajaknya 14,60 dan bunganya 5,11 (jumlah 19,71), **tidak** akan kembali (beda tetap), dan peluang menang tinggi. Nilai harapan: 80% × 19,71 menang = 15,77 diselamatkan, dibanding 20% × denda 30% × 14,60 = 0,88 risiko denda tambahan. Bertarung jelas menguntungkan.
+
+<Recall q="Apa yang membuat keputusan menyetujui atau menyengketakan berbeda dari sekadar 'siapa yang benar'?">
+Keputusan sengketa adalah keputusan **ekonomi**, bukan hanya hukum. Faktornya: (1) pokok pajak dan apakah koreksinya **tetap** atau **temporer**; (2) peluang menang berdasarkan bukti yang **sudah diserahkan saat pemeriksaan**; (3) risiko **denda** 30% atau 60%; (4) biaya konsultan, waktu manajemen, dan lamanya proses; (5) **efek preseden**: koreksi yang disetujui hari ini akan dipakai pemeriksa untuk tahun-tahun berikutnya. Butir yang kecil tetapi berulang setiap tahun (misalnya klasifikasi diskon) layak diperjuangkan karena dampak kumulatifnya.
+</Recall>
+
+## Babak 4: SKPKB, pembayaran, dan keberatan
+
+Desember 2034 DJP menerbitkan SKPKB PPh Badan dan SKPKB PPN 2032 sesuai hasil pembahasan akhir.
+
+| SKPKB (Rp juta) | Disetujui | Disengketakan |
+|---|---|---|
+| Koreksi PPh: promosi 110 + jamuan 45 + penyusutan 75 = 230; disengketakan 70 | 230 | 70 |
+| PPh kurang bayar: 20,85% | 47,96 | 14,60 |
+| Bunga 35% | 16,78 | 5,11 |
+| PPN kurang bayar + bunga 42% | 56,80 | 0 |
+| **Jumlah** | **121,54** | **19,71** |
+
+Jawaban "Tebak dulu" nomor 3: **tidak seluruhnya**. Sebelum mengajukan keberatan, PT KSN wajib **melunasi jumlah yang disetujui** dalam pembahasan akhir (121,54). Jatuh tempo penagihan atas jumlah yang **disengketakan** (19,71) **ditangguhkan** sampai satu bulan setelah keputusan keberatan atau putusan banding.
+
+PT KSN mengajukan keberatan pada Februari 2035 dengan alasan jelas, angka yang menurut PT KSN benar, dan bukti (faktur dan kontrak diskon yang **sudah** diserahkan saat pemeriksaan).
+
+**Pilihan strategis: membayar yang disengketakan sekalipun?** Denda 30% dan 60% dihitung dari pajak yang **belum dibayar** sebelum keberatan diajukan. Jika PT KSN tetap membayar 19,71 sekarang, risiko denda hilang; jika menang, uang itu dikembalikan dengan **imbalan bunga**. Bagi perusahaan dengan kas cukup, membayar dahulu sambil bersengketa adalah lindung nilai yang umum.
+
+**Skenario hasil** (anggap PT KSN tidak membayar yang disengketakan):
+
+| Hasil | Dampak tambahan bagi PT KSN |
+|---|---|
+| Keberatan **dikabulkan** | Tidak ada; SKPKB dikurangi 19,71 |
+| Keberatan **ditolak**, PT KSN tidak banding | Bayar 19,71 + **denda 30% × 14,60 = 4,38** |
+| Ditolak, PT KSN **banding**, banding **dikabulkan** | Tidak ada; denda 30% tidak dikenakan |
+| Ditolak, banding, banding **ditolak** | Bayar 19,71 + **denda 60% × 14,60 = 8,76** (denda 30% tidak dikenakan) |
+
+Jawaban pertanyaan Feynman: denda bukan "hukuman dua kali" atas kesalahan yang sama, melainkan disinsentif agar sengketa tidak diajukan tanpa dasar. Bertarung masuk akal saat bukti kuat sudah ada di berkas pemeriksaan, koreksinya beda tetap atau berulang, dan nilai harapan positif setelah memperhitungkan denda dan biaya.
+
+## Babak 5: akuntansi di laporan keuangan 2034
+
+<Jurnal date="Des 2034" title="SKPKB PPh Badan 2032: bagian yang disetujui (Rp juta)" rows={[['Beban pajak kini: penyesuaian tahun lalu', 47.96, 0], ['Utang pajak: SKPKB', 0, 47.96], ['Liabilitas pajak tangguhan', 15.64, 0], ['Beban pajak tangguhan', 0, 15.64], ['Beban sanksi pajak', 16.78, 0], ['Utang pajak: SKPKB', 0, 16.78]]} note="Koreksi penyusutan 75 menaikkan dasar pengenaan pajak mesin, sehingga beda temporer kena pajak berkurang 75 dan liabilitas pajak tangguhan turun (diilustrasikan memakai tarif efektif 20,85%). Untuk butir temporer, kenaikan pajak kini hampir seluruhnya diimbangi manfaat pajak tangguhan. Sanksi bunga disajikan sesuai kebijakan entitas (di sini beban lain-lain), bukan pajak penghasilan." />
+
+<Jurnal date="Des 2034" title="SKPKB PPN 2032 (Rp juta)" rows={[['Beban lain: PPN masukan tidak dapat dikreditkan', 40, 0], ['Beban sanksi pajak', 16.8, 0], ['Utang pajak: SKPKB', 0, 56.8], ['Piutang lain-lain: pemasok kemasan', 40, 0], ['Pendapatan lain: klaim pemasok', 0, 40]]} note="Klaim ke pemasok hanya diakui jika penerimaannya hampir pasti (virtually certain), misalnya sudah disetujui tertulis; jika belum, cukup diungkapkan sebagai aset kontinjensi." />
+
+<Jurnal date="Des 2034" title="Pelunasan sebelum keberatan (Rp juta)" rows={[['Utang pajak: SKPKB', 121.54, 0], ['Kas', 0, 121.54]]} />
+
+Koreksi ini **bukan** kesalahan periode lalu yang disajikan kembali menurut PSAK 225, karena SPT dan laporan keuangan 2032 disusun dengan informasi dan penilaian yang wajar saat itu; hasil pemeriksaan adalah **perubahan estimasi** yang dicatat di periode diketahuinya ([[kebijakan-estimasi-dan-kesalahan]]). Pengecualian: jika pemeriksaan mengungkap kesalahan material yang seharusnya sudah diketahui (misalnya pendapatan yang memang tidak dicatat).
+
+**Bagian yang disengketakan (19,71)** dinilai dengan **ISAK 123**: apakah **kemungkinan besar** DJP atau pengadilan akan menerima perlakuan PT KSN? Konsultan menilai peluang menang 80%, sehingga PT KSN **tidak** mengakui liabilitas pajak kini untuk 14,60 dan mengungkapkan sengketa itu. Seandainya PT KSN membayar 19,71 sambil bersengketa, pembayaran itu dicatat sebagai **aset** (tagihan restitusi atau pajak dibayar di muka dalam sengketa) karena pengembaliannya kemungkinan besar. Bagian sanksi yang bukan pajak penghasilan dinilai dengan PSAK 237 (provisi dan kontinjensi, [[liabilitas-provisi-dan-kontinjensi]]).
+
+Untuk tahun 2033 dan 2034 yang belum diperiksa, PT KSN juga harus menilai: jika pola promosi dan jamuan tanpa nominatif sama, koreksi yang sama hampir pasti terjadi. Lebih baik **membetulkan SPT** 2033 sekarang (uplift bunga 5%) daripada menunggu SKP (uplift 15%).
+
+## Pembetulan, pengungkapan, dan restitusi
+
+| Situasi | Sanksi (gambaran) |
+|---|---|
+| **Pembetulan SPT** sendiri sebelum pemeriksaan | Bunga (acuan + 5%) ÷ 12 per bulan |
+| **Pengungkapan ketidakbenaran** pengisian SPT setelah pemeriksaan dimulai, sebelum SPHP | Bunga (acuan + 10%) ÷ 12 per bulan (Pasal 8 ayat 5) |
+| SKPKB karena tidak menyampaikan SPT setelah ditegur, atau tidak menyelenggarakan pembukuan | Kenaikan **75%** dari pokok |
+| **Pemeriksaan bukti permulaan** (indikasi pidana), lalu mengungkapkan ketidakbenaran perbuatan | Denda **100%** dari kekurangan pajak |
+| Penghentian penyidikan pidana pajak | Pokok + denda berlipat (1 kali untuk kealpaan; 3 kali untuk kesengajaan; 4 kali untuk faktur fiktif) |
+
+**Restitusi.** SPT lebih bayar umumnya diperiksa. DJP wajib menerbitkan keputusan dalam **12 bulan** sejak SPT lebih bayar diterima lengkap; jika lewat, permohonan dianggap dikabulkan dan SKPLB diterbitkan. Kelebihan yang terlambat dikembalikan memberi hak atas **imbalan bunga**. Wajib pajak **berisiko rendah** atau dengan restitusi kecil dapat memperoleh **pengembalian pendahuluan** tanpa pemeriksaan, dengan risiko pemeriksaan di kemudian hari.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tax manager** dan konsultan menghabiskan banyak waktu pada SP2DK, pemeriksaan, dan sengketa; arsip dokumen yang rapi adalah pertahanan terbaik.
+- Kantor konsultan memiliki tim **tax controversy** dan **kuasa hukum** yang terdaftar di Pengadilan Pajak.
+- Pengadilan Pajak menerima belasan ribu berkas setiap tahun; transfer pricing, PPN masukan, dan klasifikasi biaya adalah sengketa yang paling sering.
+- Auditor laporan keuangan menelaah status setiap sengketa, meminta pendapat konsultan, dan menguji penilaian ISAK 123 dan provisi.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengabaikan SP2DK atau menjawab tanpa data, sehingga berujung pemeriksaan.
+- Menahan dokumen saat pemeriksaan, yang kemudian tidak dapat dipakai dalam keberatan.
+- Menyetujui butir beda tetap yang berulang hanya agar pemeriksaan cepat selesai, padahal akan dipakai sebagai preseden setiap tahun.
+- Menyengketakan butir temporer kecil dan mempertaruhkan denda.
+- Terlambat mengajukan keberatan (lebih dari 3 bulan) atau lupa melunasi jumlah yang disetujui.
+- Mencatat SKPKB sebagai penyajian kembali kesalahan periode lalu, atau lupa menyesuaikan pajak tangguhan untuk koreksi temporer.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Urutkan dan beri jangka waktu: banding, SKPKB, keberatan, SP2, peninjauan kembali, SPHP, pembahasan akhir, SP2DK.
+
+<Toggle title="Pembahasan tingkat 1">
+SP2DK (pengawasan, tanggapan ±14 hari) → SP2 (pemeriksaan dimulai) → SPHP (tanggapan tertulis dalam beberapa hari kerja) → pembahasan akhir → SKPKB → keberatan (paling lambat 3 bulan sejak SKP; DJP memutus dalam 12 bulan) → banding ke Pengadilan Pajak (paling lambat 3 bulan sejak keputusan keberatan) → peninjauan kembali ke Mahkamah Agung.
+</Toggle>
+
+**Tingkat 2.** SKPKB PPh Badan sebuah perusahaan: koreksi Rp500 juta, tarif 22%, suku bunga acuan 6,5%, bunga dihitung 15 bulan. Perusahaan menyetujui Rp200 juta dan menyengketakan Rp300 juta tanpa membayarnya. Hitung (a) jumlah SKPKB, (b) yang wajib dibayar sebelum keberatan, (c) denda jika keberatan ditolak dan tidak banding, (d) denda jika banding ditolak.
+
+<Toggle title="Pembahasan tingkat 2">
+- Tarif bunga per bulan = (6,5% + 15%) ÷ 12 = 1,7917%; × 15 = **26,875%**.
+- (a) Pokok 22% × 500 = 110; bunga 26,875% × 110 = 29,56; SKPKB **139,56**.
+- (b) Disetujui: pokok 22% × 200 = 44 + bunga 26,875% × 44 = 11,83 → **55,83**.
+- (c) Pokok disengketakan 66; ditolak: bayar 66 + bunga 17,74 + **denda 30% × 66 = 19,80**.
+- (d) Banding ditolak: bayar 66 + 17,74 + **denda 60% × 66 = 39,60** (bukan 30% + 60%).
+</Toggle>
+
+**Tingkat 3.** Lanjutan kasus: pada pemeriksaan tahun 2033, pemeriksa kembali mengoreksi diskon kepada kafe mitra (kini Rp95 juta) sementara keberatan 2032 belum diputus. Direktur keuangan mengusulkan agar kali ini disetujui saja "biar cepat". Berikan rekomendasi dan dampaknya ke laporan keuangan dan ke sengketa 2032.
+
+<Toggle title="Pembahasan tingkat 3">
+**Jangan disetujui.** Menyetujui koreksi yang sama untuk 2033 melemahkan posisi PT KSN pada sengketa 2032 (pemeriksa dan majelis dapat melihatnya sebagai pengakuan) dan menjadi preseden untuk tahun-tahun berikutnya. Dampak kumulatif: jika diskon kafe mitra rata-rata 80–100 per tahun, beda tetap itu bernilai sekitar 20 juta pajak setahun, ditambah bunga, sepanjang tahun ke depan.
+
+Rekomendasi: sengketakan dengan argumen dan bukti yang sama; pertimbangkan **membayar** jumlah yang disengketakan untuk menghapus risiko denda; perbaiki dokumentasi ke depan (kontrak diskon yang jelas, diskon dicantumkan di faktur, tidak ada pembayaran terpisah yang menyerupai promosi).
+
+Laporan keuangan: kedua tahun dinilai bersama dengan ISAK 123 karena berasal dari **perlakuan yang sama** (ISAK 123 mengizinkan menilai perlakuan pajak yang saling terkait sebagai satu kelompok). Jika peluang tetap 80%, tidak ada liabilitas; ungkapkan sengketa beserta jumlahnya. Jika putusan keberatan 2032 kelak menolak, entitas menilai ulang **kedua** tahun sekaligus sebagai perubahan estimasi.
+</Toggle>
+
+## Benang merah
+
+Bagian B selesai: kamu bisa menghitung pajak atas gaji, pembayaran, penjualan, harta, laba, dan transaksi lintas negara, lalu membela posisinya saat diperiksa. Perhatikan pelajaran terbesar dari sengketa tadi: yang menang adalah perusahaan yang **dokumennya lengkap** dan **prosesnya tertib**. Bagaimana perusahaan memastikan transaksinya tercatat lengkap, asetnya aman, dan laporannya bisa dipercaya, sebelum auditor dan pemeriksa pajak datang? Lanjutkan ke [[pengendalian-internal-dan-coso]].

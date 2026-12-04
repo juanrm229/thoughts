@@ -1,0 +1,250 @@
+---
+title: "Transfer Pricing & Pajak Internasional"
+icon: 🌏
+subject: akuntansi
+module: akt-3
+order: 18
+part: b
+summary: "Begitu sebuah grup memiliki entitas di lebih dari satu negara, harga antarentitas menentukan di negara mana laba dipajaki. Catatan ini membahas hubungan istimewa (Pasal 18 UU PPh), prinsip kewajaran dan kelaziman usaha (arm's length), analisis fungsi-aset-risiko, lima metode utama (CUP, resale price, cost plus, profit split, TNMM), pembanding dan rentang kewajaran, penyesuaian primer, sekunder, dan korespondensi, dokumentasi tiga lapis (master file, local file, CbCR) menurut PMK 172/2023, APA dan MAP, jasa intragrup, pembatasan utang (DER 4:1), bentuk usaha tetap, P3B, BEPS, dan pajak minimum global 15%. Kasusnya: rencana PT Kopi Senja Nusantara mendirikan KSN Global Pte. Ltd. di Singapura untuk memasarkan kopi hijau premium."
+tags: [lanjutan, perpajakan, transfer pricing, harga transfer, arm's length, hubungan istimewa, Pasal 18, TNMM, CUP, analisis FAR, dokumentasi TP, master file, local file, CbCR, APA, MAP, BEPS, P3B, BUT, thin capitalization, Pillar Two, pajak minimum global]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1928, label: 'Liga Bangsa-Bangsa menyusun model perjanjian penghindaran pajak berganda pertama' }
+  - { year: 1968, label: 'Regulasi Section 482 Amerika Serikat merinci prinsip arm''s length' }
+  - { year: 1979, label: 'Laporan OECD tentang transfer pricing; menjadi Pedoman TP OECD pada 1995' }
+  - { year: 1983, label: 'UU PPh Pasal 18: wewenang DJP mengoreksi transaksi hubungan istimewa' }
+  - { year: 2015, label: 'Paket akhir BEPS OECD/G20: 15 aksi, termasuk dokumentasi tiga lapis' }
+  - { year: 2021, label: 'Kesepakatan dua pilar; pajak minimum global 15%' }
+  - { year: 2023, label: 'PMK 172/2023 menyatukan aturan transfer pricing Indonesia' }
+  - { year: 2025, label: 'Pajak minimum global berlaku di Indonesia (PMK 136/2024)' }
+sources:
+  - { title: 'OECD Transfer Pricing Guidelines for Multinational Enterprises and Tax Administrations', author: 'OECD', year: 2022 }
+  - { title: 'PMK 172/2023 tentang Penerapan Prinsip Kewajaran dan Kelaziman Usaha dalam Transaksi yang Dipengaruhi Hubungan Istimewa', author: 'Kementerian Keuangan', year: 2023 }
+  - { title: 'PMK 136/2024 tentang Pengenaan Pajak Minimum Global', author: 'Kementerian Keuangan', year: 2024 }
+  - { title: 'PMK 169/2015 tentang Penentuan Besarnya Perbandingan antara Utang dan Modal', author: 'Kementerian Keuangan', year: 2015 }
+  - { title: 'International Tax: A Very Short Introduction (bacaan pengantar sejenis)', author: 'berbagai penulis', note: 'Untuk konteks sejarah BEPS dan dua pilar.' }
+cards:
+  - q: Kapan dua pihak dianggap memiliki hubungan istimewa menurut UU PPh?
+    a: 'Jika ada (1) **kepemilikan** atau penyertaan modal **25% atau lebih**, langsung atau tidak langsung; (2) **penguasaan** melalui manajemen atau teknologi; atau (3) hubungan **keluarga** sedarah atau semenda satu derajat.'
+  - q: Apa itu prinsip kewajaran dan kelaziman usaha (arm's length)?
+    a: 'Harga dan syarat transaksi antarpihak berelasi harus **sama dengan** yang akan disepakati pihak-pihak **independen** dalam kondisi yang sebanding.'
+  - q: Apa isi analisis FAR?
+    a: '**Fungsi** yang dijalankan, **aset** yang dipakai (termasuk aset takberwujud), dan **risiko** yang ditanggung setiap pihak. Pihak yang menjalankan lebih banyak fungsi, memiliki aset penting, dan **mengendalikan** risiko berhak atas laba yang lebih besar.'
+  - q: Kapan metode TNMM dipakai?
+    a: 'Saat data harga pembanding (CUP) tidak tersedia, dengan menguji **laba bersih** (misalnya margin operasi) pihak yang **paling sederhana** (*tested party*) terhadap perusahaan pembanding independen. Metode paling sering dipakai di praktik.'
+  - q: Apa tiga lapis dokumentasi TP?
+    a: '**Master file** (gambaran grup), **local file** (transaksi afiliasi entitas lokal dan analisisnya), dan **laporan per negara (CbCR)** untuk grup besar. Di Indonesia diatur PMK 172/2023.'
+  - q: Apa itu penyesuaian sekunder?
+    a: 'Setelah harga dikoreksi (penyesuaian primer), **selisih kas** yang telanjur berpindah ke pihak berelasi diperlakukan sebagai transaksi lain, umumnya **dividen terselubung**, yang terutang PPh 26.'
+  - q: Siapa yang terkena pajak minimum global 15%?
+    a: 'Grup multinasional dengan **pendapatan konsolidasi minimal EUR 750 juta** dalam dua dari empat tahun terakhir. Jika tarif efektif di suatu negara di bawah 15%, ada pajak tambahan (*top-up tax*).'
+feynman: Jelaskan kepada pemilik usaha yang ingin "memindahkan laba ke Singapura biar pajaknya lebih kecil" kenapa menjual barang ke anak perusahaan di sana dengan harga murah justru bisa membuat pajaknya lebih besar.
+---
+
+<Callout icon="⚠️" color="orange" title="Catatan tentang aturan">
+Ambang dokumentasi, metode, dan prosedur mengikuti PMK 172/2023 dan PMK 136/2024 sebagaimana dipahami saat catatan ditulis. Data pembanding dan angka kasus adalah **ilustrasi**. Tarif dalam P3B berbeda untuk setiap negara; selalu baca teks perjanjiannya.
+</Callout>
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengidentifikasi **hubungan istimewa** dan transaksi yang harus diuji kewajarannya.
+- Melakukan **analisis FAR** dan memilih **metode** yang paling tepat.
+- Menghitung **rentang kewajaran** dan **koreksi** transfer pricing beserta dampaknya (primer, sekunder, korespondensi).
+- Menentukan kewajiban **dokumentasi** TP dan memahami APA dan MAP.
+- Menjelaskan **BUT**, **P3B**, pembatasan utang, dan **pajak minimum global**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Peredaran bruto PT KSN 2032 hanya Rp46 miliar, di bawah ambang Rp50 miliar. Apakah PT KSN bebas dari kewajiban dokumentasi TP jika bertransaksi dengan anak perusahaan di Singapura?
+2. Anak perusahaan distributor di Singapura meraih margin operasi 21%, sedangkan distributor independen sejenis hanya 3%–6%. Apa yang akan dilakukan pemeriksa pajak Indonesia?
+3. Apakah pajak minimum global 15% berlaku bagi grup PT KSN?
+</Callout>
+
+## 📜 Asal-usul: dari Liga Bangsa-Bangsa ke BEPS
+
+Setelah Perang Dunia I, perusahaan yang beroperasi di beberapa negara dipajaki dua kali atas laba yang sama. **Liga Bangsa-Bangsa** menugaskan empat ekonom (1923) dan kemudian menyusun **model perjanjian pajak** (1928): negara sumber dan negara domisili membagi hak pemajakan, dan laba cabang dihitung **seolah-olah** cabang itu perusahaan terpisah yang bertransaksi secara wajar. Itulah benih **prinsip arm's length**.
+
+Amerika Serikat memasukkan wewenang mengoreksi harga antarpihak berelasi ke dalam undang-undangnya (Section 482) dan merincinya dalam regulasi 1968. **OECD** menerbitkan laporan transfer pricing pada 1979, yang berkembang menjadi **Pedoman TP OECD** (1995 dan revisi berikutnya). Indonesia sudah memuat wewenang serupa sejak UU PPh 1983 (**Pasal 18**).
+
+Setelah krisis 2008, publik marah melihat perusahaan raksasa membayar pajak sangat kecil dengan memindahkan laba ke yurisdiksi bertarif rendah melalui harga transfer, royalti merek, dan pinjaman intragrup. G20 dan OECD meluncurkan proyek **Base Erosion and Profit Shifting (BEPS)**; paket 15 aksinya selesai pada **2015**, termasuk **dokumentasi tiga lapis** (Aksi 13). Pada **2021** lebih dari 130 negara menyepakati solusi **dua pilar**: Pilar Satu (realokasi sebagian laba grup terbesar ke negara pasar) dan **Pilar Dua** (**pajak minimum global 15%**). Indonesia menerapkan Pilar Dua mulai **2025** melalui PMK 136/2024, dan menyatukan aturan TP dalam **PMK 172/2023**.
+
+## Kasus: KSN Global Pte. Ltd.
+
+Rapat direksi PT KSN, Januari 2033. Permintaan dari pembeli specialty di Jepang, Korea, dan Eropa melonjak, dan direksi berencana mendirikan **KSN Global Pte. Ltd.** di Singapura, **100% dimiliki PT KSN**, untuk memasarkan kopi hijau premium (Gayo dan Mandailing dari roastery Medan). Usulan awal seorang direktur:
+
+> "PT KSN jual ke KSN Global Rp140.000/kg, KSN Global jual ke pembeli Rp190.000/kg. Laba banyak di Singapura, tarifnya cuma 17%. Hemat pajak."
+
+Proyeksi 2033 untuk 40 ton (Rp juta):
+
+| | PT KSN | KSN Global |
+|---|---|---|
+| Penjualan: KSN 40.000 kg × 140.000; Global 40.000 kg × 190.000 | 5.600 | 7.600 |
+| Harga pokok: biaya kopi hijau KSN 110.000/kg; Global membeli dari KSN | (4.400) | (5.600) |
+| Laba kotor | 1.200 | 2.000 |
+| Beban operasi yang terkait (sortir, uji mutu, logistik; dua staf, kantor, pemasaran di Singapura) | (500) | (400) |
+| **Laba operasi** | **700** | **1.600** |
+| Margin operasi atas penjualan | 12,5% | **21,1%** |
+
+Manajer pajak diminta menilai usulan itu sebelum diputuskan.
+
+## Langkah 1: hubungan istimewa dan kewajiban dokumentasi
+
+PT KSN memiliki 100% KSN Global → **hubungan istimewa** (kepemilikan ≥ 25%). Seluruh transaksi di antara keduanya (penjualan kopi, jasa, pinjaman, pembebanan biaya) wajib memenuhi **prinsip kewajaran dan kelaziman usaha**.
+
+**Dokumentasi** (PMK 172/2023, ringkasan): wajib menyelenggarakan **master file** dan **local file** jika, untuk tahun pajak sebelumnya:
+- peredaran bruto **lebih dari Rp50 miliar**; atau
+- nilai transaksi afiliasi **barang berwujud lebih dari Rp20 miliar**, atau **selain barang berwujud lebih dari Rp5 miliar**; atau
+- bertransaksi dengan pihak afiliasi di negara atau yurisdiksi dengan **tarif PPh lebih rendah** daripada tarif Indonesia (22%).
+
+Grup dengan peredaran bruto konsolidasi minimal **Rp11 triliun** juga wajib **CbCR**. Dokumen harus tersedia paling lambat **4 bulan** setelah akhir tahun pajak, ikhtisarnya dilampirkan pada SPT Tahunan, dan diserahkan dalam **1 bulan** sejak diminta pemeriksa.
+
+Jawaban "Tebak dulu" nomor 1: **tidak bebas**. Walaupun peredaran bruto Rp46 miliar dan nilai transaksi di bawah ambang, Singapura bertarif **17%**, lebih rendah dari 22%, sehingga kriteria ketiga terpenuhi. Mulai tahun pajak transaksi itu terjadi, PT KSN harus menyiapkan dokumentasi.
+
+## Langkah 2: analisis fungsi, aset, dan risiko
+
+| | PT KSN | KSN Global |
+|---|---|---|
+| **Fungsi** | Pengadaan dari petani, pengolahan pascapanen, sortir, uji cupping, sertifikasi, ekspor dan logistik, pengendalian mutu | Mencari dan melayani pembeli, negosiasi, penagihan |
+| **Aset** | Roastery Medan, gudang, laboratorium mutu, merek "Senja", hubungan dengan petani dan koperasi | Kantor sewaan, daftar pelanggan yang masih baru |
+| **Risiko** | Risiko pasokan dan harga kopi hijau, mutu, persediaan, kurs (pembeli membayar dalam USD ke Global, tetapi KSN menanggung jika harga jual dibuat mengikuti harga Global) | Risiko piutang terbatas (pembeli bereputasi, sebagian dengan L/C) |
+| **Karakter** | Pengusaha penuh (*entrepreneur*) | **Distributor berisiko terbatas** |
+
+Nilai ekonomi terbesar diciptakan di Indonesia: akses ke petani, mutu, dan merek. KSN Global adalah pihak yang **paling sederhana**: fungsinya rutin, asetnya sedikit, dan risikonya terbatas. Pihak seperti ini **berhak atas imbalan rutin** yang stabil, bukan laba sisa yang besar. Usulan awal membalik logika itu: pihak yang paling sedikit berkontribusi mendapat margin 21%.
+
+## Langkah 3: memilih metode
+
+| Metode | Ide | Cocok untuk | Untuk kasus ini |
+|---|---|---|---|
+| **CUP** (perbandingan harga) | Harga transaksi afiliasi dibandingkan harga transaksi independen yang sebanding | Komoditas dengan harga pasar, produk identik | Ada data harga kopi Gayo grade sama yang dijual PT KSN ke pembeli independen? Jika ada dan sebanding (volume, syarat, waktu), CUP paling kuat |
+| **Resale price** (harga jual kembali) | Harga jual pihak berelasi dikurangi margin kotor wajar distributor | Distributor yang tidak mengubah barang | Mungkin, tetapi data margin kotor pembanding jarang tersedia dan klasifikasi biaya berbeda-beda |
+| **Cost plus** (biaya plus) | Biaya produsen ditambah *mark-up* kotor wajar | Manufaktur kontrak, jasa rutin | Tidak tepat menguji PT KSN yang memiliki aset takberwujud penting |
+| **Profit split** (pembagian laba) | Laba gabungan dibagi menurut kontribusi | Kedua pihak memberi kontribusi unik yang terintegrasi | Tidak tepat; Global tidak memiliki kontribusi unik |
+| **TNMM** (laba bersih transaksional) | Margin **laba bersih** pihak teruji dibandingkan perusahaan pembanding | Data harga tidak tersedia; ada pihak yang sederhana | **Dipilih**, dengan **KSN Global** sebagai pihak teruji dan indikator **margin operasi atas penjualan** |
+
+Misalkan PT KSN memang menjual kopi grade sama ke pembeli independen, tetapi volumenya kecil, syaratnya berbeda (FOB vs CIF), dan musim panennya berlainan, sehingga penyesuaiannya tidak dapat diandalkan; CUP digunakan sebagai **pengujian silang**, dan TNMM sebagai metode utama. Pemilihan metode dan alasan menolak metode lain wajib dijelaskan di local file.
+
+## Langkah 4: pembanding dan rentang kewajaran
+
+Konsultan mencari di basis data komersial perusahaan **distributor independen** produk pertanian dan makanan di kawasan Asia, menyaring yang memiliki aset takberwujud signifikan, rugi berturut-turut, atau transaksi afiliasi besar, dan mendapatkan 11 pembanding. Margin operasi rata-rata tiga tahun:
+
+| Statistik | Margin operasi |
+|---|---|
+| Kuartil pertama (Q1) | 3,0% |
+| **Median** | **4,5%** |
+| Kuartil ketiga (Q3) | 6,0% |
+
+Rentang kewajaran adalah **3,0%–6,0%** (rentang antarkuartil). Margin 21,1% dalam usulan awal **jauh di atas** rentang.
+
+**Koreksi.** Jika di luar rentang, pemeriksa umumnya menyesuaikan ke **median**. Margin wajar Global = 4,5% × 7.600 = **342**.
+
+| Harga transfer wajar (Rp juta) | |
+|---|---|
+| Penjualan Global ke pembeli | 7.600 |
+| Beban operasi Global | (400) |
+| Laba operasi wajar Global | (342) |
+| **Harga beli wajar dari PT KSN** | **6.858** (Rp171.450/kg) |
+| Harga dalam usulan awal | 5.600 |
+| **Koreksi penghasilan PT KSN** | **1.258** |
+
+Jawaban "Tebak dulu" nomor 2: pemeriksa akan **menaikkan penghasilan PT KSN** sebesar Rp1.258 juta.
+
+## Langkah 5: menghitung "penghematan" yang sebenarnya
+
+| Skenario (Rp juta) | Dampak |
+|---|---|
+| Penghematan pajak grup jika usulan lolos: 1.258 × (22% − 17%) | **62,9 per tahun** |
+| Jika dikoreksi DJP: PPh badan 22% × 1.258 | 276,8 |
+| Sanksi bunga (ilustrasi: 1,75% per bulan × 24 bulan = 42%) | 116,2 |
+| Penyesuaian sekunder: selisih dapat diperlakukan sebagai **dividen terselubung**, PPh 26 (ilustrasi tarif P3B 10%) | 125,8 |
+| Pajak Singapura yang sudah dibayar atas laba yang sama (17% × 1.258), **tidak otomatis kembali** | 213,9 |
+| **Total biaya jika dikoreksi** (tanpa biaya konsultan dan sengketa) | **±732,7** |
+
+Usulan itu mempertaruhkan **lebih dari Rp700 juta** untuk menghemat **Rp63 juta** setahun, belum termasuk risiko reputasi, waktu manajemen, dan sengketa bertahun-tahun ([[pemeriksaan-keberatan-dan-sengketa-pajak]]). Jawaban pertanyaan Feynman: menjual murah ke anak perusahaan di negara bertarif rendah tidak memindahkan hak pemajakan; Indonesia berhak mengoreksi harga ke tingkat wajar, dan laba yang sudah dipajaki di Singapura menjadi **pajak berganda** kecuali dipulihkan melalui **MAP**.
+
+**Penyesuaian korespondensi** (*corresponding adjustment*): agar tidak dipajaki dua kali, PT KSN dapat meminta otoritas Singapura menurunkan laba KSN Global sebesar koreksi, melalui **prosedur persetujuan bersama (MAP)** berdasarkan P3B. Prosesnya bisa memakan waktu bertahun-tahun dan hasilnya tidak dijamin.
+
+**Keputusan direksi.** Harga ditetapkan dengan **TNMM**: harga per pengapalan dihitung dari target margin Global 4,5%, dengan **penyesuaian akhir tahun** (nota kredit atau debit) agar margin aktual Global jatuh di rentang wajar. Penyesuaian akhir tahun juga harus memperhatikan PPN serta konsistensi dengan dokumen kepabeanan. Untuk kepastian jangka panjang, PT KSN dapat mengajukan **kesepakatan harga transfer (APA)** unilateral dengan DJP atau bilateral dengan DJP dan otoritas Singapura, yang berlaku untuk beberapa tahun ke depan.
+
+<Recall q="Kenapa KSN Global, bukan PT KSN, yang dijadikan pihak teruji?">
+Karena metode laba bersih paling andal jika diterapkan pada pihak yang **paling sederhana** dan paling mudah dicarikan pembandingnya: distributor rutin tanpa aset takberwujud. PT KSN memiliki merek, hubungan dengan petani, dan keahlian mutu yang unik, sehingga hampir mustahil menemukan perusahaan independen yang sebanding. Pihak yang kompleks menerima **laba sisa** setelah pihak sederhana mendapat imbalan rutinnya.
+</Recall>
+
+## Transaksi intragrup lain
+
+**Jasa intragrup.** Jika KSN Global menagih PT KSN "biaya promosi merek di Asia" Rp250 juta per tahun, biaya itu hanya dapat dikurangkan jika lolos **uji manfaat** (*benefit test*): jasa benar-benar diberikan, bermanfaat secara ekonomi bagi PT KSN, tidak **duplikatif** dengan yang sudah dikerjakan PT KSN sendiri, bukan **aktivitas pemegang saham** (misalnya biaya rapat pemegang saham), dan harganya wajar (umumnya biaya ditambah *mark-up* kecil untuk jasa rutin). Bukti yang diminta: kontrak, laporan kegiatan, materi promosi, daftar waktu staf, dan dasar alokasi biaya.
+
+**Pinjaman intragrup dan pembatasan utang.** Biaya bunga hanya dapat dikurangkan sebatas **rasio utang terhadap modal (DER) 4:1** (PMK 169/2015, dengan pengecualian untuk sektor tertentu). Misalkan pada akhir 2033 rata-rata modal PT KSN Rp8.000 juta dan utang berbunga Rp40.000 juta (DER 5:1), dengan beban bunga Rp3.000 juta: bunga yang dapat dikurangkan = 4/5 × 3.000 = **2.400**; **600** dikoreksi positif. Selain itu, bunga pinjaman dari pihak berelasi juga harus wajar (dibandingkan suku bunga pinjaman independen dengan peringkat kredit, mata uang, dan jangka waktu sebanding).
+
+**Royalti merek.** Jika kelak merek "Senja" dipindahkan ke entitas di luar negeri lalu PT KSN membayar royalti, pemeriksa akan mempertanyakan apakah entitas itu benar-benar menjalankan fungsi **DEMPE** (*development, enhancement, maintenance, protection, exploitation*) atas merek. Pemilik legal tanpa fungsi dan kendali risiko tidak berhak atas laba merek.
+
+## Bentuk usaha tetap dan P3B
+
+| Situasi | Pertanyaan pajak |
+|---|---|
+| Roast master PT KSN bertugas di Tokyo 200 hari untuk melatih roastery pembeli | Apakah PT KSN memiliki **bentuk usaha tetap (BUT)** jasa di Jepang menurut P3B? Jika ya, sebagian laba dipajaki di Jepang |
+| *Q grader* asal Kolombia bekerja di Medan 90 hari sebagai konsultan perusahaan Kolombia | Menurut UU PPh, jasa lebih dari **60 hari dalam 12 bulan** dapat menimbulkan BUT; P3B dapat menetapkan batas lain. Jika bukan BUT, PPh 26 atas jasa diatur P3B ([[pemotongan-pph-dan-pph-final-umkm]]) |
+| KSN Global membayar dividen ke PT KSN | Singapura tidak memungut pajak atas dividen; di Indonesia, dividen luar negeri dapat **dikecualikan** dari PPh jika diinvestasikan kembali di Indonesia sesuai syarat |
+| KSN Global menahan laba bertahun-tahun | Aturan **CFC** (*controlled foreign company*) dapat menetapkan **saat diperolehnya dividen** bagi pemegang saham Indonesia atas laba entitas luar negeri yang dikendalikan |
+
+**P3B** (*tax treaty*) membagi hak pemajakan: laba usaha hanya dipajaki di negara domisili kecuali ada BUT; dividen, bunga, dan royalti boleh dipajaki negara sumber dengan tarif maksimum yang lebih rendah dari tarif domestik; dan negara domisili memberi **kredit pajak luar negeri** untuk menghindari pajak berganda. Fasilitas P3B hanya bagi **pemilik manfaat** yang menyerahkan **Surat Keterangan Domisili** dan lolos uji anti-penyalahgunaan (*principal purpose test*).
+
+## Pajak minimum global 15%
+
+**Pilar Dua** berlaku untuk grup multinasional dengan **pendapatan konsolidasi minimal EUR 750 juta** (sekitar Rp13 triliun) dalam dua dari empat tahun terakhir. Untuk setiap negara, dihitung **tarif pajak efektif GloBE** (pajak tercakup dibagi laba GloBE); jika di bawah **15%**, ada **pajak tambahan** (*top-up tax*) yang dipungut melalui:
+- **QDMTT**: pajak tambahan minimum domestik oleh negara tempat laba berada (Indonesia memungutnya atas entitas grup di Indonesia yang tarif efektifnya rendah, misalnya karena *tax holiday*);
+- **IIR**: oleh negara entitas induk atas anak perusahaan bertarif rendah;
+- **UTPR**: cadangan, oleh negara lain dalam grup.
+
+Jawaban "Tebak dulu" nomor 3: grup PT KSN dengan pendapatan puluhan miliar rupiah **jauh di bawah** ambang, sehingga **tidak** terkena. Tetapi jika suatu hari PT KSN menjadi anak perusahaan grup F&B multinasional besar, *tax holiday* atau tarif rendah yang dinikmatinya bisa "ditarik kembali" melalui pajak tambahan. Dari sisi akuntansi, ada pengecualian sementara dari pengakuan pajak tangguhan terkait Pilar Dua, dengan pengungkapan khusus ([[pajak-penghasilan-dan-pajak-tangguhan]]).
+
+## Dampak akuntansi
+
+- **Laporan entitas PT KSN**: koreksi TP menambah **beban pajak kini** tahun yang dikoreksi (bukan pajak tangguhan); sanksi bunga diklasifikasikan menurut kebijakan entitas (beban lain atau beban pajak), diterapkan konsisten.
+- **Ketidakpastian**: jika kemungkinan besar DJP tidak menerima harga yang dipakai, ukur liabilitas pajak dengan jumlah paling mungkin atau nilai ekspektasian (ISAK 123 / IFRIC 23).
+- **Pengungkapan pihak berelasi**: sifat hubungan, jumlah transaksi, saldo, dan syaratnya ([[pengungkapan-pihak-berelasi-segmen-dan-interim]]).
+- **Laporan konsolidasian**: penjualan PT KSN ke KSN Global dan laba yang belum direalisasi atas persediaan di tangan Global **dieliminasi**; harga transfer tidak mengubah laba grup sebelum pajak, hanya alokasinya antarnegara dan beban pajaknya. Konsolidasi dibahas di Level 4.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Konsultan transfer pricing** di kantor akuntan besar menyusun local file dan master file, melakukan pencarian pembanding di basis data komersial, dan mendampingi APA dan MAP.
+- Tim **tax** grup multinasional menetapkan kebijakan harga transfer tahunan, memantau margin per kuartal, dan membuat penyesuaian akhir tahun bersama tim akuntansi.
+- Transfer pricing adalah sumber sengketa pajak terbesar di Indonesia berdasarkan nilai; Pengadilan Pajak menangani banyak perkara TP setiap tahun.
+- Dengan CbCR dan pertukaran informasi otomatis, otoritas pajak dapat melihat sebaran laba, pegawai, dan aset grup di setiap negara.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menganggap ambang peredaran bruto Rp50 miliar satu-satunya pemicu dokumentasi, padahal transaksi dengan negara bertarif lebih rendah juga memicu.
+- Memilih pihak teruji yang kompleks, atau pembanding yang memiliki aset takberwujud atau rugi terus-menerus.
+- Menyusun dokumentasi setelah pemeriksaan dimulai: dokumen harus tersedia 4 bulan setelah akhir tahun.
+- Membebankan jasa intragrup tanpa bukti manfaat, atau menagih biaya aktivitas pemegang saham.
+- Lupa bahwa koreksi di Indonesia tidak otomatis menurunkan pajak di negara lain.
+- Penyesuaian akhir tahun yang tidak didukung kontrak dan tidak konsisten dengan dokumen PPN dan kepabeanan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Mana yang memiliki hubungan istimewa dengan PT KSN? (a) Koperasi petani Gayo yang menjual 60% hasilnya ke PT KSN; (b) PT Senja Properti yang 30% sahamnya dimiliki pemegang saham utama PT KSN, sedangkan PT KSN tidak memiliki sahamnya; (c) CV milik adik kandung direktur utama; (d) roastery di Bandung yang direkturnya juga direktur PT KSN.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Tidak**, ketergantungan ekonomi saja bukan hubungan istimewa menurut UU PPh (walaupun dapat relevan secara akuntansi). (b) **Ya**, kepemilikan tidak langsung: keduanya dimiliki ≥ 25% oleh pihak yang sama. (c) **Ya, jika** direktur utama juga pemegang saham atau pengendali PT KSN: saudara kandung adalah keluarga sedarah satu derajat ke samping, dan melalui hubungan itu PT KSN dan CV milik sang adik berada dalam lingkup hubungan istimewa. Jika direktur utama hanya profesional tanpa saham, analisisnya lebih lemah, tetapi transaksi tetap patut diwaspadai sebagai potensi benturan kepentingan. (d) **Ya**, penguasaan melalui manajemen yang sama.
+</Toggle>
+
+**Tingkat 2.** Tahun 2034, KSN Global menjual 50 ton seharga Rp9.800 juta, beban operasinya Rp480 juta, dan membeli dari PT KSN Rp9.100 juta. Rentang pembanding 3,0%–6,0%, median 4,5%. Apakah wajar? Jika tidak, berapa koreksinya?
+
+<Toggle title="Pembahasan tingkat 2">
+Laba operasi Global = 9.800 − 9.100 − 480 = **220**; margin = 220 ÷ 9.800 = **2,24%**, **di bawah** rentang. Artinya harga beli dari PT KSN **terlalu tinggi** dari sudut Global, sehingga laba bergeser **ke Indonesia**.
+
+DJP tidak akan mengoreksi (penghasilan Indonesia justru lebih besar dari wajar). Tetapi otoritas **Singapura** dapat mengoreksi laba Global ke median: 4,5% × 9.800 = 441, yaitu **naik 221**. Pelajaran: harga transfer harus wajar dari **kedua** sisi; kesalahan ke arah mana pun menimbulkan risiko pajak di salah satu negara, dan penyesuaian akhir tahun (nota debit ke PT KSN sebesar 221 untuk menurunkan harga) adalah cara mencegahnya.
+</Toggle>
+
+**Tingkat 3.** Seorang konsultan mengusulkan struktur lain: merek "Senja" dijual ke perusahaan baru di negara bertarif 5%, yang kemudian memungut royalti 6% dari penjualan PT KSN. Perusahaan baru itu hanya memiliki satu direktur nominee dan tidak ada pegawai. Analisis dari sudut transfer pricing, P3B, pajak minimum global, dan etika profesi.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Transfer pricing**: entitas tanpa pegawai tidak dapat menjalankan atau mengendalikan fungsi **DEMPE**, sehingga hanya berhak atas imbalan bebas risiko atas pendanaan (jika ada), bukan laba merek. Royalti akan dikoreksi seluruhnya atau sebagian. Penjualan merek itu sendiri harus dinilai dengan harga wajar (dengan valuasi), dan keuntungan atas pengalihannya menjadi penghasilan PT KSN.
+- **P3B**: entitas tanpa substansi bukan **pemilik manfaat** dan gagal **uji tujuan utama**, sehingga tarif PPh 26 atas royalti kembali **20%**.
+- **Pajak minimum global**: grup kecil tidak tercakup, tetapi arah kebijakan dunia jelas menutup struktur semacam ini; CbCR dan pertukaran informasi membuat struktur ini terlihat.
+- **Etika**: akuntan yang merancang struktur tanpa substansi yang tujuan utamanya menghindari pajak menghadapi ancaman terhadap **integritas** dan **perilaku profesional**; Kode Etik IESBA bagian perencanaan pajak meminta adanya dasar yang kredibel dan pengungkapan yang jujur ([[etika-profesi-akuntan]]). Selain itu, struktur seperti ini dapat dianggap penghindaran pajak yang agresif dan merusak reputasi perusahaan specialty coffee yang menjual cerita "adil bagi petani".
+</Toggle>
+
+## Benang merah
+
+Koreksi transfer pricing, daftar nominatif yang tidak lengkap, dan faktur pajak yang bermasalah biasanya baru ketahuan saat pemeriksaan. Apa yang terjadi ketika surat dari DJP datang, dan bagaimana perusahaan membela posisinya sampai ke Pengadilan Pajak? Lanjutkan ke [[pemeriksaan-keberatan-dan-sengketa-pajak]].

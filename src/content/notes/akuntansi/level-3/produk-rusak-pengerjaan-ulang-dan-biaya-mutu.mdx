@@ -1,0 +1,231 @@
+---
+title: "Produk Rusak, Pengerjaan Ulang & Biaya Mutu"
+icon: 🧪
+subject: akuntansi
+module: akt-3
+order: 4
+part: a
+summary: "Ketika produksi tidak sempurna. Catatan ini melengkapi pembahasan produk rusak di biaya proses dengan perlakuan di sistem biaya pesanan: produk rusak normal yang melekat pada pesanan tertentu atau pada semua pesanan, produk rusak abnormal, pengerjaan ulang, dan sisa bahan, lengkap dengan jurnalnya. Lalu naik ke tingkat manajerial: sejarah gerakan mutu (Shewhart, Deming, Juran, Feigenbaum, Crosby, Six Sigma), empat kategori biaya mutu, laporan biaya mutu PT Kopi Senja Nusantara, analisis investasi pencegahan, ukuran mutu nonkeuangan, dan biaya kegagalan yang tidak pernah tercatat di buku besar."
+tags: [lanjutan, akuntansi biaya, produk rusak, spoilage, pengerjaan ulang, rework, sisa bahan, scrap, biaya mutu, cost of quality, TQM, Six Sigma, Deming, pencegahan, penilaian, kegagalan internal, kegagalan eksternal]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1924, label: 'Walter Shewhart di Bell Labs menciptakan diagram kendali statistik' }
+  - { year: 1950, label: 'W. Edwards Deming mengajar pengendalian mutu statistik kepada insinyur dan eksekutif Jepang' }
+  - { year: 1951, label: 'Joseph Juran menerbitkan Quality Control Handbook, membahas "emas di tambang" biaya mutu buruk' }
+  - { year: 1956, label: 'Armand Feigenbaum memperkenalkan Total Quality Control dan kategori biaya mutu' }
+  - { year: 1979, label: 'Philip Crosby menerbitkan Quality Is Free' }
+  - { year: 1986, label: 'Motorola memperkenalkan Six Sigma: target 3,4 cacat per sejuta peluang' }
+  - { year: 1987, label: 'Standar manajemen mutu ISO 9000 diterbitkan' }
+sources:
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab spoilage, rework, and scrap; bab quality and time.' }
+  - { title: 'Quality Is Free', author: 'Philip B. Crosby', year: 1979 }
+  - { title: 'Out of the Crisis', author: 'W. Edwards Deming', year: 1986 }
+  - { title: 'Total Quality Control', author: 'Armand V. Feigenbaum', year: 1961 }
+  - { title: 'PSAK 202 Persediaan', author: 'Ikatan Akuntan Indonesia', note: 'Pemborosan abnormal tidak termasuk biaya persediaan.' }
+cards:
+  - q: Dalam biaya pesanan, ke mana biaya produk rusak normal yang disebabkan spesifikasi khusus satu pesanan?
+    a: 'Tetap dibebankan ke **pesanan itu** (dikurangi nilai sisa). Produk rusak normal yang terjadi umum di semua pesanan dibebankan ke **overhead pabrik** (sudah diperhitungkan dalam tarif overhead).'
+  - q: Bagaimana perlakuan produk rusak abnormal?
+    a: 'Biayanya (dikurangi nilai sisa) dibebankan sebagai **rugi periode berjalan**, tidak ke pesanan maupun persediaan.'
+  - q: Apa beda produk rusak, pengerjaan ulang, dan sisa bahan?
+    a: '**Produk rusak**: tidak memenuhi standar dan dibuang atau dijual murah. **Pengerjaan ulang**: diperbaiki lalu dijual sebagai produk baik. **Sisa bahan**: residu bernilai rendah dari proses produksi (potongan foil, kulit ari kopi).'
+  - q: Sebutkan empat kategori biaya mutu.
+    a: '**Pencegahan** (pelatihan, pemeliharaan preventif, evaluasi pemasok), **penilaian** (inspeksi, uji lab), **kegagalan internal** (produk rusak, pengerjaan ulang, sebelum sampai pelanggan), **kegagalan eksternal** (retur, keluhan, garansi, kehilangan pelanggan).'
+  - q: Kenapa Crosby mengatakan "mutu itu gratis"?
+    a: 'Karena setiap rupiah yang diinvestasikan untuk **mencegah** cacat biasanya menghemat lebih banyak biaya **kegagalan** dan penilaian. Yang mahal adalah mutu yang **buruk**.'
+  - q: Biaya mutu apa yang tidak tercatat di buku besar?
+    a: 'Biaya **kesempatan** seperti penjualan yang hilang karena pelanggan kecewa, rusaknya reputasi, dan waktu manajemen menangani keluhan. Sering kali ini yang terbesar.'
+feynman: Jelaskan kepada kepala pabrik kenapa menambah anggaran pelatihan roaster dan pemeliharaan mesin bisa menurunkan total biaya, padahal di laporan anggaran kelihatannya biaya naik.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mencatat **produk rusak** normal dan abnormal dalam **sistem biaya pesanan**.
+- Mencatat **pengerjaan ulang** dan **sisa bahan** dengan beberapa alternatif perlakuan.
+- Menyusun **laporan biaya mutu** dengan empat kategori.
+- Menganalisis **investasi pencegahan** dan memakai **ukuran mutu nonkeuangan**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Hotel meminta kemasan berlogo khusus dan menolak 100 kg karena cetakan sedikit bergeser, padahal untuk pesanan biasa itu masih lolos. Biaya kerusakannya ditanggung siapa: pesanan hotel atau semua pesanan?
+2. PT KSN menghabiskan Rp260 juta setahun untuk inspeksi dan uji laboratorium. Apakah itu tanda mutu yang baik?
+3. Kehilangan satu pelanggan kafe karena tiga kali menerima kopi basi: apakah kerugian itu ada di laporan laba rugi?
+</Callout>
+
+## 📜 Asal-usul: dari diagram kendali ke Six Sigma
+
+Pada **1924**, fisikawan **Walter Shewhart** di Bell Telephone Laboratories menulis memo satu halaman berisi gambar sederhana: **diagram kendali**, garis rata-rata dengan batas atas dan bawah. Gagasannya: setiap proses punya variasi alami; hanya variasi di luar batas yang perlu dicari penyebabnya. Muridnya, **W. Edwards Deming**, membawa gagasan itu ke Jepang pada **1950**, ketika industri Jepang yang hancur perang dikenal dengan barang murah bermutu rendah. Tiga dekade kemudian, mobil dan elektronik Jepang menguasai pasar dunia karena mutunya, dan penghargaan mutu tertinggi Jepang dinamai **Deming Prize**.
+
+**Joseph Juran** (1951) menyebut biaya mutu buruk sebagai "emas di tambang": uang yang bisa digali kembali dengan memperbaiki proses. **Armand Feigenbaum** (1956) membagi biaya mutu ke dalam kategori yang kita pakai hingga kini. **Philip Crosby** menulis buku laris *Quality Is Free* (1979): mutu tidak mahal, yang mahal adalah melakukan sesuatu secara salah. Pada **1986**, Motorola memperkenalkan **Six Sigma**, menargetkan hanya 3,4 cacat per sejuta peluang, dan **ISO 9000** (1987) menjadi standar sistem manajemen mutu global, yang kini banyak dimiliki roastery dan pabrik makanan di Indonesia bersama sertifikasi keamanan pangan.
+
+## Produk rusak dalam sistem biaya pesanan
+
+Di [[biaya-proses]], produk rusak normal dibebankan ke produk baik dan yang abnormal menjadi rugi periode. Dalam **biaya pesanan**, ada satu pertanyaan tambahan: apakah kerusakan normal itu **khas satu pesanan** atau **terjadi umum** di semua pesanan?
+
+**Kasus.** Pesanan *private label* H-205 untuk jaringan hotel: 2.000 kg kopi dalam kemasan berlogo. Saat inspeksi akhir, **100 kg** ditolak. Biaya yang sudah terakumulasi Rp115.000 per kg → Rp11,5 juta. Produk afkir dapat dijual ke karyawan dan pengepul seharga Rp20.000 per kg → nilai sisa **Rp2 juta**.
+
+### A. Normal, khas pesanan tertentu
+
+Penolakan terjadi karena hotel menetapkan toleransi cetak logo yang jauh lebih ketat daripada standar PT KSN. Kerusakan ini **melekat pada pesanan H-205**, sehingga biayanya tetap di pesanan itu (dan semestinya diperhitungkan dalam harga penawaran).
+
+<Jurnal title="Produk rusak normal, khas pesanan (Rp juta)" rows={[['Persediaan produk afkir', 2, 0], ['Barang dalam proses: pesanan H-205', 0, 2]]} note="Hanya nilai sisa yang dikeluarkan dari pesanan. Biaya bersih 9,5 tetap di H-205, sehingga biaya per kg produk baik = (230 − 2) ÷ 1.900." />
+
+### B. Normal, umum untuk semua pesanan
+
+Jika kerusakan berasal dari variasi normal mesin pengemas yang terjadi di semua pesanan, biayanya sudah diperkirakan dalam **tarif overhead** ([[biaya-pesanan]]). Produk rusak dikeluarkan dari pesanan dan dibebankan ke overhead pabrik.
+
+<Jurnal title="Produk rusak normal, umum (Rp juta)" rows={[['Persediaan produk afkir', 2, 0], ['Overhead pabrik (sesungguhnya)', 9.5, 0], ['Barang dalam proses: pesanan H-205', 0, 11.5]]} />
+
+### C. Abnormal
+
+Jika 100 kg rusak karena operator salah memasang gulungan foil (di luar batas normal), biayanya adalah **rugi periode**.
+
+<Jurnal title="Produk rusak abnormal (Rp juta)" rows={[['Persediaan produk afkir', 2, 0], ['Rugi produk rusak abnormal', 9.5, 0], ['Barang dalam proses: pesanan H-205', 0, 11.5]]} />
+
+Jawaban "Tebak dulu" nomor 1: kerusakan karena **spesifikasi khusus** hotel ditanggung **pesanan hotel** (perlakuan A). Membebankannya ke overhead akan membuat pesanan lain ikut menanggung tuntutan satu pelanggan, dan PT KSN tidak akan sadar bahwa pesanan semacam itu perlu harga lebih tinggi.
+
+## Pengerjaan ulang
+
+Di pesanan yang sama, 50 kg kemasan ternyata tersegel miring tetapi kopinya baik. Kemasan dibuka, kopi dikemas ulang: bahan kemasan Rp0,5 juta, TKL Rp0,3 juta, overhead dibebankan Rp0,4 juta → **Rp1,2 juta**.
+
+| Penyebab | Debit | Kredit |
+|---|---|---|
+| Normal, khas pesanan | Barang dalam proses: H-205 1,2 | Bahan 0,5; Utang gaji 0,3; Overhead dibebankan 0,4 |
+| Normal, umum | Overhead pabrik (sesungguhnya) 1,2 | idem |
+| Abnormal | Rugi pengerjaan ulang abnormal 1,2 | idem |
+
+Pengerjaan ulang yang berulang adalah tanda proses tidak stabil. Dalam laporan biaya mutu, ia masuk **kegagalan internal**.
+
+## Sisa bahan
+
+Potongan foil dan karton sisa pengemasan setahun dijual ke pengepul **Rp1,5 juta**; kulit ari kopi (*chaff*) diambil petani jamur tanpa bayar. Dua pendekatan:
+
+| Pendekatan | Kapan | Jurnal saat dijual |
+|---|---|---|
+| **Diakui saat dijual** (nilai kecil, umum) | Paling umum | Dr Kas 1,5 / Cr Overhead pabrik (atau Cr pendapatan lain-lain; atau Cr pesanan tertentu jika dapat ditelusuri) |
+| **Diakui saat produksi** (nilai signifikan, harga stabil) | Sisa bernilai seperti logam | Saat terjadi: Dr Persediaan sisa / Cr Overhead (atau pesanan) pada nilai realisasi neto; saat dijual: Dr Kas / Cr Persediaan sisa |
+
+Mengurangkan hasil sisa dari overhead (bukan mencatatnya sebagai pendapatan) lebih tepat karena sisa adalah bagian dari biaya produksi bersih, dan nilainya biasanya kecil. Yang penting **konsisten** dan sisa yang bernilai **dikendalikan** (ditimbang, dicatat, dijual dengan harga pembanding), sebab sisa bahan adalah sasaran klasik pencurian kecil ([[fraud-dan-akuntansi-forensik]]).
+
+<Recall q="Kenapa produk rusak abnormal tidak boleh masuk persediaan, padahal biayanya nyata terjadi dalam produksi?">
+PSAK 202 hanya mengizinkan biaya yang diperlukan untuk membawa persediaan ke kondisi dan lokasi siap dijual. Pemborosan yang tidak normal bukan bagian dari biaya itu; jika dikapitalisasi, aset dinilai terlalu tinggi dan inefisiensi "disembunyikan" di neraca sampai produk dijual. Membebankannya langsung juga membuat manajemen melihat kerugiannya di periode terjadinya.
+</Recall>
+
+## Biaya mutu
+
+Biaya produk rusak hanyalah sebagian kecil dari biaya mutu. Feigenbaum membagi biaya mutu menjadi biaya **kesesuaian** (mencegah dan memeriksa) dan biaya **ketidaksesuaian** (akibat gagal).
+
+| Kategori | Contoh di PT KSN |
+|---|---|
+| **Pencegahan** | Pelatihan roaster dan sertifikasi *Q grader*, pemeliharaan preventif mesin, audit dan pembinaan pemasok biji, perbaikan desain kemasan, sistem manajemen mutu dan keamanan pangan |
+| **Penilaian** | Uji kadar air dan *cupping* setiap lot, inspeksi kemasan, uji laboratorium, kalibrasi timbangan dan sensor suhu |
+| **Kegagalan internal** | Produk rusak, pengerjaan ulang, *batch* sangrai yang gagal profil, mesin berhenti karena kerusakan, penurunan kelas biji |
+| **Kegagalan eksternal** | Retur dan penggantian, kompensasi diskon, penanganan keluhan, ongkos kirim ulang, servis garansi mesin espresso, **kehilangan pelanggan** dan reputasi |
+
+### Laporan biaya mutu PT KSN 2032
+
+| Rp juta | Jumlah | % penjualan (46.000) |
+|---|---|---|
+| **Pencegahan**: pelatihan 60, pemeliharaan preventif 120, audit pemasok 40 | **220** | 0,48% |
+| **Penilaian**: uji lab dan *cupping* 150, inspeksi kemasan 90, kalibrasi 20 | **260** | 0,57% |
+| **Kegagalan internal**: produk rusak 180, pengerjaan ulang 70, waktu henti mesin 50 | **300** | 0,65% |
+| **Kegagalan eksternal** (tercatat): retur dan penggantian 140, kompensasi 60, penanganan keluhan 30 | **230** | 0,50% |
+| **Total tercatat** | **1.010** | **2,20%** |
+| Kegagalan eksternal **tidak tercatat**: estimasi margin kontribusi pelanggan yang berhenti karena masalah mutu | ±400 | ±0,87% |
+
+Pola ini klasik: hanya **22%** biaya mutu tercatat untuk **pencegahan**, sisanya untuk memeriksa dan menanggung akibat kegagalan. Jawaban "Tebak dulu" nomor 2: biaya penilaian yang besar **bukan** tanda mutu yang baik; ia menunjukkan perusahaan masih mengandalkan **memeriksa** produk alih-alih **membuat** proses yang benar sejak awal. Deming: "Mutu tidak datang dari inspeksi, tetapi dari perbaikan proses."
+
+Jawaban "Tebak dulu" nomor 3: kehilangan pelanggan **tidak tercatat** sebagai beban; ia muncul diam-diam sebagai **pendapatan yang tidak pernah terjadi**. Karena itu laporan biaya mutu yang baik menyertakan **estimasi** biaya kesempatan, ditandai jelas sebagai estimasi.
+
+### Analisis investasi pencegahan
+
+Tim mutu mengusulkan tambahan **Rp150 juta** per tahun: sensor suhu daring dengan peringatan otomatis di mesin roasting, pelatihan ulang operator pengemas, dan program pembinaan kadar air untuk pemasok biji. Estimasi dampak:
+
+| Rp juta per tahun | |
+|---|---|
+| Tambahan pencegahan | (150) |
+| Kegagalan internal turun 40%: 40% × 300 | 120 |
+| Kegagalan eksternal tercatat turun 50%: 50% × 230 | 115 |
+| Inspeksi kemasan dapat dikurangi menjadi sampel: penilaian turun 30 | 30 |
+| **Penghematan tercatat bersih** | **115** |
+| Margin pelanggan yang dipertahankan (estimasi, separuh dari 400) | ±200 |
+| **Manfaat total estimasi** | **±315** |
+
+Inilah jawaban pertanyaan Feynman: anggaran pencegahan naik Rp150 juta, tetapi biaya kegagalan dan penilaian turun lebih besar, sehingga **total** biaya mutu turun dan pendapatan terlindungi. Laporan anggaran per departemen yang hanya melihat "biaya pelatihan naik" akan menyesatkan; laporan biaya mutu melihat **seluruh rantai**.
+
+Model klasik menganggap ada titik optimum ketika menambah pencegahan tidak lagi sepadan. Pandangan modern (TQM, Six Sigma) berpendapat titik optimum itu mendekati **nol cacat**, karena teknologi dan perbaikan proses terus menurunkan biaya pencegahan, sementara biaya kegagalan eksternal (terutama reputasi di era media sosial) makin besar.
+
+## Ukuran mutu nonkeuangan
+
+Laporan biaya mutu bersifat tahunan atau bulanan dan terlambat. Operasi sehari-hari memakai ukuran nonkeuangan, sejalan dengan perspektif proses dalam *balanced scorecard* ([[biaya-standar-dan-analisis-varians]]):
+
+| Ukuran | Target PT KSN |
+|---|---|
+| Persentase *batch* sangrai sesuai profil (lolos *cupping* pertama) | ≥ 98% |
+| Cacat kemasan per 10.000 unit | ≤ 15 |
+| Lot biji ditolak karena kadar air | ≤ 2% |
+| Waktu henti mesin tidak terencana | ≤ 1% jam operasi |
+| Keluhan pelanggan per 1.000 pesanan | ≤ 3 |
+| Pengiriman tepat waktu dan lengkap | ≥ 97% |
+
+Diagram kendali Shewhart dipakai untuk bobot kemasan (misalnya target 250 g, batas 247–253 g): titik di luar batas atau tren tujuh titik berturut-turut di satu sisi memicu penyelidikan sebelum produk cacat menumpuk.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Cost accountant** pabrik mencatat produk rusak dan pengerjaan ulang, memisahkan normal dan abnormal untuk laporan keuangan, dan menyusun laporan biaya mutu bersama tim **QA/QC**.
+- Pabrik makanan dan minuman di Indonesia menjalankan sistem mutu dan keamanan pangan (ISO 9001, ISO 22000/FSSC 22000, HACCP) serta sertifikasi halal; biaya sertifikasi dan auditnya masuk kategori pencegahan.
+- Program **Six Sigma** dan **lean** sering mensyaratkan bukti penghematan finansial yang divalidasi tim keuangan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Membebankan produk rusak yang khas satu pesanan ke overhead (menyubsidi pelanggan yang menuntut).
+- Memasukkan kerusakan abnormal ke harga pokok persediaan.
+- Lupa mengurangkan **nilai sisa** produk afkir.
+- Menganggap biaya inspeksi tinggi berarti mutu tinggi.
+- Mengabaikan biaya kegagalan eksternal yang tidak tercatat.
+- Memangkas anggaran pencegahan saat efisiensi, lalu membayar lebih mahal lewat retur dan keluhan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan ke kategori biaya mutu: (a) uji *cupping* lot baru; (b) penggantian kopi untuk pelanggan yang menerima kemasan bocor; (c) pelatihan HACCP; (d) *batch* sangrai yang gosong dan dibuang; (e) kalibrasi timbangan; (f) ongkos kirim ulang pesanan yang salah; (g) audit kebun pemasok.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Penilaian. (b) Kegagalan eksternal. (c) Pencegahan. (d) Kegagalan internal. (e) Penilaian. (f) Kegagalan eksternal. (g) Pencegahan.
+</Toggle>
+
+**Tingkat 2.** Pesanan J-311 (1.500 kg, biaya terakumulasi Rp168 juta) menghasilkan 60 kg produk rusak dengan nilai sisa Rp18.000 per kg. Kerusakan normal untuk semua pesanan adalah 2% dari input; sisanya abnormal. Buat jurnalnya dan hitung biaya per kg produk baik.
+
+<Toggle title="Pembahasan tingkat 2">
+- Biaya per kg terakumulasi = 168 ÷ 1.500 = Rp112.000.
+- Normal = 2% × 1.500 = 30 kg; abnormal = 30 kg.
+- Biaya rusak = 60 × 112.000 = 6,72; nilai sisa = 60 × 18.000 = 1,08; bersih normal = 30 × (112.000 − 18.000) = 2,82; bersih abnormal = 2,82.
+
+<Jurnal title="Pesanan J-311 (Rp juta)" rows={[['Persediaan produk afkir', 1.08, 0], ['Overhead pabrik (sesungguhnya)', 2.82, 0], ['Rugi produk rusak abnormal', 2.82, 0], ['Barang dalam proses: J-311', 0, 6.72]]} note="Karena kerusakan normal umum untuk semua pesanan, bagian normal masuk overhead (sudah diperhitungkan dalam tarif)." />
+
+Biaya per kg produk baik = (168 − 6,72) ÷ 1.440 = **Rp112.000** (tidak berubah, karena kerusakan normal ditanggung lewat tarif overhead semua pesanan).
+</Toggle>
+
+**Tingkat 3.** Kedai-kedai PT KSN mencatat: susu dan minuman terbuang karena salah pesanan Rp96 juta setahun, mesin espresso rusak mendadak (kehilangan penjualan dan perbaikan) Rp70 juta, kompensasi minuman gratis untuk keluhan Rp42 juta, inspeksi rasa harian oleh kepala kedai Rp36 juta, dan pelatihan barista Rp24 juta. Susun laporan biaya mutu kedai, analisis polanya, dan usulkan tiga program dengan perkiraan dampak.
+
+<Toggle title="Pembahasan tingkat 3">
+| Rp juta | |
+|---|---|
+| Pencegahan: pelatihan barista | 24 |
+| Penilaian: inspeksi rasa harian | 36 |
+| Kegagalan internal: minuman terbuang 96; mesin rusak (perbaikan dan penjualan hilang) 70 | 166 |
+| Kegagalan eksternal: kompensasi keluhan | 42 (+ pelanggan yang tidak kembali, tidak tercatat) |
+| **Total tercatat** | **268** |
+
+Pola: pencegahan hanya 9%. Kegagalan internal mendominasi, terutama salah pesanan dan kerusakan mesin.
+
+**Usulan:**
+1. **Pemesanan via layar/aplikasi** dengan konfirmasi pesanan dan label cetak di gelas (biaya Rp30 juta setahun): jika minuman terbuang turun 60% → hemat ±58.
+2. **Pemeliharaan preventif mesin espresso** terjadwal (Rp25 juta): kerusakan mendadak turun 70% → hemat ±49.
+3. **Pelatihan ulang dan standar resep visual** di setiap stasiun (tambahan Rp20 juta): keluhan turun 40% → hemat ±17, plus pelanggan yang dipertahankan.
+
+Tambahan pencegahan Rp75 juta, penghematan tercatat ±Rp124 juta. Ukur dengan indikator nonkeuangan: minuman terbuang per 1.000 cangkir, jam henti mesin, keluhan per 1.000 transaksi.
+</Toggle>
+
+## Benang merah
+
+Perhatikan bahwa banyak biaya mutu, seperti uji *cupping* setiap lot, inspeksi setiap pesanan khusus, dan setelan ulang mesin, tidak bergerak mengikuti kilogram yang diproduksi, melainkan mengikuti **jumlah lot, pesanan, dan varian**. Tarif overhead berbasis jam mesin membebankannya secara rata ke semua produk, sehingga produk kecil yang rumit disubsidi produk besar yang sederhana. Lanjutkan ke [[activity-based-costing]].

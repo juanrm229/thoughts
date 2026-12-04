@@ -1,0 +1,226 @@
+---
+title: "Manajemen Persediaan, JIT & Lean"
+icon: 📦
+subject: akuntansi
+module: akt-3
+order: 11
+part: a
+summary: "Berapa banyak memesan, kapan memesan, dan kenapa Toyota menganggap persediaan sebagai pemborosan. Catatan ini membahas biaya relevan persediaan (pemesanan, penyimpanan, kehabisan stok), model EOQ Ford Harris, titik pemesanan kembali dan persediaan pengaman untuk biji kopi impor dengan waktu tunggu panjang, diskon kuantitas dan kontainer penuh, sistem produksi Toyota (just-in-time, kanban, jidoka), backflush costing beserta jurnalnya, akuntansi lean dan biaya aliran nilai, ukuran kinerja persediaan, serta pelajaran rapuhnya rantai pasok dari gempa Tohoku sampai krisis cip."
+tags: [lanjutan, akuntansi manajemen, manajemen persediaan, EOQ, reorder point, safety stock, just in time, JIT, kanban, lean, Toyota Production System, backflush costing, value stream, DIO, perputaran persediaan, rantai pasok]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1913, label: 'Ford W. Harris menerbitkan rumus jumlah pesanan ekonomis (EOQ)' }
+  - { year: 1950, label: 'Taiichi Ohno mulai mengembangkan sistem produksi Toyota; kanban terinspirasi supermarket Amerika' }
+  - { year: 1978, label: 'Ohno menerbitkan buku Toyota Production System' }
+  - { year: 1990, label: 'The Machine That Changed the World (Womack, Jones, Roos) mempopulerkan istilah lean production' }
+  - { year: 2011, label: 'Gempa dan tsunami Tohoku memutus rantai pasok JIT industri otomotif dan elektronik' }
+  - { year: 2021, label: 'Kelangkaan cip semikonduktor menghentikan pabrik mobil di seluruh dunia; perusahaan menimbang ulang JIT vs persediaan pengaman' }
+sources:
+  - { title: 'How Many Parts to Make at Once', author: 'Ford W. Harris', year: 1913 }
+  - { title: 'Toyota Production System: Beyond Large-Scale Production', author: 'Taiichi Ohno', year: 1988, note: 'Terjemahan Inggris dari edisi Jepang 1978.' }
+  - { title: 'The Machine That Changed the World', author: 'James Womack, Daniel Jones & Daniel Roos', year: 1990 }
+  - { title: 'Practical Lean Accounting', author: 'Brian Maskell & Bruce Baggaley' }
+  - { title: 'Cost Accounting: A Managerial Emphasis', author: 'Horngren, Datar & Rajan', note: 'Bab inventory management, just-in-time, and backflush costing.' }
+cards:
+  - q: Apa rumus EOQ?
+    a: '**EOQ = √(2DS ÷ H)**, dengan D = kebutuhan setahun, S = biaya per pesanan, H = biaya simpan per unit per tahun. Pada EOQ, total biaya pemesanan sama dengan total biaya penyimpanan.'
+  - q: Apa saja komponen biaya penyimpanan persediaan?
+    a: '**Biaya modal** (biaya kesempatan dana yang terikat), gudang, asuransi, penanganan, penyusutan mutu dan kedaluwarsa, pencurian. Biaya modal sering tidak tercatat di buku besar tetapi relevan.'
+  - q: Bagaimana menghitung titik pemesanan kembali dengan persediaan pengaman?
+    a: '**ROP = pemakaian rata-rata × waktu tunggu rata-rata + persediaan pengaman**. Persediaan pengaman melindungi dari pemakaian yang lebih tinggi atau waktu tunggu yang lebih lama.'
+  - q: Apa itu backflush costing?
+    a: 'Sistem biaya yang **melewati** pencatatan barang dalam proses secara rinci; biaya baru "ditarik mundur" pada titik pemicu (misalnya saat produk selesai atau dijual) memakai biaya standar. Cocok untuk JIT dengan persediaan kecil dan stabil.'
+  - q: Kenapa Toyota menganggap persediaan sebagai pemborosan?
+    a: 'Persediaan mengikat kas, memakan ruang, bisa rusak, dan terutama **menyembunyikan masalah** (mesin sering rusak, mutu buruk, setelan lama) seperti air yang menutupi batu di dasar sungai.'
+  - q: Apa itu DIO?
+    a: '*Days inventory outstanding* = **persediaan rata-rata ÷ HPP × 365**: berapa hari rata-rata persediaan tersimpan sebelum terjual.'
+feynman: Jelaskan kepada direktur operasi kenapa memesan biji kopi Ethiopia dalam jumlah besar agar "lebih hemat ongkos kirim" bisa justru lebih mahal secara total.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengidentifikasi **biaya relevan persediaan**, termasuk biaya modal yang tidak tercatat.
+- Menghitung **EOQ**, **titik pemesanan kembali**, dan **persediaan pengaman**.
+- Menganalisis **diskon kuantitas** dan pilihan muatan kontainer.
+- Menjelaskan **JIT**, **kanban**, dan **lean**, serta risikonya.
+- Mencatat transaksi dengan **backflush costing** dan memakai **ukuran kinerja persediaan**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Biji kopi Ethiopia dibutuhkan 36 ton setahun. Lebih hemat memesan sekali setahun atau sebulan sekali?
+2. Kapal dari Djibouti ke Jakarta biasanya 8 minggu, kadang 10. Kapan harus memesan?
+3. Lini *drip bag* memakai JIT dan persediaannya hampir nol. Masih perlukah akun barang dalam proses yang rinci?
+</Callout>
+
+## 📜 Asal-usul: rumus 1913 dan supermarket Amerika
+
+Pada **1913**, insinyur **Ford W. Harris** di Westinghouse menulis artikel pendek *How Many Parts to Make at Once*. Ia menyadari dua biaya yang tarik-menarik: memproduksi dalam jumlah besar menghemat biaya setelan mesin, tetapi menumpuk persediaan yang mahal disimpan. Rumus akar kuadratnya, **jumlah pesanan ekonomis (EOQ)**, dipopulerkan konsultan R. H. Wilson pada 1930-an dan masih diajarkan di setiap kelas manajemen operasi.
+
+Setelah Perang Dunia II, Toyota terlalu kecil dan miskin untuk meniru produksi massal Ford dengan persediaan besar. **Taiichi Ohno** mengunjungi Amerika dan terkesan bukan oleh pabrik, melainkan oleh **supermarket**: rak diisi ulang hanya sebanyak yang diambil pembeli. Dari situ lahir **kanban** (kartu sinyal pengisian ulang) dan **just-in-time**: memproduksi barang yang dibutuhkan, saat dibutuhkan, sebanyak yang dibutuhkan. Bersama **jidoka** (mesin berhenti otomatis saat ada cacat), keduanya menjadi pilar **sistem produksi Toyota**. Pada **1990**, buku *The Machine That Changed the World* memperkenalkan dunia pada istilah **lean production**.
+
+Kelemahan JIT terlihat saat krisis: **gempa Tohoku 2011** menghentikan pemasok komponen, dan **kelangkaan cip 2021** memaksa pabrik mobil berhenti berbulan-bulan. Perusahaan kini mencari keseimbangan: lean dalam operasi sehari-hari, tetapi dengan persediaan pengaman untuk bahan yang langka dan berwaktu tunggu panjang, persis situasi biji kopi impor.
+
+## Biaya relevan persediaan
+
+| Kelompok | Contoh untuk biji kopi impor PT KSN | Perilaku |
+|---|---|---|
+| **Biaya pembelian** | Harga biji, kecuali ada diskon kuantitas | Biasanya tetap per kg; relevan jika ada diskon |
+| **Biaya pemesanan** | Dokumen impor, jasa pengurusan kepabeanan (PPJK), biaya tetap per pengapalan, inspeksi kedatangan, administrasi pembelian | Naik dengan **jumlah pesanan** |
+| **Biaya penyimpanan** | **Biaya modal** (dana yang terikat), gudang ber-AC dan kelembapan terkontrol, asuransi, fumigasi, **penurunan mutu** (biji beras menua setelah 9–12 bulan) | Naik dengan **persediaan rata-rata** |
+| **Biaya kehabisan stok** | Pesanan hotel tidak terpenuhi, pembelian darurat dengan harga mahal, mesin menganggur | Turun dengan persediaan pengaman |
+| **Biaya mutu** | Persediaan besar menyembunyikan lot cacat sampai terlambat | Lihat [[produk-rusak-pengerjaan-ulang-dan-biaya-mutu]] |
+
+Biaya modal **tidak tercatat** di buku besar (kecuali bunga pinjaman yang membiayai persediaan), tetapi relevan karena kas yang terikat di gudang bisa dipakai untuk melunasi utang atau investasi lain.
+
+## EOQ untuk biji kopi Ethiopia
+
+| Data | |
+|---|---|
+| Kebutuhan setahun (D) | 36.000 kg |
+| Biaya per pesanan (S): dokumen, PPJK, biaya tetap pengapalan, inspeksi | Rp6.000.000 |
+| Harga biji | Rp90.000 per kg |
+| Biaya simpan (H): 12% biaya modal + 8% gudang, asuransi, penurunan mutu = 20% × 90.000 | Rp18.000 per kg per tahun |
+
+> **EOQ** = √(2 × 36.000 × 6.000.000 ÷ 18.000) = √24.000.000 ≈ **4.899 kg**
+
+| Pada EOQ | |
+|---|---|
+| Jumlah pesanan setahun = 36.000 ÷ 4.899 | ≈ 7,3 kali |
+| Biaya pemesanan = 7,35 × 6.000.000 | Rp44,1 juta |
+| Biaya penyimpanan = 4.899 ÷ 2 × 18.000 | Rp44,1 juta |
+| **Total biaya relevan** | **Rp88,2 juta** |
+
+Bandingkan dua ekstrem (jawaban "Tebak dulu" nomor 1):
+
+| Strategi | Biaya pemesanan | Biaya penyimpanan | Total |
+|---|---|---|---|
+| Sekali setahun (36.000 kg) | 6,0 | 36.000 ÷ 2 × 18.000 = 324,0 | **330,0** |
+| Sebulan sekali (3.000 kg) | 72,0 | 3.000 ÷ 2 × 18.000 = 27,0 | **99,0** |
+| EOQ (±4.900 kg, ±7 kali) | 44,1 | 44,1 | **88,2** |
+
+Memesan sekali setahun jauh paling mahal: biaya penyimpanan, terutama biaya modal dan penurunan mutu, melonjak. Kurva total biaya di sekitar EOQ cukup **datar**, sehingga pembulatan ke jumlah praktis (misalnya 80 karung × 60 kg = 4.800 kg) hampir tidak menambah biaya.
+
+## Waktu tunggu dan persediaan pengaman
+
+Pemakaian rata-rata 720 kg per minggu (50 minggu kerja), maksimal 900 kg saat musim ramai. Waktu tunggu rata-rata **8 minggu**, paling lama **10 minggu**.
+
+| Rp, kg | |
+|---|---|
+| Pemakaian selama waktu tunggu rata-rata: 720 × 8 | 5.760 kg |
+| Persediaan pengaman: (900 × 10) − (720 × 8) | 3.240 kg |
+| **Titik pemesanan kembali** | **9.000 kg** |
+| Biaya simpan persediaan pengaman: 3.240 × 18.000 | Rp58,3 juta per tahun |
+
+Jawaban "Tebak dulu" nomor 2: pesan ketika persediaan (termasuk yang sudah dipesan dan belum tiba) turun ke **9.000 kg**. Karena titik pemesanan lebih besar dari EOQ, akan selalu ada satu atau dua pesanan "di jalan"; yang dipantau adalah **posisi persediaan** (fisik + dalam perjalanan), bukan hanya stok di gudang. Persediaan pengaman Rp58 juta setahun adalah "premi asuransi" terhadap kapal terlambat; besarnya diputuskan dengan membandingkan biaya kehabisan stok (misalnya kehilangan pesanan *single origin* Ethiopia yang bermargin tinggi).
+
+## Diskon kuantitas dan kontainer penuh
+
+Pemasok menawarkan pengiriman **satu kontainer 20 kaki penuh** (sekitar 19.200 kg, 320 karung) dengan ongkos angkut tetap Rp30 juta per kontainer, dibandingkan muatan parsial (LCL) yang dikenai Rp2.000 per kg.
+
+| Rp juta per tahun | EOQ dengan LCL (4.899 kg) | Kontainer penuh (19.200 kg) |
+|---|---|---|
+| Ongkos angkut | 36.000 × 2.000 = 72,0 | 1,875 kali × 30 = 56,3 |
+| Biaya pemesanan lain | 44,1 | 1,875 × 6 = 11,3 |
+| Biaya penyimpanan | 44,1 | 19.200 ÷ 2 × 18.000 = 172,8 |
+| **Total** | **160,2** | **240,3** |
+
+Jawaban pertanyaan Feynman: kontainer penuh memang menghemat **ongkos angkut** Rp15,7 juta, tetapi persediaan rata-rata naik dari ±2.450 kg menjadi 9.600 kg, sehingga biaya modal, gudang, dan penurunan mutu naik Rp128,7 juta. Hanya melihat satu baris biaya menyesatkan. Kontainer penuh baru masuk akal jika kebutuhan jauh lebih besar, jika harga biji di kontainer penuh lebih murah secara signifikan, atau jika kontainer bisa diisi **campuran** asal (misalnya berbagi kontainer dengan biji Kenya).
+
+## Just-in-time dan lean
+
+| Prinsip lean | Penerapan di pabrik PT KSN |
+|---|---|
+| **Nilai** dari sudut pandang pelanggan | Kopi segar dalam 7 hari setelah sangrai |
+| **Aliran nilai** (*value stream*) | Petakan dari biji tiba sampai kopi di rak hotel; tandai langkah yang tidak menambah nilai (menunggu, memindah, menumpuk) |
+| **Aliran** tanpa tumpukan | Sangrai dalam *batch* kecil sesuai pesanan; pengemasan langsung setelah *degassing* |
+| **Tarik** (*pull*) | Kanban: kotak kemasan kosong di rak gudang menjadi sinyal produksi |
+| **Kesempurnaan** | Perbaikan berkelanjutan (*kaizen*), 5S, setelan cepat (SMED) agar *batch* kecil tetap efisien |
+
+Tujuh pemborosan Ohno: produksi berlebih, menunggu, transportasi, proses berlebih, **persediaan**, gerakan, dan cacat. Persediaan disebut paling berbahaya karena **menyembunyikan** yang lain: jika mesin sealer sering macet, tumpukan stok membuat masalah itu tidak terasa, sehingga tidak pernah diperbaiki.
+
+JIT menuntut: pemasok andal dan dekat, mutu tinggi (tidak ada stok cadangan untuk menutupi cacat), setelan mesin cepat, dan tenaga kerja multiterampil. Untuk biji impor berwaktu tunggu 8–10 minggu, JIT murni tidak realistis; yang diterapkan adalah JIT **di dalam pabrik** (kopi sangrai, kemasan) sambil memegang persediaan pengaman biji beras.
+
+## Backflush costing
+
+Ketika persediaan barang dalam proses kecil dan stabil, mencatat setiap perpindahan bahan dan jam kerja ke setiap pesanan (seperti di [[biaya-pesanan]]) memakan biaya tanpa banyak manfaat. **Backflush costing** mencatat biaya hanya pada **titik pemicu** tertentu dan "menarik mundur" biaya memakai **biaya standar**.
+
+**Lini *drip bag*, Maret 2032.** Biaya standar per kg: bahan (kopi sangrai, filter, sachet) Rp100.000, konversi Rp15.000. Bahan dibeli Rp182 juta; biaya konversi sesungguhnya Rp28 juta; selesai **1.800 kg**; terjual **1.750 kg**. Titik pemicu: (1) pembelian bahan, (2) produk selesai.
+
+<Jurnal title="Backflush costing, lini drip bag Maret 2032 (Rp juta)" rows={[['Persediaan bahan dan dalam proses', 182, 0], ['Utang usaha', 0, 182], ['Biaya konversi (sesungguhnya)', 28, 0], ['Utang gaji, akumulasi penyusutan, dan lain-lain', 0, 28], ['Persediaan barang jadi: 1.800 × 115.000', 207, 0], ['Persediaan bahan dan dalam proses: 1.800 × 100.000', 0, 180], ['Biaya konversi dibebankan: 1.800 × 15.000', 0, 27], ['Harga pokok penjualan: 1.750 × 115.000', 201.25, 0], ['Persediaan barang jadi', 0, 201.25]]} />
+
+Di akhir bulan, biaya konversi kurang dibebankan **1** (28 − 27) ditutup ke HPP; saldo persediaan bahan dan dalam proses 2 (182 − 180) adalah bahan yang belum dipakai. Jawaban "Tebak dulu" nomor 3: dengan persediaan dalam proses yang hampir nol, akun barang dalam proses rinci **tidak diperlukan**; backflush menghemat pencatatan.
+
+Varian lain: titik pemicu hanya pembelian dan **penjualan** (tanpa akun barang jadi), cocok jika barang jadi juga sangat kecil. Syaratnya tetap: biaya standar akurat, persediaan kecil, dan stock opname berkala untuk memastikan saldo tidak menyimpang. Jika persediaan material, sisa persediaan harus disesuaikan agar laporan keuangan tetap sesuai PSAK 202.
+
+<Recall q="Kenapa backflush costing kurang cocok untuk pabrik dengan banyak barang dalam proses dan produksi yang tidak stabil?">
+Karena backflush mengandalkan asumsi bahwa biaya standar mewakili biaya sesungguhnya dan bahwa persediaan antara kecil. Jika barang dalam proses besar dan berfluktuasi, biaya yang "ditarik" pada titik pemicu akan berbeda jauh dari biaya yang benar-benar melekat pada persediaan, jejak audit per pesanan hilang, dan pemborosan di tengah proses sulit dilacak.
+</Recall>
+
+## Akuntansi lean dan ukuran kinerja
+
+Akuntansi lean mengganti laporan biaya per produk yang penuh alokasi dengan **laporan biaya aliran nilai**: semua biaya langsung suatu aliran nilai (bahan, orang, mesin, ruang) dikumpulkan per minggu, dan kinerjanya diukur dengan indikator sederhana.
+
+| Ukuran | Rumus | PT KSN 2032 |
+|---|---|---|
+| **Perputaran persediaan** | HPP ÷ persediaan rata-rata | 31.000 ÷ 4.300 = 7,2 kali |
+| **DIO** | Persediaan rata-rata ÷ HPP × 365 | 4.300 ÷ 31.000 × 365 = **51 hari** |
+| Waktu siklus pesanan (*order-to-delivery*) | Rata-rata hari dari pesanan ke pelanggan | 4 hari |
+| Kesegaran (umur kopi sangrai saat dikirim) | Hari sejak sangrai | ≤ 7 hari |
+| Efisiensi siklus manufaktur (MCE) | Waktu proses bernilai tambah ÷ total waktu siklus | 6 jam ÷ 48 jam = 12,5% |
+
+DIO 51 hari terdiri dari biji beras (persediaan pengaman besar karena impor dan musim panen) dan kopi sangrai (target sangat rendah demi kesegaran). Memisahkan DIO per kelompok lebih berguna daripada satu angka total. DIO yang turun menurunkan **siklus konversi kas** dan kebutuhan modal kerja ([[penganggaran]]).
+
+Peringatan: manajer yang dinilai dari laba absorpsi justru terdorong **memproduksi berlebihan** untuk menurunkan biaya tetap per unit ([[analisis-biaya-volume-laba]]), bertentangan dengan lean. Sistem penilaian kinerja harus selaras dengan tujuan persediaan rendah.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Supply chain analyst** dan **demand planner** menentukan EOQ, titik pemesanan, dan persediaan pengaman dengan modul perencanaan ERP (MRP) dan data penjualan historis.
+- **Cost accountant** menghitung biaya simpan, memantau persediaan lambat dan kedaluwarsa (penurunan nilai ke NRV, [[persediaan-nrv-dan-estimasi]]), dan menganalisis selisih backflush.
+- Perusahaan makanan dan minuman di Indonesia sering memadukan lean di pabrik dengan persediaan pengaman untuk bahan impor atau musiman (gula, susu bubuk, biji kopi, kakao).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengabaikan **biaya modal** karena tidak tercatat di buku besar.
+- Memesan dalam jumlah besar demi ongkos angkut per kg yang murah tanpa menghitung biaya penyimpanan.
+- Memantau stok fisik saja, bukan **posisi persediaan** termasuk yang dalam perjalanan.
+- Menerapkan JIT pada bahan yang waktu tunggunya panjang dan pasokannya tidak pasti.
+- Memakai backflush saat persediaan dalam proses besar tanpa penyesuaian ke biaya sebenarnya.
+- Menilai manajer pabrik dengan laba absorpsi sambil meminta persediaan rendah.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kemasan *drip bag* dibutuhkan 400.000 lembar setahun. Biaya per pesanan Rp1.250.000, biaya simpan Rp200 per lembar per tahun. Hitung EOQ, jumlah pesanan setahun, dan total biaya relevan.
+
+<Toggle title="Pembahasan tingkat 1">
+- EOQ = √(2 × 400.000 × 1.250.000 ÷ 200) = √5.000.000.000 = **70.711 lembar**.
+- Pesanan setahun = 400.000 ÷ 70.711 ≈ **5,7 kali**.
+- Total biaya relevan = √(2 × 400.000 × 1.250.000 × 200) = √200.000.000.000.000 ≈ **Rp14,1 juta** (masing-masing ±Rp7,07 juta pemesanan dan penyimpanan).
+</Toggle>
+
+**Tingkat 2.** Lini *house blend*, Juni 2032, memakai backflush dengan titik pemicu pembelian dan **penjualan** saja. Standar per kg: bahan Rp86.000, konversi Rp12.000. Bahan dibeli Rp1.100 juta; konversi sesungguhnya Rp158 juta; terjual 12.800 kg; produksi sama dengan penjualan. Buat jurnalnya.
+
+<Toggle title="Pembahasan tingkat 2">
+<Jurnal title="Backflush titik pemicu penjualan (Rp juta)" rows={[['Persediaan bahan dan dalam proses', 1100, 0], ['Utang usaha', 0, 1100], ['Biaya konversi (sesungguhnya)', 158, 0], ['Berbagai akun', 0, 158], ['Harga pokok penjualan: 12.800 × 98.000', 1254.4, 0], ['Persediaan bahan dan dalam proses: 12.800 × 86.000', 0, 1100.8], ['Biaya konversi dibebankan: 12.800 × 12.000', 0, 153.6]]} />
+
+Biaya konversi kurang dibebankan 158 − 153,6 = **4,4** ditutup ke HPP. Saldo persediaan bahan dan dalam proses −0,8 (dibebankan lebih dari yang dibeli) menunjukkan pemakaian bahan sesungguhnya lebih rendah dari standar atau ada persediaan awal; stock opname akhir bulan dipakai untuk menyesuaikan saldo.
+</Toggle>
+
+**Tingkat 3.** Pemasok biji Ethiopia menawarkan diskon Rp1.500 per kg jika setiap pesanan minimal 9.600 kg (setengah kontainer). Dengan data di catatan ini (LCL Rp2.000 per kg berlaku untuk kedua alternatif), apakah diskon itu sebaiknya diambil? Pertimbangkan juga faktor mutu.
+
+<Toggle title="Pembahasan tingkat 3">
+Biaya simpan ikut turun karena harga lebih rendah: H = 20% × 88.500 = Rp17.700.
+
+| Rp juta per tahun | EOQ 4.899 kg tanpa diskon | 9.600 kg dengan diskon |
+|---|---|---|
+| Harga biji: 36.000 × harga | 3.240,0 | 3.186,0 |
+| Pemesanan: (36.000 ÷ Q) × 6 | 44,1 | 22,5 |
+| Penyimpanan: Q ÷ 2 × H | 44,1 | 85,0 |
+| Ongkos angkut LCL | 72,0 | 72,0 |
+| **Total** | **3.400,2** | **3.365,5** |
+
+Diskon menghemat sekitar **Rp34,7 juta** setahun: ambil, **dengan syarat** kapasitas gudang berkelembapan terkontrol cukup dan biji tidak menua melebihi batas mutu (9.600 kg dipakai dalam ±13 minggu, masih aman). Jika gudang penuh dan perlu sewa tambahan atau risiko penurunan mutu meningkat, tambahkan biaya itu sebelum memutuskan. Perhatikan bahwa ketika ada diskon, perbandingan harus mencakup **biaya pembelian**, tidak hanya biaya pemesanan dan penyimpanan.
+</Toggle>
+
+## Benang merah
+
+Dengan catatan ini, bagian A Level 3 selesai: kamu bisa menghitung biaya produk, mengelola mutu dan persediaan, menganggarkan, mengendalikan, dan memutuskan. Setiap keputusan bisnis di Indonesia juga punya sisi lain yang tidak bisa dihindari: **pajak**. Siapa yang wajib memotong, memungut, menyetor, dan melaporkan pajak atas gaji barista, pembelian biji kopi, sewa ruko, dan penjualan ke hotel? Lanjutkan ke [[dasar-perpajakan-indonesia]].

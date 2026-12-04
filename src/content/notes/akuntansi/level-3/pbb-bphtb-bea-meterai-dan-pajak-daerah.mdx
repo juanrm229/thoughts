@@ -1,0 +1,242 @@
+---
+title: "PBB, BPHTB, Bea Meterai & Pajak Daerah"
+icon: 🏘️
+subject: akuntansi
+module: akt-3
+order: 16
+part: b
+summary: "Pajak di luar PPh dan PPN yang tetap menyentuh hampir setiap perusahaan: Pajak Bumi dan Bangunan (PBB-P2 di daerah, PBB-P5L di pusat), Bea Perolehan Hak atas Tanah dan Bangunan (BPHTB) beserta PPh final penjual, bea meterai tarif tunggal Rp10.000 dan e-meterai, serta peta pajak daerah setelah UU HKPD: pajak kendaraan dan opsen, PBJT (makanan dan minuman, tenaga listrik, perhotelan, parkir, hiburan), reklame, dan air tanah. Fokusnya pada perlakuan akuntansi: kapan dikapitalisasi ke aset, kapan menjadi beban, dan kapan liabilitas pungutan diakui menurut ISAK 121. Kasusnya: PT Kopi Senja Nusantara membeli ruko di Bandung, membayar PBB pabrik Bekasi, mengelola armada van, dan menata meterai untuk kontrak dan kuitansi."
+tags: [lanjutan, perpajakan, PBB, PBB-P2, BPHTB, PPh final pengalihan tanah, bea meterai, e-meterai, pajak daerah, UU HKPD, PBJT, PKB, BBNKB, opsen, reklame, ISAK 121, pungutan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1813, label: 'Raffles memberlakukan landrente (sewa tanah) di Jawa' }
+  - { year: 1921, label: 'Aturan Bea Meterai 1921 (Zegelverordening)' }
+  - { year: 1985, label: 'UU PBB menyatukan Ipeda dan pajak tanah lain; UU Bea Meterai 13/1985' }
+  - { year: 1997, label: 'UU BPHTB: pajak atas perolehan hak tanah dan bangunan' }
+  - { year: 2009, label: 'UU PDRD: PBB perdesaan-perkotaan dan BPHTB dialihkan ke kabupaten/kota' }
+  - { year: 2020, label: 'UU 10/2020: bea meterai tarif tunggal Rp10.000; e-meterai mulai 2021' }
+  - { year: 2022, label: 'UU 1/2022 (HKPD): penyederhanaan pajak daerah, PBJT, dan opsen (berlaku Januari 2025)' }
+sources:
+  - { title: 'UU 1/2022 tentang Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah', author: 'Republik Indonesia', year: 2022 }
+  - { title: 'UU 10/2020 tentang Bea Meterai', author: 'Republik Indonesia', year: 2020 }
+  - { title: 'PP 34/2016 tentang PPh atas Penghasilan dari Pengalihan Hak atas Tanah dan/atau Bangunan', author: 'Republik Indonesia', year: 2016 }
+  - { title: 'ISAK 121 / IFRIC 21: Pungutan', author: 'DSAK IAI / IFRS Interpretations Committee' }
+  - { title: 'Peraturan daerah tentang pajak daerah dan retribusi daerah (contoh: perda kota setempat)', author: 'Pemerintah daerah', note: 'Tarif, NJOPTKP, NPOPTKP, dan persentase DPP ditetapkan perda; angka dalam catatan ini adalah asumsi.' }
+cards:
+  - q: Siapa membayar apa saat jual beli tanah dan bangunan?
+    a: '**Penjual**: PPh final **2,5%** dari nilai bruto pengalihan (umumnya). **Pembeli**: **BPHTB** paling tinggi **5%** × (NPOP − NPOPTKP). Keduanya dibayar sebelum akta PPAT ditandatangani. Jika pembeli PKP membeli dari PKP, ada juga PPN.'
+  - q: Apa dasar pengenaan BPHTB?
+    a: '**NPOP**: harga transaksi, atau NJOP jika NJOP lebih tinggi (atau harga transaksi tidak diketahui), dikurangi **NPOPTKP** (paling rendah Rp80 juta; untuk waris dan hibah wasiat dalam keluarga paling rendah Rp300 juta).'
+  - q: Bagaimana menghitung PBB-P2 setelah UU HKPD?
+    a: '**Tarif** (paling tinggi 0,5%) × **persentase DPP** (20%–100% dari NJOP, menurut perda) × (**NJOP − NJOPTKP**). NJOPTKP paling rendah Rp10 juta per wajib pajak.'
+  - q: Kapan liabilitas PBB diakui menurut ISAK 121?
+    a: 'Saat **peristiwa yang mengikat** terjadi: kepemilikan atau penguasaan objek pada **1 Januari**. Liabilitas dan beban diakui **penuh** pada tanggal itu, bukan dicicil sepanjang tahun, termasuk di laporan interim.'
+  - q: Dokumen apa yang dikenai bea meterai Rp10.000?
+    a: 'Surat perjanjian, akta notaris dan PPAT, surat berharga (termasuk cek dan bilyet giro), dokumen transaksi surat berharga, dokumen lelang, dan dokumen yang menyatakan **penerimaan uang** atau pelunasan utang lebih dari **Rp5 juta** (misalnya kuitansi). Tagihan (invoice) yang belum menyatakan pembayaran bukan objek.'
+  - q: Kenapa PPN atas makanan dan minuman di kedai tidak ada?
+    a: 'Karena makanan dan minuman yang disajikan restoran adalah objek **pajak daerah** (PBJT), sehingga dikecualikan dari PPN untuk menghindari pajak berganda.'
+feynman: Jelaskan kepada teman yang baru membeli rumah kenapa ia membayar BPHTB padahal penjual juga membayar pajak, dan kenapa tagihan PBB tahunannya tidak dihitung dari harga yang ia bayar.
+---
+
+<Callout icon="⚠️" color="orange" title="Catatan tentang aturan">
+Sebagian besar pajak di catatan ini adalah **pajak daerah**: UU 1/2022 hanya menetapkan jenis dan **tarif maksimum**; tarif riil, NJOPTKP, NPOPTKP, dan persentase DPP ditetapkan **perda** masing-masing. Angka dalam contoh adalah asumsi. Selalu cek perda dan peraturan kepala daerah setempat.
+</Callout>
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **PBB-P2**, **BPHTB**, dan **PPh final** pengalihan tanah dan bangunan.
+- Menentukan dokumen yang terutang **bea meterai** dan siapa yang menanggungnya.
+- Memetakan pajak daerah yang dihadapi perusahaan F&B: **PBJT**, **PKB**, **BBNKB**, reklame, air tanah.
+- Menentukan perlakuan akuntansi: **kapitalisasi** ke aset, **beban**, atau liabilitas **pungutan** (ISAK 121).
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN membeli ruko seharga Rp3,2 miliar dari perorangan. Pajak apa yang dibayar pembeli dan pajak apa yang dibayar penjual?
+2. Kuitansi pelunasan Rp4,9 juta: perlu meterai? Invoice tagihan Rp50 juta ke hotel: perlu meterai?
+3. SPPT PBB 2033 terbit Maret dan dibayar Agustus. Berapa beban PBB di laporan kuartal I 2033?
+</Callout>
+
+## 📜 Asal-usul: tanah sebagai sumber pajak tertua
+
+Pajak atas tanah termasuk pajak tertua di Nusantara. Kerajaan-kerajaan memungut bagian hasil bumi; pada 1813, **Thomas Stamford Raffles** memberlakukan **landrente** (sewa tanah): petani dianggap menyewa tanah milik negara dan membayar sebagian hasil panen. Pemerintah Hindia Belanda meneruskannya, lalu menambahkan **verponding** atas bangunan dan tanah hak barat. Setelah kemerdekaan muncul pajak hasil bumi, **Iuran Pembangunan Daerah (Ipeda)**, dan berbagai pungutan atas tanah. Reformasi pajak 1985 menyatukan semuanya menjadi **Pajak Bumi dan Bangunan (PBB)**, dipungut pusat dan sebagian besar hasilnya dibagikan ke daerah.
+
+**Bea meterai** juga berakar dari masa kolonial: *Zegelverordening* 1921 mengenakan meterai atas dokumen. UU 13/1985 menggantinya dengan tarif Rp500 dan Rp1.000, yang kemudian naik menjadi Rp3.000 dan Rp6.000. UU 10/2020 menyederhanakannya menjadi **tarif tunggal Rp10.000** dan memperkenalkan **meterai elektronik** untuk dokumen digital.
+
+**BPHTB** lahir pada 1997 untuk memajaki perolehan hak atas tanah. Melalui UU 28/2009, PBB perdesaan dan perkotaan (**PBB-P2**) serta BPHTB dialihkan menjadi **pajak kabupaten/kota**, sehingga daerah menetapkan tarif dan mengelola datanya sendiri. **UU 1/2022 (HKPD)** menyederhanakan pajak daerah: pajak hotel, restoran, hiburan, parkir, dan penerangan jalan disatukan menjadi **Pajak Barang dan Jasa Tertentu (PBJT)**, dan sejak Januari 2025 kabupaten/kota menerima **opsen** (pungutan tambahan) atas pajak kendaraan provinsi.
+
+## Peta pajak "lain-lain"
+
+| Pajak | Pemungut | Objek | Tarif (maks./umum) | Perlakuan akuntansi di perusahaan |
+|---|---|---|---|---|
+| **PBB-P2** | Kabupaten/kota | Tanah dan bangunan (selain P5L) | Maks. 0,5% × DPP | Beban (pungutan, ISAK 121) |
+| **PBB-P5L** | Pusat (DJP) | Perkebunan, perhutanan, pertambangan | Diatur PMK | Beban, atau bagian biaya produksi |
+| **BPHTB** | Kabupaten/kota | Perolehan hak atas tanah dan bangunan | Maks. 5% × (NPOP − NPOPTKP) | **Dikapitalisasi** ke tanah dan bangunan |
+| **PPh final pengalihan** | Pusat | Penghasilan penjual | 2,5% (1% rumah sederhana; 0% kepada pemerintah) | Mengurangi hasil penjualan bagi penjual |
+| **Bea meterai** | Pusat | Dokumen tertentu | Rp10.000 | Beban administrasi (atau biaya transaksi) |
+| **PKB** dan opsen | Provinsi + kab/kota | Kepemilikan kendaraan bermotor | Maks. 1,2% kepemilikan pertama (provinsi) + opsen 66% | Beban tahunan |
+| **BBNKB** dan opsen | Provinsi + kab/kota | Penyerahan kendaraan bermotor | Maks. 12% + opsen 66% | **Dikapitalisasi** ke kendaraan |
+| **PBJT** | Kabupaten/kota | Makanan dan minuman, tenaga listrik, perhotelan, parkir, kesenian dan hiburan | Umumnya maks. 10%; hiburan tertentu 40%–75% | Dipungut dari konsumen (utang); sebagai pembeli, bagian biaya |
+| **Pajak reklame** | Kabupaten/kota | Papan nama dan iklan | Maks. 25% | Beban pemasaran |
+| **Pajak air tanah** | Kabupaten/kota | Pengambilan air tanah | Maks. 20% | Biaya produksi atau beban |
+
+**Retribusi** berbeda dari pajak: dibayar sebagai imbalan langsung atas jasa atau izin pemerintah daerah, misalnya **persetujuan bangunan gedung (PBG)** yang menggantikan IMB. Retribusi PBG dikapitalisasi ke biaya bangunan.
+
+## Kasus 1: membeli ruko untuk kedai Bandung
+
+Pada Februari 2033 PT KSN membeli ruko tiga lantai di Bandung dari **perorangan** untuk kedai *flagship* dan ruang pelatihan barista.
+
+| Data (Rp juta) | |
+|---|---|
+| Harga transaksi | 3.200 |
+| NJOP tanah dan bangunan (SPPT terakhir) | 2.600 |
+| NPOPTKP (asumsi perda Bandung) | 80 |
+| Tarif BPHTB | 5% |
+| Honor PPAT, pengecekan sertifikat, balik nama | 35 |
+| Alokasi nilai wajar menurut penilai: tanah 70%, bangunan 30% | |
+
+**Penjual** (perorangan) membayar PPh final **2,5% × 3.200 = 80** sebelum akta ditandatangani; PPAT memastikan bukti setornya sudah divalidasi. Uang yang diterima penjual tetap 3.200; PPh adalah beban penjual.
+
+**Pembeli** (PT KSN) membayar BPHTB:
+
+| Perhitungan BPHTB | Rp juta |
+|---|---|
+| NPOP: lebih tinggi antara harga transaksi 3.200 dan NJOP 2.600 | 3.200 |
+| NPOPTKP | (80) |
+| NPOP kena pajak | 3.120 |
+| **BPHTB 5%** | **156** |
+
+Tidak ada PPN karena penjualnya perorangan bukan PKP. Jika ruko dibeli dari pengembang PKP, ada PPN (12% × 11/12 untuk barang bukan mewah) yang dapat dikreditkan jika ruko dipakai untuk penyerahan kena pajak; perhatikan bahwa kedai menjual minuman yang disajikan (objek PBJT), sehingga PPN masukan untuk bagian kedai **tidak dapat dikreditkan** ([[ppn-dan-faktur-pajak]]).
+
+| Biaya perolehan (Rp juta) | Total | Tanah 70% | Bangunan 30% |
+|---|---|---|---|
+| Harga beli | 3.200 | 2.240 | 960 |
+| BPHTB | 156 | 109,2 | 46,8 |
+| Honor PPAT dan biaya balik nama | 35 | 24,5 | 10,5 |
+| **Jumlah** | **3.391** | **2.373,7** | **1.017,3** |
+
+<Jurnal date="Feb 2033" title="Pembelian ruko Bandung (Rp juta)" rows={[['Tanah', 2373.7, 0], ['Bangunan', 1017.3, 0], ['Kas', 0, 3391]]} note="BPHTB dan biaya PPAT adalah biaya yang dapat diatribusikan langsung untuk memperoleh aset (PSAK 216), sehingga dikapitalisasi. Tanah tidak disusutkan; bangunan disusutkan. Bandingkan dengan pembelian gabungan di Bekasi pada catatan aset tetap Level 2." />
+
+Jawaban "Tebak dulu" nomor 1: penjual membayar **PPh final 2,5%**, pembeli membayar **BPHTB 5%** atas NPOP dikurangi NPOPTKP. Dalam praktik, kontrak kadang menyatakan pembeli menanggung PPh penjual ("harga bersih"); jika demikian, PPh yang ditanggung pembeli menambah **harga perolehan** pembeli, dan dasar PPh penjual menjadi harga yang di-*gross up*.
+
+**Secara fiskal**, BPHTB dan biaya PPAT juga menjadi bagian harga perolehan: yang dialokasikan ke tanah tidak disusutkan, yang ke bangunan disusutkan dengan kelompok bangunan permanen (20 tahun). Untuk bangunan, **tidak ada** beda temporer dari BPHTB.
+
+## Kasus 2: PBB pabrik Bekasi dan ISAK 121
+
+SPPT PBB-P2 2033 untuk kompleks pabrik Bekasi (data asumsi; Rp juta):
+
+| Perhitungan PBB-P2 | Rp juta |
+|---|---|
+| NJOP bumi: 5.000 m² × Rp1 juta | 5.000 |
+| NJOP bangunan: gudang dan roastery 2.000 m² × Rp2 juta | 4.000 |
+| **NJOP total** | **9.000** |
+| NJOPTKP | (10) |
+| NJOP kena pajak | 8.990 |
+| Persentase DPP menurut perda (asumsi) | 60% |
+| DPP | 5.394 |
+| **PBB-P2: tarif 0,3% (asumsi) × 5.394** | **16,18** |
+
+Perhatikan bahwa NJOP (9.000) jauh di bawah nilai wajar yang dipakai saat revaluasi di Level 2: NJOP diperbarui berkala oleh pemda dan sering tertinggal dari harga pasar. Jawaban pertanyaan Feynman bagian kedua: PBB dihitung dari **NJOP**, bukan harga beli.
+
+**Kapan diakui?** Menurut **ISAK 121 (IFRIC 21) Pungutan**, liabilitas atas pungutan pemerintah diakui saat **peristiwa yang mengikat** (*obligating event*) terjadi, yaitu kegiatan yang memicu kewajiban membayar menurut peraturan. PBB terutang berdasarkan keadaan objek pada **1 Januari**: siapa pun yang memiliki atau menguasai objek pada tanggal itu wajib membayar PBB setahun penuh, dan menjual pabrik pada bulan Juli tidak mengurangi kewajiban itu.
+
+<Jurnal date="1 Jan 2033" title="Pengakuan PBB-P2 2033 (Rp juta)" rows={[['Beban PBB', 16.18, 0], ['Utang PBB', 0, 16.18]]} note="Diakui penuh pada 1 Januari. Jumlah diestimasi dari SPPT tahun lalu sampai SPPT 2033 terbit; selisihnya disesuaikan saat SPPT diterima." />
+
+<Jurnal date="Ags 2033" title="Pembayaran PBB (Rp juta)" rows={[['Utang PBB', 16.18, 0], ['Kas', 0, 16.18]]} />
+
+Jawaban "Tebak dulu" nomor 3: di laporan kuartal I 2033, beban PBB adalah **16,18 seluruhnya**, bukan seperempatnya. ISAK 121 secara tegas melarang menyebar pungutan semacam ini di laporan interim jika peristiwa yang mengikat terjadi pada satu titik waktu. Banyak perusahaan di Indonesia masih mencicil beban PBB per bulan; untuk laporan tahunan dengan tahun buku kalender hasilnya sama, tetapi laporan interim (dan tahun buku yang bukan kalender) menjadi berbeda.
+
+<Recall q="Bagaimana jika peristiwa yang mengikat terjadi bertahap, misalnya pungutan dihitung dari pendapatan setiap bulan?">
+Liabilitas diakui **bertahap** seiring pendapatan diperoleh, karena peristiwa yang mengikatnya juga terjadi sepanjang waktu. Contohnya PBJT yang dipungut atas setiap penjualan di kedai: diakui setiap transaksi. Jika pungutan baru terutang setelah ambang tertentu tercapai (misalnya pendapatan melampaui Rp50 miliar), liabilitas baru diakui saat ambang tercapai. Kuncinya selalu: baca peraturannya, temukan kegiatan yang memicu kewajiban.
+</Recall>
+
+**Pajak yang dikapitalisasi vs dibebankan.** PBB atas tanah yang sedang dibangun pabrik di atasnya dapat menjadi bagian biaya konstruksi selama periode pembangunan (biaya yang diperlukan untuk menyiapkan aset); setelah pabrik beroperasi, PBB atas pabrik adalah **overhead pabrik** dalam akuntansi biaya ([[konsep-biaya-dan-hpp-manufaktur]]), sedangkan PBB kantor adalah beban administrasi. Secara fiskal, PBB atas aset yang dipakai untuk usaha dapat dikurangkan.
+
+## Kasus 3: bea meterai di PT KSN
+
+Bea meterai **Rp10.000** terutang atas:
+- **Dokumen perdata** yang dibuat sebagai alat bukti: surat perjanjian (kontrak pasokan ke hotel, kontrak sewa gudang Medan), surat kuasa, surat pernyataan;
+- **Akta notaris** dan **akta PPAT** beserta salinannya (akta jual beli ruko di atas);
+- **Surat berharga** (termasuk cek dan bilyet giro) dan dokumen transaksi surat berharga;
+- **Dokumen lelang**;
+- **Dokumen yang menyatakan jumlah uang lebih dari Rp5 juta** yang menyebutkan **penerimaan uang** atau berisi pengakuan bahwa utang telah dilunasi (kuitansi, bukti pembayaran).
+
+**Siapa yang terutang?** Pihak yang **memperoleh manfaat** dari dokumen, kecuali para pihak menentukan lain. Untuk dokumen yang dibuat **sepihak** (misalnya kuitansi), yang terutang adalah **penerima dokumen**. Untuk perjanjian dua pihak yang dibuat rangkap, masing-masing pihak terutang atas dokumen yang diterimanya.
+
+| Dokumen PT KSN | Meterai? |
+|---|---|
+| Kontrak pasokan setahun dengan hotel, dua rangkap | Ya, masing-masing rangkap Rp10.000 |
+| **Invoice** tagihan Rp50 juta ke hotel | **Tidak**: menyatakan tagihan, belum menyatakan penerimaan uang |
+| Kuitansi pelunasan Rp50 juta dari hotel | Ya (nilai lebih dari Rp5 juta) |
+| Kuitansi pelunasan **Rp4,9 juta** | **Tidak** |
+| Slip gaji, faktur pajak, bukti potong | Tidak (bukan objek atau dikecualikan) |
+| Kontrak kerja pegawai | Ya (surat perjanjian) |
+
+Jawaban "Tebak dulu" nomor 2: kuitansi Rp4,9 juta **tidak** perlu meterai, dan invoice tagihan Rp50 juta juga **tidak**, karena belum menyatakan penerimaan uang. Dokumen yang seharusnya bermeterai tetapi tidak dibubuhi tetap **sah** sebagai perjanjian; meterai bukan syarat sah, melainkan pajak atas dokumen. Jika dokumen itu kelak dipakai sebagai **alat bukti di pengadilan**, harus dilakukan **pemeteraian kemudian** dengan membayar bea meterai ditambah sanksi administratif.
+
+**Akuntansi.** Meterai fisik atau saldo e-meterai yang dibeli di muka dicatat sebagai **persediaan meterai** (atau biaya dibayar di muka) dan dibebankan saat dipakai. Bea meterai yang terkait langsung dengan penerbitan instrumen keuangan (misalnya akta perjanjian kredit) adalah **biaya transaksi** yang masuk ke perhitungan suku bunga efektif ([[obligasi-dan-suku-bunga-efektif]]), meskipun biasanya tidak material.
+
+## Kasus 4: pajak daerah di operasi harian
+
+**PBJT makanan dan minuman** sudah dibahas di [[ppn-dan-faktur-pajak]]: dipungut dari konsumen kedai (asumsi 10%), dicatat sebagai **utang PBJT**, dan disetor ke Bapenda. Banyak pemda memasang **alat perekam transaksi** yang terhubung ke sistem kasir; selisih antara omzet di sistem kasir dan omzet yang dilaporkan adalah temuan pemeriksaan daerah yang umum.
+
+**PBJT tenaga listrik.** Tagihan listrik pabrik Bekasi memuat PBJT tenaga listrik (dahulu pajak penerangan jalan); untuk **industri** tarifnya lebih rendah (UU HKPD: paling tinggi 3%). PT KSN adalah **pembeli**, sehingga PBJT itu bagian dari **beban listrik** dan masuk overhead pabrik, bukan utang yang disetor sendiri.
+
+**Armada van pengiriman.** PT KSN memiliki enam van dengan nilai jual kendaraan bermotor (NJKB) Rp300 juta per unit. Anggap tarif PKB provinsi 1,1%, bobot 1,0, dan opsen kab/kota 66%:
+
+| Per van per tahun (Rp juta) | |
+|---|---|
+| PKB: 1,1% × 300 | 3,300 |
+| Opsen PKB: 66% × 3,3 | 2,178 |
+| **Jumlah per van** | **5,478** |
+| **Enam van** | **32,868** |
+
+PKB dibayar setiap tahun saat perpanjangan STNK dan merupakan **beban distribusi** (masuk ke biaya pengiriman, atau ke tarif pemicu biaya "pengiriman" dalam [[activity-based-costing]]). **BBNKB** yang dibayar saat membeli van baru **dikapitalisasi** ke harga perolehan van, seperti BPHTB untuk tanah.
+
+**Papan nama kedai** dikenai pajak reklame menurut ukuran dan lokasi (perda sering membebaskan papan nama usaha di bawah ukuran tertentu). Kedai yang memakai **air tanah** (sumur bor) untuk minuman membayar pajak air tanah berdasarkan volume yang diukur meteran.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Staf pajak** perusahaan multi-lokasi memelihara kalender pajak daerah: PBB per lokasi, PKB per kendaraan, reklame per gerai, PBJT per kedai, masing-masing dengan perda yang berbeda.
+- **PPAT dan notaris** menghitung dan memvalidasi BPHTB serta PPh final sebelum akta ditandatangani; tim legal dan keuangan memeriksa NJOP dan NPOP.
+- **Bapenda** makin agresif memakai data: alat perekam transaksi, citra satelit untuk bangunan yang belum terdaftar, dan pencocokan dengan data DJP.
+- **Auditor** sering menemukan PBB yang dicicil per bulan di laporan interim, atau BPHTB yang dibebankan langsung alih-alih dikapitalisasi.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Membebankan BPHTB, BBNKB, dan biaya PPAT, padahal seharusnya dikapitalisasi ke aset.
+- Menghitung BPHTB dari NJOP padahal harga transaksi lebih tinggi.
+- Mencicil beban PBB di laporan interim (bertentangan dengan ISAK 121).
+- Membubuhkan meterai pada setiap invoice, atau sebaliknya lupa membubuhkan pada kuitansi dan kontrak.
+- Mencampur PPN dan PBJT di sistem kasir kedai.
+- Lupa bahwa PBJT tenaga listrik di tagihan PLN adalah biaya, bukan utang pajak perusahaan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kapitalisasi atau beban? (a) BPHTB atas pembelian tanah; (b) PBB tahunan kantor pusat; (c) BBNKB van baru; (d) PKB tahunan van; (e) retribusi PBG gedung baru; (f) bea meterai kontrak kerja pegawai; (g) PBJT tenaga listrik pabrik.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Kapitalisasi ke tanah. (b) Beban (pungutan, diakui penuh 1 Januari). (c) Kapitalisasi ke kendaraan. (d) Beban. (e) Kapitalisasi ke bangunan. (f) Beban administrasi. (g) Bagian beban listrik, masuk overhead pabrik.
+</Toggle>
+
+**Tingkat 2.** PT KSN membeli sebidang tanah di Medan untuk gudang permanen dari perorangan seharga Rp1.800 juta; NJOP Rp2.100 juta; NPOPTKP Rp60 juta (perda Medan, asumsi; perhatikan UU HKPD menetapkan paling rendah Rp80 juta, jadi periksa apakah asumsi ini mungkin); honor PPAT Rp18 juta. Hitung PPh penjual, BPHTB, dan biaya perolehan tanah.
+
+<Toggle title="Pembahasan tingkat 2">
+Pertama, NPOPTKP Rp60 juta **tidak mungkin** karena UU HKPD menetapkan paling rendah Rp80 juta; pakai Rp80 juta. (Perda boleh lebih tinggi, tidak boleh lebih rendah.)
+- PPh final penjual: 2,5% × nilai pengalihan. Nilai yang dipakai adalah nilai yang **lebih tinggi** antara nilai transaksi dan nilai yang seharusnya diterima; dalam praktik, kantor pajak sering memakai NJOP sebagai acuan minimal: 2,5% × 2.100 = **52,5**.
+- BPHTB: NPOP = lebih tinggi antara 1.800 dan NJOP 2.100 = **2.100**; (2.100 − 80) × 5% = **101**.
+- Biaya perolehan tanah = 1.800 + 101 + 18 = **1.919**.
+
+Pelajaran: harga transaksi di bawah NJOP membuat pajak dihitung dari NJOP; harga yang "terlalu murah" di akta tidak menghemat pajak dan menimbulkan pertanyaan dari pemeriksa.
+</Toggle>
+
+**Tingkat 3.** PT KSN memiliki tahun buku **1 April–31 Maret**. PBB-P2 2033 pabrik Bekasi sebesar Rp16,18 juta (keadaan 1 Januari 2033) dan PBB 2034 diperkirakan Rp17,5 juta. (a) Berapa beban PBB dalam tahun buku 1 April 2033–31 Maret 2034 menurut ISAK 121, dan menurut kebiasaan mencicil per bulan? (b) Mengapa IASB tetap mempertahankan ISAK 121 walaupun banyak dikritik?
+
+<Toggle title="Pembahasan tingkat 3">
+(a) Menurut **ISAK 121**: peristiwa yang mengikat 1 Januari 2034 terjadi **di dalam** tahun buku itu, sedangkan 1 Januari 2033 berada di tahun buku sebelumnya. Beban tahun buku = **PBB 2034 = 17,5**. Menurut kebiasaan mencicil: 9/12 × 16,18 + 3/12 × 17,5 = 12,135 + 4,375 = **16,51**. Selisihnya kecil di sini, tetapi untuk pungutan besar (misalnya pungutan industri perbankan di negara lain, yang menjadi pemicu IFRIC 21) selisihnya material.
+
+(b) Kritiknya: hasilnya terasa tidak mencerminkan "biaya untuk beroperasi sepanjang tahun" dan membuat laporan interim berfluktuasi. Argumen IASB: definisi liabilitas mensyaratkan **kewajiban kini** akibat peristiwa masa lalu; sebelum 1 Januari, entitas masih dapat menghindari PBB (misalnya dengan menjual aset), sehingga belum ada liabilitas, dan setelah 1 Januari kewajiban penuh sudah tidak dapat dihindari. Menyebarkan beban berarti mengakui aset atau liabilitas yang tidak memenuhi definisi dalam kerangka konseptual ([[kerangka-konseptual-dan-penyajian]]).
+</Toggle>
+
+## Benang merah
+
+Semua pajak sejauh ini terjadi di dalam negeri. Begitu PT KSN mulai bertransaksi dengan entitas terafiliasi di luar negeri, misalnya distributor di Singapura atau pemegang lisensi merek di Malaysia, muncul pertanyaan baru: berapa harga yang wajar antarpihak yang berelasi, dan negara mana yang berhak memajaki labanya? Sebelum itu, mari selesaikan dulu pajak atas laba perusahaan sendiri. Lanjutkan ke [[pph-badan-dan-rekonsiliasi-fiskal]].
