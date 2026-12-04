@@ -1,0 +1,306 @@
+---
+title: Piutang & Kerugian Kredit Ekspektasian
+icon: 🧾
+subject: akuntansi
+module: akt-2
+order: 3
+part: a
+summary: "Piutang usaha dan piutang wesel dari pengakuan sampai penagihan: pengukuran awal, kenapa model 'kerugian yang terjadi' gagal pada krisis 2008, model kerugian kredit ekspektasian PSAK 109 / IFRS 9 (tiga tahap dan pendekatan sederhana), matriks provisi dengan informasi masa depan, penghapusan dan pemulihan, piutang wesel dan piutang tanpa bunga, anjak piutang dengan dan tanpa regres, perlakuan pajak, serta analisis umur dan perputaran piutang."
+tags: [menengah, piutang, PSAK 109, IFRS 9, kerugian kredit ekspektasian, matriks provisi, wesel tagih, anjak piutang, penghentian pengakuan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: -1754, label: 'Kode Hammurabi mengatur pinjaman, bunga, dan nasib debitur yang gagal bayar' }
+  - { year: 1988, label: 'Keppres 61/1988 tentang Lembaga Pembiayaan memperkenalkan usaha anjak piutang (factoring) di Indonesia' }
+  - { year: 2008, label: 'Krisis keuangan global: model incurred loss IAS 39 dikritik karena mengakui kerugian kredit "terlalu sedikit, terlalu terlambat"' }
+  - { year: 2014, label: 'IASB menerbitkan IFRS 9 versi final dengan model kerugian kredit ekspektasian (berlaku 2018)' }
+  - { year: 2020, label: 'PSAK 71 (kini PSAK 109) berlaku di Indonesia; cadangan kerugian perbankan melonjak saat adopsi awal' }
+sources:
+  - { title: 'PSAK 109 / IFRS 9: Instrumen Keuangan', author: 'DSAK IAI / IASB', note: 'Klasifikasi, penurunan nilai, penghentian pengakuan.' }
+  - { title: 'PSAK 115 / IFRS 15', author: 'DSAK IAI / IASB', note: 'Pengukuran awal piutang dan komponen pendanaan signifikan.' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab cash and receivables.' }
+  - { title: 'Report of the Financial Crisis Advisory Group', author: 'FCAG (IASB/FASB)', year: 2009, note: 'Kritik atas model incurred loss.' }
+  - { title: 'UU Pajak Penghasilan Pasal 6 ayat (1) huruf h dan PMK terkait', author: 'Republik Indonesia', note: 'Syarat piutang tak tertagih sebagai pengurang penghasilan bruto.' }
+cards:
+  - q: Apa beda model kerugian yang terjadi (incurred loss) dan kerugian kredit ekspektasian (ECL)?
+    a: '**Incurred loss** (IAS 39) baru mengakui penurunan nilai jika ada **bukti objektif** kerugian sudah terjadi. **ECL** (PSAK 109 / IFRS 9) mengakui kerugian yang **diperkirakan** sejak awal, memakai informasi masa lalu, kondisi kini, dan **perkiraan masa depan** yang wajar dan terdukung, tanpa menunggu peristiwa pemicu.'
+  - q: Jelaskan tiga tahap dalam pendekatan umum ECL.
+    a: '**Tahap 1**: risiko kredit belum meningkat signifikan → ECL **12 bulan**, bunga dari jumlah tercatat bruto. **Tahap 2**: risiko kredit **meningkat signifikan** → ECL **sepanjang umur**, bunga dari bruto. **Tahap 3**: **mengalami penurunan nilai kredit** (*credit-impaired*) → ECL sepanjang umur, bunga dari jumlah tercatat **neto**.'
+  - q: Apa itu pendekatan sederhana ECL dan kapan wajib dipakai?
+    a: 'Langsung mengakui **ECL sepanjang umur** tanpa melacak tahap. **Wajib** untuk piutang usaha dan aset kontrak **tanpa komponen pendanaan signifikan**; boleh dipilih untuk yang memiliki komponen pendanaan signifikan dan piutang sewa. Biasanya dihitung dengan **matriks provisi** berdasarkan umur piutang.'
+  - q: Jurnal penghapusan piutang dengan metode cadangan dan dampaknya pada laba?
+    a: '**D Cadangan Kerugian Penurunan Nilai / K Piutang Usaha.** Tidak berdampak pada laba dan tidak mengubah jumlah tercatat neto piutang, karena bebannya sudah diakui saat cadangan dibentuk.'
+  - q: Kapan anjak piutang mengakibatkan penghentian pengakuan piutang?
+    a: 'Jika penjual **mengalihkan secara substansial seluruh risiko dan manfaat** kepemilikan (umumnya **tanpa regres**). Jika penjual masih menanggung risiko gagal bayar (**dengan regres** penuh), piutang **tetap diakui** dan kas yang diterima dicatat sebagai **pinjaman** berjaminan.'
+  - q: Bagaimana mengukur piutang jangka panjang tanpa bunga?
+    a: 'Pada **nilai kini** arus kas masa depan didiskonto dengan suku bunga pasar. Selisih dengan nilai nominal diamortisasi sebagai **pendapatan bunga** dengan **metode suku bunga efektif**. Contoh: Rp100 juta diterima 2 tahun lagi, bunga pasar 10% → diakui Rp82,6 juta.'
+  - q: Kenapa cadangan kerugian piutang umumnya tidak bisa dikurangkan secara pajak di Indonesia?
+    a: 'UU PPh hanya mengizinkan pembentukan cadangan sebagai biaya untuk sektor tertentu (misalnya bank). Bagi perusahaan umum, yang dapat dikurangkan adalah **piutang yang nyata-nyata tidak dapat ditagih** dengan syarat: dibebankan di laporan komersial, daftar diserahkan ke DJP, dan ada proses penagihan melalui pengadilan/instansi atau pengakuan tertulis/publikasi, sesuai ketentuan. Perbedaan ini menimbulkan **pajak tangguhan**.'
+feynman: Jelaskan kepada direktur penjualan kenapa bagian akuntansi mencatat beban kerugian piutang pada bulan yang sama dengan penjualannya, padahal belum ada satu pelanggan pun yang gagal bayar.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengakui dan mengukur **piutang usaha** dan **piutang wesel**, termasuk piutang tanpa bunga.
+- Menjelaskan **model ECL** PSAK 109: tiga tahap dan pendekatan sederhana.
+- Menyusun **matriks provisi** dengan penyesuaian informasi masa depan, lalu membuat jurnal penyesuaian cadangan.
+- Mencatat **penghapusan**, **pemulihan**, dan **anjak piutang** dengan dan tanpa regres.
+- Menganalisis piutang dengan **umur piutang**, **DSO**, dan **rasio cadangan**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Semua pelanggan PT Kopi Senja Nusantara saat ini membayar lancar. Haruskah ada cadangan kerugian piutang?
+2. Perusahaan menghapus piutang Rp50 juta milik kafe yang bangkrut. Apakah laba bulan itu turun Rp50 juta?
+3. Perusahaan "menjual" piutangnya ke perusahaan anjak piutang, tetapi berjanji mengganti jika pelanggan tidak membayar. Apakah piutangnya hilang dari neraca?
+</Callout>
+
+## 📜 Asal-usul: "terlalu sedikit, terlalu terlambat"
+
+Utang-piutang setua peradaban. Kode Hammurabi (sekitar 1754 SM) sudah mengatur bunga pinjaman gandum dan perak, serta apa yang terjadi pada debitur yang gagal bayar. Pedagang Venesia membukukan *debitori* per nama. Dan sejak itu, setiap pemberi kredit menghadapi pertanyaan yang sama: **berapa dari piutang ini yang benar-benar akan kembali?**
+
+Selama puluhan tahun, standar internasional menjawabnya dengan **model kerugian yang terjadi** (*incurred loss model*) dalam IAS 39. Penurunan nilai baru boleh diakui jika ada **bukti objektif** bahwa peristiwa kerugian sudah terjadi: debitur terlambat bayar, mengalami kesulitan keuangan, atau bangkrut. Logikanya terdengar hati-hati: jangan mengakui kerugian yang belum terjadi.
+
+Krisis keuangan **2008** membongkar kelemahannya. Bank-bank di Amerika dan Eropa sudah tahu kualitas kredit perumahan mereka memburuk, tetapi model *incurred loss* melarang mereka membentuk cadangan sebelum kerugian "terjadi". Ketika gagal bayar akhirnya datang serentak, cadangan yang ada jauh dari cukup. G20 dan *Financial Crisis Advisory Group* menyebut pengakuan kerugian kredit saat itu **"too little, too late"**.
+
+IASB menjawab dengan **IFRS 9** (versi final 2014, berlaku 2018): model **kerugian kredit ekspektasian** (*expected credit loss*, ECL). Kerugian diakui berdasarkan **perkiraan**, sejak aset keuangan diakui, dengan memakai informasi masa depan. Indonesia mengadopsinya sebagai **PSAK 71** yang berlaku **1 Januari 2020**, kini dinomori ulang menjadi **PSAK 109**. Saat adopsi awal, banyak bank Indonesia menambah cadangan kerugian puluhan triliun rupiah sekaligus, dibebankan ke saldo laba awal, tepat ketika pandemi datang.
+
+## Pengakuan dan pengukuran awal
+
+**Piutang usaha** timbul dari penjualan barang atau jasa secara kredit dalam kegiatan usaha normal. **Piutang lain-lain** timbul dari transaksi lain: pinjaman karyawan, klaim asuransi, piutang bunga, piutang kepada pihak berelasi.
+
+| Situasi | Pengukuran awal |
+|---|---|
+| Piutang usaha **tanpa komponen pendanaan signifikan** (termin wajar, misalnya 30–90 hari) | **Harga transaksi** menurut PSAK 115 |
+| Piutang dengan **komponen pendanaan signifikan** (misalnya dibayar 2 tahun lagi tanpa bunga) | **Nilai kini** arus kas, didiskonto dengan suku bunga pasar |
+| Piutang dengan **potongan tunai** yang mungkin diambil pelanggan | Imbalan variabel: estimasi potongan yang akan diambil mengurangi pendapatan (PSAK 115) |
+| Penjualan dengan **hak retur** | Pendapatan dan piutang hanya untuk barang yang tidak diperkirakan kembali; sisanya liabilitas pengembalian dana (lihat [[pendapatan-dari-kontrak]]) |
+
+Setelah pengakuan awal, piutang usaha umumnya diklasifikasikan **diukur pada biaya diamortisasi**, karena model bisnisnya adalah **menagih arus kas kontraktual**, dan arus kasnya **semata-mata pembayaran pokok dan bunga**. Piutang yang ditujukan untuk dijual (misalnya akan dianjakkan secara rutin) bisa masuk kategori lain; detail klasifikasi instrumen keuangan dibahas di Level 4.
+
+## Model kerugian kredit ekspektasian
+
+**Kerugian kredit** adalah selisih antara semua arus kas kontraktual dan semua arus kas yang diperkirakan akan diterima, didiskonto. **ECL** adalah rata-rata tertimbang probabilitas dari kerugian kredit itu. Jadi ECL bukan "skenario terburuk" dan bukan "skenario paling mungkin", melainkan **rata-rata tertimbang** berbagai kemungkinan.
+
+### Pendekatan umum: tiga tahap
+
+| | Tahap 1 | Tahap 2 | Tahap 3 |
+|---|---|---|---|
+| Kondisi | Risiko kredit **belum meningkat signifikan** sejak pengakuan awal | Risiko kredit **meningkat signifikan** | **Mengalami penurunan nilai kredit** (gagal bayar, kesulitan keuangan berat) |
+| Cadangan | ECL **12 bulan** | ECL **sepanjang umur** | ECL **sepanjang umur** |
+| Pendapatan bunga dihitung dari | Jumlah tercatat **bruto** | Jumlah tercatat **bruto** | Jumlah tercatat **neto** (setelah cadangan) |
+| Petunjuk umum | | Tunggakan lebih dari **30 hari** (praduga yang dapat dibantah) | Tunggakan lebih dari **90 hari** (praduga gagal bayar yang dapat dibantah) |
+
+Pendekatan umum dipakai untuk pinjaman yang diberikan, obligasi yang dimiliki, dan simpanan bank. Di perbankan, model ini menuntut sistem yang canggih: *probability of default*, *loss given default*, *exposure at default*, dan skenario makroekonomi.
+
+### Pendekatan sederhana: untuk piutang usaha
+
+Untuk **piutang usaha dan aset kontrak tanpa komponen pendanaan signifikan**, PSAK 109 **mewajibkan** pendekatan sederhana: cadangan **selalu** sebesar **ECL sepanjang umur**. Tidak perlu melacak perpindahan tahap. Karena piutang usaha umumnya berumur pendek, ECL 12 bulan dan sepanjang umur hampir sama.
+
+Alat praktis yang diizinkan adalah **matriks provisi**: tarif kerugian historis per kelompok umur piutang, **disesuaikan** dengan informasi kini dan perkiraan masa depan.
+
+Jawaban "Tebak dulu" nomor 1: **ya**. Walaupun semua pelanggan lancar hari ini, pengalaman menunjukkan sebagian kecil piutang lancar akhirnya tidak tertagih. ECL mengakui perkiraan itu sekarang.
+
+<Recall q="Kenapa model ECL disebut lebih 'relevan' tetapi juga lebih 'subjektif' daripada model incurred loss?">
+Lebih **relevan** karena cadangan mencerminkan kerugian yang **diperkirakan**, sehingga pembaca mendapat sinyal lebih awal saat kualitas kredit memburuk. Lebih **subjektif** karena memakai **perkiraan masa depan** (skenario ekonomi, probabilitas) yang membutuhkan pertimbangan besar dan lebih sulit diverifikasi. Ketegangan relevansi vs representasi tepat dari [[kerangka-konseptual-dan-penyajian]].
+</Recall>
+
+## Contoh: matriks provisi PT Kopi Senja Nusantara
+
+Per 31 Desember 2027, piutang usaha PT Kopi Senja Nusantara (pelanggan kafe, hotel, dan distributor) berjumlah **Rp3.000 juta**.
+
+**Langkah 1 · Tarif kerugian historis.** Dari data tiga tahun terakhir, akuntan menghitung berapa persen piutang di setiap kelompok umur yang akhirnya dihapus. Misalnya, dari piutang yang pernah berumur 61–90 hari, rata-rata 12% tidak pernah tertagih.
+
+**Langkah 2 · Penyesuaian masa depan.** Proyeksi Bank Indonesia dan data asosiasi menunjukkan perlambatan sektor kafe dan hotel tahun depan. Manajemen menaikkan tarif historis 2–3 poin persentase untuk kelompok yang menunggak.
+
+**Langkah 3 · Penilaian individual.** Kafe Bintang (piutang Rp50 juta, menunggak lebih dari 90 hari) telah mengajukan pailit. Piutang ini dinilai **terpisah** dengan estimasi kerugian 100%.
+
+| Umur piutang | Saldo (Rp juta) | Tarif historis | Tarif disesuaikan | ECL |
+|---|---|---|---|---|
+| Belum jatuh tempo | 1.800 | 0,4% | 0,5% | 9,0 |
+| 1–30 hari | 600 | 1,5% | 2% | 12,0 |
+| 31–60 hari | 200 | 4% | 6% | 12,0 |
+| 61–90 hari | 150 | 12% | 15% | 22,5 |
+| Lebih dari 90 hari (tanpa Kafe Bintang) | 200 | 37% | 40% | 80,0 |
+| Kafe Bintang (individual) | 50 | — | 100% | 50,0 |
+| **Total** | **3.000** | | | **185,5** |
+
+**Langkah 4 · Jurnal penyesuaian.** Saldo akun **Cadangan Kerugian Penurunan Nilai (CKPN)** sebelum penyesuaian adalah **kredit Rp120 juta**. Cadangan harus menjadi Rp185,5 juta.
+
+<Jurnal date="31 Des 2027" title="Menyesuaikan cadangan kerugian piutang" rows={[["Beban Kerugian Penurunan Nilai Piutang", 65500000, 0], ["Cadangan Kerugian Penurunan Nilai Piutang", 0, 65500000]]} note="Jumlah yang dijurnal adalah selisih antara cadangan yang dibutuhkan (185,5 jt) dan saldo yang ada (120 jt)." />
+
+Jika saldo CKPN sebelum penyesuaian justru **debit** Rp10 juta (penghapusan selama tahun melebihi cadangan), jurnalnya Rp195,5 juta. Jika cadangan yang ada **lebih besar** dari kebutuhan, selisihnya **dibalik** sebagai pengurang beban (pemulihan).
+
+**Penyajian di laporan posisi keuangan:**
+
+| | Rp juta |
+|---|---|
+| Piutang usaha | 3.000,0 |
+| Cadangan kerugian penurunan nilai | (185,5) |
+| **Piutang usaha, neto** | **2.814,5** |
+
+Beban kerugian penurunan nilai di laporan laba rugi umumnya disajikan dalam beban usaha (sering di beban penjualan atau beban umum). PSAK 201 meminta kerugian penurunan nilai aset keuangan disajikan sebagai pos tersendiri jika material.
+
+> 💡 **Bagaimana dengan "metode persentase penjualan"?** Buku teks lama sering mengajarkan cadangan sebesar persentase tertentu dari penjualan kredit. Metode ini berfokus pada beban (laba rugi), tidak pada nilai piutang di neraca, dan tidak memasukkan informasi masa depan. Di bawah PSAK 109, ia paling jauh hanya bisa menjadi titik awal; cadangan akhir harus mencerminkan ECL atas saldo piutang.
+
+## Penghapusan dan pemulihan
+
+Piutang **dihapus** (*write-off*) saat entitas **tidak lagi memiliki ekspektasi yang wajar** untuk memulihkannya, misalnya setelah debitur dinyatakan pailit dan harta pailitnya tidak cukup.
+
+<Jurnal date="15 Mar 2028" title="Menghapus piutang Kafe Bintang" rows={[["Cadangan Kerugian Penurunan Nilai Piutang", 50000000, 0], ["Piutang Usaha (Kafe Bintang)", 0, 50000000]]} note="Tidak ada beban baru: kerugiannya sudah diakui melalui cadangan pada 2027." />
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Laba turun saat cadangan dibentuk (Desember 2027), bukan saat penghapusan. Jumlah tercatat neto piutang juga tidak berubah: piutang turun 50, cadangan turun 50.
+
+Jika kurator kemudian membagikan hasil penjualan harta pailit dan Senja menerima Rp10 juta:
+
+<Jurnal date="20 Okt 2028" title="Pemulihan piutang yang telah dihapus" rows={[["Piutang Usaha (Kafe Bintang)", 10000000, 0], ["Cadangan Kerugian Penurunan Nilai Piutang", 0, 10000000], ["Kas", 10000000, 0], ["Piutang Usaha (Kafe Bintang)", 0, 10000000]]} note="Dicatat dua langkah agar riwayat pelanggan di buku pembantu lengkap. Cadangan yang bertambah akan dievaluasi lagi saat penyesuaian akhir periode, sehingga dampaknya mengalir ke laba sebagai pemulihan." />
+
+**Metode penghapusan langsung** (*direct write-off*), yaitu mencatat beban baru saat piutang dihapus, **tidak sesuai** dengan PSAK 109 dan prinsip pengaitan beban. Ia hanya dapat diterima jika jumlahnya tidak material, misalnya pada usaha mikro yang memakai SAK EMKM.
+
+## Piutang wesel
+
+**Wesel tagih** (*notes receivable*) adalah janji tertulis tanpa syarat dari debitur untuk membayar sejumlah uang pada tanggal tertentu, biasanya **dengan bunga**. Wesel sering dipakai untuk mengubah piutang usaha yang menunggak menjadi kewajiban yang lebih formal.
+
+Pada 1 Oktober 2027, Hotel Samudra mengubah piutangnya yang menunggak Rp60 juta menjadi wesel 6 bulan berbunga 12% setahun.
+
+<Jurnal date="1 Okt 2027" title="Piutang usaha diganti wesel" rows={[["Wesel Tagih", 60000000, 0], ["Piutang Usaha (Hotel Samudra)", 0, 60000000]]} />
+
+<Jurnal date="31 Des 2027" title="Bunga akrual 3 bulan: 60 jt × 12% × 3/12" rows={[["Piutang Bunga", 1800000, 0], ["Pendapatan Bunga", 0, 1800000]]} />
+
+<Jurnal date="1 Apr 2028" title="Wesel jatuh tempo dan dilunasi" rows={[["Kas", 63600000, 0], ["Wesel Tagih", 0, 60000000], ["Piutang Bunga", 0, 1800000], ["Pendapatan Bunga", 0, 1800000]]} total />
+
+Jika saat jatuh tempo Hotel Samudra **gagal membayar** (*dishonored note*), wesel dan bunganya dipindahkan kembali ke piutang usaha (atau piutang wesel yang tidak dibayar), lalu dinilai penurunan nilainya.
+
+### Piutang jangka panjang tanpa bunga
+
+Pada 1 Januari 2027, PT Kopi Senja Nusantara menjual mesin roasting lama kepada roaster kecil seharga Rp100 juta, **dibayar sekaligus 2 tahun kemudian, tanpa bunga**. Suku bunga pasar untuk pinjaman serupa 10%.
+
+Menurut PSAK 109, piutang diakui pada **nilai wajar**, yaitu nilai kini: 100 ÷ 1,10² = **Rp82,645 juta**. Selisih Rp17,355 juta adalah **bunga** yang diakui selama dua tahun dengan **metode suku bunga efektif**:
+
+| Tahun | Saldo awal | Pendapatan bunga (10%) | Saldo akhir |
+|---|---|---|---|
+| 2027 | 82,645 | 8,264 | 90,909 |
+| 2028 | 90,909 | 9,091 | 100,000 |
+
+Harga jual mesin untuk menghitung laba/rugi pelepasan adalah Rp82,645 juta, bukan Rp100 juta. Mencatat Rp100 juta seluruhnya sebagai harga jual akan melebihsajikan laba pelepasan dan mengurangsajikan pendapatan bunga. Metode suku bunga efektif dibahas lebih dalam di [[obligasi-dan-suku-bunga-efektif]].
+
+<Recall q="Kenapa penjualan dengan termin 60 hari tidak perlu didiskonto, tetapi penjualan dengan termin 2 tahun perlu?">
+PSAK 115 memberi **cara praktis**: komponen pendanaan tidak perlu diperhitungkan jika jarak antara penyerahan barang dan pembayaran **satu tahun atau kurang**. Untuk termin 2 tahun tanpa bunga, ada **komponen pendanaan signifikan**: sebagian "harga jual" sebenarnya adalah bunga atas kredit yang diberikan.
+</Recall>
+
+## Anjak piutang dan pengalihan piutang
+
+Perusahaan bisa mempercepat kas dengan **mengalihkan** piutangnya kepada perusahaan anjak piutang (*factor*) atau bank. Pertanyaan akuntansinya: apakah piutang **dihentikan pengakuannya**?
+
+PSAK 109 menjawab dengan menguji apakah entitas **mengalihkan secara substansial seluruh risiko dan manfaat** kepemilikan:
+
+| Bentuk pengalihan | Siapa menanggung risiko gagal bayar? | Perlakuan |
+|---|---|---|
+| **Tanpa regres** (*without recourse*) | Perusahaan anjak piutang | Piutang **dihentikan pengakuannya**; selisih diakui sebagai beban |
+| **Dengan regres** penuh (*with recourse*) | Penjual piutang | Piutang **tetap diakui**; kas yang diterima dicatat sebagai **liabilitas** (pinjaman berjaminan) |
+| Sebagian risiko ditahan | Bersama | Analisis lebih lanjut: apakah kendali berpindah; bisa diakui sebatas keterlibatan berkelanjutan |
+
+Pada 1 Desember 2027, PT Kopi Senja Nusantara mengalihkan piutang distributor Rp500 juta ke PT Anjak Cepat, dengan imbalan jasa 3%.
+
+**Jika tanpa regres:**
+
+<Jurnal date="1 Des 2027" title="Anjak piutang tanpa regres" rows={[["Kas", 485000000, 0], ["Beban Anjak Piutang", 15000000, 0], ["Piutang Usaha", 0, 500000000]]} total />
+
+**Jika dengan regres penuh:**
+
+<Jurnal date="1 Des 2027" title="Anjak piutang dengan regres: pinjaman berjaminan piutang" rows={[["Kas", 485000000, 0], ["Utang kepada Perusahaan Anjak Piutang", 0, 485000000]]} note="Piutang Rp500 juta tetap di neraca, dan diungkapkan sebagai dijaminkan. Selisih 15 juta diakui sebagai beban keuangan selama periode hingga piutang tertagih. Saat pelanggan membayar ke PT Anjak Cepat, utang dan piutang sama-sama dihapus." />
+
+Jawaban "Tebak dulu" nomor 3: jika penjual berjanji mengganti kerugian, risiko tidak berpindah, sehingga **piutang tetap di neraca** dan ada **utang** baru. Inilah alasan perusahaan yang ingin rasio utangnya tampak rendah lebih memilih anjak piutang tanpa regres, meskipun biayanya lebih mahal.
+
+## Pajak: cadangan bukan biaya fiskal
+
+Di Indonesia, UU PPh pada dasarnya **tidak mengizinkan** pembentukan cadangan sebagai pengurang penghasilan bruto, kecuali untuk sektor tertentu (misalnya cadangan piutang tak tertagih bagi bank dan lembaga pembiayaan, dengan batas tertentu). Bagi perusahaan umum, yang dapat dikurangkan adalah **piutang yang nyata-nyata tidak dapat ditagih** dengan syarat yang ketat, antara lain telah dibebankan di laporan laba rugi komersial, daftar piutang diserahkan ke DJP, dan ada bukti upaya penagihan (misalnya perkara telah diserahkan ke pengadilan atau instansi pemerintah, atau ada perjanjian tertulis penghapusan/publikasi, sesuai jumlah dan ketentuan yang berlaku).
+
+Akibatnya, beban ECL di laporan komersial dikoreksi fiskal positif saat dibentuk dan baru menjadi biaya fiskal saat syarat penghapusan terpenuhi. Perbedaan waktu ini menimbulkan **aset pajak tangguhan** (Level 4). Ketentuan pajak berubah dari waktu ke waktu dan dibahas lebih rinci di Level 3.
+
+## Analisis piutang
+
+| Ukuran | Rumus | Makna |
+|---|---|---|
+| **Perputaran piutang** | Penjualan kredit ÷ rata-rata piutang usaha (bruto) | Berapa kali piutang "berputar" setahun |
+| **Umur piutang rata-rata (DSO)** | 365 ÷ perputaran piutang | Rata-rata hari menagih |
+| **Rasio cadangan** | CKPN ÷ piutang usaha bruto | Seberapa besar bagian piutang yang diperkirakan tak tertagih |
+| **Umur piutang** (*aging*) | Komposisi saldo per kelompok umur | Tren tunggakan |
+
+Pola yang patut dicurigai analis dan auditor: **DSO naik tajam** sementara **rasio cadangan turun**, lonjakan penjualan di hari-hari terakhir tahun buku dengan termin yang diperpanjang (*channel stuffing*), atau piutang kepada pihak berelasi yang terus membesar.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tim kredit dan penagihan** menetapkan batas kredit per pelanggan, memantau *aging* mingguan, dan memutuskan kapan pengiriman dihentikan bagi pelanggan yang menunggak. Akuntan memakai data mereka untuk matriks provisi.
+- **Model ECL** di perusahaan non-bank biasanya berupa spreadsheet matriks provisi yang diperbarui setiap kuartal. Bagian tersulitnya adalah mendokumentasikan **penyesuaian masa depan** agar bisa dipertanggungjawabkan kepada auditor.
+- **Di perbankan**, ECL adalah salah satu estimasi terbesar di laporan keuangan, melibatkan tim pemodelan risiko, skenario makroekonomi, dan *overlay* manajemen. Auditor biasanya menjadikannya **hal audit utama** (*key audit matter*).
+- **Anjak piutang** dan *supply chain financing* semakin umum. Pengungkapan atas pengaturan pembiayaan pemasok (*supplier finance arrangements*) kini diwajibkan secara khusus setelah amandemen IAS 7 dan IFRS 7 pada 2023.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menjurnal kebutuhan cadangan, bukan selisihnya.** Jurnal penyesuaian = cadangan yang dibutuhkan − saldo cadangan yang ada.
+- **Mencatat beban saat menghapus piutang** padahal memakai metode cadangan.
+- **Tidak memasukkan informasi masa depan** ke matriks provisi; hanya memakai tarif historis.
+- **Lupa menilai individual** piutang besar yang jelas bermasalah.
+- **Menghentikan pengakuan piutang yang dianjakkan dengan regres.**
+- **Mengakui piutang jangka panjang tanpa bunga pada nilai nominal.**
+- **Menganggap cadangan komersial otomatis menjadi biaya pajak.**
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Toko Grosir Rasa memakai metode cadangan. Saldo awal 2027: piutang usaha Rp800 juta, CKPN Rp40 juta (kredit). Selama 2027: penjualan kredit Rp6.000 juta; penerimaan dari pelanggan Rp5.700 juta; piutang dihapus Rp35 juta; piutang yang telah dihapus tahun lalu dipulihkan Rp5 juta (diterima tunai). Di akhir 2027, analisis umur menunjukkan ECL Rp58 juta. Buat jurnal penghapusan, pemulihan, dan penyesuaian, lalu hitung piutang neto akhir tahun.
+
+<Toggle title="Pembahasan tingkat 1">
+- Penghapusan: D CKPN 35 / K Piutang Usaha 35.
+- Pemulihan: D Piutang Usaha 5 / K CKPN 5; D Kas 5 / K Piutang Usaha 5.
+- Saldo CKPN sebelum penyesuaian: 40 − 35 + 5 = **10** (kredit).
+- Penyesuaian: 58 − 10 = **48**. D Beban Kerugian Penurunan Nilai 48 / K CKPN 48.
+- Piutang usaha akhir: 800 + 6.000 − 5.700 − 35 + 5 − 5 = **1.065**.
+- **Piutang neto** = 1.065 − 58 = **Rp1.007 juta**.
+
+(Dalam juta rupiah.)
+</Toggle>
+
+**Tingkat 2.** Distributor Kopi Arunika menyusun matriks provisi per 31 Desember 2027 (Rp juta): belum jatuh tempo 2.400 (tarif historis 0,3%); 1–30 hari 900 (1,2%); 31–90 hari 300 (8%); lebih dari 90 hari 200 (45%). Manajemen memperkirakan kenaikan gagal bayar karena kenaikan harga bahan bakar, dan menaikkan **setiap** tarif sebesar 25% (relatif, misalnya 8% menjadi 10%). Saldo CKPN sebelum penyesuaian: **debit Rp6 juta**. Hitung ECL dan jurnal penyesuaiannya.
+
+<Toggle title="Pembahasan tingkat 2">
+| Umur | Saldo | Tarif disesuaikan | ECL |
+|---|---|---|---|
+| Belum jatuh tempo | 2.400 | 0,375% | 9,0 |
+| 1–30 hari | 900 | 1,5% | 13,5 |
+| 31–90 hari | 300 | 10% | 30,0 |
+| Lebih dari 90 hari | 200 | 56,25% | 112,5 |
+| **Total** | **3.800** | | **165,0** |
+
+Saldo CKPN debit 6 → jurnal = 165 + 6 = **171**: D Beban Kerugian Penurunan Nilai 171 / K CKPN 171.
+
+Perhatikan bahwa kelompok lebih dari 90 hari, yang hanya 5% dari saldo, menyumbang 68% dari ECL. Penagihan tunggakan lama adalah cara paling efektif menekan beban kerugian kredit.
+</Toggle>
+
+**Tingkat 3.** Data PT Kedai Nusa (Rp juta):
+
+| | 2026 | 2027 |
+|---|---|---|
+| Penjualan kredit | 24.000 | 26.000 |
+| Piutang usaha akhir tahun (bruto) | 2.500 | 4.360 |
+| CKPN akhir tahun | 150 | 131 |
+| Penjualan di 10 hari terakhir Desember | 900 | 3.100 |
+
+Piutang awal 2026: 2.500. Catatan lain: termin pembayaran untuk penjualan Desember 2027 diperpanjang dari 30 menjadi 120 hari "karena program promosi distributor". Hitung DSO dan rasio cadangan kedua tahun. Apa yang kamu simpulkan? Jika rasio cadangan seharusnya minimal setara 2026, berapa dampaknya pada laba sebelum pajak 2027?
+
+<Toggle title="Pembahasan tingkat 3">
+| | 2026 | 2027 |
+|---|---|---|
+| Rata-rata piutang | (2.500 + 2.500) ÷ 2 = 2.500 | (2.500 + 4.360) ÷ 2 = 3.430 |
+| Perputaran | 24.000 ÷ 2.500 = 9,6× | 26.000 ÷ 3.430 = 7,6× |
+| **DSO** | **38 hari** | **48 hari** (berdasarkan saldo akhir: 4.360 ÷ 26.000 × 365 = **61 hari**) |
+| **Rasio cadangan** | 150 ÷ 2.500 = **6,0%** | 131 ÷ 4.360 = **3,0%** |
+
+Tanda bahaya:
+1. **Penjualan 10 hari terakhir melonjak** dari 900 menjadi 3.100, dengan **termin diperpanjang ke 120 hari**. Pola klasik ***channel stuffing***: distributor "didorong" membeli lebih banyak dari kebutuhannya agar target penjualan tahun ini tercapai. Perlu diuji apakah penjualan itu nyata, apakah ada hak retur tersembunyi, dan apakah pengendalian benar-benar berpindah (lihat [[pendapatan-dari-kontrak]]).
+2. **DSO memburuk** tetapi **rasio cadangan justru turun setengahnya**. Itu tidak konsisten: piutang yang lebih tua dan termin yang lebih panjang seharusnya menaikkan risiko kredit.
+
+Jika rasio cadangan minimal 6%: CKPN = 6% × 4.360 = **261,6**. Kekurangan cadangan = 261,6 − 131 = **130,6** → laba sebelum pajak 2027 **terlalu tinggi sekitar Rp131 juta**. Dan itu baru dampak cadangan; jika sebagian penjualan akhir tahun ternyata tidak memenuhi syarat pengakuan pendapatan, dampaknya jauh lebih besar.
+</Toggle>
+
+## Benang merah
+
+Piutang adalah janji pembeli. Di sisi lain neraca perusahaan dagang dan manufaktur, ada aset yang sering lebih besar lagi: barang yang menunggu dijual. Berapa biayanya, ketika harga belinya berubah setiap bulan? Lanjutkan ke [[persediaan-biaya-dan-arus-biaya]].

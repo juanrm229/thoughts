@@ -1,0 +1,346 @@
+---
+title: "Persediaan: Nilai Realisasi Neto, Estimasi & Pisah Batas"
+icon: 🏷️
+subject: akuntansi
+module: akt-2
+order: 5
+part: a
+summary: "Persediaan diukur pada nilai terendah antara biaya dan nilai realisasi neto (NRV). Catatan ini membahas cara menghitung NRV per pos, pengecualian untuk bahan baku, penulisan turun dan pemulihannya. Juga dibahas metode laba kotor (untuk banjir, kebakaran, dan laporan interim), metode eceran, komitmen pembelian yang merugi, serta pisah batas kepemilikan (FOB, konsinyasi) dan dampak kesalahan persediaan pada dua periode."
+tags: [menengah, persediaan, PSAK 202, IAS 2, NRV, metode laba kotor, metode eceran, konsinyasi, FOB, pisah batas, kontrak memberatkan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1953, label: 'ARB 43 di AS menetapkan aturan "lower of cost or market" untuk persediaan' }
+  - { year: 1975, label: 'IAS 2 pertama memakai nilai realisasi neto sebagai batas atas persediaan' }
+  - { year: 2003, label: 'IAS 2 direvisi; aturan pemulihan penurunan nilai persediaan ditegaskan' }
+  - { year: 2015, label: 'US GAAP (ASU 2015-11) beralih ke "lower of cost and NRV" untuk persediaan non-LIFO, mendekati IFRS' }
+  - { year: 2021, label: 'Keputusan agenda IFRIC: biaya yang diperlukan untuk menjual tidak terbatas pada biaya inkremental' }
+sources:
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 237 / IAS 37: Provisi, Liabilitas Kontinjensi, dan Aset Kontinjensi', author: 'DSAK IAI / IASB', note: 'Kontrak memberatkan.' }
+  - { title: 'Agenda Decision: Costs Necessary to Sell Inventories (IAS 2)', author: 'IFRS Interpretations Committee', year: 2021 }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab inventories: measurement issues; gross profit dan retail method.' }
+  - { title: 'PSAK 115 / IFRS 15: Pendapatan dari Kontrak dengan Pelanggan', author: 'DSAK IAI / IASB', note: 'Pengalihan pengendalian; pengaturan konsinyasi dan bill-and-hold.' }
+cards:
+  - q: Apa itu nilai realisasi neto (NRV)?
+    a: 'Taksiran **harga jual** dalam kegiatan usaha normal dikurangi taksiran **biaya penyelesaian** dan taksiran **biaya yang diperlukan untuk penjualan**. Persediaan diukur pada **nilai terendah antara biaya dan NRV**.'
+  - q: Apakah penulisan turun persediaan dilakukan per pos, per kelompok, atau total?
+    a: 'Biasanya **per pos**. Boleh per **kelompok pos serupa** (lini produk yang sama, tujuan serupa, diproduksi dan dipasarkan di wilayah yang sama). **Tidak boleh** per klasifikasi besar seperti "seluruh barang jadi" atau seluruh persediaan, karena laba satu pos akan menutupi rugi pos lain.'
+  - q: Kapan bahan baku tidak diturunkan nilainya walaupun harga pasarnya turun?
+    a: 'Jika **barang jadi** yang memakai bahan baku itu diperkirakan dijual **pada atau di atas biaya**. Jika barang jadi diperkirakan dijual di bawah biaya, bahan baku diturunkan, dan **biaya penggantian** bisa menjadi ukuran NRV terbaik.'
+  - q: Bagaimana perlakuan pemulihan NRV?
+    a: 'Jika keadaan yang menyebabkan penurunan **tidak ada lagi** atau NRV naik karena perubahan keadaan ekonomi, penurunan **dibalik**, tetapi **maksimal sebesar penurunan semula** (nilai tercatat baru tidak boleh melebihi biaya). Pemulihan mengurangi beban persediaan (HPP) periode terjadinya.'
+  - q: Rumus metode laba kotor untuk menaksir persediaan?
+    a: 'Barang tersedia untuk dijual − (penjualan neto × (1 − % laba kotor atas penjualan)). Jika margin diketahui sebagai **markup atas biaya**, ubah dulu: % laba kotor = markup ÷ (1 + markup). Contoh: markup 50% atas biaya = laba kotor 33,3% atas penjualan.'
+  - q: Kapan metode laba kotor boleh dan tidak boleh dipakai?
+    a: '**Boleh** untuk laporan interim, klaim asuransi atas kebakaran atau banjir, anggaran, dan prosedur analitis audit. **Tidak cukup** untuk laporan keuangan tahunan, yang memerlukan perhitungan fisik atau catatan perpetual yang andal.'
+  - q: 'Barang dijual FOB destination, masih dalam perjalanan pada tanggal neraca: milik siapa?'
+    a: 'Masih milik **penjual**, karena pengendalian beralih saat barang tiba di tempat pembeli. Penjual memasukkannya ke persediaan dan belum mengakui pendapatan. Pada FOB shipping point, barang sudah milik **pembeli** sejak diserahkan ke pengangkut.'
+  - q: Siapa yang mencatat barang konsinyasi sebagai persediaan?
+    a: '**Pengamanat** (*consignor*, pemilik barang), bukan **komisioner** (*consignee*) yang menjual atas nama pengamanat. Komisioner tidak memperoleh pengendalian, sehingga barang titipan **dikeluarkan** dari hasil hitung fisiknya.'
+  - q: Jika persediaan akhir tahun 1 dicatat terlalu tinggi Rp10 juta, apa dampaknya?
+    a: 'Tahun 1: HPP **terlalu rendah** 10, laba **terlalu tinggi** 10, ekuitas akhir terlalu tinggi 10. Tahun 2: persediaan awal terlalu tinggi, sehingga HPP **terlalu tinggi** 10 dan laba **terlalu rendah** 10. Pada akhir tahun 2 saldo laba **sudah benar** (kesalahan berbalik sendiri), tetapi laba kedua tahun tetap salah saji.'
+feynman: Jelaskan kepada pemilik toko kenapa mesin espresso model lama di gudangnya harus "dibukukan rugi" sekarang walaupun belum dijual, dan kenapa ia tetap tidak boleh menaikkan nilainya di atas harga beli walaupun mesin itu kelak menjadi barang antik yang dicari kolektor.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **NRV** dan penulisan turun persediaan per pos, termasuk pengecualian untuk **bahan baku**.
+- Mencatat **penurunan nilai dan pemulihannya**, serta menjelaskan perbedaan perlakuan pajaknya.
+- Menaksir persediaan dengan **metode laba kotor** dan **metode eceran**.
+- Mengenali **komitmen pembelian** yang berpotensi memberatkan.
+- Menentukan barang yang masuk persediaan pada **pisah batas** (FOB, konsinyasi, *bill-and-hold*) dan menganalisis **dampak kesalahan persediaan** pada dua periode.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Harga biji kopi hijau di pasar dunia turun 15%, tetapi kopi sangrai yang dibuat dari biji itu masih laku dengan margin 40%. Haruskah biji kopi di gudang diturunkan nilainya?
+2. Gudang terendam banjir dan seluruh kartu persediaan rusak. Bagaimana perusahaan menghitung nilai barang yang hilang untuk klaim asuransi?
+3. Truk berisi kopi sangrai berangkat dari gudang 30 Desember dan tiba di pelanggan 2 Januari. Kopi itu ikut persediaan siapa pada 31 Desember?
+</Callout>
+
+## 📜 Asal-usul: dari "cost or market" ke nilai realisasi neto
+
+Aturan bahwa persediaan tidak boleh disajikan lebih tinggi dari nilai yang bisa dipulihkan sudah lama dikenal dalam praktik dagang Eropa. Para pedagang dan bankir abad ke-19 menilai persediaan secara konservatif: jika harga pasar turun di bawah harga beli, kerugian diakui segera; jika naik, keuntungan menunggu sampai barang terjual.
+
+Di Amerika Serikat, praktik itu dibakukan dalam **ARB 43** (**1953**) sebagai *lower of cost or market* (LCM). Masalahnya, "market" didefinisikan rumit: biaya penggantian, tetapi dibatasi oleh plafon (NRV) dan lantai (NRV dikurangi margin normal). Mahasiswa akuntansi Amerika selama puluhan tahun menghafal aturan "ceiling and floor" ini.
+
+**IAS 2** (**1975**) memilih jalan yang lebih sederhana dan lebih logis: batasnya adalah **nilai realisasi neto**, yaitu berapa yang benar-benar bisa diperoleh dari menjual barang itu. Revisi **2003** menegaskan bahwa penurunan nilai harus **dibalik** jika keadaannya pulih. US GAAP akhirnya mendekati IFRS melalui **ASU 2015-11**, yang mengganti LCM dengan *lower of cost and NRV* untuk persediaan yang memakai FIFO atau rata-rata (LCM lama tetap berlaku untuk LIFO dan metode eceran). Sampai hari ini US GAAP **melarang** pemulihan penurunan nilai persediaan; IFRS **mewajibkannya**.
+
+Pada **2021**, Komite Interpretasi IFRS menjawab pertanyaan yang tampak sepele tetapi berdampak besar: apakah "biaya yang diperlukan untuk menjual" hanya biaya **inkremental** (misalnya komisi penjualan), atau juga biaya lain seperti alokasi biaya gudang distribusi? Jawabannya: entitas memakai pertimbangan, dan biaya itu **tidak terbatas** pada biaya inkremental. Akibatnya, NRV bisa lebih rendah dari yang selama ini dihitung sebagian perusahaan.
+
+## Nilai realisasi neto
+
+> **NRV** = taksiran harga jual dalam kegiatan usaha normal − taksiran biaya penyelesaian − taksiran biaya yang diperlukan untuk penjualan.
+
+Persediaan diukur pada **nilai terendah antara biaya dan NRV**. Penyebab umum NRV turun di bawah biaya:
+
+- Barang **rusak**, **usang**, atau mendekati **kedaluwarsa**.
+- **Harga jual turun**, misalnya karena kelebihan pasokan di pasar atau model baru dari pesaing.
+- **Biaya penyelesaian atau penjualan naik**, misalnya ongkos kirim melonjak.
+
+NRV adalah nilai **khusus entitas**, bukan nilai wajar. Nilai wajar mencerminkan harga di pasar utama antara pelaku pasar; NRV mencerminkan berapa yang bisa diperoleh **entitas ini** dari menjual barang ini dalam kegiatan usahanya. Taksiran NRV memakai bukti paling andal yang tersedia saat estimasi dibuat, termasuk **peristiwa setelah periode pelaporan** yang mengonfirmasi kondisi pada akhir periode (misalnya barang terjual di bawah biaya pada Januari).
+
+### Per pos, bukan total
+
+Penurunan nilai dihitung **per pos**. Pos-pos boleh dikelompokkan jika sejenis: lini produk yang sama, tujuan atau penggunaan akhir yang serupa, diproduksi dan dipasarkan di wilayah geografis yang sama, dan secara praktis tidak dapat dievaluasi terpisah. Mengelompokkan per klasifikasi besar ("seluruh barang jadi") **tidak diizinkan**, karena margin barang laris akan menutupi kerugian barang yang tidak laku.
+
+### Pengecualian bahan baku
+
+Bahan baku dan perlengkapan yang dipakai dalam produksi **tidak diturunkan** di bawah biaya jika barang jadi yang menggunakannya diperkirakan dijual **pada atau di atas biaya**. Logikanya: nilai biji kopi bagi pabrik roasting dipulihkan lewat penjualan kopi sangrai, bukan lewat penjualan biji mentah. Jawaban "Tebak dulu" nomor 1: **tidak perlu**, selama kopi sangrai masih menghasilkan margin. Jika barang jadi diperkirakan dijual di bawah biaya, bahan baku diturunkan, dan **biaya penggantian** bahan baku bisa menjadi ukuran NRV terbaik.
+
+## Contoh: PT Kopi Senja Nusantara, 31 Desember 2027
+
+Dalam Rp juta:
+
+| Pos | Biaya | Taksiran harga jual | Biaya penyelesaian & penjualan | NRV | Nilai tercatat | Penurunan |
+|---|---|---|---|---|---|---|
+| Biji kopi hijau (bahan baku), biaya penggantian 380 | 420 | n/a | n/a | lihat catatan | **420** | 0 |
+| Kopi sangrai kemasan (barang jadi) | 260 | 410 | 30 | 380 | 260 | 0 |
+| Kopi sangrai kedaluwarsa Maret 2028 | 45 | 30 | 4 | 26 | **26** | **19** |
+| Mesin espresso model lama (barang dagangan) | 300 | 260 | 20 | 240 | **240** | **60** |
+| Grinder | 120 | 170 | 10 | 160 | 120 | 0 |
+| **Total** | **1.145** | | | | **1.066** | **79** |
+
+**Catatan:** biji kopi hijau tidak diturunkan walaupun biaya penggantiannya 380 di bawah biaya 420, karena kopi sangrai kemasan yang memakainya masih dijual dengan NRV 380 jauh di atas biaya 260.
+
+Jika dihitung per total, NRV seluruh persediaan jauh di atas 1.145 dan tidak ada penurunan. Itulah kenapa penghitungan **per pos** penting: kerugian 79 akan "tersembunyi" di balik margin kopi sangrai.
+
+**Jurnal 31 Desember 2027** (metode cadangan):
+
+<Jurnal
+  date="31 Des 2027"
+  title="Penurunan nilai persediaan ke NRV (Rp juta)"
+  rows={[
+    ['Beban pokok penjualan: penurunan nilai persediaan', 79, 0],
+    ['Cadangan penurunan nilai persediaan', 0, 79],
+  ]}
+  note="Cadangan adalah akun kontra persediaan. Sebagian entitas langsung mengkredit akun persediaan (metode langsung). Penurunan biasanya disajikan dalam HPP; jika material, jumlahnya diungkapkan."
+/>
+
+### Pemulihan pada 2028
+
+Selama 2028, separuh mesin espresso model lama terjual. Sisa mesin berbiaya **150**, dengan cadangan **30** (nilai tercatat 120). Pada 31 Desember 2028, gaya "retro" sedang tren dan NRV sisa mesin naik menjadi **140**.
+
+- Cadangan yang dibutuhkan = 150 − 140 = **10**.
+- Cadangan yang ada = 30 → **dibalik 20**.
+
+Jika NRV naik menjadi 175, pemulihan tetap **maksimal 30**, sehingga nilai tercatat kembali ke biaya 150. Persediaan **tidak pernah** disajikan di atas biaya. Inilah jawaban pertanyaan Feynman: barang yang kelak menjadi barang antik tetap tidak boleh dinilai di atas harga belinya sampai benar-benar terjual.
+
+<Jurnal
+  date="31 Des 2028"
+  title="Pemulihan penurunan nilai persediaan (Rp juta)"
+  rows={[
+    ['Cadangan penurunan nilai persediaan', 20, 0],
+    ['Beban pokok penjualan: pemulihan penurunan nilai', 0, 20],
+  ]}
+  note="Pemulihan mengurangi beban persediaan pada periode terjadinya, dan diungkapkan beserta keadaan yang menyebabkannya."
+/>
+
+<Recall q="Bagaimana dengan cadangan 30 untuk separuh mesin yang sudah terjual selama 2028?">
+Saat mesin terjual, biaya dan cadangannya **dikeluarkan bersama-sama**. Dalam sistem perpetual, HPP mencatat nilai tercatat neto mesin yang terjual (150 − 30 = 120), sehingga laba penjualan dihitung terhadap NRV yang sudah diturunkan. Cadangan yang tersisa 30 hanya untuk mesin yang belum terjual.
+</Recall>
+
+### Pajak: beda waktu
+
+UU PPh menilai persediaan pada **harga perolehan** (Pasal 10 ayat 6). Penurunan nilai ke NRV umumnya **tidak dapat dikurangkan** secara fiskal sampai kerugian benar-benar terealisasi, misalnya saat barang dijual rugi atau dimusnahkan dengan prosedur dan berita acara yang memenuhi ketentuan. Dalam rekonsiliasi fiskal, penurunan 79 dikoreksi **positif** pada 2027, dan pemulihan dikoreksi negatif. Perbedaan ini menimbulkan **aset pajak tangguhan** (dibahas di Level 3, pajak penghasilan).
+
+## Komitmen pembelian
+
+Pada 1 Oktober 2027, PT Kopi Senja Nusantara menandatangani kontrak yang **tidak dapat dibatalkan** untuk membeli 50 ton biji kopi hijau pada Februari 2028 seharga Rp95.000/kg (Rp4.750 juta). Pada 31 Desember 2027 harga pasar turun menjadi Rp80.000/kg.
+
+- **Jika biji kopi itu akan disangrai dan dijual** sebagai kopi sangrai yang tetap menghasilkan laba, kontrak **tidak memberatkan**. Tidak ada kerugian yang diakui, sama seperti pengecualian bahan baku di atas. Kontrak cukup diungkapkan jika material.
+- **Jika biji kopi itu dibeli untuk dijual kembali** sebagai biji mentah dengan NRV Rp78.000/kg (setelah biaya penjualan), kontrak **memberatkan** (*onerous*): biaya yang tidak dapat dihindari melebihi manfaat ekonomi. Provisi diakui menurut PSAK 237 sebesar (95.000 − 78.000) × 50.000 kg = **Rp850 juta** (lihat [[liabilitas-provisi-dan-kontinjensi]]).
+
+Kontrak komoditas yang dapat **diselesaikan neto** dengan kas bisa menjadi **derivatif** menurut PSAK 109, kecuali kontrak itu dibuat untuk **kebutuhan sendiri** (*own use*) entitas: dibeli untuk dipakai dalam produksi, bukan diperdagangkan.
+
+## Mengestimasi persediaan
+
+### Metode laba kotor
+
+Jika hitung fisik tidak mungkin dilakukan, misalnya karena **banjir atau kebakaran**, atau tidak praktis, misalnya untuk **laporan bulanan**, persediaan ditaksir dari hubungan historis antara penjualan dan HPP.
+
+Pada **15 Februari 2028**, gudang PT Kopi Senja Nusantara di Cakung terendam banjir dan catatan persediaan rusak. Data dari buku besar dan rekening koran (Rp juta):
+
+| Keterangan | Jumlah |
+|---|---|
+| Persediaan 1 Januari 2028 | 600 |
+| Pembelian 1 Jan–15 Feb | 900 |
+| Ongkos angkut pembelian | 30 |
+| Retur pembelian | (20) |
+| **Barang tersedia untuk dijual** | **1.510** |
+| Penjualan | 1.400 |
+| Retur penjualan | (40) |
+| **Penjualan neto** | **1.360** |
+| Margin laba kotor historis (atas penjualan) | 35% |
+
+- Taksiran HPP = 1.360 × (1 − 35%) = 1.360 × 65% = **884**
+- Taksiran persediaan per 15 Februari = 1.510 − 884 = **626**
+- Barang yang selamat, dinilai pada NRV = **86**
+- **Kerugian banjir** = 626 − 86 = **540**
+
+Itulah jawaban "Tebak dulu" nomor 2. Rekonstruksi memakai data yang tidak ikut rusak: buku besar di sistem cloud, faktur pemasok, rekening koran, dan laporan penjualan kasir.
+
+**Jebakan markup.** Jika margin diketahui sebagai **markup atas biaya**, ubah dulu ke persentase atas penjualan: laba kotor atas penjualan = markup ÷ (1 + markup). Markup 50% atas biaya → laba kotor 33,3% atas penjualan, bukan 50%.
+
+Metode laba kotor **tidak cukup** untuk laporan tahunan. Kelemahannya: margin historis mungkin tidak mewakili periode berjalan (bauran produk, diskon, kenaikan harga), dan metode ini berasumsi tidak ada pencurian atau kerusakan tidak normal. Justru karena itu, auditor memakainya sebagai **prosedur analitis**: jika persediaan hasil hitung jauh di bawah taksiran laba kotor, mungkin ada kehilangan atau kecurangan.
+
+### Metode eceran
+
+Toko dengan ribuan SKU (pakaian, swalayan, toko buku) mencatat barangnya pada **harga jual**, lalu mengonversi persediaan akhir ke biaya dengan **rasio biaya terhadap harga eceran**. PSAK 202 mengizinkan metode ini jika hasilnya **mendekati biaya**, dan persentase yang dipakai harus memperhitungkan barang yang sudah diturunkan harganya (*markdown*). Dalam praktik, rasio dihitung **per departemen** dengan margin serupa.
+
+Data gerai ritel merchandise PT Kopi Senja Nusantara, kuartal IV 2027 (Rp juta):
+
+| | Biaya | Eceran |
+|---|---|---|
+| Persediaan awal | 80 | 130 |
+| Pembelian | 520 | 810 |
+| Ongkos angkut pembelian | 12 | n/a |
+| Retur pembelian | (16) | (25) |
+| Kenaikan harga (*markup*) neto: 40 − 10 pembatalan | n/a | 30 |
+| **Tersedia sebelum markdown** | **596** | **945** |
+| Penurunan harga (*markdown*) neto: 35 − 5 pembatalan | n/a | (30) |
+| **Tersedia setelah markdown** | **596** | **915** |
+| Penjualan neto | | (720) |
+| Kerusakan dan susut normal | | (15) |
+| **Persediaan akhir pada harga eceran** | | **180** |
+
+| Varian | Rasio biaya | Persediaan akhir pada biaya |
+|---|---|---|
+| **Rata-rata biaya** (markdown masuk penyebut) | 596 ÷ 915 = 65,14% | 180 × 65,14% = **117,25** |
+| **Konvensional** (markdown tidak masuk penyebut) | 596 ÷ 945 = 63,07% | 180 × 63,07% = **113,52** |
+
+Varian **konvensional** menghasilkan rasio lebih rendah, sehingga persediaan lebih kecil. Ia dirancang untuk mendekati aturan LCM gaya Amerika, karena seakan-akan barang yang diturunkan harganya juga diturunkan nilainya. Entitas memilih varian sebagai **kebijakan akuntansi** dan memastikan hasilnya mendekati biaya, dengan penurunan ke NRV dilakukan terpisah jika perlu. Susut tidak normal (pencurian besar) dikeluarkan dan dibebankan tersendiri, tidak ikut rasio.
+
+## Pisah batas: barang milik siapa?
+
+Hitung fisik di gudang belum tentu sama dengan persediaan perusahaan. Yang menentukan adalah **pengendalian**, bukan lokasi fisik.
+
+| Situasi | Masuk persediaan siapa pada tanggal neraca? |
+|---|---|
+| Pembelian **FOB shipping point**, barang masih di jalan | **Pembeli** (sejak diserahkan ke pengangkut) |
+| Pembelian **FOB destination**, barang masih di jalan | **Penjual** |
+| Penjualan **FOB destination**, barang masih di jalan | **Penjual**: pendapatan belum diakui |
+| Barang **konsinyasi** di toko komisioner | **Pengamanat** (pemilik), bukan komisioner |
+| *Bill-and-hold*: sudah ditagih, pelanggan minta barang disimpan dulu | **Pembeli**, jika kriteria PSAK 115 terpenuhi: alasan substantif, barang dipisahkan dan teridentifikasi, siap dikirim, penjual tidak bisa memakainya untuk pelanggan lain. Jika tidak, tetap penjual |
+| Penjualan dengan **hak retur** | Barang keluar dari persediaan penjual; penjual mencatat **aset hak atas barang retur** sebesar taksiran barang yang akan kembali |
+| Barang yang **dijaminkan** ke bank | **Peminjam** (tetap milik peminjam; jaminan diungkapkan) |
+
+Dalam perdagangan internasional dipakai **Incoterms** (misalnya FOB, CIF, DAP), yang mengatur kapan risiko berpindah. Risiko berpindah adalah indikator penting, tetapi bukan satu-satunya: pengalihan **pengendalian** menurut PSAK 115 juga mempertimbangkan hak atas pembayaran, hak hukum, dan penerimaan oleh pelanggan. Jawaban "Tebak dulu" nomor 3: bergantung pada syarat pengiriman. Pada FOB destination, kopi itu masih persediaan PT Kopi Senja Nusantara pada 31 Desember.
+
+## Dampak kesalahan persediaan
+
+Persediaan akhir tahun ini adalah persediaan awal tahun depan, sehingga kesalahan persediaan **memengaruhi dua periode**. Contoh: persediaan 31 Desember 2027 dicatat **terlalu tinggi Rp50 juta** (abaikan pajak).
+
+| | 2027 | 2028 |
+|---|---|---|
+| Persediaan awal | benar | terlalu tinggi 50 |
+| Persediaan akhir | terlalu tinggi 50 | benar |
+| HPP | **terlalu rendah 50** | **terlalu tinggi 50** |
+| Laba | **terlalu tinggi 50** | **terlalu rendah 50** |
+| Saldo laba akhir | terlalu tinggi 50 | **benar** |
+
+Kesalahan ini disebut **berbalik sendiri** (*self-correcting*) setelah dua tahun, tetapi laba **kedua tahun** tetap salah saji, dan tren laba terdistorsi. Jika ditemukan setelah laporan 2027 terbit dan material, kesalahan dikoreksi **retrospektif** menurut PSAK 208 (lihat [[kebijakan-estimasi-dan-kesalahan]]).
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tim akuntansi** menyusun analisis **umur persediaan** (*aging*) setiap kuartal dan menetapkan cadangan barang usang berdasarkan umur, tanggal kedaluwarsa, dan penjualan setelah tanggal neraca.
+- **Auditor** mengamati **hitung fisik** (*stock opname*), menguji **pisah batas** dengan memeriksa dokumen pengiriman beberapa hari sebelum dan sesudah tanggal neraca, dan menguji NRV dengan membandingkan biaya terhadap harga jual setelah tanggal neraca.
+- **Bagian klaim** memakai metode laba kotor saat mengajukan klaim asuransi banjir atau kebakaran; perusahaan asuransi biasanya meminta bukti margin historis.
+- **Analis** waspada terhadap pemulihan penurunan nilai persediaan yang besar, karena menaikkan laba tanpa penjualan baru.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menghitung NRV per total persediaan**, sehingga kerugian pos tertentu tertutup laba pos lain.
+- **Menurunkan nilai bahan baku** hanya karena harga pasarnya turun, padahal barang jadi masih dijual di atas biaya.
+- **Memulihkan penurunan nilai melebihi biaya**.
+- **Memakai markup atas biaya** sebagai margin atas penjualan dalam metode laba kotor.
+- **Memasukkan barang titipan konsinyasi** ke hitung fisik komisioner, atau melupakan barang sendiri yang dititipkan di tempat lain.
+- **Mengakui pendapatan** atas barang yang dikirim FOB destination yang belum tiba.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Toko Perkakas Barista memiliki persediaan berikut pada 31 Desember (Rp juta). Hitung nilai persediaan dan penurunan nilai per pos. Lalu, tahun berikutnya, NRV timbangan digital (yang masih ada seluruhnya) naik menjadi 13. Berapa pemulihannya?
+
+| Pos | Biaya | Taksiran harga jual | Biaya untuk menjual |
+|---|---|---|---|
+| Kit pour-over | 18 | 25 | 2 |
+| Timbangan digital | 12 | 11 | 1,5 |
+| Kettle leher angsa | 30 | 34 | 5 |
+| Filter kertas (rusak sebagian) | 6 | 4 | 0,5 |
+
+<Toggle title="Pembahasan tingkat 1">
+| Pos | Biaya | NRV | Nilai tercatat | Penurunan |
+|---|---|---|---|---|
+| Kit pour-over | 18 | 23 | 18 | 0 |
+| Timbangan digital | 12 | 9,5 | 9,5 | 2,5 |
+| Kettle leher angsa | 30 | 29 | 29 | 1 |
+| Filter kertas | 6 | 3,5 | 3,5 | 2,5 |
+| **Total** | **66** | | **60** | **6** |
+
+Jurnal: beban pokok penjualan (penurunan nilai) 6, cadangan penurunan nilai persediaan 6.
+
+Tahun berikutnya NRV timbangan 13 di atas biaya 12, sehingga pemulihan dibatasi **2,5** (kembali ke biaya 12), bukan 3,5.
+</Toggle>
+
+**Tingkat 2.** Hasil hitung fisik gudang PT Kopi Senja Nusantara 31 Desember 2027 adalah **Rp2.340 juta** (pada biaya). Informasi tambahan:
+a. Biji kopi Rp120 juta dibeli FOB shipping point, dikirim pemasok 29 Desember, tiba 3 Januari. Tidak ikut dihitung.
+b. Barang Rp80 juta dibeli FOB destination, dikirim 30 Desember, tiba 4 Januari. Tidak ikut dihitung.
+c. Kopi sangrai berbiaya Rp60 juta dijual FOB destination, dikirim 30 Desember, tiba di pelanggan 2 Januari. Tidak ikut dihitung.
+d. Kopi titipan roaster lain (PT KSN sebagai komisioner) Rp45 juta ikut dihitung.
+e. Kopi milik PT KSN yang dititipkan di kafe mitra (konsinyasi) berbiaya Rp70 juta tidak ikut dihitung.
+f. Barang berbiaya Rp25 juta dijual FOB shipping point dan diserahkan ke ekspedisi 31 Desember. Tidak ikut dihitung.
+g. Barang rusak berbiaya Rp15 juta ikut dihitung pada biaya; NRV-nya Rp3 juta.
+
+Berapa persediaan yang benar?
+
+<Toggle title="Pembahasan tingkat 2">
+| | Rp juta |
+|---|---|
+| Hasil hitung fisik | 2.340 |
+| a. Milik PT KSN sejak diserahkan ke pengangkut | +120 |
+| b. Masih milik pemasok | 0 |
+| c. Masih milik PT KSN (pendapatan juga belum diakui) | +60 |
+| d. Bukan milik PT KSN | −45 |
+| e. Masih milik PT KSN sebagai pengamanat | +70 |
+| f. Sudah milik pembeli | 0 |
+| g. Turunkan ke NRV | −12 |
+| **Persediaan yang benar** | **2.533** |
+
+Untuk butir c, periksa juga apakah penjualan sudah dicatat pada Desember. Jika sudah, pendapatan dan piutangnya harus dibalik ke Januari.
+</Toggle>
+
+**Tingkat 3.** Gudang distributor Kopi Lereng terbakar pada 10 Mei 2028. Data 1 Januari–10 Mei (Rp juta): persediaan awal 420; pembelian 1.180; ongkos angkut pembelian 35; retur pembelian 15; penjualan 1.650; retur penjualan 50. Kopi Lereng menetapkan harga jual dengan **markup 60% atas biaya**. Barang yang selamat dapat dijual dengan NRV 40. Asuransi menanggung 80% kerugian persediaan.
+
+a. Hitung taksiran kerugian dan klaim asuransi, lalu buat jurnalnya.
+b. Staf baru menghitung dengan memakai 60% sebagai margin atas penjualan. Berapa salahnya?
+c. Margin aktual tahun lalu ternyata hanya 36% atas penjualan karena diskon besar. Bagaimana pengaruhnya, dan apa yang akan dipertanyakan perusahaan asuransi?
+
+<Toggle title="Pembahasan tingkat 3">
+**a.** Laba kotor atas penjualan = 60 ÷ 160 = **37,5%**.
+
+- Barang tersedia = 420 + 1.180 + 35 − 15 = **1.620**
+- Penjualan neto = 1.650 − 50 = **1.600**
+- Taksiran HPP = 1.600 × 62,5% = **1.000**
+- Taksiran persediaan 10 Mei = 1.620 − 1.000 = **620**
+- Kerugian persediaan = 620 − 40 = **580**
+- Klaim asuransi = 80% × 580 = **464**; kerugian yang ditanggung sendiri **116**
+
+<Jurnal
+  date="10 Mei 2028"
+  title="Kebakaran gudang (Rp juta)"
+  rows={[
+    ['Piutang klaim asuransi', 464, 0],
+    ['Persediaan barang selamat (pada NRV)', 40, 0],
+    ['Kerugian kebakaran', 116, 0],
+    ['Persediaan', 0, 620],
+  ]}
+  note="Piutang klaim diakui jika penggantian dari asuransi hampir pasti diterima (PSAK 237). Jika klaim masih diperdebatkan, cukup diungkapkan sebagai aset kontinjensi."
+/>
+
+**b.** Dengan margin 60% atas penjualan, HPP = 1.600 × 40% = 640 dan persediaan = 980. Kerugian = 940, klaim = 752. Klaim **lebih besar Rp288 juta** dari seharusnya, dan pasti ditolak penilai kerugian asuransi.
+
+**c.** Dengan margin 36%: HPP = 1.600 × 64% = 1.024; persediaan = 596; kerugian = 556; klaim = 444,8. Setiap selisih 1 poin margin mengubah taksiran persediaan sebesar 16. Perusahaan asuransi akan meminta **bukti margin aktual periode berjalan** (laporan penjualan per produk, daftar diskon, faktur pembelian terbaru), bukan sekadar kebijakan markup di atas kertas, dan akan menanyakan apakah ada kehilangan sebelum kebakaran yang ikut "terbakar" dalam angka taksiran.
+</Toggle>
+
+## Benang merah
+
+Dengan kas, piutang, dan persediaan, kita sudah menuntaskan aset lancar utama. Sekarang kita beralih ke aset yang dipakai bertahun-tahun: mesin roasting, gedung, kendaraan. Apa saja yang boleh menjadi biaya perolehannya, dan bagaimana jika aset dibangun sendiri atau dibeli dengan cicilan? Lanjutkan ke [[aset-tetap-dan-biaya-perolehan]].

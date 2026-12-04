@@ -1,0 +1,274 @@
+---
+title: "Persediaan: Biaya & Rumus Biaya (FIFO, Rata-rata)"
+icon: 📦
+subject: akuntansi
+module: akt-2
+order: 4
+part: a
+summary: "Biaya apa yang masuk ke persediaan menurut PSAK 202 (biaya pembelian, konversi, dan biaya lain), termasuk alokasi overhead tetap pada kapasitas normal. Lalu tiga rumus biaya yang diizinkan, yaitu identifikasi khusus, FIFO, dan rata-rata tertimbang (periodik dan bergerak), dikerjakan lengkap pada satu bulan transaksi biji kopi. Dibahas juga kenapa LIFO dilarang, cara membaca cadangan LIFO di laporan perusahaan Amerika, dampak pajak, dan pilihan kebijakan."
+tags: [menengah, persediaan, PSAK 202, IAS 2, FIFO, rata-rata tertimbang, LIFO, biaya konversi, overhead, kartu persediaan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1939, label: 'AS mengizinkan LIFO untuk pajak dengan syarat konformitas: perusahaan yang memakai LIFO untuk pajak wajib memakainya di laporan keuangan' }
+  - { year: 1975, label: 'IAS 2 pertama diterbitkan; LIFO masih diizinkan sebagai alternatif' }
+  - { year: 2003, label: 'IAS 2 direvisi: LIFO dilarang (berlaku 2005)' }
+  - { year: 2008, label: 'PSAK 14 revisi di Indonesia menghapus LIFO (berlaku 2009)' }
+  - { year: 2024, label: 'PSAK 14 dinomori ulang menjadi PSAK 202' }
+sources:
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab inventories: cost basis.' }
+  - { title: 'UU No. 7 Tahun 1983 tentang Pajak Penghasilan s.t.d.t.d. UU HPP, Pasal 10 ayat (6)', author: 'Republik Indonesia', note: 'Persediaan dinilai dengan harga perolehan memakai rata-rata atau FIFO.' }
+  - { title: 'Financial Statement Analysis', author: 'K.R. Subramanyam', note: 'Penyesuaian LIFO ke FIFO dengan cadangan LIFO.' }
+  - { title: 'PSAK 241 / IAS 41: Agrikultur', author: 'DSAK IAI / IASB', note: 'Produk agrikultur pada titik panen.' }
+cards:
+  - q: Sebutkan tiga kelompok biaya persediaan menurut PSAK 202.
+    a: '**Biaya pembelian** (harga beli, bea masuk dan pajak yang tidak dapat dikreditkan, biaya angkut dan penanganan, dikurangi diskon dan potongan), **biaya konversi** (tenaga kerja langsung dan alokasi overhead produksi tetap serta variabel), dan **biaya lain** yang terjadi untuk membawa persediaan ke lokasi dan kondisi sekarang.'
+  - q: Bagaimana overhead produksi tetap dialokasikan ke persediaan?
+    a: 'Berdasarkan **kapasitas normal** fasilitas produksi. Jika produksi aktual di bawah normal, overhead **tidak teralokasi** diakui sebagai **beban** periode itu, tidak ditimbun di persediaan. Jika produksi luar biasa tinggi, tarif per unit diturunkan agar persediaan tidak diukur di atas biaya.'
+  - q: Rumus biaya apa saja yang diizinkan PSAK 202?
+    a: '**Identifikasi khusus** (wajib untuk barang yang tidak dapat saling menggantikan atau diproduksi untuk proyek tertentu), **FIFO**, dan **rata-rata tertimbang**. **LIFO dilarang.** Rumus yang sama dipakai untuk persediaan dengan sifat dan kegunaan serupa.'
+  - q: Saat harga naik, rumus mana yang menghasilkan laba kotor tertinggi dan persediaan akhir tertinggi?
+    a: '**FIFO**: HPP memakai harga lama yang lebih murah, sehingga laba kotor lebih tinggi; persediaan akhir memakai harga terbaru, lebih mendekati biaya kini. Rata-rata di tengah. (LIFO, yang dilarang, menghasilkan sebaliknya.)'
+  - q: Apa beda rata-rata tertimbang periodik dan rata-rata bergerak?
+    a: '**Periodik**: satu tarif rata-rata dihitung di akhir periode = total biaya barang tersedia ÷ total unit tersedia. **Bergerak** (*moving average*, sistem perpetual): tarif rata-rata dihitung ulang **setiap kali ada pembelian**, dan setiap pengeluaran memakai tarif terakhir.'
+  - q: Kenapa IASB melarang LIFO?
+    a: 'Karena LIFO umumnya **tidak merepresentasikan arus fisik** barang secara tepat, membuat persediaan di neraca bisa bernilai harga puluhan tahun lalu, dan membuka peluang **manipulasi laba** lewat likuidasi lapisan LIFO lama. Daya tarik utamanya di AS adalah penghematan **pajak**, bukan kualitas informasi.'
+  - q: Apa itu cadangan LIFO dan bagaimana memakainya?
+    a: 'Selisih antara persediaan menurut FIFO (atau biaya kini) dan menurut LIFO, diungkapkan perusahaan AS pengguna LIFO. **Persediaan FIFO = persediaan LIFO + cadangan LIFO**; **HPP FIFO = HPP LIFO − kenaikan cadangan LIFO**. Dipakai analis untuk membandingkan perusahaan AS dengan perusahaan IFRS.'
+feynman: Jelaskan kepada pemilik gudang biji kopi kenapa laba kotornya bulan ini bisa berbeda puluhan juta rupiah hanya karena ia memilih FIFO atau rata-rata, padahal jumlah kilogram yang terjual dan harga jualnya sama persis.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan **biaya persediaan** menurut PSAK 202, termasuk biaya konversi dan **alokasi overhead tetap pada kapasitas normal**.
+- Menerapkan **identifikasi khusus, FIFO, rata-rata tertimbang periodik, dan rata-rata bergerak**, dalam sistem periodik maupun perpetual.
+- Membandingkan dampak setiap rumus pada **HPP, laba, pajak, dan neraca**.
+- Menjelaskan kenapa **LIFO dilarang**, dan menyesuaikan laporan perusahaan pengguna LIFO dengan **cadangan LIFO**.
+- Memahami aturan **konsistensi** dan aspek **pajak** dalam memilih rumus biaya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Gudang menyimpan biji kopi dari tiga kali pembelian dengan harga berbeda, tercampur dalam satu silo. Saat sebagian dijual, harga beli yang mana yang menjadi HPP?
+2. Pabrik roasting tahun ini hanya berproduksi 60% kapasitas karena mesin rusak dua bulan. Apakah overhead tetap seluruhnya dibebankan ke kopi yang diproduksi?
+3. Kenapa perusahaan Amerika boleh memakai LIFO, sedangkan perusahaan Indonesia tidak?
+</Callout>
+
+## 📜 Asal-usul: LIFO, pajak, dan perpisahan dua dunia
+
+Pada 1930-an, perusahaan minyak dan logam di Amerika menghadapi masalah: harga bahan baku mereka naik-turun liar. Dengan FIFO, saat harga naik, laba "melonjak" karena barang murah yang dibeli dulu dijual dengan harga baru, padahal perusahaan harus membeli ulang persediaan dengan harga mahal. Laba itu terasa semu, tetapi tetap dipajaki.
+
+Mereka melobi metode **LIFO** (*last in, first out*): barang yang terakhir dibeli dianggap yang pertama dijual, sehingga HPP mendekati harga kini dan laba "semu" hilang. Kongres mengizinkan LIFO untuk pajak dalam *Revenue Act* **1939**, dengan satu syarat penting: **konformitas LIFO**. Perusahaan yang memakai LIFO untuk pajak juga **wajib** memakainya di laporan keuangan untuk pemegang saham. Syarat itu membuat LIFO menyebar luas di laporan keuangan Amerika, dan bertahan sampai hari ini karena menghemat pajak miliaran dolar saat inflasi.
+
+Di luar Amerika, LIFO tidak pernah populer. Ketika IASB merevisi **IAS 2** pada **2003**, LIFO **dilarang** (berlaku 2005). Alasannya: LIFO jarang mencerminkan arus fisik barang, membuat persediaan di neraca bisa bernilai harga puluhan tahun lalu, dan memungkinkan manajemen "mengatur" laba dengan sengaja menjual persediaan lapisan lama. Indonesia mengikuti: **PSAK 14** revisi 2008 menghapus LIFO mulai **2009**. UU Pajak Penghasilan Indonesia sejak awal hanya mengizinkan **rata-rata** atau **FIFO** (Pasal 10 ayat 6).
+
+Inilah salah satu perbedaan paling terkenal antara IFRS dan US GAAP, dan jawaban "Tebak dulu" nomor 3: di AS, LIFO masih diizinkan US GAAP dan sistem pajaknya; di negara pengguna IFRS, termasuk Indonesia, tidak.
+
+## Biaya persediaan menurut PSAK 202
+
+Di [[perusahaan-dagang]] kita sudah melihat biaya pembelian. PSAK 202 merumuskan biaya persediaan secara lengkap:
+
+| Komponen | Isi | Catatan |
+|---|---|---|
+| **Biaya pembelian** | Harga beli, bea masuk, pajak yang **tidak dapat dikreditkan**, biaya angkut, penanganan, dan biaya lain yang langsung terkait | Dikurangi diskon dagang, rabat, dan potongan. PPN masukan yang dapat dikreditkan **bukan** biaya persediaan |
+| **Biaya konversi** | Biaya yang terkait langsung dengan unit produksi (tenaga kerja langsung) dan **alokasi sistematis overhead produksi** tetap dan variabel | Hanya untuk perusahaan manufaktur |
+| **Biaya lain** | Biaya yang terjadi untuk membawa persediaan ke **lokasi dan kondisi sekarang** | Misalnya biaya desain produk untuk pelanggan tertentu |
+
+**Yang dikecualikan** dan langsung dibebankan:
+- Pemborosan bahan, tenaga kerja, atau biaya produksi lain dalam jumlah **tidak normal**.
+- Biaya **penyimpanan**, kecuali diperlukan dalam proses produksi sebelum tahap berikutnya (misalnya biji kopi hijau yang harus diistirahatkan sebelum disangrai, atau anggur yang harus dimatangkan).
+- Overhead **administrasi** yang tidak berkontribusi membawa persediaan ke lokasi dan kondisinya.
+- Biaya **penjualan**.
+
+### Overhead tetap dan kapasitas normal
+
+**Overhead produksi tetap** (penyusutan pabrik, sewa gedung pabrik, gaji supervisor produksi) tidak berubah walaupun produksi naik-turun. PSAK 202 mewajibkan alokasinya berdasarkan **kapasitas normal**, yaitu produksi rata-rata yang diharapkan dalam kondisi normal selama beberapa periode.
+
+Contoh: pabrik roasting PT Kopi Senja Nusantara memiliki overhead tetap **Rp1.200 juta** setahun, dengan kapasitas normal **400 ton**. Tarif overhead tetap = 1.200 ÷ 400 = **Rp3 juta per ton** (Rp3.000 per kg).
+
+| Skenario | Produksi | Overhead dialokasikan ke persediaan | Overhead dibebankan langsung |
+|---|---|---|---|
+| Normal | 400 ton | 400 × 3 = 1.200 | 0 |
+| Mesin rusak 2 bulan | 240 ton | 240 × 3 = **720** | **480** (overhead tidak teralokasi) |
+| Produksi luar biasa tinggi | 480 ton | Tarif diturunkan menjadi 1.200 ÷ 480 = 2,5 → **1.200** | 0 |
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Jika seluruh Rp1.200 juta dibebankan ke 240 ton, biaya per kg kopi naik dari Rp3.000 menjadi Rp5.000 hanya karena mesin rusak, dan **inefisiensi itu tersimpan di neraca** sebagai persediaan. PSAK 202 memaksa inefisiensi diakui sebagai beban **saat terjadi**. Teknik alokasi overhead lebih rinci dibahas di akuntansi biaya (Level 3).
+
+**Teknik pengukuran** seperti **biaya standar** (untuk manufaktur) dan **metode eceran** (untuk ritel dengan ribuan SKU) boleh dipakai jika hasilnya mendekati biaya. Metode eceran dibahas di [[persediaan-nrv-dan-estimasi]].
+
+> 💡 **Kopi dari kebun sendiri.** Jika PT Kopi Senja Nusantara kelak memiliki kebun, buah kopi yang dipanen adalah **produk agrikultur**. Menurut **PSAK 241**, produk agrikultur diukur pada **nilai wajar dikurangi biaya untuk menjual pada titik panen**, dan nilai itu menjadi "biaya" persediaan sejak saat itu, lalu PSAK 202 berlaku.
+
+## Rumus biaya: barang yang tercampur
+
+Jika harga beli berubah-ubah, perusahaan harus memutuskan biaya mana yang dialokasikan ke barang yang terjual dan mana yang tersisa. PSAK 202 mengizinkan tiga rumus:
+
+| Rumus | Kapan dipakai | Asumsi |
+|---|---|---|
+| **Identifikasi khusus** | **Wajib** untuk barang yang **tidak dapat saling menggantikan** dan barang yang diproduksi untuk proyek tertentu | Setiap unit dilacak biaya aktualnya: mobil, perhiasan, mesin espresso bernomor seri, properti |
+| **FIFO** (*first in, first out*) | Barang yang dapat saling menggantikan | Barang yang pertama dibeli atau diproduksi dijual lebih dulu; persediaan akhir berisi pembelian terakhir |
+| **Rata-rata tertimbang** | Barang yang dapat saling menggantikan | Biaya per unit adalah rata-rata tertimbang biaya barang awal dan yang dibeli selama periode (periodik) atau sejak pembelian terakhir (bergerak) |
+
+Rumus biaya **tidak harus** sama dengan arus fisik barang. Rumus adalah **asumsi arus biaya**. Untuk biji kopi yang tercampur dalam silo ("Tebak dulu" nomor 1), arus fisik tidak bisa dilacak sama sekali, sehingga dipilih FIFO atau rata-rata.
+
+Entitas harus memakai **rumus yang sama** untuk semua persediaan dengan **sifat dan kegunaan yang serupa**. Persediaan dengan sifat atau kegunaan berbeda boleh memakai rumus berbeda, misalnya biji kopi memakai rata-rata, mesin espresso memakai identifikasi khusus. Perbedaan **lokasi geografis** atau aturan pajak saja tidak membenarkan rumus yang berbeda.
+
+## Contoh lengkap: biji kopi Arabika Gayo, Januari 2028
+
+Data persediaan biji kopi hijau Arabika Gayo di gudang PT Kopi Senja Nusantara:
+
+| Tgl | Transaksi | Kg | Harga/kg (Rp) | Jumlah (Rp juta) |
+|---|---|---|---|---|
+| 1 Jan | Saldo awal | 1.000 | 100.000 | 100 |
+| 5 Jan | Pembelian | 2.000 | 110.000 | 220 |
+| 12 Jan | Penjualan ke roaster mitra | (1.800) | | |
+| 20 Jan | Pembelian | 1.500 | 120.000 | 180 |
+| 26 Jan | Penjualan ke roaster mitra | (1.700) | | |
+| | **Barang tersedia** | **4.500** | | **500** |
+| | **Terjual** | **3.500** | | |
+| | **Persediaan akhir** | **1.000** | | |
+
+Harga jual Rp180.000/kg, sehingga penjualan Januari = 3.500 × 180.000 = **Rp630 juta**.
+
+### 1 · FIFO
+
+**Periodik**: persediaan akhir 1.000 kg berasal dari pembelian **terakhir** (20 Jan @120.000) = **Rp120 juta**. HPP = 500 − 120 = **Rp380 juta**.
+
+**Perpetual** (kartu persediaan):
+
+| Tgl | Masuk | Keluar | Saldo |
+|---|---|---|---|
+| 1 Jan | | | 1.000 @100 = 100 |
+| 5 Jan | 2.000 @110 = 220 | | 1.000 @100 + 2.000 @110 = 320 |
+| 12 Jan | | 1.000 @100 + 800 @110 = **188** | 1.200 @110 = 132 |
+| 20 Jan | 1.500 @120 = 180 | | 1.200 @110 + 1.500 @120 = 312 |
+| 26 Jan | | 1.200 @110 + 500 @120 = **192** | 1.000 @120 = **120** |
+
+HPP = 188 + 192 = **Rp380 juta**, sama dengan periodik. Ini selalu terjadi pada FIFO: urutan "yang pertama masuk keluar duluan" tidak bergantung pada kapan dihitung.
+
+### 2 · Rata-rata tertimbang periodik
+
+Tarif rata-rata = 500.000.000 ÷ 4.500 kg = **Rp111.111/kg**.
+
+- Persediaan akhir = 1.000 × 111.111 = **Rp111,11 juta**
+- HPP = 3.500 × 111.111 = **Rp388,89 juta**
+
+### 3 · Rata-rata bergerak (perpetual)
+
+| Tgl | Masuk | Keluar | Saldo kg | Saldo Rp juta | Rata-rata/kg |
+|---|---|---|---|---|---|
+| 1 Jan | | | 1.000 | 100,000 | 100.000 |
+| 5 Jan | 2.000 @110.000 = 220 | | 3.000 | 320,000 | **106.667** |
+| 12 Jan | | 1.800 × 106.667 = **192,000** | 1.200 | 128,000 | 106.667 |
+| 20 Jan | 1.500 @120.000 = 180 | | 2.700 | 308,000 | **114.074** |
+| 26 Jan | | 1.700 × 114.074 = **193,926** | 1.000 | **114,074** | 114.074 |
+
+HPP = 192,000 + 193,926 = **Rp385,926 juta**. Hasil rata-rata bergerak **berbeda** dengan rata-rata periodik, karena penjualan 12 Januari memakai rata-rata sebelum pembelian 20 Januari yang lebih mahal.
+
+### 4 · LIFO (hanya pembanding, dilarang PSAK)
+
+Periodik: persediaan akhir 1.000 kg dari lapisan **tertua** (@100.000) = Rp100 juta; HPP = **Rp400 juta**.
+
+### Perbandingan
+
+| Rumus | HPP | Laba kotor | Margin | Persediaan akhir |
+|---|---|---|---|---|
+| FIFO | 380,00 | **250,00** | 39,7% | **120,00** |
+| Rata-rata bergerak | 385,93 | 244,07 | 38,7% | 114,07 |
+| Rata-rata periodik | 388,89 | 241,11 | 38,3% | 111,11 |
+| LIFO (dilarang) | 400,00 | 230,00 | 36,5% | 100,00 |
+
+Saat **harga naik**:
+- **FIFO** menghasilkan laba tertinggi dan persediaan yang paling mendekati biaya kini (harga terakhir 120.000/kg).
+- **Rata-rata** meratakan fluktuasi harga.
+- Selisih laba FIFO dan rata-rata periodik ≈ Rp8,9 juta dalam **satu bulan untuk satu jenis barang**. Dengan tarif PPh badan 22%, pajaknya berbeda sekitar Rp2 juta. Dalam setahun dan ratusan SKU, selisihnya bisa material.
+
+Saat **harga turun**, urutannya terbalik: FIFO menghasilkan laba terendah.
+
+<Recall q="Total laba kotor sepanjang umur perusahaan (dari berdiri sampai seluruh persediaan habis terjual) dengan FIFO dan rata-rata: apakah berbeda?">
+**Tidak.** Rumus biaya hanya mengubah **kapan** biaya diakui sebagai HPP, bukan **berapa total** biayanya. Total HPP sepanjang umur sama dengan total biaya pembelian. Yang berbeda adalah alokasi antarperiode: laba per tahun, nilai persediaan di neraca, dan waktu pembayaran pajak.
+</Recall>
+
+## Pertimbangan memilih rumus biaya
+
+| Pertimbangan | FIFO | Rata-rata |
+|---|---|---|
+| Kesesuaian dengan arus fisik barang yang mudah rusak atau kedaluwarsa | Sering lebih sesuai | Cocok untuk barang curah yang tercampur |
+| Neraca | Persediaan mendekati biaya kini | Di antara harga lama dan baru |
+| Laba saat harga naik | Lebih tinggi | Lebih rata |
+| Pajak saat harga naik | Lebih tinggi | Lebih rendah |
+| Kemudahan di sistem | Perlu melacak lapisan biaya | Lebih sederhana, terutama rata-rata bergerak di ERP |
+| Diizinkan pajak Indonesia | ✅ | ✅ |
+
+Setelah dipilih, rumus biaya adalah **kebijakan akuntansi** yang harus diterapkan **konsisten**. Mengubahnya hanya boleh jika perubahan menghasilkan informasi yang lebih andal dan relevan, dan diterapkan **retrospektif** sesuai PSAK 208 (lihat [[kebijakan-estimasi-dan-kesalahan]]). Perubahan rumus untuk tujuan pajak juga memerlukan persetujuan Direktur Jenderal Pajak.
+
+## Membaca laporan perusahaan pengguna LIFO
+
+Saat membandingkan PT Kopi Senja Nusantara dengan pesaing yang terdaftar di bursa Amerika dan memakai LIFO, analis menyesuaikan angka pesaing ke FIFO memakai **cadangan LIFO** (*LIFO reserve*) yang diungkapkan di catatan:
+
+- **Persediaan FIFO** = Persediaan LIFO + Cadangan LIFO
+- **HPP FIFO** = HPP LIFO − (Cadangan LIFO akhir − Cadangan LIFO awal)
+
+Jika perusahaan LIFO menjual lebih banyak dari yang dibelinya, lapisan LIFO lama yang sangat murah ikut terjual (**likuidasi LIFO**), sehingga laba melonjak sesaat. Analis menganggap laba semacam ini berkualitas rendah.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **ERP** umumnya mendukung FIFO, rata-rata bergerak, dan biaya standar. Pilihan saat implementasi sangat menentukan; mengubahnya kemudian berarti migrasi data dan perubahan kebijakan akuntansi.
+- **Akuntan biaya** di pabrik menghitung tarif overhead berdasarkan kapasitas normal setiap tahun, memantau **overhead tidak teralokasi** dan **varians** biaya standar, dan menjelaskannya kepada manajemen.
+- **Auditor** menguji perhitungan biaya per unit (sampel kartu persediaan), memeriksa apakah biaya penyimpanan dan biaya administrasi tidak ikut dikapitalisasi, dan mengamati hitung fisik.
+- **Analis ekuitas** yang membandingkan perusahaan global (misalnya ritel atau migas) secara rutin melakukan penyesuaian LIFO ke FIFO.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Memasukkan biaya penyimpanan, administrasi, atau penjualan** ke biaya persediaan.
+- **Membebankan seluruh overhead tetap ke produksi yang rendah**, sehingga persediaan menyimpan inefisiensi.
+- **Menyangka rata-rata periodik sama dengan rata-rata bergerak.**
+- **Mengira rumus biaya harus mengikuti arus fisik barang.**
+- **Memakai rumus berbeda untuk barang serupa** hanya karena lokasinya berbeda.
+- **Menyebut LIFO sebagai pilihan yang sah** di bawah PSAK.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Toko Teh Lereng memiliki data teh hijau (dalam kg) bulan Maret: saldo awal 200 kg @Rp50.000; 8 Maret beli 300 kg @Rp56.000; 18 Maret beli 500 kg @Rp60.000. Terjual selama Maret 750 kg. Dengan **sistem periodik**, hitung persediaan akhir dan HPP menurut FIFO dan rata-rata tertimbang.
+
+<Toggle title="Pembahasan tingkat 1">
+Barang tersedia: 200 × 50.000 + 300 × 56.000 + 500 × 60.000 = 10.000.000 + 16.800.000 + 30.000.000 = **Rp56.800.000** untuk 1.000 kg. Persediaan akhir 250 kg.
+
+- **FIFO**: persediaan akhir 250 kg @60.000 = **Rp15.000.000**; HPP = **Rp41.800.000**.
+- **Rata-rata**: tarif 56.800 per kg; persediaan akhir 250 × 56.800 = **Rp14.200.000**; HPP = 750 × 56.800 = **Rp42.600.000**.
+</Toggle>
+
+**Tingkat 2.** Distributor Gula Aren Manis memakai **rata-rata bergerak**. Data April: 1 Apr saldo 400 kg @Rp20.000; 6 Apr beli 600 kg @Rp22.500; 10 Apr jual 700 kg; 14 Apr retur pembelian 50 kg dari pembelian 6 April (harga beli @22.500); 22 Apr beli 450 kg @Rp24.000; 28 Apr jual 500 kg. Susun kartu persediaan dan hitung HPP serta persediaan akhir.
+
+<Toggle title="Pembahasan tingkat 2">
+| Tgl | Keterangan | Kg | Rp | Rata-rata/kg |
+|---|---|---|---|---|
+| 1 Apr | Saldo | 400 | 8.000.000 | 20.000 |
+| 6 Apr | Beli 600 @22.500 (+13.500.000) | 1.000 | 21.500.000 | 21.500 |
+| 10 Apr | Jual 700 × 21.500 (−15.050.000) | 300 | 6.450.000 | 21.500 |
+| 14 Apr | Retur 50 @22.500 (−1.125.000) | 250 | 5.325.000 | 21.300 |
+| 22 Apr | Beli 450 @24.000 (+10.800.000) | 700 | 16.125.000 | 23.035,71 |
+| 28 Apr | Jual 500 × 23.035,71 (−11.517.857) | 200 | 4.607.143 | 23.035,71 |
+
+**HPP** = 15.050.000 + 11.517.857 = **Rp26.567.857**. **Persediaan akhir** = **Rp4.607.143** (200 kg).
+
+Retur pembelian dicatat sebesar **harga beli aslinya** (22.500), bukan rata-rata saat itu, karena barang dikembalikan ke pemasok dengan harga faktur. Akibatnya rata-rata sisa barang berubah (21.500 → 21.300).
+</Toggle>
+
+**Tingkat 3.** Kamu membandingkan PT Kopi Senja Nusantara (IFRS, FIFO) dengan Brew & Co., pesaing di AS yang memakai LIFO (dalam USD ribu). Brew & Co.: penjualan 7.000; HPP (LIFO) 5.000; persediaan LIFO awal 700 dan akhir 800; cadangan LIFO awal 150 dan akhir 210. Hitung margin laba kotor dan perputaran persediaan Brew & Co. versi LIFO dan versi FIFO. Kenapa penyesuaian ini penting?
+
+<Toggle title="Pembahasan tingkat 3">
+| | LIFO (dilaporkan) | FIFO (disesuaikan) |
+|---|---|---|
+| Persediaan awal | 700 | 700 + 150 = 850 |
+| Persediaan akhir | 800 | 800 + 210 = 1.010 |
+| HPP | 5.000 | 5.000 − (210 − 150) = 4.940 |
+| Laba kotor | 2.000 | 2.060 |
+| **Margin laba kotor** | **28,6%** | **29,4%** |
+| Rata-rata persediaan | 750 | 930 |
+| **Perputaran persediaan** | **6,7×** | **5,3×** |
+
+Tanpa penyesuaian, Brew & Co. tampak **lebih efisien** mengelola persediaan (perputaran 6,7× vs 5,3×) dan **marginnya lebih rendah**. Sebagian besar perbedaan itu hanya akibat LIFO, yang menilai persediaan dengan harga lama yang murah. Membandingkan rasio perusahaan yang memakai rumus biaya berbeda tanpa penyesuaian bisa menghasilkan kesimpulan yang salah tentang efisiensi dan profitabilitas.
+</Toggle>
+
+## Benang merah
+
+Biaya hanyalah setengah cerita. Bagaimana jika biji kopi di gudang terkena jamur, mesin espresso yang ditimbun sudah ketinggalan model, atau harga pasar anjlok di bawah harga beli? Persediaan tidak boleh disajikan melebihi jumlah yang bisa dipulihkan. Lanjutkan ke [[persediaan-nrv-dan-estimasi]].
