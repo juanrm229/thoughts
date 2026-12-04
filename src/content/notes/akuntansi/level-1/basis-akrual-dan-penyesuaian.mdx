@@ -31,6 +31,10 @@ cards:
     a: 'Beban **kurang saji** Rp600 ribu, sehingga laba **lebih saji** Rp600 ribu. Liabilitas (utang gaji) juga **kurang saji** Rp600 ribu, dan ekuitas lebih saji. Bulan berikutnya terjadi kebalikannya saat gaji dibayar dan seluruhnya dibebankan.'
   - q: Apa yang dimaksud prinsip pengaitan (matching)?
     a: 'Beban diakui **pada periode yang sama** dengan pendapatan yang dihasilkannya, atau saat manfaatnya dinikmati. Contoh: biaya bahan kopi diakui sebagai beban pada periode kopinya terjual; biaya mesin dialokasikan lewat penyusutan ke tahun-tahun pemakaiannya.'
+  - q: Lupa membuat penyesuaian utang gaji Rp2 juta. Apa dampaknya pada laporan?
+    a: 'Beban terlalu kecil → **laba terlalu besar** Rp2 juta → **modal terlalu besar**; **liabilitas terlalu kecil** Rp2 juta. Aset tidak terpengaruh.'
+  - q: Kenapa setiap jurnal penyesuaian (kecuali koreksi kas dari rekonsiliasi bank) tidak menyentuh akun Kas?
+    a: 'Karena penyesuaian mengalokasikan pendapatan dan beban ke periode yang tepat untuk transaksi yang **kasnya sudah atau belum berpindah**. Perpindahan kas sendiri dicatat saat terjadi. Penyesuaian selalu memasangkan satu akun **neraca** dengan satu akun **laba rugi**.'
 feynman: Jelaskan kepada pemilik warung kenapa "uang yang masuk bulan ini" belum tentu sama dengan "pendapatan bulan ini", dengan dua contoh dari usaha warung.
 ---
 
@@ -205,6 +209,71 @@ Beban **kurang saji** Rp400 ribu, sehingga **laba lebih saji** Rp400 ribu. Akumu
 - **Lupa penyesuaian perlengkapan dan persediaan.** Saldo di buku harus sesuai dengan **hasil hitung fisik**.
 </Callout>
 
+## 🧩 Latihan bertingkat
+
+**Tingkat 1 · Kas vs akrual.** Klinik Gigi Senyum mencatat untuk bulan Mei 2026:
+- Kas diterima Rp40 juta: Rp6 juta pelunasan jasa bulan April, Rp5 juta uang muka perawatan behel bulan Juni, sisanya untuk jasa bulan Mei.
+- Jasa bulan Mei yang belum dibayar pasien: Rp8 juta.
+- Kas dibayar Rp25 juta: Rp3 juta tagihan listrik April, Rp6 juta premi asuransi 12 bulan (Mei 2026–April 2027), sisanya beban bulan Mei.
+- Gaji Mei yang belum dibayar Rp4 juta; penyusutan alat Mei Rp1 juta.
+
+Hitung laba bulan Mei dengan basis kas dan basis akrual.
+
+<Toggle title="Pembahasan tingkat 1">
+**Basis kas**: 40 − 25 = **Rp15 juta**.
+
+**Basis akrual**:
+- Pendapatan Mei = jasa Mei tunai (40 − 6 − 5 = 29) + jasa Mei belum dibayar 8 = **37**.
+- Beban Mei = beban Mei yang dibayar (25 − 3 − 6 = 16) + asuransi 1 bulan (6 ÷ 12 = 0,5) + gaji terutang 4 + penyusutan 1 = **21,5**.
+- Laba = 37 − 21,5 = **Rp15,5 juta**.
+
+Angkanya mirip, tetapi isinya sangat berbeda. Basis kas memasukkan pendapatan April dan Juni serta beban April dan setahun asuransi; basis akrual hanya memuat yang benar-benar milik bulan Mei.
+</Toggle>
+
+**Tingkat 2.** Tentukan jenis penyesuaian (beban dibayar di muka, pendapatan diterima di muka, beban akrual, pendapatan akrual, atau estimasi) dan pola jurnalnya:
+1. Sewa 12 bulan dibayar di muka dan dicatat sebagai aset.
+2. Bunga deposito bulan ini belum diterima.
+3. Gaji minggu terakhir belum dibayar.
+4. Uang muka pelanggan; sebagian jasa sudah diberikan.
+5. Penyusutan peralatan.
+6. Jasa sudah selesai, tagihan baru dikirim bulan depan.
+
+<Toggle title="Pembahasan tingkat 2">
+| # | Jenis | Pola jurnal |
+|---|---|---|
+| 1 | Beban dibayar di muka | D Beban Sewa / K Sewa Dibayar di Muka |
+| 2 | Pendapatan akrual | D Piutang Bunga / K Pendapatan Bunga |
+| 3 | Beban akrual | D Beban Gaji / K Utang Gaji |
+| 4 | Pendapatan diterima di muka | D Pendapatan Diterima di Muka / K Pendapatan |
+| 5 | Estimasi | D Beban Penyusutan / K Akumulasi Penyusutan |
+| 6 | Pendapatan akrual | D Piutang Usaha / K Pendapatan Jasa |
+
+Variasi pendekatan laba rugi, nilai residu, bunga wesel, dan upah mingguan dibahas di [[ragam-penyesuaian]].
+</Toggle>
+
+**Tingkat 3.** Sebuah usaha jasa melaporkan laba Rp20 juta. Ternyata lima penyesuaian terlewat:
+- (a) Gaji terutang Rp2 juta.
+- (b) Perlengkapan terpakai Rp1,5 juta (perlengkapan dicatat sebagai aset saat dibeli).
+- (c) Pendapatan diterima di muka yang sudah menjadi hak Rp3 juta.
+- (d) Penyusutan Rp1 juta.
+- (e) Pendapatan jasa yang belum ditagih Rp2,5 juta.
+
+Tunjukkan dampak setiap kelalaian pada aset, liabilitas, modal, dan laba, lalu hitung laba yang benar.
+
+<Toggle title="Pembahasan tingkat 3">
+Dampak kelalaian (laporan yang **dilaporkan** dibanding yang benar):
+
+| | Aset | Liabilitas | Modal | Laba |
+|---|---|---|---|---|
+| (a) Gaji terutang | — | Terlalu kecil 2 | Terlalu besar 2 | Terlalu besar 2 |
+| (b) Perlengkapan terpakai | Terlalu besar 1,5 | — | Terlalu besar 1,5 | Terlalu besar 1,5 |
+| (c) Pendapatan di muka yang sudah dihasilkan | — | Terlalu besar 3 | Terlalu kecil 3 | Terlalu kecil 3 |
+| (d) Penyusutan | Terlalu besar 1 | — | Terlalu besar 1 | Terlalu besar 1 |
+| (e) Pendapatan akrual | Terlalu kecil 2,5 | — | Terlalu kecil 2,5 | Terlalu kecil 2,5 |
+
+Laba yang benar = 20 − 2 − 1,5 + 3 − 1 + 2,5 = **Rp21 juta**. Laba yang dilaporkan ternyata **terlalu kecil** Rp1 juta, meskipun tiga dari lima kelalaian membuat laba terlalu besar. Kesalahan bisa saling menutupi, dan itulah sebabnya setiap akun harus diperiksa satu per satu dengan daftar periksa penyesuaian.
+</Toggle>
+
 ## Benang merah
 
-Setelah penyesuaian, neraca saldo kini mencerminkan kenyataan. Saatnya menyusun hasil akhir yang akan dibaca pemilik, bank, investor, dan pemerintah. Lanjutkan ke [[laporan-keuangan]]. Atau praktikkan lima penyesuaian akhir bulan di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).
+Setelah penyesuaian, neraca saldo kini mencerminkan kenyataan. Saatnya menyusun hasil akhir yang akan dibaca pemilik, bank, investor, dan pemerintah. Tetapi dunia nyata punya lebih banyak variasi: perlengkapan yang dicatat langsung sebagai beban, aset yang dibeli di tengah bulan, bunga wesel, upah mingguan yang terpotong akhir bulan. Lanjutkan ke [[ragam-penyesuaian]]. Atau praktikkan lima penyesuaian akhir bulan di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).

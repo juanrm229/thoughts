@@ -27,6 +27,10 @@ cards:
     a: 'Transaksi Rp300.000 itu kemungkinan **diposting dua kali di sisi yang sama** (misalnya dua kali di debit), sehingga selisihnya **dua kali** jumlah transaksi. Trik ini: bagi selisih dengan 2, lalu cari angka itu.'
   - q: Kenapa neraca saldo yang seimbang tidak berarti pembukuan benar?
     a: 'Karena neraca saldo hanya menguji **keseimbangan matematis**. Banyak kesalahan tetap seimbang: salah akun, transaksi terlewat, transaksi dobel, salah jumlah di kedua sisi. Kebenaran klasifikasi dan kelengkapan diuji lewat **rekonsiliasi, review analitis, dan audit**.'
+  - q: Neraca saldo selisih Rp1.800.000. Sebutkan dua hipotesis pertama.
+    a: '(1) Bagi dua → **900.000**: cari akun bersaldo 900.000 yang tertulis di kolom yang salah, atau jurnal 900.000 yang diposting di sisi yang salah. (2) Selisih **habis dibagi 9** (200.000): kemungkinan **transposisi** atau salah geser digit. Hipotesis diuji dengan mencocokkan ke buku besar dan jurnal.'
+  - q: Sebutkan tiga kesalahan yang tidak terdeteksi neraca saldo.
+    a: 'Transaksi yang **tidak dijurnal sama sekali**, jurnal yang **dicatat dua kali**, posting ke **akun yang salah di sisi yang benar**, jurnal dengan debit-kredit **tertukar**, dan kesalahan jumlah yang **sama di kedua sisi**.'
 feynman: Jelaskan kenapa neraca saldo itu seperti "alarm asap" yang hanya mendeteksi sebagian jenis kebakaran.
 ---
 
@@ -166,6 +170,79 @@ Angka dua digit dengan digit *a* dan *b* bernilai 10a + b. Jika tertukar menjadi
 - **Memposting ke akun yang namanya mirip** (Piutang Usaha vs Piutang Karyawan, Beban Sewa vs Sewa Dibayar di Muka).
 </Callout>
 
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Posting jurnal Jasa Kebersihan Bening bulan Juni (Tingkat 1 di [[jurnal-umum]]) ke akun-T, lalu susun neraca saldo per 30 Juni 2026. Ringkasan jurnalnya: setoran modal 20.000.000; peralatan 8.000.000 (tunai 3.000.000, kredit 5.000.000); perlengkapan tunai 1.200.000; jasa kredit 6.000.000; uang muka pelanggan 2.000.000; gaji 3.000.000; pelunasan piutang 4.000.000; prive 1.000.000.
+
+<Toggle title="Pembahasan tingkat 1">
+<TAkunGrid>
+  <TAkun name="Kas" debit={[["Modal", 20000000], ["Uang muka", 2000000], ["Pelunasan", 4000000]]} credit={[["Peralatan", 3000000], ["Perlengkapan", 1200000], ["Gaji", 3000000], ["Prive", 1000000]]} />
+  <TAkun name="Piutang Usaha" debit={[["Jasa", 6000000]]} credit={[["Pelunasan", 4000000]]} />
+</TAkunGrid>
+
+| **Jasa Kebersihan Bening · Neraca Saldo · 30 Juni 2026** | Debit | Kredit |
+|---|---|---|
+| Kas | 17.800.000 | |
+| Piutang Usaha | 2.000.000 | |
+| Perlengkapan | 1.200.000 | |
+| Peralatan | 8.000.000 | |
+| Utang Usaha | | 5.000.000 |
+| Pendapatan Diterima di Muka | | 2.000.000 |
+| Modal Wulan | | 20.000.000 |
+| Prive Wulan | 1.000.000 | |
+| Pendapatan Jasa | | 6.000.000 |
+| Beban Gaji | 3.000.000 | |
+| **Total** | **33.000.000** | **33.000.000** |
+</Toggle>
+
+**Tingkat 2 · Memburu selisih.** Neraca saldo Studio Musik Nada disusun staf sebagai berikut. Totalnya tidak sama. Temukan penyebabnya.
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas | 15.400.000 | |
+| Piutang Usaha | 6.200.000 | |
+| Perlengkapan | 1.350.000 | |
+| Peralatan Musik | 32.000.000 | |
+| Utang Usaha | | 8.150.000 |
+| Modal Nada | | 40.000.000 |
+| Prive Nada | 2.000.000 | |
+| Pendapatan Sewa Studio | | 29.100.000 |
+| Beban Gaji | 12.000.000 | |
+| Beban Sewa Gedung | 6.000.000 | |
+| Beban Listrik | | 900.000 |
+| Beban Lain-lain | 1.400.000 | |
+| **Total** | **76.350.000** | **78.150.000** |
+
+<Toggle title="Pembahasan tingkat 2">
+Selisih = 78.150.000 − 76.350.000 = **1.800.000**.
+
+- **Hipotesis 1: bagi dua** → 900.000. Ada akun bersaldo **900.000** di kolom kredit: **Beban Listrik**, padahal beban bersaldo normal debit. ✓
+- **Hipotesis 2: habis dibagi 9** (1.800.000 ÷ 9 = 200.000) → bisa juga transposisi. Misalnya Perlengkapan sebenarnya 3.150.000 tetapi tertulis 1.350.000 (selisihnya juga tepat 1.800.000!).
+
+Dua hipotesis sama-sama cocok dengan angka selisihnya. Karena itu hipotesis harus **diuji ke buku besar**: saldo Perlengkapan di buku besar memang 1.350.000, sedangkan Beban Listrik bersaldo debit 900.000. Penyebabnya adalah Beban Listrik yang salah kolom. Setelah dipindah, total debit = kredit = **77.250.000**.
+</Toggle>
+
+**Tingkat 3.** Untuk setiap kesalahan berikut, tentukan apakah neraca saldo akan **tidak seimbang**, dan jika ya, kolom mana yang lebih besar dan berapa selisihnya.
+1. Pembayaran sewa Rp2.000.000 tidak dijurnal sama sekali.
+2. Jurnal D Beban Perlengkapan 450.000 diposting sebagai 540.000 di akun Beban Perlengkapan; sisi kreditnya benar.
+3. Pembayaran gaji Rp3.000.000 didebit ke Beban Sewa.
+4. Jurnal penerimaan piutang Rp1.500.000 diposting dua kali (kedua sisinya).
+5. Pembelian perlengkapan kredit Rp700.000: sisi debit diposting, sisi kredit lupa diposting.
+6. Saldo akun Utang Usaha dijumlah Rp100.000 terlalu besar.
+
+<Toggle title="Pembahasan tingkat 3">
+| # | Seimbang? | Keterangan |
+|---|---|---|
+| 1 | **Ya** | Kedua sisi sama-sama hilang |
+| 2 | **Tidak**: debit lebih besar **90.000** | Transposisi 45 ↔ 54, habis dibagi 9 |
+| 3 | **Ya** | Akun salah, sisi benar |
+| 4 | **Ya** | Kedua sisi sama-sama dobel |
+| 5 | **Tidak**: debit lebih besar **700.000** | Satu sisi tidak diposting |
+| 6 | **Tidak**: kredit lebih besar **100.000** | Kesalahan penjumlahan saldo |
+
+Kesalahan 1, 3, dan 4 lolos neraca saldo. Cara menemukan dan mengoreksinya dibahas di [[koreksi-kesalahan]].
+</Toggle>
+
 ## Benang merah
 
-Neraca saldo Rana Studio di atas sudah seimbang. Tapi apakah sudah **benar**? Belum. Kamera yang dipakai sebulan belum disusutkan, perlengkapan yang terpakai belum dibebankan, dan mungkin ada gaji yang belum dibayar. Di sinilah akuntansi berhenti menjadi pencatatan biasa dan mulai membutuhkan **pertimbangan**. Lanjutkan ke [[basis-akrual-dan-penyesuaian]].
+Neraca saldo Rana Studio di atas sudah seimbang. Tapi apakah sudah **benar**? Belum. Kamera yang dipakai sebulan belum disusutkan, perlengkapan yang terpakai belum dibebankan, dan mungkin ada gaji yang belum dibayar. Di sinilah akuntansi berhenti menjadi pencatatan biasa dan mulai membutuhkan **pertimbangan**. Tetapi sebelum ke sana, kita bereskan dulu kesalahan yang **lolos** dari neraca saldo: bagaimana menemukannya, dan bagaimana mengoreksinya tanpa menghapus jejak. Lanjutkan ke [[koreksi-kesalahan]], lalu [[basis-akrual-dan-penyesuaian]].

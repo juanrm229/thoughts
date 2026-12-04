@@ -23,6 +23,10 @@ cards:
     a: 'Proses **tutup buku bulanan**: memastikan semua transaksi tercatat, melakukan rekonsiliasi (bank, piutang, utang, persediaan), membuat penyesuaian dan akrual, menelaah, lalu menerbitkan laporan keuangan bulanan. Banyak perusahaan menargetkan selesai dalam beberapa hari kerja setelah akhir bulan.'
   - q: Apa tujuan neraca saldo setelah penutupan (post-closing trial balance)?
     a: 'Memastikan **akun-akun nominal (pendapatan, beban, prive) sudah bersaldo nol** dan buku siap memulai periode baru, dengan hanya akun riil (aset, liabilitas, ekuitas) yang bersaldo, dan debit = kredit.'
+  - q: Langkah siklus mana yang terjadi sepanjang periode, dan mana yang hanya di akhir periode?
+    a: '**Sepanjang periode**: analisis transaksi, jurnal, posting. **Akhir periode**: neraca saldo, penyesuaian, neraca saldo setelah penyesuaian (sering lewat kertas kerja), laporan keuangan, penutupan, neraca saldo setelah penutupan. **Awal periode berikutnya**: jurnal pembalik (opsional).'
+  - q: Kenapa rekonsiliasi bank dikerjakan sebelum jurnal penyesuaian dalam penutupan bulanan?
+    a: 'Karena rekonsiliasi bisa memunculkan jurnal (biaya bank, bunga, setoran yang belum dicatat, kesalahan) yang mengubah saldo kas dan akun lain. Penyesuaian dan laporan harus disusun dari saldo yang sudah benar.'
 feynman: Ceritakan perjalanan sebuah nota pembelian dari saat diterima sampai angkanya muncul di laporan keuangan.
 ---
 
@@ -90,7 +94,7 @@ Tidak semua peristiwa ekonomi datang bersama dokumen. Waktu berlalu, sehingga se
 
 ### ⑥ Neraca saldo setelah penyesuaian
 
-Neraca saldo disusun ulang setelah penyesuaian. Inilah **bahan baku langsung** laporan keuangan.
+Neraca saldo disusun ulang setelah penyesuaian. Inilah **bahan baku langsung** laporan keuangan. Banyak akuntan mengerjakan langkah ④ sampai ⑦ sekaligus dalam satu lembar [[kertas-kerja]] sepuluh kolom.
 
 ### ⑦ Menyusun laporan keuangan
 
@@ -113,7 +117,7 @@ Hanya berisi akun **riil** (permanen): aset, liabilitas, ekuitas. Fungsinya mema
 
 ### ⑩ Jurnal pembalik (opsional)
 
-Di awal periode baru, sebagian akrual tertentu dapat **dibalik** untuk menyederhanakan pencatatan rutin. Banyak perusahaan modern melakukannya otomatis di sistem.
+Di awal periode baru, sebagian akrual tertentu dapat **dibalik** untuk menyederhanakan pencatatan rutin. Banyak perusahaan modern melakukannya otomatis di sistem. Lihat [[jurnal-pembalik]].
 
 <Recall q="Apa beda fungsi jurnal dan buku besar? Kenapa keduanya dibutuhkan?">
 **Jurnal** mencatat transaksi secara **kronologis**, lengkap dalam satu tempat (semua sisi debit-kredit plus keterangan), sehingga mudah ditelusuri per kejadian. **Buku besar** mengelompokkan per **akun**, sehingga saldo setiap akun bisa diketahui. Tanpa jurnal kita kehilangan jejak transaksi. Tanpa buku besar kita tidak tahu saldo. Auditor menelusuri bolak-balik antara keduanya.
@@ -154,6 +158,44 @@ Di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1) kamu menjalankan **siklu
 - **Lupa menutup akun nominal.** Pendapatan tahun lalu akan "bocor" ke tahun ini.
 - **Mengira ERP menghapus siklus ini.** ERP mengotomatiskan langkahnya, tapi seseorang tetap harus memahami dan memeriksa setiap tahap. Ketika angka salah, orang yang paham siklusnya yang bisa menemukan sebabnya.
 </Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Urutkan langkah berikut sesuai siklus akuntansi: (a) menyusun laporan keuangan; (b) memposting ke buku besar; (c) jurnal penutup; (d) menganalisis dokumen sumber; (e) neraca saldo setelah penutupan; (f) jurnal penyesuaian; (g) menjurnal; (h) neraca saldo; (i) neraca saldo setelah penyesuaian; (j) jurnal pembalik.
+
+<Toggle title="Pembahasan tingkat 1">
+**d → g → b → h → f → i → a → c → e → j**. Jurnal pembalik dibuat pada hari pertama periode berikutnya, dan bersifat opsional.
+</Toggle>
+
+**Tingkat 2.** Di langkah mana masalah berikut paling mungkin **terdeteksi** pertama kali?
+1. Satu jurnal hanya diposting sisi debitnya.
+2. Kamera yang dipakai sebulan belum disusutkan.
+3. Akun Prive masih bersaldo pada awal tahun baru.
+4. Faktur jasa tidak dijurnal sama sekali.
+5. Bank memotong biaya administrasi yang belum dicatat.
+
+<Toggle title="Pembahasan tingkat 2">
+1. **Neraca saldo**: total debit ≠ kredit.
+2. **Penyesuaian**: daftar periksa akhir periode (lihat [[ragam-penyesuaian]]).
+3. **Neraca saldo setelah penutupan**: seharusnya hanya akun riil.
+4. **Tidak terdeteksi oleh langkah mana pun dalam siklus.** Hanya pengendalian internal (faktur bernomor urut, pencocokan dengan pengiriman) atau keluhan pelanggan yang bisa menemukannya. Lihat [[pengendalian-internal-dan-kas-kecil]].
+5. **Rekonsiliasi bank**, yang dikerjakan sebelum penyesuaian. Lihat [[rekonsiliasi-bank]].
+</Toggle>
+
+**Tingkat 3.** Ratna ingin laporan bulanan Kedai Kopi Senja selesai paling lambat **hari kerja ke-5** setiap bulan. Susun jadwal penutupan bulanan (hari kerja 1 sampai 5) dengan urutan yang logis, dan jelaskan langkah mana yang bisa dikerjakan **sebelum** akhir bulan untuk mempercepatnya.
+
+<Toggle title="Pembahasan tingkat 3">
+| Hari | Kegiatan |
+|---|---|
+| **Sebelum akhir bulan** | Posting harian; rekonsiliasi kas kecil; siapkan daftar penyesuaian rutin (penyusutan, sewa, asuransi) yang angkanya sudah diketahui; minta pemasok mengirim tagihan tepat waktu |
+| **HK 1** | Pastikan semua transaksi bulan lalu masuk (*cut-off*); hitung fisik perlengkapan/persediaan; unduh rekening koran |
+| **HK 2** | Rekonsiliasi bank; cocokkan buku pembantu piutang/utang dengan akun kontrol ([[jurnal-khusus-dan-buku-pembantu]]) |
+| **HK 3** | Jurnal penyesuaian; neraca saldo setelah penyesuaian (atau [[kertas-kerja]]) |
+| **HK 4** | Susun laporan; analisis perbandingan dengan bulan lalu dan anggaran; telusuri selisih besar |
+| **HK 5** | Review oleh pemilik/atasan; kunci periode; jurnal pembalik untuk bulan baru ([[jurnal-pembalik]]) |
+
+Kunci kecepatan: **kerjakan sebanyak mungkin sebelum bulan berakhir** dan **jangan menunda posting harian**. Perusahaan publik besar bisa menutup buku dalam 3–5 hari kerja justru karena sebagian besar penyesuaian sudah otomatis dan rekonsiliasi dilakukan harian.
+</Toggle>
 
 ## Benang merah
 

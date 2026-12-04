@@ -29,6 +29,8 @@ cards:
     a: 'Akun harus cukup rinci untuk **kebutuhan laporan, pajak, dan keputusan manajemen**, tapi tidak terlalu banyak sampai membingungkan dan rawan salah posting. Rincian tambahan (per proyek, cabang, departemen) sebaiknya memakai **dimensi atau segmen** di sistem, bukan akun baru.'
   - q: Apa itu Bagan Akun Standar (BAS) dalam konteks Indonesia?
     a: 'Bagan akun **seragam untuk sektor pemerintah** yang ditetapkan Kementerian Keuangan, agar pencatatan APBN dan laporan keuangan pemerintah konsisten. Untuk perusahaan swasta, tidak ada bagan akun nasional yang diwajibkan; setiap entitas merancang sendiri sesuai kebutuhan dan SAK.'
+  - q: Perusahaan ingin mengetahui laba per cabang. Sebaiknya membuat akun "Pendapatan Cabang Bandung", "Pendapatan Cabang Surabaya", dan seterusnya?
+    a: 'Umumnya **tidak**. Gunakan satu akun dengan **dimensi** (pusat biaya, cabang, proyek) di software. Membuat akun per cabang melipatgandakan jumlah akun, menyulitkan laporan konsolidasi, dan rawan salah posting.'
 feynman: Kenapa merancang bagan akun yang buruk di awal bisa menyusahkan perusahaan bertahun-tahun kemudian? Jelaskan dengan contoh.
 ---
 
@@ -186,6 +188,53 @@ Dengan satu akun Pendapatan, manajemen tetap bisa melihat pendapatan per cabang,
 - **Mengganti nama akun dengan makna berbeda di tengah tahun.** Data historis menjadi tidak bisa dibandingkan.
 - **Menganggap bagan akun adalah laporan keuangan.** Bagan akun adalah daftar, sedangkan laporan adalah hasil pengelompokan saldo akun-akun itu.
 </Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Rana Studio menambah akun berikut. Berikan kode yang sesuai dengan bagan akun di atas dan jelaskan alasannya: (a) Utang Bank jangka panjang; (b) Pendapatan Kursus Fotografi; (c) Beban Iklan; (d) Piutang Karyawan; (e) Peralatan Kantor dan akumulasi penyusutannya; (f) Pendapatan Bunga Jasa Giro.
+
+<Toggle title="Pembahasan tingkat 1">
+- (a) **2-210**: liabilitas (2), jangka panjang (2-2xx).
+- (b) **4-130**: pendapatan usaha, setelah 4-120.
+- (c) **5-160**: beban usaha, sebelum 5-190 Beban Lain-lain agar akun "lain-lain" tetap terakhir.
+- (d) **1-135**: aset lancar, disisipkan di antara Piutang Usaha (1-130) dan Perlengkapan (1-140). Inilah gunanya memberi celah.
+- (e) **1-220** Peralatan Kantor dan **1-225** Akumulasi Penyusutan Peralatan Kantor: aset tetap, mengikuti pola 1-210/1-215.
+- (f) **7-110**: pendapatan di luar usaha utama. Jika perusahaan tidak memakai kelompok 7, bisa 4-9xx, asalkan konsisten.
+
+Jawaban lain bisa benar asalkan **logis, konsisten, dan menyisakan celah**.
+</Toggle>
+
+**Tingkat 2.** Rancang bagan akun untuk **Senja Supply**, toko biji kopi dan alat seduh (perusahaan dagang, sistem perpetual, belum PKP). Minimal 20 akun, lengkap dengan kode, kelompok, dan saldo normal.
+
+<Toggle title="Pembahasan tingkat 2">
+| Kode | Akun | Saldo | Kode | Akun | Saldo |
+|---|---|---|---|---|---|
+| 1-110 | Kas | D | 3-110 | Modal Ratna | K |
+| 1-115 | Kas Kecil | D | 3-120 | Prive Ratna | D |
+| 1-120 | Bank | D | 3-130 | Ikhtisar Laba Rugi | — |
+| 1-130 | Piutang Usaha | D | 4-110 | Penjualan | K |
+| 1-135 | Persediaan Barang Dagang | D | 4-120 | Retur dan Pengurangan Harga Penjualan | D |
+| 1-140 | Perlengkapan | D | 4-130 | Potongan Penjualan | D |
+| 1-150 | Sewa Dibayar di Muka | D | 5-110 | Harga Pokok Penjualan | D |
+| 1-210 | Peralatan Toko | D | 6-110 | Beban Gaji | D |
+| 1-215 | Akumulasi Penyusutan Peralatan Toko | K | 6-120 | Beban Sewa | D |
+| 2-110 | Utang Usaha | K | 6-130 | Beban Angkut Penjualan | D |
+| 2-120 | Utang Gaji | K | 6-140 | Beban Iklan | D |
+| 2-130 | Pendapatan Diterima di Muka | K | 6-150 | Beban Penyusutan | D |
+| 2-210 | Utang Bank | K | 7-110 / 7-210 | Pendapatan Bunga / Beban Bunga | K / D |
+
+Pola ini memakai **5** untuk HPP dan **6** untuk beban operasional, sehingga laba kotor mudah dihitung dari kelompok 4 dan 5. Bandingkan dengan bagan akun UD Seduh Rasa di [[studi-kasus-siklus-dagang]] dan contoh di [[jurnal-khusus-dan-buku-pembantu]].
+</Toggle>
+
+**Tingkat 3.** Sebuah jaringan kedai kopi dengan 6 cabang punya 340 akun di software-nya, termasuk "Beban Listrik Cabang Dago", "Beban Listrik Cabang Riau", dan seterusnya untuk setiap jenis beban dan cabang. Saldo "Beban Lain-lain" mencapai 18% dari total beban. Staf sering salah posting. Usulkan perbaikan rancangan bagan akunnya.
+
+<Toggle title="Pembahasan tingkat 3">
+1. **Pisahkan "apa" dari "di mana"**: satu akun Beban Listrik, dengan **dimensi cabang** (pusat biaya) yang wajib diisi setiap jurnal. 6 cabang × 30 jenis beban = 180 akun bisa menyusut menjadi 30 akun + 6 kode cabang. Laporan per cabang tetap bisa dibuat dengan menyaring dimensi.
+2. **Bedah Beban Lain-lain**: analisis isinya, lalu buat akun baru untuk pos yang berulang dan material (misalnya Beban Kemasan, Beban Komisi Aplikasi Pesan-Antar). Tetapkan batas, misalnya Beban Lain-lain tidak boleh melebihi 2–3% total beban.
+3. **Petakan ke laporan**: setiap akun dipetakan ke baris laporan keuangan (SAK) dan ke perlakuan pajak (beban yang tidak dapat dikurangkan secara fiskal dipisah).
+4. **Kunci dan dokumentasikan**: hanya kontroler yang boleh membuat akun baru; buat panduan singkat "akun mana untuk transaksi apa".
+5. **Migrasi hati-hati**: lakukan di awal tahun buku, dengan tabel pemetaan akun lama ke akun baru, agar perbandingan antartahun tetap bisa dibuat.
+</Toggle>
 
 ## Benang merah
 

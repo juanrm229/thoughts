@@ -35,6 +35,10 @@ cards:
     a: '**Aset, liabilitas, ekuitas, penghasilan (income), beban (expenses).** Aset, liabilitas, dan ekuitas menggambarkan **posisi** keuangan. Penghasilan dan beban menggambarkan **kinerja**.'
   - q: Bagaimana Kerangka Konseptual 2018 mendefinisikan aset?
     a: '**Sumber daya ekonomi kini yang dikendalikan entitas sebagai akibat dari peristiwa masa lalu.** Sumber daya ekonomi adalah **hak** yang berpotensi menghasilkan manfaat ekonomi.'
+  - q: Kenapa kontrak kerja yang baru ditandatangani (gaji mulai bulan depan) belum dicatat?
+    a: 'Karena masih **kontrak eksekutori**: kedua pihak belum melaksanakan apa pun. Belum ada aset, liabilitas, pendapatan, atau beban yang timbul. Pencatatan dimulai saat karyawan bekerja (beban gaji dan utang gaji) atau saat ada pembayaran di muka.'
+  - q: Harga pasar tanah milik usaha naik 30%. Apakah dicatat?
+    a: 'Dengan **model biaya** (yang paling umum), **tidak**: tanah tetap dicatat sebesar biaya perolehan. Standar mengizinkan **model revaluasi** untuk aset tetap tertentu, dengan aturan ketat, yang dibahas di Level 2.'
 feynman: Bayangkan menjelaskan pekerjaan akuntan kepada nenekmu. Apa yang sebenarnya dikerjakan akuntan, dan kenapa dunia membutuhkannya?
 ---
 
@@ -188,6 +192,52 @@ Peristiwa yang tidak dijurnal bukan berarti tidak penting. Kontrak besar atau tu
 - **Menganggap akuntansi hanya soal angka.** Pertimbangan profesional, etika, dan komunikasi sama pentingnya.
 </Callout>
 
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kedai Kopi Senja mengalami peristiwa berikut. Mana yang dicatat dalam pembukuan kedai, dan elemen laporan keuangan apa yang terpengaruh?
+1. Menerima pesanan katering lewat WhatsApp untuk acara bulan depan; belum ada uang muka.
+2. Membeli printer struk secara kredit Rp2.500.000.
+3. Ratna membeli mobil untuk keluarga dengan tabungan pribadinya.
+4. Menandatangani kontrak dengan barista baru, gaji Rp4.000.000 per bulan mulai bulan depan.
+5. Membayar tagihan listrik bulan ini.
+6. Harga pasar ruko yang dimiliki kedai naik Rp200 juta.
+7. Banjir merusak biji kopi senilai Rp3.000.000; tidak diasuransikan.
+
+<Toggle title="Pembahasan tingkat 1">
+1. **Tidak dicatat.** Belum ada pertukaran apa pun. Baru dicatat saat ada uang muka (liabilitas) atau saat katering diserahkan (pendapatan).
+2. **Dicatat**: aset (peralatan) bertambah, liabilitas (utang usaha) bertambah.
+3. **Tidak dicatat**: transaksi pribadi Ratna. Konsep **entitas**.
+4. **Tidak dicatat**: kontrak eksekutori. Beban gaji timbul saat barista mulai bekerja.
+5. **Dicatat**: beban bertambah, aset (kas) berkurang.
+6. **Tidak dicatat** dengan model biaya. Ruko tetap pada biaya perolehannya.
+7. **Dicatat**: aset (persediaan) berkurang, beban/kerugian bertambah. Peristiwa yang bukan transaksi dengan pihak lain pun dicatat jika mengubah aset.
+</Toggle>
+
+**Tingkat 2.** Untuk Kedai Kopi Senja, tuliskan satu pertanyaan utama yang diajukan setiap pengguna berikut, dan bagian laporan keuangan mana yang paling membantu menjawabnya: (a) bank yang menilai pengajuan kredit; (b) Ratna sebagai pemilik; (c) Direktorat Jenderal Pajak; (d) pemasok biji kopi yang diminta memberi tempo 60 hari; (e) calon investor yang ingin membeli 30% usaha; (f) barista yang mempertimbangkan bertahan atau pindah kerja.
+
+<Toggle title="Pembahasan tingkat 2">
+| Pengguna | Pertanyaan utama | Laporan yang paling membantu |
+|---|---|---|
+| Bank | Mampukah kedai membayar cicilan dan bunga? | Arus kas operasi, liabilitas di neraca, laba |
+| Ratna | Apakah usahaku untung dan efisien? Berapa yang bisa kuambil? | Laba rugi, perubahan ekuitas, arus kas |
+| DJP | Berapa penghasilan kena pajaknya? | Laba rugi (diolah dengan koreksi fiskal) |
+| Pemasok | Apakah kedai akan membayar tepat waktu? | Aset lancar vs liabilitas jangka pendek, arus kas |
+| Calon investor | Berapa nilai usaha ini dan prospek labanya? | Semua laporan, terutama tren laba dan arus kas |
+| Barista | Apakah usaha ini stabil? | Tren laba dan arus kas (sering lewat informasi informal) |
+
+Perhatikan bahwa satu set laporan yang sama melayani banyak pengguna. Karena itu laporan keuangan **bertujuan umum** harus netral, tidak dibuat untuk menyenangkan satu pihak.
+</Toggle>
+
+**Tingkat 3.** Ratna akan mengajukan pinjaman dan meminta tiga "perbaikan" pada laporan: (a) mengakui pesanan katering bulan depan senilai Rp15 juta sebagai pendapatan bulan ini; (b) tidak mencantumkan utang ke pemasok Rp8 juta "karena pasti dibayar bulan depan"; (c) mencatat mesin espresso pada harga barunya sekarang, bukan harga belinya. Jelaskan untuk masing-masing definisi atau karakteristik kualitatif apa yang dilanggar, dan apa risikonya bagi Ratna sendiri.
+
+<Toggle title="Pembahasan tingkat 3">
+- **(a)** Melanggar definisi dan kriteria pengakuan **pendapatan**: belum ada barang atau jasa yang diserahkan. Laporan tidak lagi **menyajikan secara tepat** (*faithful representation*).
+- **(b)** Melanggar definisi **liabilitas** (kewajiban kini dari peristiwa masa lalu) dan prinsip **kelengkapan**. Liabilitas yang "pasti dibayar" tetap liabilitas sampai dibayar.
+- **(c)** Melanggar **dasar pengukuran** yang dipilih (biaya historis) dan **netralitas**: kenaikan nilai dipilih hanya karena menguntungkan.
+
+Risikonya bagi Ratna: bank yang menemukan manipulasi bisa menolak atau menarik pinjaman, dan menyajikan informasi palsu untuk memperoleh kredit bisa berujung pidana. Lebih dalam lagi, Ratna sendiri kehilangan alat untuk mengetahui kondisi usahanya. Lihat [[asumsi-dan-prinsip-akuntansi]].
+</Toggle>
+
 ## Benang merah
 
-Lima elemen tadi tidak berdiri sendiri. Mereka terikat dalam satu persamaan yang **selalu** seimbang, apa pun transaksinya. Lanjutkan ke [[persamaan-akuntansi]].
+Lima elemen tadi tidak berdiri sendiri. Mereka terikat dalam satu persamaan yang **selalu** seimbang, apa pun transaksinya. Lanjutkan dulu ke [[bentuk-usaha-dan-standar]] untuk melihat siapa pemilik entitas dan standar apa yang dipakainya, lalu [[asumsi-dan-prinsip-akuntansi]], sebelum masuk ke [[persamaan-akuntansi]].

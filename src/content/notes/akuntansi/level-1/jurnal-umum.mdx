@@ -27,6 +27,10 @@ cards:
     a: '**Pendekatan aset:** D Perlengkapan 1,2 jt / K Kas 1,2 jt (nanti disesuaikan sebesar yang terpakai). **Pendekatan beban:** D Beban Perlengkapan 1,2 jt / K Kas 1,2 jt (nanti disesuaikan sebesar yang tersisa). Hasil akhir laporan sama jika penyesuaian dibuat dengan benar.'
   - q: Sebutkan tiga kesalahan klasik dalam menjurnal.
     a: 'Contoh: **mencatat pendapatan saat menerima pelunasan piutang** (pendapatan ganda), **membebankan pembelian aset tetap**, **mencatat pengeluaran pribadi pemilik sebagai beban**, **mencatat uang muka pelanggan sebagai pendapatan**, **sisi debit-kredit terbalik**.'
+  - q: Jurnal majemuk untuk cicilan pinjaman bank Rp5 juta (pokok 4 juta, bunga 1 juta)?
+    a: '**D Utang Bank 4.000.000, D Beban Bunga 1.000.000 / K Kas 5.000.000.** Hanya bagian bunga yang menjadi beban; pokok mengurangi liabilitas.'
+  - q: Pelanggan melunasi piutang Rp2 juta. Apa salahnya jurnal D Kas / K Pendapatan?
+    a: 'Pendapatan **tercatat dua kali**: sekali saat jasa diberikan (D Piutang / K Pendapatan), sekali lagi saat pelunasan. Yang benar: **D Kas / K Piutang Usaha**.'
 feynman: Ambil satu struk belanja di dompetmu (atau bayangkan satu), lalu jelaskan bagaimana struk itu akan dijurnal oleh sebuah usaha.
 ---
 
@@ -142,6 +146,8 @@ Di sistem modern, jurnal khusus "menjelma" menjadi **modul atau subledger**: mod
 Karena jurnal manual **melewati kontrol sistem** yang melekat pada modul otomatis (otorisasi faktur, pencocokan dengan pengiriman, dll.), bisa dibuat kapan saja dengan akun apa saja, dan karena itu menjadi **sarana paling umum untuk rekayasa atau kecurangan laporan keuangan**, misalnya jurnal besar di akhir periode tanpa dokumen pendukung.
 </Recall>
 
+Cara kerja jurnal khusus, buku pembantu, dan akun kontrol dibahas lengkap, dengan satu bulan transaksi perusahaan dagang, di [[jurnal-khusus-dan-buku-pembantu]].
+
 ## Kesalahan klasik saat menjurnal
 
 | Kesalahan | Contoh | Yang benar |
@@ -167,6 +173,72 @@ Karena jurnal manual **melewati kontrol sistem** yang melekat pada modul otomati
 - Menulis keterangan yang tidak berguna ("transaksi", "lain-lain"). Enam bulan lagi, kamu atau auditor tidak akan tahu ini transaksi apa.
 - Lupa bahwa **satu dokumen bisa menghasilkan beberapa baris** (misalnya mutasi bank berisi tiga tagihan utilitas yang masuk ke satu akun beban).
 </Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Jasa Kebersihan Bening (pemilik: Wulan) memulai usaha pada Juni 2026. Buat jurnal umumnya.
+- 1 Jun: Wulan menyetor modal Rp20.000.000.
+- 3 Jun: Membeli alat kebersihan Rp8.000.000; Rp3.000.000 tunai, sisanya kredit.
+- 5 Jun: Membeli perlengkapan (sabun, cairan pembersih) Rp1.200.000 tunai.
+- 10 Jun: Membersihkan kantor PT Arta; tagihan Rp6.000.000.
+- 15 Jun: Menerima uang muka Rp2.000.000 untuk kontrak bulan Juli.
+- 20 Jun: Membayar gaji Rp3.000.000.
+- 25 Jun: Menerima Rp4.000.000 dari PT Arta.
+- 30 Jun: Wulan mengambil Rp1.000.000 untuk keperluan pribadi.
+
+<Toggle title="Pembahasan tingkat 1">
+| Tgl | Akun | Debit | Kredit |
+|---|---|---|---|
+| 1 Jun | Kas | 20.000.000 | |
+| | Modal Wulan | | 20.000.000 |
+| 3 Jun | Peralatan | 8.000.000 | |
+| | Kas | | 3.000.000 |
+| | Utang Usaha | | 5.000.000 |
+| 5 Jun | Perlengkapan | 1.200.000 | |
+| | Kas | | 1.200.000 |
+| 10 Jun | Piutang Usaha | 6.000.000 | |
+| | Pendapatan Jasa | | 6.000.000 |
+| 15 Jun | Kas | 2.000.000 | |
+| | Pendapatan Diterima di Muka | | 2.000.000 |
+| 20 Jun | Beban Gaji | 3.000.000 | |
+| | Kas | | 3.000.000 |
+| 25 Jun | Kas | 4.000.000 | |
+| | Piutang Usaha | | 4.000.000 |
+| 30 Jun | Prive Wulan | 1.000.000 | |
+| | Kas | | 1.000.000 |
+
+Data ini dilanjutkan di latihan [[buku-besar-dan-neraca-saldo]].
+</Toggle>
+
+**Tingkat 2 · Jurnal majemuk.** Buat jurnal untuk:
+1. Membeli mobil boks Rp150.000.000: uang muka Rp30.000.000, sisanya dengan wesel bayar.
+2. Sekali transfer membayar utang usaha Rp4.000.000, tagihan listrik bulan ini Rp800.000, dan uang sekolah anak pemilik Rp500.000.
+3. Jasa Rp10.000.000: pelanggan membayar Rp6.000.000 tunai, sisanya 30 hari lagi.
+4. Membayar cicilan pinjaman bank Rp5.000.000, terdiri dari pokok Rp4.000.000 dan bunga Rp1.000.000.
+
+<Toggle title="Pembahasan tingkat 2">
+1. D Kendaraan 150.000.000 / K Kas 30.000.000, K Utang Wesel 120.000.000.
+2. D Utang Usaha 4.000.000, D Beban Listrik 800.000, D Prive 500.000 / K Kas 5.300.000. Satu dokumen bank bisa memuat tiga hal yang sangat berbeda; uang sekolah anak adalah prive, bukan beban.
+3. D Kas 6.000.000, D Piutang Usaha 4.000.000 / K Pendapatan Jasa 10.000.000. Pendapatan diakui penuh karena jasa sudah diberikan.
+4. D Utang Bank 4.000.000, D Beban Bunga 1.000.000 / K Kas 5.000.000.
+</Toggle>
+
+**Tingkat 3 · Periksa jurnal staf.** Temukan kesalahan pada jurnal berikut dan tuliskan jurnal yang benar.
+1. Membayar gaji Rp3.000.000: D Kas 3.000.000 / K Beban Gaji 3.000.000.
+2. Membeli laptop untuk usaha Rp9.000.000 secara kredit: D Beban Peralatan 9.000.000 / K Utang Usaha 9.000.000.
+3. Pemilik membayar uang kuliah anaknya dari rekening usaha Rp5.000.000: D Beban Pendidikan 5.000.000 / K Kas 5.000.000.
+4. Menerima pelunasan piutang Rp2.000.000: D Kas 2.000.000 / K Pendapatan Jasa 2.000.000.
+5. Menerima pesanan jasa senilai Rp7.000.000 untuk bulan depan, belum ada pembayaran: D Piutang Usaha 7.000.000 / K Pendapatan Jasa 7.000.000.
+
+<Toggle title="Pembahasan tingkat 3">
+1. **Terbalik.** Benar: D Beban Gaji / K Kas 3.000.000. Kesalahan ini membuat kas bertambah padahal berkurang.
+2. **Salah klasifikasi**: laptop adalah aset. Benar: D Peralatan / K Utang Usaha 9.000.000. Beban terlalu besar Rp9 juta, aset terlalu kecil.
+3. **Konsep entitas**: benar D Prive / K Kas 5.000.000. Laba tampak lebih kecil dari seharusnya.
+4. **Pendapatan ganda**: benar D Kas / K Piutang Usaha 2.000.000.
+5. **Tidak boleh dijurnal**: belum ada jasa yang diberikan dan belum ada uang yang diterima.
+
+Perhatikan: kelima jurnal salah itu **seimbang** dan akan lolos neraca saldo. Cara menemukan dan mengoreksinya dibahas di [[koreksi-kesalahan]].
+</Toggle>
 
 ## Benang merah
 

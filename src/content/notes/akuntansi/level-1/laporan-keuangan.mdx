@@ -34,6 +34,10 @@ cards:
     a: 'Menjelaskan **kebijakan akuntansi**, **rincian** pos-pos laporan, **estimasi dan pertimbangan** penting, serta informasi yang tidak tampak di angka (kontinjensi, komitmen, peristiwa setelah periode pelaporan). Tanpa catatan, angka sering tidak bisa ditafsirkan dengan benar.'
   - q: Rumus rasio lancar dan apa yang diukurnya?
     a: '**Rasio lancar = aset lancar ÷ liabilitas jangka pendek.** Mengukur kemampuan membayar kewajiban jangka pendek dengan aset yang bisa segera dicairkan (likuiditas).'
+  - q: Modal awal 50, prive 8, tanpa setoran, modal akhir 61, pendapatan 75. Berapa laba dan beban?
+    a: 'Laba = 61 − 50 + 8 = **19**. Beban = 75 − 19 = **56**. Laporan perubahan ekuitas menjembatani laba rugi dan neraca.'
+  - q: 'Klasifikasikan dalam laporan arus kas: pembayaran cicilan pokok pinjaman, pembelian peralatan, pembayaran gaji, prive.'
+    a: 'Cicilan pokok: **pendanaan**. Pembelian peralatan: **investasi**. Gaji: **operasi**. Prive: **pendanaan**. (Bunga yang dibayar boleh operasi atau pendanaan, asalkan konsisten.)'
 feynman: Jelaskan kenapa sebuah perusahaan bisa untung tapi bangkrut karena kehabisan kas, dengan memakai tiga laporan (laba rugi, posisi keuangan, arus kas).
 ---
 
@@ -216,6 +220,46 @@ Analisis rasio yang mendalam, termasuk analisis DuPont dari [[akuntansi-dan-kapi
 - **Mengabaikan catatan atas laporan keuangan.** Banyak "kejutan" tersembunyi di sana: utang di luar neraca, perkara hukum, perubahan kebijakan akuntansi.
 </Callout>
 
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Neraca saldo setelah penyesuaian Jasa Kebersihan Bening per 30 Juni 2026: Kas 17.800.000; Piutang Usaha 2.000.000; Perlengkapan 700.000; Peralatan 8.000.000; Akumulasi Penyusutan 200.000; Utang Usaha 5.000.000; Utang Gaji 500.000; Pendapatan Diterima di Muka 1.000.000; Modal Wulan 20.000.000; Prive Wulan 1.000.000; Pendapatan Jasa 7.000.000; Beban Gaji 3.500.000; Beban Perlengkapan 500.000; Beban Penyusutan 200.000. Susun laporan laba rugi, laporan perubahan modal, dan laporan posisi keuangan.
+
+<Toggle title="Pembahasan tingkat 1">
+**Laba rugi Juni**: Pendapatan jasa 7.000.000 − beban (gaji 3.500.000 + perlengkapan 500.000 + penyusutan 200.000 = 4.200.000) = **laba 2.800.000**.
+
+**Perubahan modal**: 0 + setoran 20.000.000 + laba 2.800.000 − prive 1.000.000 = **21.800.000**.
+
+**Posisi keuangan 30 Juni**:
+
+| Aset | Rp | Liabilitas dan ekuitas | Rp |
+|---|---|---|---|
+| Kas | 17.800.000 | Utang usaha | 5.000.000 |
+| Piutang usaha | 2.000.000 | Utang gaji | 500.000 |
+| Perlengkapan | 700.000 | Pendapatan diterima di muka | 1.000.000 |
+| Peralatan (8.000.000 − 200.000) | 7.800.000 | Modal Wulan | 21.800.000 |
+| **Jumlah** | **28.300.000** | **Jumlah** | **28.300.000** |
+</Toggle>
+
+**Tingkat 2.** Klasifikasikan setiap arus kas berikut sebagai aktivitas operasi (O), investasi (I), atau pendanaan (P): (1) membayar gaji; (2) membeli peralatan; (3) menerima pinjaman bank; (4) membayar bunga pinjaman; (5) pemilik mengambil prive; (6) menerima pelunasan piutang; (7) menjual peralatan bekas; (8) membayar sewa setahun di muka; (9) pemilik menyetor modal; (10) membayar cicilan pokok pinjaman.
+
+<Toggle title="Pembahasan tingkat 2">
+1 **O** · 2 **I** · 3 **P** · 4 **O** atau **P** (pilihan kebijakan, harus konsisten) · 5 **P** · 6 **O** · 7 **I** · 8 **O** (sewa operasional; meski dibayar di muka, tetap arus kas operasi) · 9 **P** · 10 **P**.
+
+Transaksi yang tidak melibatkan kas, misalnya membeli peralatan dengan wesel atau pemilik menyetor mobil, **tidak** masuk laporan arus kas tetapi diungkapkan sebagai transaksi nonkas.
+</Toggle>
+
+**Tingkat 3 · Laporan yang saling terhubung.** Data sebuah usaha jasa tahun 2026 (dalam juta rupiah): modal awal 50; pendapatan 75; prive 8; tidak ada setoran; modal akhir 61; total aset akhir 90; kas awal 12; kas akhir 10; arus kas operasi 24; arus kas investasi −30. Hitung: (a) laba bersih; (b) total beban; (c) total liabilitas akhir; (d) arus kas pendanaan; (e) jika satu-satunya arus pendanaan selain prive adalah pinjaman bank, berapa pinjaman neto yang diterima?
+
+<Toggle title="Pembahasan tingkat 3">
+- (a) Laba = 61 − 50 + 8 = **19**.
+- (b) Beban = 75 − 19 = **56**.
+- (c) Liabilitas = 90 − 61 = **29**.
+- (d) 12 + 24 − 30 + P = 10 → P = **4**.
+- (e) Pinjaman neto − 8 = 4 → pinjaman neto = **12**.
+
+Perhatikan: laba 19 tetapi kas justru turun 2. Laba rugi, perubahan ekuitas, posisi keuangan, dan arus kas menceritakan sisi yang berbeda dari kisah yang sama. Klasifikasi dan analisis lebih lanjut ada di [[neraca-klasifikasian-dan-rasio]].
+</Toggle>
+
 ## Benang merah
 
-Laporan sudah terbit. Tapi pekerjaan akhir periode belum selesai. Akun pendapatan dan beban masih bersaldo, padahal periode baru harus dimulai dari nol. Lanjutkan ke catatan terakhir Level 1: [[jurnal-penutup]]. Lalu susun laporan keuanganmu sendiri di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).
+Laporan sudah terbit. Tapi pekerjaan akhir periode belum selesai. Akun pendapatan dan beban masih bersaldo, padahal periode baru harus dimulai dari nol. Sebelum itu, laporan ini perlu dibuat lebih tajam untuk pembaca profesional: neraca yang diklasifikasikan, laporan laba rugi bertahap, dan rasio. Lanjutkan ke [[neraca-klasifikasian-dan-rasio]], lalu [[jurnal-penutup]]. Lalu susun laporan keuanganmu sendiri di [kantor simulasi Kopi Senja](/simulasi/kopi-senja-1).

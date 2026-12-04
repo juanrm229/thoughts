@@ -30,6 +30,10 @@ cards:
     a: 'Peralatan +18 juta, Kas −8 juta (aset neto +10 juta), Utang Usaha +10 juta. Persamaan: +10 = +10.'
   - q: Apa beda teori kepemilikan (proprietary) dan teori entitas dalam memandang persamaan akuntansi?
     a: '**Teori kepemilikan:** A − L = E. Fokus pada **kekayaan bersih pemilik**. **Teori entitas** (Paton, 1922): A = L + E. Entitas berdiri sendiri, dan liabilitas serta ekuitas sama-sama **klaim** atas aset entitas. Teori entitas lebih cocok untuk korporasi besar dengan banyak pemegang saham.'
+  - q: Modal awal 50, setoran 10, prive 6, modal akhir 60. Berapa laba?
+    a: 'Modal akhir = Modal awal + Setoran + Laba − Prive → 60 = 50 + 10 + Laba − 6 → **Laba = 6**.'
+  - q: Apakah persamaan akuntansi yang seimbang menjamin pencatatan benar?
+    a: '**Tidak.** Salah klasifikasi (aset dicatat sebagai beban), transaksi pribadi yang masuk buku, atau pendapatan yang diakui terlalu cepat bisa tetap menghasilkan persamaan yang seimbang. Keseimbangan hanya menjamin setiap transaksi dicatat dengan dua sisi yang sama besar.'
 feynman: Pakai contoh membuka usaha kecil (misalnya warung) untuk menjelaskan kenapa A = L + E pasti selalu seimbang.
 ---
 
@@ -173,6 +177,67 @@ Tabel di atas bekerja untuk 10 transaksi. Bagaimana dengan 10.000 transaksi per 
 - **"Kas = laba."** Bukan. Lihat uji diri di atas.
 - **"Ekuitas adalah uang tunai milik pemilik."** Ekuitas adalah **klaim**, bukan kas. Ekuitas Rp34,5 juta milik Rana tersebar dalam bentuk kas, perlengkapan, dan kamera.
 </Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Jasa Desain Pena (pemilik: Bayu) mencatat transaksi Juli berikut. Analisis dampaknya pada persamaan akuntansi dan hitung saldo akhir setiap pos (dalam juta rupiah).
+1. Bayu menyetor modal 25.
+2. Membeli komputer tunai 12.
+3. Membeli perlengkapan secara kredit 1,5.
+4. Menyelesaikan desain logo, dibayar tunai 4.
+5. Menyelesaikan desain kemasan, ditagih 3.
+6. Membayar sewa bulan Juli 2.
+7. Bayu mengambil 1 untuk pribadi.
+8. Menerima 2 dari pelanggan transaksi 5.
+9. Membayar 1 kepada pemasok perlengkapan.
+
+<Toggle title="Pembahasan tingkat 1">
+| # | Kas | Piutang | Perlengkapan | Komputer | = | Utang | Modal | Keterangan modal |
+|---|---|---|---|---|---|---|---|---|
+| 1 | +25 | | | | | | +25 | Setoran |
+| 2 | −12 | | | +12 | | | | |
+| 3 | | | +1,5 | | | +1,5 | | |
+| 4 | +4 | | | | | | +4 | Pendapatan |
+| 5 | | +3 | | | | | +3 | Pendapatan |
+| 6 | −2 | | | | | | −2 | Beban |
+| 7 | −1 | | | | | | −1 | Prive |
+| 8 | +2 | −2 | | | | | | |
+| 9 | −1 | | | | | −1 | | |
+| **Saldo** | **15** | **1** | **1,5** | **12** | | **0,5** | **29** | |
+
+Aset = 15 + 1 + 1,5 + 12 = **29,5** = Utang 0,5 + Modal 29 ✓. Laba Juli = 4 + 3 − 2 = 5.
+</Toggle>
+
+**Tingkat 2.** Data sebuah usaha jasa (dalam juta rupiah): awal tahun aset 80 dan liabilitas 30; akhir tahun aset 95 dan liabilitas 35. Hitung laba tahun itu jika: (a) pemilik menyetor modal 10 dan mengambil prive 6; (b) tidak ada setoran, prive 6; (c) tidak ada setoran maupun prive.
+
+<Toggle title="Pembahasan tingkat 2">
+Modal awal = 80 − 30 = **50**; modal akhir = 95 − 35 = **60**. Kenaikan modal 10.
+
+- (a) 60 = 50 + 10 + Laba − 6 → Laba = **6**.
+- (b) 60 = 50 + Laba − 6 → Laba = **16**.
+- (c) 60 = 50 + Laba → Laba = **10**.
+
+Inilah cara tertua menghitung laba (membandingkan kekayaan bersih awal dan akhir), dan masih dipakai pemeriksa pajak untuk menguji wajib pajak yang pembukuannya tidak lengkap.
+</Toggle>
+
+**Tingkat 3.** Laporan sebuah usaha menunjukkan aset 200, liabilitas 120, modal 80 (dalam juta rupiah). Persamaannya seimbang. Namun ditemukan tiga kesalahan:
+- (1) Pembelian peralatan secara kredit 10 dicatat sebagai beban (dan utang).
+- (2) Pinjaman pribadi pemilik 15 untuk renovasi rumahnya, yang uangnya masuk ke rekening pribadi, dicatat sebagai kas dan utang usaha.
+- (3) Uang muka pelanggan 5 untuk jasa bulan depan dicatat sebagai pendapatan.
+
+Hitung aset, liabilitas, dan modal yang benar.
+
+<Toggle title="Pembahasan tingkat 3">
+| | Aset | Liabilitas | Modal |
+|---|---|---|---|
+| Dilaporkan | 200 | 120 | 80 |
+| (1) Peralatan seharusnya aset; beban terlalu besar | +10 | | +10 |
+| (2) Bukan transaksi entitas | −15 | −15 | |
+| (3) Seharusnya liabilitas (pendapatan diterima di muka) | | +5 | −5 |
+| **Benar** | **195** | **110** | **85** |
+
+Cek: 110 + 85 = 195 ✓. Laporan yang salah juga seimbang. Inilah pelajaran terpenting persamaan akuntansi: **seimbang bukan berarti benar**. Kesalahan seperti ini dibahas di [[koreksi-kesalahan]].
+</Toggle>
 
 ## Benang merah
 

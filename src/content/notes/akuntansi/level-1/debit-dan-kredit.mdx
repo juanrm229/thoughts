@@ -32,6 +32,10 @@ cards:
     a: '**Debit Beban Gaji** Rp4 juta (beban bertambah), **Kredit Kas** Rp4 juta (aset berkurang).'
   - q: Transaksi "menerima uang muka pelanggan Rp1 juta". Akun apa didebit dan apa dikredit?
     a: '**Debit Kas** Rp1 juta (aset bertambah), **Kredit Pendapatan Diterima di Muka** Rp1 juta (liabilitas bertambah).'
+  - q: Piutang awal 8, piutang akhir 12, penerimaan dari pelanggan 30. Berapa penjualan kredit?
+    a: 'Akun-T Piutang: 8 + Penjualan kredit − 30 = 12 → **Penjualan kredit = 34**. Analisis akun-T seperti ini dipakai untuk menemukan angka yang tidak tercatat langsung.'
+  - q: Apa saldo normal akun Akumulasi Penyusutan dan Prive?
+    a: '**Akumulasi Penyusutan**: kredit (kontra aset, bertambah di kredit). **Prive**: debit (pengurang ekuitas, bertambah di debit).'
 feynman: Jelaskan kepada temanmu yang bingung kenapa "kredit" di mutasi bank artinya uangnya bertambah, sedangkan di pembukuan perusahaan kas bertambah dicatat di debit.
 ---
 
@@ -164,6 +168,55 @@ Satu transaksi, dua pembukuan, dua sudut pandang yang saling mencerminkan. Ini j
 - **Mendebit akun Peralatan untuk penyusutan.** Penyusutan dikredit ke **Akumulasi Penyusutan** (akun kontra), bukan ke Peralatan.
 - **Lupa bahwa satu jurnal bisa lebih dari dua akun.** Debit dan kredit boleh terdiri dari beberapa baris, asalkan **totalnya sama**.
 </Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Untuk setiap akun, tentukan kelompoknya, saldo normalnya, dan sisi yang menambahnya: Prive; Pendapatan Diterima di Muka; Akumulasi Penyusutan; Sewa Dibayar di Muka; Retur Penjualan; Utang Gaji; Beban Bunga; Modal.
+
+<Toggle title="Pembahasan tingkat 1">
+| Akun | Kelompok | Saldo normal | Bertambah di |
+|---|---|---|---|
+| Prive | Pengurang ekuitas | Debit | Debit |
+| Pendapatan Diterima di Muka | Liabilitas | Kredit | Kredit |
+| Akumulasi Penyusutan | Kontra aset | Kredit | Kredit |
+| Sewa Dibayar di Muka | Aset | Debit | Debit |
+| Retur Penjualan | Kontra pendapatan | Debit | Debit |
+| Utang Gaji | Liabilitas | Kredit | Kredit |
+| Beban Bunga | Beban | Debit | Debit |
+| Modal | Ekuitas | Kredit | Kredit |
+
+Akun kontra selalu bersaldo **berlawanan** dengan akun yang dikuranginya.
+</Toggle>
+
+**Tingkat 2.** Bengkel Laras mencatat transaksi berikut. Tentukan akun yang didebit dan dikredit beserta jumlahnya.
+1. Membeli kunci-kunci dan kompresor Rp15.000.000: Rp5.000.000 tunai, sisanya kredit.
+2. Memperbaiki mobil pelanggan Rp2.400.000; pelanggan membayar Rp1.000.000, sisanya bulan depan.
+3. Membayar gaji mekanik Rp3.000.000 dan listrik Rp600.000 sekaligus.
+4. Menerima uang muka Rp1.500.000 untuk servis besar minggu depan.
+5. Pemilik mengambil oli dari stok bengkel senilai Rp200.000 untuk mobil pribadinya.
+
+<Toggle title="Pembahasan tingkat 2">
+1. D Peralatan 15.000.000 / K Kas 5.000.000, K Utang Usaha 10.000.000.
+2. D Kas 1.000.000, D Piutang Usaha 1.400.000 / K Pendapatan Jasa 2.400.000.
+3. D Beban Gaji 3.000.000, D Beban Listrik 600.000 / K Kas 3.600.000.
+4. D Kas 1.500.000 / K Pendapatan Diterima di Muka 1.500.000.
+5. D Prive 200.000 / K Perlengkapan (atau Persediaan) 200.000. Prive tidak harus berupa uang.
+</Toggle>
+
+**Tingkat 3 · Detektif akun-T.** Akuntan baru menemukan data sebagian sebuah usaha jasa untuk tahun 2026. Temukan angka yang hilang.
+- Piutang Usaha: saldo awal 8.000.000; pendapatan jasa kredit **?**; penerimaan dari pelanggan 30.000.000; saldo akhir 12.000.000.
+- Utang Usaha: saldo awal 5.000.000; pembelian perlengkapan kredit 20.000.000; pembayaran ke pemasok **?**; saldo akhir 7.000.000.
+- Perlengkapan: saldo awal 1.000.000; pembelian 20.000.000 (seluruhnya kredit); beban perlengkapan **?**; saldo akhir 1.500.000.
+- Jika pendapatan tunai 15.000.000, berapa total pendapatan jasa tahun itu?
+
+<Toggle title="Pembahasan tingkat 3">
+- Piutang: 8.000.000 + X − 30.000.000 = 12.000.000 → **X = 34.000.000**.
+- Utang: 5.000.000 + 20.000.000 − Y = 7.000.000 → **Y = 18.000.000**.
+- Perlengkapan: 1.000.000 + 20.000.000 − Z = 1.500.000 → **Z = 19.500.000**.
+- Total pendapatan = 34.000.000 + 15.000.000 = **49.000.000**.
+
+Teknik ini, merekonstruksi transaksi dari saldo awal, saldo akhir, dan satu sisi mutasi, dipakai analis untuk menyusun laporan arus kas metode langsung dan oleh auditor untuk menguji kewajaran angka.
+</Toggle>
 
 ## Benang merah
 
