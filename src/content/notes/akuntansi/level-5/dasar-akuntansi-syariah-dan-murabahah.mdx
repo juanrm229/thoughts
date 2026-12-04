@@ -1,0 +1,223 @@
+---
+title: "Dasar Akuntansi Syariah dan Murabahah"
+icon: 🕌
+subject: akuntansi
+module: akt-5
+order: 4
+part: b
+summary: "Keuangan syariah melarang riba, gharar, dan maysir, dan karena itu transaksinya dibangun di atas akad: jual beli, bagi hasil, dan sewa. Catatan ini membahas sejarah dari pembukuan di Baitul Mal sampai bank syariah modern, AAOIFI, dan SAK Syariah Indonesia (DSN-MUI, DSAS IAI, penomoran baru PSAK 401 dan seterusnya); kerangka konseptual syariah dan bedanya dengan SAK umum; peta akad; laporan keuangan entitas syariah termasuk laporan sumber dan penggunaan dana zakat serta dana kebajikan; lalu akuntansi murabahah dari sisi penjual dan pembeli: uang muka, diskon, denda dan ta'widh, pengakuan margin, cadangan kerugian, dan perbandingan dengan kredit berbunga. Kasusnya: PT KSN membiayai mesin roasting dengan murabahah dari bank syariah."
+tags: [lanjutan, akuntansi syariah, SAK Syariah, DSN-MUI, DSAS, AAOIFI, PSAK 401, PSAK 402, riba, gharar, maysir, akad, murabahah, margin, uang muka, urbun, ta'widh, dana kebajikan, bank syariah]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1963, label: 'Mit Ghamr Savings Bank di Mesir menjadi eksperimen bank tanpa bunga modern' }
+  - { year: 1975, label: 'Islamic Development Bank dan Dubai Islamic Bank berdiri' }
+  - { year: 1991, label: 'AAOIFI didirikan di Bahrain untuk menyusun standar akuntansi lembaga keuangan syariah' }
+  - { year: 1992, label: 'Bank Muamalat Indonesia beroperasi sebagai bank syariah pertama di Indonesia' }
+  - { year: 1999, label: 'Dewan Syariah Nasional MUI dibentuk untuk menerbitkan fatwa keuangan syariah' }
+  - { year: 2007, label: 'SAK Syariah (PSAK 101 sampai 106) diterbitkan IAI, berlaku 2008' }
+  - { year: 2008, label: 'UU 21/2008 tentang Perbankan Syariah' }
+  - { year: 2021, label: 'Tiga bank syariah BUMN digabung menjadi Bank Syariah Indonesia' }
+  - { year: 2024, label: 'Penomoran baru SAK Indonesia: PSAK syariah menjadi seri 400' }
+sources:
+  - { title: 'Kerangka Konseptual Pelaporan Keuangan Syariah dan PSAK Syariah', author: 'DSAS IAI' }
+  - { title: 'Fatwa DSN-MUI No. 04/DSN-MUI/IV/2000 tentang Murabahah', author: 'Dewan Syariah Nasional MUI', year: 2000 }
+  - { title: 'Financial Accounting Standards', author: 'AAOIFI' }
+  - { title: 'Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syariah', author: 'Republik Indonesia', year: 2008 }
+  - { title: 'Akuntansi Syariah di Indonesia', author: 'Sri Nurhayati dan Wasilah' }
+cards:
+  - q: Apa tiga larangan pokok dalam transaksi syariah?
+    a: '**Riba** (tambahan atas pinjaman atau pertukaran tidak setara), **gharar** (ketidakjelasan berlebihan pada objek atau harga), dan **maysir** (spekulasi atau untung-untungan).'
+  - q: Apa itu murabahah?
+    a: 'Jual beli barang dengan **menyatakan harga perolehan** dan **margin** yang disepakati; pembeli dapat membayar tunai atau cicil. Harga jual tidak berubah setelah akad, walaupun pembayaran terlambat.'
+  - q: Kenapa denda keterlambatan murabahah tidak diakui sebagai pendapatan bank syariah?
+    a: 'Karena tambahan atas utang yang terlambat termasuk riba. Denda (ta''zir) untuk nasabah mampu yang menunda pembayaran disalurkan ke **dana kebajikan**; yang boleh diakui hanya **ta''widh**, yaitu ganti rugi biaya riil yang dapat dibuktikan.'
+  - q: Apa komponen khas laporan keuangan entitas syariah?
+    a: 'Selain laporan umum, ada **laporan sumber dan penyaluran dana zakat** dan **laporan sumber dan penggunaan dana kebajikan** (qardh). Bank syariah juga menyajikan **dana syirkah temporer** di antara liabilitas dan ekuitas.'
+feynman: Jelaskan kepada direktur keuangan PT KSN kenapa pembiayaan murabahah dengan margin 6% flat per tahun bukan sekadar "kredit berbunga 9% yang diganti namanya".
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **prinsip** dan sejarah keuangan syariah serta lembaga pembuat standarnya.
+- Memetakan **akad** syariah dan memilih akad yang cocok untuk kebutuhan bisnis.
+- Membaca struktur **laporan keuangan entitas syariah**.
+- Mencatat **murabahah** dari sisi bank (penjual) dan nasabah (pembeli).
+- Menangani uang muka, diskon pemasok, denda, ta'widh, dan **margin**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Bank syariah "menjual" mesin kepada PT KSN. Apakah bank harus benar-benar memiliki mesin itu dulu?
+2. PT KSN terlambat membayar cicilan dua bulan. Bolehkah bank menambah harga jual?
+3. Di buku PT KSN, mesin dicatat sebesar harga jual murabahah (termasuk margin) atau sebesar harga tunainya?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Sejak penomoran ulang SAK Indonesia (berlaku 2024), PSAK syariah yang dulu bernomor 101 sampai 112 memakai seri 400 (misalnya PSAK 101 menjadi PSAK 401, PSAK 102 menjadi PSAK 402). Isi standar juga terus direvisi, misalnya pengakuan margin murabahah dan penurunan nilai pembiayaan. Selalu periksa versi terbaru SAK Syariah, fatwa DSN-MUI yang relevan, dan ketentuan otoritas (OJK) sebelum menerapkannya.
+</Callout>
+
+## 📜 Asal-usul: dari Baitul Mal ke bank syariah
+
+Pada masa awal Islam, **Baitul Mal** mencatat penerimaan zakat, kharaj, dan jizyah serta penyalurannya; khalifah Umar bin Khattab dikenal menata **diwan**, register penerimaan dan pembayaran negara. Pedagang Muslim di jalur perdagangan Samudra Hindia sudah lama memakai kemitraan **mudharabah** dan **musyarakah**, yang menurut sejumlah sejarawan memengaruhi bentuk kemitraan dagang **commenda** di Italia, tempat pembukuan berpasangan kemudian tumbuh ([[lahirnya-pembukuan-berpasangan]]). Al-Quran sendiri memerintahkan pencatatan utang piutang (QS Al-Baqarah 282), ayat terpanjang dalam mushaf.
+
+Keuangan syariah modern lahir dari eksperimen **Mit Ghamr** di Mesir (1963), bank tabungan desa tanpa bunga. Tahun **1975** berdiri **Islamic Development Bank** dan **Dubai Islamic Bank**. Karena tiap bank menafsirkan dan mencatat transaksinya berbeda-beda, para bank dan regulator mendirikan **AAOIFI** di Bahrain (1991) untuk menyusun standar akuntansi, audit, dan syariah.
+
+Di Indonesia, **Bank Muamalat** beroperasi pada **1992**. Krisis 1998 menunjukkan bank syariah relatif tahan karena tidak menanggung *negative spread* bunga, sehingga UU Perbankan 1998 membuka **dual banking system**. **DSN-MUI** (1999) menerbitkan fatwa yang menjadi rujukan syariah; **IAI** membentuk Dewan Standar Akuntansi Syariah (**DSAS**) dan menerbitkan PSAK 59 (2002), lalu **SAK Syariah** (PSAK 101 sampai 106, berlaku 2008) yang terus bertambah. **UU 21/2008** mengatur perbankan syariah, dan pada **2021** tiga bank syariah BUMN digabung menjadi **Bank Syariah Indonesia**.
+
+## Prinsip dasar
+
+| Prinsip | Makna | Implikasi akuntansi |
+|---|---|---|
+| Larangan **riba** | Tidak boleh ada tambahan yang disyaratkan atas pinjaman uang | Pendapatan berasal dari jual beli, bagi hasil, atau sewa; denda keterlambatan tidak boleh jadi pendapatan |
+| Larangan **gharar** | Objek, harga, dan waktu harus jelas | Akad harus menyebut barang, harga, margin, dan jadwal pembayaran |
+| Larangan **maysir** | Tidak boleh spekulasi atau untung-untungan | Derivatif spekulatif tidak diperbolehkan; lindung nilai syariah memakai akad khusus |
+| **Halal** | Objek dan usaha harus halal | Pendapatan nonhalal (misalnya bunga bank konvensional yang terlanjur diterima) disalurkan ke dana kebajikan |
+| **Keadilan** dan bagi risiko | Keuntungan sejalan dengan risiko (*al-ghunmu bil ghurmi*) | Bagi hasil berdasarkan realisasi; kerugian modal ditanggung pemilik modal |
+
+## Peta akad
+
+| Kelompok | Akad | Contoh penggunaan untuk PT KSN | PSAK (penomoran baru) |
+|---|---|---|---|
+| **Jual beli** | Murabahah | Membiayai pembelian mesin roasting | PSAK 402 |
+| | Salam | Membeli gabah kopi yang dibayar di muka sebelum panen | PSAK 403 |
+| | Istishna | Memesan pembangunan gudang yang dibayar bertahap | PSAK 404 |
+| **Bagi hasil** | Mudharabah | Bank menyediakan modal, KSN mengelola kedai baru | PSAK 405 |
+| | Musyarakah | Bank dan KSN sama-sama menyetor modal untuk roastery | PSAK 406 |
+| **Sewa** | Ijarah dan IMBT | Menyewa armada truk, dengan opsi kepemilikan di akhir | PSAK 407 |
+| **Lain-lain** | Wakalah, kafalah, hawalah, qardh | Wakalah dalam murabahah; qardh sebagai pinjaman kebajikan tanpa imbalan | |
+
+Peta lengkap juga mencakup zakat, wakaf, dan sukuk ([[zakat-wakaf-dan-sukuk]]). Catatan ini membahas **murabahah**, akad yang paling banyak dipakai bank syariah Indonesia; bagi hasil dan sewa dibahas di [[mudharabah-musyarakah-dan-ijarah]].
+
+## Kerangka dan laporan keuangan entitas syariah
+
+**Kerangka Konseptual Pelaporan Keuangan Syariah** menempatkan transaksi syariah di atas SAK umum: untuk hal yang tidak diatur khusus, entitas syariah memakai SAK umum sepanjang tidak bertentangan dengan prinsip syariah. Pembaca utamanya juga mencakup pihak yang ingin memastikan kepatuhan syariah, seperti **Dewan Pengawas Syariah** (DPS).
+
+Komponen laporan keuangan entitas syariah:
+
+1. Laporan posisi keuangan
+2. Laporan laba rugi dan penghasilan komprehensif lain
+3. Laporan perubahan ekuitas
+4. Laporan arus kas
+5. **Laporan sumber dan penyaluran dana zakat**
+6. **Laporan sumber dan penggunaan dana kebajikan**
+7. Catatan atas laporan keuangan
+
+Bank syariah menyajikan **dana syirkah temporer** (dana investasi nasabah berbasis mudharabah) sebagai kelompok tersendiri di antara liabilitas dan ekuitas, karena bank tidak wajib mengembalikan pokok bila terjadi kerugian yang bukan karena kelalaiannya, tetapi dana itu juga bukan modal pemilik bank.
+
+## Murabahah: alur transaksi
+
+PT KSN memerlukan mesin roasting kapasitas 120 kg per batch untuk roastery Makassar dari pemasok di Jerman melalui agen lokal. Harga tunai **Rp4.200 juta**. Bank Syariah Nusantara (fiktif) menawarkan pembiayaan murabahah: margin **Rp648 juta** (6% flat per tahun atas porsi yang dibiayai Rp3.600 juta, selama **3 tahun**), sehingga harga jual murabahah **Rp4.848 juta**. PT KSN membayar uang muka **Rp600 juta** dan sisanya dicicil 36 kali.
+
+```text
+1. PT KSN mengajukan permohonan dan janji membeli (wa'd), menyetor uang muka
+2. Bank membeli mesin dari pemasok, atas nama bank
+   (atau bank mewakilkan pembelian kepada PT KSN dengan akad wakalah)
+3. Mesin menjadi milik bank, risiko berpindah ke bank
+4. Akad murabahah: bank menjual mesin kepada PT KSN
+   harga perolehan 4.200 + margin 648 = 4.848
+5. PT KSN membayar cicilan; harga tidak berubah sampai lunas
+```
+
+Jawaban "Tebak dulu" nomor 1: **ya**. Murabahah adalah jual beli, jadi bank harus **memiliki barang** (secara prinsip, meskipun boleh melalui wakil) sebelum menjualnya. Jika bank mewakilkan pembelian kepada nasabah, akad murabahah harus ditandatangani **setelah** barang secara prinsip menjadi milik bank. Urutan inilah yang membedakan murabahah dari pinjaman uang.
+
+## Pencatatan di bank (penjual)
+
+<Jurnal date="Jan 2035" title="Bank menerima uang muka (Rp juta)" rows={[['Kas', 600, 0], ['Utang uang muka murabahah', 0, 600]]} note="Uang muka adalah liabilitas sampai akad terjadi." />
+
+<Jurnal date="Jan 2035" title="Bank membeli mesin dari pemasok (Rp juta)" rows={[['Aset murabahah (persediaan)', 4200, 0], ['Kas', 0, 4200]]} note="Diukur sebesar biaya perolehan. Jika pemasok memberi diskon setelah akad, diskon itu hak nasabah atau dibagi sesuai akad, bukan tambahan laba bank." />
+
+<Jurnal date="Jan 2035" title="Akad murabahah ditandatangani (Rp juta)" rows={[['Piutang murabahah', 4848, 0], ['Aset murabahah (persediaan)', 0, 4200], ['Margin murabahah tangguhan', 0, 648], ['Utang uang muka murabahah', 600, 0], ['Piutang murabahah', 0, 600]]} note="Piutang disajikan bersih dari margin tangguhan; uang muka mengurangi piutang. Piutang neto awal = 4.848 − 600 − 648 = 3.600." />
+
+Piutang neto 3.600 sama dengan harga perolehan 4.200 dikurangi uang muka 600: itulah dana bank yang "tertanam". Margin tangguhan diakui sebagai pendapatan **selama tenor**. Standar yang berlaku memberi pilihan metode yang mencerminkan risiko dan upaya: pada pembiayaan bertenor panjang, bank syariah lazim memakai metode **anuitas** (efektif) sehingga margin lebih besar di awal ketika saldo pembiayaan masih tinggi; metode proporsional (garis lurus) lebih sederhana.
+
+**Jadwal margin dengan metode efektif.** Cicilan bulanan = (4.848 − 600) ÷ 36 = **118**. Tingkat yang menyamakan 36 cicilan 118 dengan pokok 3.600 adalah sekitar **0,92% per bulan** (sekitar 11,7% efektif per tahun). Margin "6% flat" terdengar jauh lebih murah karena dihitung atas pokok awal sepanjang tenor, padahal pokok terus berkurang.
+
+| Bulan | Saldo awal neto | Margin diakui (0,92%) | Cicilan | Saldo akhir neto |
+|---|---|---|---|---|
+| 1 | 3.600,0 | 33,2 | 118 | 3.515,2 |
+| 2 | 3.515,2 | 32,5 | 118 | 3.429,7 |
+| 3 | 3.429,7 | 31,7 | 118 | 3.343,4 |
+| … | | | | |
+| 36 | 116,9 | 1,1 | 118 | 0 |
+| **Total** | | **648** | **4.248** | |
+
+<Jurnal date="Feb 2035" title="Cicilan pertama dan pengakuan margin (Rp juta)" rows={[['Kas', 118, 0], ['Piutang murabahah', 0, 118], ['Margin murabahah tangguhan', 33.2, 0], ['Pendapatan margin murabahah', 0, 33.2]]} note="Dengan metode proporsional, margin bulanan = 648 ÷ 36 = 18 setiap bulan." />
+
+## Denda, ta'widh, dan cadangan kerugian
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Harga jual murabahah sudah final saat akad. Menambah harga karena keterlambatan berarti tambahan atas utang, yaitu riba. Menurut fatwa DSN-MUI, bank boleh mengenakan:
+
+- **Ta'zir** (denda) kepada nasabah **mampu** yang sengaja menunda, sebagai sanksi disiplin. Dananya **tidak boleh** menjadi pendapatan bank; disalurkan ke **dana kebajikan** untuk kegiatan sosial.
+- **Ta'widh** (ganti rugi) sebesar **biaya riil** yang dapat dibuktikan, misalnya biaya penagihan. Ini boleh diakui sebagai pengurang beban atau pendapatan bank.
+
+<Jurnal date="Mei 2035" title="Denda keterlambatan dari nasabah mampu (Rp juta)" rows={[['Kas', 2, 0], ['Dana kebajikan: denda', 0, 2]]} note="Tampil di laporan sumber dan penggunaan dana kebajikan, bukan di laba rugi." />
+
+Jika nasabah benar-benar kesulitan (bukan menunda), bank dapat melakukan **restrukturisasi**: penjadwalan ulang (*rescheduling*), perubahan persyaratan (*reconditioning*), atau konversi ke akad lain (*restructuring*), tanpa menambah sisa kewajiban. Bank juga membentuk **cadangan kerugian penurunan nilai** atas piutang murabahah sesuai ketentuan yang berlaku, karena risiko gagal bayar tetap ada ([[akuntansi-perbankan]]).
+
+## Pencatatan di PT KSN (pembeli)
+
+Jawaban "Tebak dulu" nomor 3: **sebesar harga tunainya** (biaya perolehan) **Rp4.200 juta**. Margin adalah biaya pembiayaan, bukan bagian harga mesin. Ini sejalan dengan prinsip aset tetap ([[aset-tetap-dan-biaya-perolehan]]).
+
+<Jurnal date="Jan 2035" title="PT KSN menerima mesin dengan akad murabahah (Rp juta)" rows={[['Aset tetap: mesin roasting', 4200, 0], ['Beban murabahah tangguhan', 648, 0], ['Uang muka murabahah', 0, 600], ['Utang murabahah', 0, 4248]]} note="Utang murabahah disajikan bersih dari beban tangguhan: 4.248 − 648 = 3.600. Uang muka 600 sebelumnya dicatat sebagai aset (uang muka)." />
+
+<Jurnal date="Feb 2035" title="Cicilan pertama di PT KSN (Rp juta)" rows={[['Utang murabahah', 118, 0], ['Kas', 0, 118], ['Beban margin murabahah', 33.2, 0], ['Beban murabahah tangguhan', 0, 33.2]]} note="Beban margin disajikan sebagai beban keuangan. Jika mesin adalah aset kualifikasian yang memerlukan waktu lama dipersiapkan, beban dapat dikapitalisasi sesuai kebijakan biaya pinjaman." />
+
+## Murabahah atau kredit berbunga?
+
+| | Kredit investasi konvensional | Murabahah |
+|---|---|---|
+| Hubungan hukum | Pinjam meminjam uang | **Jual beli** barang |
+| Objek | Uang | Barang tertentu yang harus ada dan dimiliki bank |
+| Harga atau bunga | Bunga bisa mengambang | Harga jual **tetap** sejak akad |
+| Keterlambatan | Bunga dan denda menjadi pendapatan bank | Tidak menambah harga; ta'zir ke dana kebajikan |
+| Risiko barang | Ditanggung debitur | Ditanggung bank sampai barang diserahkan |
+| Pelunasan dipercepat | Bunga sisa tidak dibayar | Tidak otomatis; bank dapat memberi potongan (*muqasah*) yang tidak disyaratkan di akad |
+
+Jawaban Feynman: secara arus kas, murabahah dan kredit berbunga memang mirip. Perbedaannya ada pada **apa yang diperjualbelikan dan siapa menanggung risiko apa**. Dalam murabahah, bank membeli mesin dan menanggung risikonya sampai mesin diserahkan; harga jual dikunci saat akad sehingga PT KSN terlindung dari kenaikan suku bunga; dan bank tidak boleh mendapat untung dari keterlambatan. Kritik akademis tetap ada: jika semua langkah dilakukan secara formal sambil meniru pricing kredit, substansinya bisa terlalu dekat dengan bunga. Karena itu peran DPS dan audit syariah adalah memastikan **urutan dan substansi akad** dijalankan, bukan hanya dokumennya.
+
+<Recall q="Kenapa piutang murabahah disajikan bersih dari margin tangguhan?">
+Karena margin baru menjadi pendapatan seiring berjalannya waktu (dan pembayaran). Pada tanggal neraca, jumlah yang benar-benar merupakan aset bank adalah sisa harga jual dikurangi margin yang belum diakui, setara dengan dana bank yang masih tertanam. Menyajikannya bruto akan melebih-lebihkan aset.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Murabahah mendominasi pembiayaan bank syariah Indonesia, terutama untuk kendaraan, rumah, dan barang modal UMKM.
+- Akuntan bank syariah bekerja bersama Dewan Pengawas Syariah; audit syariah memeriksa urutan akad, kepemilikan barang, dan penyaluran denda.
+- Perusahaan yang ingin masuk Daftar Efek Syariah atau Jakarta Islamic Index perlu memenuhi rasio utang berbasis bunga dan pendapatan nonhalal tertentu, sehingga direktur keuangan mempertimbangkan pembiayaan syariah.
+- Fintech syariah dan koperasi syariah (BMT) menyalurkan murabahah mikro; kualitas akuntansinya sangat beragam.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menandatangani akad murabahah sebelum bank memiliki barang.
+- Mengakui denda keterlambatan sebagai pendapatan.
+- Mencatat aset di buku pembeli sebesar harga jual termasuk margin.
+- Menyajikan piutang murabahah bruto tanpa mengurangi margin tangguhan.
+- Menahan diskon pemasok yang seharusnya menjadi hak nasabah.
+- Menganggap label syariah otomatis berarti bebas risiko kredit.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan akad yang paling cocok: (a) PT KSN ingin membeli 50 ton gabah kopi yang dibayar sekarang dan diserahkan saat panen enam bulan lagi; (b) KSN memesan pembangunan gudang yang dibayar per termin; (c) bank menyediakan seluruh modal kedai baru dan KSN mengelolanya; (d) KSN menyewa truk dengan opsi memiliki di akhir masa sewa.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Salam**. (b) **Istishna**. (c) **Mudharabah**. (d) **Ijarah muntahiyah bittamlik** (IMBT).
+</Toggle>
+
+**Tingkat 2.** Dengan metode proporsional, berapa saldo piutang murabahah neto di bank pada akhir bulan ke-12, dan berapa pendapatan margin tahun pertama?
+
+<Toggle title="Pembahasan tingkat 2">
+- Cicilan diterima 12 × 118 = 1.416; piutang bruto tersisa 4.248 − 1.416 = 2.832.
+- Margin diakui 12 × 18 = **216**; margin tangguhan tersisa 648 − 216 = 432.
+- Piutang neto = 2.832 − 432 = **2.400**. (Dengan metode efektif, margin tahun pertama lebih besar, sekitar 346, dan saldo neto sekitar 2.530; selisih antarmetode mengecil menjelang akhir tenor.)
+</Toggle>
+
+**Tingkat 3.** Pada bulan ke-20, harga kopi dunia jatuh dan PT KSN meminta keringanan. Bank menawarkan dua pilihan: (a) memperpanjang tenor 12 bulan tanpa menambah sisa kewajiban; (b) "menambah margin" atas perpanjangan itu. Analisis dari sisi syariah, akuntansi bank, dan PT KSN.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Syariah**: pilihan (a) adalah *rescheduling* yang dibolehkan; pilihan (b) menambah kewajiban karena perpanjangan waktu, yaitu riba, sehingga tidak boleh. Alternatif sah lain: mengonversi sisa kewajiban ke akad lain (misalnya musyarakah atas aset) dengan akad baru.
+- **Akuntansi bank**: restrukturisasi menurunkan kualitas pembiayaan dan memicu evaluasi penurunan nilai; margin tangguhan yang tersisa diakui ulang sepanjang tenor baru; pengungkapan pembiayaan yang direstrukturisasi.
+- **PT KSN**: cicilan bulanan turun, membantu likuiditas ([[manajemen-modal-kerja]]); total yang dibayar tetap 4.848, jadi biaya efektifnya justru turun. Rekomendasi: ambil (a) dan perbaiki proyeksi arus kas serta lindung nilai harga kopi.
+</Toggle>
+
+## Benang merah
+
+Murabahah memberi pendapatan tetap kepada bank, mirip kredit. Inti keuangan syariah yang lebih "murni" justru ada pada akad yang membagi untung dan rugi, serta sewa yang menanggung risiko aset. Lanjutkan ke [[mudharabah-musyarakah-dan-ijarah]].

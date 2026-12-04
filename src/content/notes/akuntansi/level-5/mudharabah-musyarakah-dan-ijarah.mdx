@@ -1,0 +1,215 @@
+---
+title: "Mudharabah, Musyarakah, dan Ijarah"
+icon: 🤲
+subject: akuntansi
+module: akt-5
+order: 5
+part: b
+summary: "Jika murabahah adalah jual beli, mudharabah dan musyarakah adalah kemitraan yang berbagi untung dan rugi, sedangkan ijarah adalah sewa dengan pemberi sewa yang benar-benar menanggung risiko aset. Catatan ini membahas sejarah kemitraan dagang Arab dan commenda; mudharabah dari sisi pemilik dana dan pengelola (nisbah, profit sharing versus revenue sharing, kerugian, kelalaian, dana syirkah temporer); musyarakah termasuk musyarakah menurun; penghitungan bagi hasil deposito mudharabah di bank syariah; ijarah dan IMBT serta bedanya yang mencolok dengan model hak guna PSAK 116; dan kenapa porsi pembiayaan bagi hasil di bank syariah tetap kecil. Kasusnya: kedai Senja Express dengan modal mudharabah, proyek ekspor dengan musyarakah, dan armada truk dengan IMBT."
+tags: [lanjutan, akuntansi syariah, mudharabah, musyarakah, musyarakah mutanaqisah, ijarah, IMBT, nisbah, bagi hasil, profit sharing, revenue sharing, dana syirkah temporer, PSAK 405, PSAK 406, PSAK 407, deposito mudharabah, ekuivalen bagi hasil, moral hazard]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 595, label: 'Tradisi kemitraan dagang mudharabah sudah lazim di Mekah, termasuk kafilah dagang yang dikelola Muhammad untuk Khadijah' }
+  - { year: 1200, label: 'Kontrak commenda berkembang di kota dagang Italia; sejarawan mencatat kemiripannya dengan mudharabah' }
+  - { year: 2000, label: 'DSN-MUI menerbitkan fatwa tentang mudharabah, musyarakah, dan ijarah' }
+  - { year: 2002, label: 'Fatwa DSN-MUI tentang ijarah muntahiyah bittamlik' }
+  - { year: 2008, label: 'PSAK 105, 106, dan 107 berlaku (kini PSAK 405, 406, 407)' }
+sources:
+  - { title: 'PSAK 405 Akuntansi Mudharabah, PSAK 406 Akuntansi Musyarakah, PSAK 407 Akuntansi Ijarah', author: 'DSAS IAI' }
+  - { title: 'Fatwa DSN-MUI No. 07, 08, 09/DSN-MUI/IV/2000 dan No. 27/DSN-MUI/III/2002', author: 'Dewan Syariah Nasional MUI' }
+  - { title: 'Partnership and Profit in Medieval Islam', author: 'Abraham L. Udovitch', year: 1970 }
+  - { title: 'Islamic Finance: Law, Economics, and Practice', author: 'Mahmoud A. El-Gamal', year: 2006 }
+cards:
+  - q: Dalam mudharabah, siapa yang menanggung kerugian?
+    a: '**Pemilik dana** (shahibul maal) menanggung kerugian modal, sedangkan pengelola (mudharib) kehilangan jerih payahnya. Pengelola hanya menanggung kerugian jika terjadi **kelalaian, kesalahan disengaja, atau pelanggaran akad**.'
+  - q: Dalam musyarakah, bagaimana untung dan rugi dibagi?
+    a: '**Keuntungan** dibagi menurut **nisbah** yang disepakati (boleh berbeda dari porsi modal); **kerugian** dibagi menurut **porsi modal** masing-masing.'
+  - q: Apa beda profit sharing dan revenue sharing?
+    a: '**Profit sharing** membagi laba setelah dikurangi beban usaha; **revenue sharing** membagi pendapatan (atau laba bruto) sebelum beban tertentu. Revenue sharing lebih mudah diaudit tetapi menggeser risiko beban ke pengelola.'
+  - q: Apa itu dana syirkah temporer?
+    a: 'Dana dari pihak lain yang dikelola entitas dengan akad bagi hasil (mudharabah atau musyarakah), yang **tidak wajib dikembalikan penuh** jika rugi bukan karena kelalaian. Disajikan di antara liabilitas dan ekuitas.'
+  - q: Bagaimana penyewa mencatat ijarah menurut PSAK 407?
+    a: 'Penyewa mengakui **beban ijarah** (ujrah) selama masa sewa, **tanpa** mengakui aset hak guna dan liabilitas sewa seperti PSAK 116, karena dalam ijarah kepemilikan dan risiko aset tetap pada pemberi sewa.'
+feynman: Jelaskan kenapa bank syariah, yang secara ideal berbasis bagi hasil, justru menyalurkan sebagian besar pembiayaannya dengan murabahah yang memberi pendapatan tetap.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mencatat **mudharabah** dari sisi pemilik dana dan pengelola, termasuk saat rugi.
+- Membedakan **profit sharing** dan **revenue sharing** serta dampaknya.
+- Mencatat **musyarakah** dan memahami musyarakah menurun.
+- Menghitung **bagi hasil deposito mudharabah** dan tingkat ekuivalennya.
+- Mencatat **ijarah** dan **IMBT** dan membandingkannya dengan sewa PSAK 116.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Bank memberi modal mudharabah untuk kedai baru PT KSN, lalu kedai itu rugi. Apakah PT KSN wajib mengembalikan seluruh modal?
+2. Dalam musyarakah, modal bank 75% dan modal PT KSN 25%, tetapi laba dibagi 40:60. Bolehkah? Kalau rugi, dibagi berapa?
+3. PT KSN menyewa truk dengan IMBT dari bank syariah. Apakah truk itu masuk neraca PT KSN sebagai aset hak guna?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Penomoran mengikuti SAK Indonesia baru (PSAK 405, 406, 407; dulu 105, 106, 107). Ketentuan pengakuan bagi hasil, penurunan nilai, dan perlakuan ijarah dapat direvisi; bank juga tunduk pada ketentuan OJK tentang produk dan pelaporan. Angka dalam catatan ini ilustratif.
+</Callout>
+
+## 📜 Asal-usul: kafilah dagang dan commenda
+
+Jauh sebelum bank ada, pedagang Mekah sudah mengenal kemitraan di mana seorang pemilik modal menitipkan barang atau uang kepada pedagang yang memimpin kafilah, lalu labanya dibagi. Riwayat terkenal: Muhammad muda membawa dagangan milik **Khadijah** ke Syam dengan pola ini. Fikih kemudian merumuskannya sebagai **mudharabah** (atau *qiradh*), dan kemitraan dengan modal bersama sebagai **musyarakah** (*syirkah*). Sejarawan **Abraham Udovitch** (1970) menunjukkan betapa canggihnya hukum kemitraan Islam abad pertengahan, dan banyak peneliti mencatat kemiripannya dengan **commenda** Italia yang membiayai pelayaran Venesia dan Genoa ([[akuntansi-dan-kapitalisme]]). Sewa (**ijarah**) juga diatur rinci dalam fikih: objek harus jelas, manfaatnya halal, dan pemilik menanggung kerusakan yang bukan karena penyewa.
+
+Ketika bank syariah modern lahir, para perintisnya membayangkan bank yang menghimpun dana dengan mudharabah dan menyalurkannya dengan mudharabah juga, sehingga bank berbagi risiko dengan pengusaha. Kenyataannya berbeda, seperti dibahas di akhir catatan ini.
+
+## Mudharabah
+
+| Unsur | Penjelasan |
+|---|---|
+| **Shahibul maal** | Pemilik dana, menyediakan 100% modal |
+| **Mudharib** | Pengelola, menyediakan keahlian dan kerja |
+| **Nisbah** | Persentase pembagian keuntungan, disepakati di awal (bukan persentase dari modal) |
+| **Kerugian** | Ditanggung pemilik dana, kecuali karena kelalaian atau pelanggaran pengelola |
+| **Jenis** | *Mutlaqah* (pengelola bebas memilih usaha) atau *muqayyadah* (dibatasi usaha atau syarat tertentu) |
+
+### Kasus: kedai Senja Express
+
+Bank Syariah Nusantara menyediakan modal mudharabah muqayyadah **Rp3.000 juta** kepada PT KSN untuk membuka lima kedai **Senja Express** di Makassar selama tiga tahun. Nisbah **bank 30 : KSN 70**, atas **laba operasi kedai** (profit sharing), dihitung dan dibayar tiap akhir tahun. Modal dikembalikan di akhir tahun ketiga.
+
+| Rp juta | 2035 | 2036 | 2037 |
+|---|---|---|---|
+| Laba (rugi) operasi kedai | 800 | (200) | 1.100 |
+| Bagian bank (30%) | 240 | rugi ditanggung bank: (200) | 330 |
+| Bagian KSN (70%) | 560 | 0 | 770 |
+
+Jawaban "Tebak dulu" nomor 1: **tidak**, selama kerugian itu bukan karena kelalaian, kesalahan disengaja, atau pelanggaran akad (misalnya memakai dana untuk usaha lain). Kerugian 200 pada 2036 **mengurangi modal bank**; PT KSN kehilangan kerja satu tahun tanpa bagian laba. Dalam praktik, akad biasanya mengatur bahwa kerugian dapat ditutup dulu dengan laba periode berikutnya sebelum bagi hasil dihitung lagi; ketentuannya harus jelas di akad.
+
+**Pencatatan di bank (pemilik dana)**
+
+<Jurnal date="Jan 2035" title="Penyaluran modal mudharabah (Rp juta)" rows={[['Investasi mudharabah', 3000, 0], ['Kas', 0, 3000]]} note="Jika modal diberikan dalam bentuk aset nonkas, diukur pada nilai wajar; selisih dengan nilai tercatat menjadi keuntungan atau kerugian bank." />
+
+<Jurnal date="Des 2035" title="Bagi hasil tahun pertama (Rp juta)" rows={[['Piutang pendapatan bagi hasil', 240, 0], ['Pendapatan bagi hasil mudharabah', 0, 240]]} note="Diakui saat hak timbul sesuai laporan bagi hasil dari pengelola." />
+
+<Jurnal date="Des 2036" title="Kerugian yang ditanggung pemilik dana (Rp juta)" rows={[['Kerugian investasi mudharabah', 200, 0], ['Investasi mudharabah', 0, 200]]} note="Investasi turun menjadi 2.800. Jika kerugian karena kelalaian pengelola, bank mengakui piutang kepada pengelola." />
+
+**Pencatatan di PT KSN (pengelola)**
+
+<Jurnal date="Jan 2035" title="Menerima dana mudharabah (Rp juta)" rows={[['Kas', 3000, 0], ['Dana syirkah temporer: mudharabah', 0, 3000]]} note="Bukan utang biasa dan bukan ekuitas, karena tidak wajib dikembalikan penuh bila rugi bukan karena kelalaian." />
+
+<Jurnal date="Des 2035" title="Hak bank atas bagi hasil (Rp juta)" rows={[['Beban bagi hasil mudharabah', 240, 0], ['Utang bagi hasil mudharabah', 0, 240]]} note="Dalam laporan entitas syariah disebut hak pihak ketiga atas bagi hasil; disajikan terpisah dari beban usaha." />
+
+<Jurnal date="Des 2036" title="Kerugian mengurangi dana pemilik (Rp juta)" rows={[['Dana syirkah temporer: mudharabah', 200, 0], ['Kerugian kedai dialokasikan ke pemilik dana', 0, 200]]} note="Kerugian yang menjadi tanggungan bank tidak membebani laba PT KSN; dana yang wajib dikembalikan turun menjadi 2.800." />
+
+### Profit sharing atau revenue sharing?
+
+Jika akad memakai **revenue sharing** atas pendapatan kedai (misalnya bank 6% dari penjualan), bank tetap menerima bagian walaupun kedai rugi karena beban sewa dan gaji tinggi. Bank-bank syariah di Indonesia umumnya memakai revenue sharing karena lebih mudah diverifikasi: pendapatan lebih sulit dimanipulasi daripada beban. Konsekuensinya, risiko beban bergeser ke pengelola dan karakter "berbagi risiko" melemah.
+
+| | Profit sharing | Revenue sharing |
+|---|---|---|
+| Dasar | Laba setelah beban | Pendapatan atau laba bruto |
+| Risiko beban | Dibagi | Ditanggung pengelola |
+| Kemudahan audit | Sulit (beban bisa digelembungkan) | Lebih mudah |
+| Kedekatan dengan ideal bagi risiko | Lebih dekat | Lebih jauh |
+
+## Musyarakah
+
+Dalam musyarakah, **semua mitra menyetor modal**. Keuntungan dibagi menurut nisbah yang disepakati, sedangkan **kerugian menurut porsi modal**.
+
+**Kasus proyek ekspor.** PT KSN mendapat pesanan biji kopi Gayo spesialti dari pembeli Jepang. Proyek satu musim panen dibiayai musyarakah: bank **3.000** (75%), PT KSN **1.000** (25%). Karena PT KSN yang mengelola, nisbah laba disepakati **bank 40 : KSN 60**.
+
+| Skenario | Hasil proyek | Bank | PT KSN |
+|---|---|---|---|
+| Untung | Laba 600 | 40% × 600 = **240** | 60% × 600 = **360** |
+| Rugi | Rugi 400 | 75% × 400 = **300** | 25% × 400 = **100** |
+
+Jawaban "Tebak dulu" nomor 2: **boleh**, karena mitra yang bekerja layak mendapat bagian laba lebih besar dari porsi modalnya. Tetapi **kerugian** harus mengikuti porsi modal: tidak adil membebankan kerugian modal kepada pihak lebih dari modal yang ia setor.
+
+<Jurnal date="2035" title="PT KSN sebagai mitra aktif: dana dari bank dan modal sendiri (Rp juta)" rows={[['Kas proyek musyarakah', 4000, 0], ['Dana syirkah temporer: musyarakah', 0, 3000], ['Kas', 0, 1000]]} note="Bagian bank disajikan sebagai dana syirkah temporer; modal PT KSN sendiri tetap aset PT KSN yang dipakai dalam proyek." />
+
+**Musyarakah menurun** (*musyarakah mutanaqisah*) dipakai untuk membiayai rumah atau aset: bank dan nasabah memiliki aset bersama; nasabah membeli porsi bank sedikit demi sedikit sambil membayar sewa (ujrah) atas porsi bank yang tersisa. Misalnya gudang Makassar senilai 6.000 dimiliki bank 4.000 dan PT KSN 2.000. Setiap tahun PT KSN membeli porsi bank 800 dan membayar sewa atas porsi yang masih milik bank. Dalam lima tahun gudang menjadi milik penuh PT KSN, dan sewa yang dibayar menurun seiring porsi bank mengecil.
+
+## Bagi hasil deposito mudharabah
+
+Bank syariah menghimpun deposito dengan akad mudharabah: nasabah adalah pemilik dana, bank adalah pengelola. Bagi hasil dihitung dari pendapatan penyaluran dana yang berasal dari dana nasabah.
+
+| Ilustrasi bulanan, Rp miliar | |
+|---|---|
+| Saldo rata-rata deposito mudharabah | 1.000 |
+| Porsi yang disalurkan ke pembiayaan (setelah giro wajib dan likuiditas) | 92% |
+| Pendapatan penyaluran yang menjadi hak dana tersebut (revenue sharing, setahun) | 110 |
+| Nisbah nasabah | 45% |
+| Bagi hasil untuk nasabah setahun | 49,5 |
+| **Tingkat ekuivalen** | **4,95% per tahun** |
+
+Tingkat ekuivalen ini berubah tiap bulan mengikuti pendapatan riil bank, berbeda dari bunga deposito konvensional yang ditetapkan di awal. Di neraca bank, deposito mudharabah adalah **dana syirkah temporer**, dan bagi hasilnya disajikan sebagai **hak pihak ketiga atas bagi hasil** sebelum laba bank. Dalam praktik, persaingan dengan bank konvensional membuat bank syariah berusaha menjaga tingkat ekuivalen tidak jauh dari suku bunga pasar, sehingga muncul kritik bahwa sebagian bank mengelola bagi hasil agar mirip bunga.
+
+## Ijarah dan IMBT
+
+**Ijarah** adalah sewa atas manfaat aset; kepemilikan tetap pada pemberi sewa (*mu'jir*), yang menanggung risiko kerusakan bukan karena penyewa. **Ijarah muntahiyah bittamlik** (IMBT) adalah ijarah yang diakhiri perpindahan kepemilikan melalui akad **terpisah**: hibah, jual dengan harga tertentu, atau jual bertahap.
+
+**Kasus armada truk.** PT KSN menyewa 10 truk pengiriman dengan IMBT dari bank syariah. Bank membeli truk seharga **4.000**. Ujrah **100 per bulan** selama **48 bulan** (total 4.800). Di akhir masa sewa, bank menghibahkan truk kepada PT KSN.
+
+<Jurnal date="2035" title="Bank (pemberi sewa): perolehan aset ijarah dan pendapatan setahun (Rp juta)" rows={[['Aset ijarah: truk', 4000, 0], ['Kas', 0, 4000], ['Kas', 1200, 0], ['Pendapatan ijarah', 0, 1200], ['Beban penyusutan aset ijarah', 1000, 0], ['Akumulasi penyusutan aset ijarah', 0, 1000]]} note="Untuk IMBT dengan hibah di akhir, aset disusutkan selama masa sewa. Laba bank dari sewa 1.200 − 1.000 = 200 per tahun." />
+
+<Jurnal date="2035" title="PT KSN (penyewa): ujrah setahun (Rp juta)" rows={[['Beban ijarah', 1200, 0], ['Kas', 0, 1200]]} note="Tidak ada aset hak guna dan liabilitas sewa. Saat hibah diterima di akhir, truk dicatat sebesar nilai wajarnya atau sesuai ketentuan PSAK yang berlaku." />
+
+Jawaban "Tebak dulu" nomor 3: menurut **PSAK 407**, **tidak**. Penyewa ijarah mengakui beban ujrah, bukan aset hak guna. Ini berbeda tajam dari **PSAK 116** ([[sewa]]), yang akan mencatat aset hak guna dan liabilitas sewa sekitar 4.000 di neraca PT KSN jika transaksinya sewa konvensional.
+
+| Dampak di PT KSN, tahun pertama | Ijarah (PSAK 407) | Sewa konvensional (PSAK 116), kira-kira |
+|---|---|---|
+| Aset dan liabilitas | Tidak bertambah | Bertambah sekitar 4.000 |
+| Beban di laba rugi | Beban ijarah 1.200 (beban operasi) | Penyusutan sekitar 1.000 + bunga sekitar 360 |
+| EBITDA | Lebih rendah 1.200 | Tidak terpengaruh sewa |
+| Rasio utang | Lebih rendah | Lebih tinggi |
+
+Implikasinya bagi analis ([[analisis-laporan-keuangan]]): membandingkan perusahaan yang memakai ijarah dengan yang memakai sewa konvensional perlu penyesuaian, persis seperti analis dulu menyesuaikan sewa operasi sebelum era PSAK 116.
+
+<Recall q="Kenapa dana syirkah temporer tidak dimasukkan ke liabilitas atau ekuitas?">
+Bukan **liabilitas** karena entitas tidak wajib mengembalikan pokoknya secara penuh jika rugi bukan karena kelalaiannya. Bukan **ekuitas** karena pemilik dana tidak punya hak residual atas seluruh entitas, hak suara, atau hak atas laba di luar usaha yang dibiayai, dan dana itu punya jangka waktu. Karena itu disajikan sebagai kelompok tersendiri.
+</Recall>
+
+## Kenapa bagi hasil tetap kecil?
+
+Jawaban Feynman: masalahnya adalah **asimetri informasi**. Dalam mudharabah, bank menanggung kerugian tetapi tidak menjalankan usaha; pengelola tahu jauh lebih banyak tentang laba sebenarnya dan bisa menggelembungkan beban atau melaporkan laba rendah (**moral hazard**). Mengawasi ribuan usaha mahal, sedangkan bank juga harus memberi deposan tingkat bagi hasil yang kompetitif. Murabahah memberi pendapatan yang pasti dan mudah dicatat, jadi bank memilihnya. Ekonom seperti **Mahmoud El-Gamal** mengkritik kecenderungan ini sebagai meniru produk konvensional dengan label syariah. Jalan tengah yang dicoba: revenue sharing, agunan untuk kasus kelalaian, pemakaian data transaksi digital untuk memverifikasi laba, dan musyarakah menurun untuk aset berwujud.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Akuntan bank syariah menghitung distribusi bagi hasil bulanan untuk jutaan rekening deposito dan tabungan mudharabah, biasanya otomatis di sistem inti bank tetapi tetap diuji auditor.
+- Pembiayaan rumah syariah banyak memakai musyarakah menurun dan IMBT.
+- Perusahaan nonbank yang menerima pembiayaan bagi hasil wajib memberi laporan usaha berkala kepada bank sebagai dasar bagi hasil, sehingga kualitas pembukuan per proyek atau per kedai menjadi syarat.
+- Perbedaan PSAK 407 dan PSAK 116 sering menjadi pertanyaan auditor dan analis ketika entitas memakai keduanya sekaligus.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mewajibkan pengelola mengembalikan modal mudharabah yang rugi tanpa ada kelalaian.
+- Membagi kerugian musyarakah menurut nisbah laba.
+- Mencatat dana mudharabah yang diterima sebagai utang bank biasa atau sebagai ekuitas.
+- Menetapkan nisbah sebagai persentase dari modal (itu sama dengan bunga).
+- Mencatat ijarah dengan model hak guna PSAK 116, atau sebaliknya mencatat sewa konvensional seperti ijarah.
+- Menganggap IMBT otomatis memindahkan kepemilikan tanpa akad hibah atau jual terpisah.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Mudharabah Rp500 juta dengan nisbah pemilik dana 40 : pengelola 60. Hitung bagian masing-masing jika (a) laba 150; (b) rugi 80 tanpa kelalaian; (c) rugi 80 karena pengelola memakai dana untuk usaha pribadinya.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Pemilik dana 60, pengelola 90. (b) Pemilik dana menanggung 80 (modal turun menjadi 420); pengelola tidak mendapat bagian. (c) Pengelola menanggung 80 karena pelanggaran akad; pemilik dana berhak atas pengembalian modal penuh 500.
+</Toggle>
+
+**Tingkat 2.** Musyarakah dengan modal A 2.000 dan B 3.000, nisbah laba A 50 : B 50. Hitung pembagian jika laba 1.000 dan jika rugi 500. Lalu jelaskan kenapa nisbah laba boleh berbeda dari porsi modal.
+
+<Toggle title="Pembahasan tingkat 2">
+- Laba 1.000: A 500, B 500.
+- Rugi 500: menurut modal 40:60, A **200**, B **300**.
+- Nisbah laba boleh berbeda karena kontribusi mitra bukan hanya modal, melainkan juga kerja, keahlian, jaringan, atau reputasi. Kerugian modal tidak boleh dialihkan melebihi porsi modal karena itu akan berarti satu pihak menjamin modal pihak lain.
+</Toggle>
+
+**Tingkat 3.** Direktur keuangan PT KSN mempertimbangkan dua cara membiayai armada truk: IMBT dari bank syariah atau sewa pembiayaan dari perusahaan leasing konvensional dengan biaya sama. Rasio utang terhadap EBITDA dalam perjanjian pinjaman bank PT KSN dibatasi maksimal 2,5 kali. Analisis dampaknya dan beri rekomendasi.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Sewa konvensional (PSAK 116)**: liabilitas sewa sekitar 4.000 menambah utang; EBITDA tidak dikurangi sewa (beban menjadi penyusutan dan bunga). Dampak rasio: pembilang naik besar, penyebut naik sedikit.
+- **IMBT (PSAK 407)**: tidak ada liabilitas; beban ijarah 1.200 mengurangi EBITDA. Dampak rasio: pembilang tetap, penyebut turun.
+- Mana yang lebih aman bergantung pada angka; contoh dengan utang 10.900 dan EBITDA 11.200: sewa konvensional → (10.900 + 4.000) ÷ (11.200 + 1.200) sekitar 1,20; IMBT → 10.900 ÷ 11.200 sekitar 0,97. Keduanya di bawah batas.
+- Periksa definisi utang dalam perjanjian: banyak perjanjian memasukkan kewajiban sewa atau pembiayaan syariah ke dalam "utang" apa pun standar akuntansinya.
+- **Rekomendasi**: putuskan berdasarkan biaya efektif, fleksibilitas (pemeliharaan, asuransi menjadi tanggungan pemberi sewa dalam ijarah), dan preferensi syariah perusahaan, bukan rekayasa rasio. Ungkapkan komitmen ijarah dengan jelas di catatan agar analis dapat menyesuaikan.
+</Toggle>
+
+## Benang merah
+
+Bank syariah dan entitas syariah juga mengelola dana yang bukan milik mereka sama sekali: zakat yang wajib disalurkan kepada mustahik, wakaf yang pokoknya harus abadi, dan sukuk yang menghubungkan investor dengan aset nyata. Lanjutkan ke [[zakat-wakaf-dan-sukuk]].

@@ -1,0 +1,240 @@
+---
+title: "Akuntansi Pemerintahan (SAP Berbasis Akrual)"
+icon: 🏛️
+subject: akuntansi
+module: akt-5
+order: 1
+part: a
+summary: "Pemerintah tidak mencari laba; ia memungut pajak, menjalankan anggaran yang ditetapkan sebagai undang-undang atau peraturan daerah, dan mempertanggungjawabkannya kepada rakyat. Catatan ini membahas sejarah akuntansi pemerintahan Indonesia dari ICW kolonial sampai SAP berbasis akrual (PP 71/2010), perbedaan tujuan dengan akuntansi bisnis, siklus APBD, tujuh komponen laporan keuangan pemerintah, dua jalur pencatatan (anggaran berbasis kas dan finansial berbasis akrual), pendapatan-LRA versus pendapatan-LO, belanja versus beban, pembiayaan dan SiLPA, aset tetap dan infrastruktur, rekonsiliasi LRA dengan LO, pemeriksaan BPK dan opininya, serta BLUD, BUMD, dan keuangan desa. Kasusnya: laporan keuangan Kabupaten Tanah Senja (fiktif), tempat PT KSN membayar pajak daerah dan bermitra dalam program kopi rakyat."
+tags: [lanjutan, sektor publik, akuntansi pemerintahan, SAP, PP 71/2010, KSAP, APBD, LRA, laporan operasional, SiLPA, pembiayaan, belanja modal, pendapatan asli daerah, aset tetap pemerintah, BPK, opini WTP, BLUD, BUMD, dana desa, IPSAS]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1925, label: 'Indische Comptabiliteitswet (ICW) mengatur keuangan Hindia Belanda; dipakai sampai awal 2000-an' }
+  - { year: 1996, label: 'IFAC mulai menerbitkan standar akuntansi sektor publik internasional (IPSAS)' }
+  - { year: 2003, label: 'UU 17/2003 tentang Keuangan Negara menggantikan ICW; disusul UU 1/2004 dan UU 15/2004' }
+  - { year: 2005, label: 'PP 24/2005: SAP pertama berbasis kas menuju akrual' }
+  - { year: 2010, label: 'PP 71/2010: SAP berbasis akrual' }
+  - { year: 2015, label: 'SAP berbasis akrual diterapkan penuh di pemerintah pusat dan daerah' }
+  - { year: 2016, label: 'LKPP pertama kali memperoleh opini WTP dari BPK' }
+sources:
+  - { title: 'Peraturan Pemerintah Nomor 71 Tahun 2010 tentang Standar Akuntansi Pemerintahan', author: 'Republik Indonesia', year: 2010 }
+  - { title: 'Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara', author: 'Republik Indonesia', year: 2003 }
+  - { title: 'Kerangka Konseptual dan Pernyataan SAP', author: 'Komite Standar Akuntansi Pemerintahan (KSAP)' }
+  - { title: 'International Public Sector Accounting Standards', author: 'IPSASB' }
+  - { title: 'Akuntansi Sektor Publik', author: 'Mardiasmo' }
+cards:
+  - q: Apa tujuh komponen laporan keuangan pemerintah menurut SAP berbasis akrual?
+    a: 'Laporan Realisasi Anggaran (**LRA**), Laporan Perubahan **Saldo Anggaran Lebih**, **Neraca**, Laporan **Operasional** (LO), Laporan **Arus Kas**, Laporan **Perubahan Ekuitas**, dan **Catatan** atas Laporan Keuangan.'
+  - q: Apa beda pendapatan-LRA dan pendapatan-LO?
+    a: '**Pendapatan-LRA** diakui saat kas **diterima** di rekening kas umum (basis kas, untuk pertanggungjawaban anggaran). **Pendapatan-LO** diakui saat **hak** pemerintah timbul (basis akrual), misalnya saat ketetapan pajak diterbitkan.'
+  - q: Apa beda belanja dan beban?
+    a: '**Belanja** adalah pengeluaran kas yang mengurangi saldo anggaran (LRA), termasuk belanja modal. **Beban** adalah penurunan manfaat ekonomi dalam periode (LO), termasuk penyusutan; belanja modal **bukan** beban karena menjadi aset tetap.'
+  - q: Apa itu SiLPA?
+    a: '**Sisa Lebih Pembiayaan Anggaran**: selisih lebih realisasi pendapatan ditambah penerimaan pembiayaan dikurangi belanja dan pengeluaran pembiayaan dalam satu tahun anggaran.'
+  - q: Apa saja jenis opini BPK?
+    a: '**Wajar Tanpa Pengecualian** (WTP), **Wajar Dengan Pengecualian** (WDP), **Tidak Wajar** (TW), dan **Tidak Menyatakan Pendapat** (TMP atau disclaimer).'
+feynman: Jelaskan kepada warga kenapa kabupaten yang "surplus" di Laporan Operasional bisa tetap mengalami defisit di Laporan Realisasi Anggaran.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **tujuan** dan kerangka hukum akuntansi pemerintahan Indonesia.
+- Membaca **tujuh komponen** laporan keuangan pemerintah daerah.
+- Membedakan **pendapatan-LRA/LO**, **belanja/beban**, dan **pembiayaan**.
+- Merekonsiliasi **LRA** dengan **LO** dan menghitung **SiLPA**.
+- Memahami pemeriksaan **BPK** dan entitas khusus (BLUD, BUMD, desa).
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kabupaten membangun jalan Rp120 miliar dan membayarnya tunai tahun ini. Apakah itu beban tahun ini?
+2. PBB-P2 milik PT KSN sudah ditetapkan pada Maret, tetapi baru dibayar Agustus. Kapan kabupaten mengakui pendapatan?
+3. Apakah SiLPA yang besar tanda pemerintah daerah mengelola keuangan dengan baik?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Akuntansi dan pengelolaan keuangan pemerintah diatur oleh banyak peraturan (UU Keuangan Negara, UU Perbendaharaan, PP SAP, peraturan menteri tentang pengelolaan keuangan daerah dan bagan akun standar) yang diperbarui berkala. Jurnal dalam catatan ini disederhanakan untuk belajar; nama akun dan mekanisme rinci mengikuti peraturan dan sistem yang berlaku.
+</Callout>
+
+## 📜 Asal-usul: dari ICW ke akrual
+
+Selama lebih dari tujuh dekade setelah kemerdekaan, keuangan negara Indonesia masih diatur **Indische Comptabiliteitswet** (ICW) 1925 warisan Hindia Belanda: pembukuan **berbasis kas**, fokus pada kepatuhan anggaran, dan hampir tanpa neraca. Pemerintah tidak tahu persis berapa aset yang dimilikinya: jalan, gedung, dan tanah tidak tercatat lengkap.
+
+Reformasi 1998 membuka jalan. Paket undang-undang **UU 17/2003** (Keuangan Negara), **UU 1/2004** (Perbendaharaan Negara), dan **UU 15/2004** (Pemeriksaan) menggantikan ICW dan mewajibkan laporan keuangan yang disusun menurut **Standar Akuntansi Pemerintahan** (SAP) yang ditetapkan dengan peraturan pemerintah, disusun oleh **KSAP**, dan diperiksa **BPK**. SAP pertama (**PP 24/2005**) memakai basis **kas menuju akrual**; **PP 71/2010** menetapkan SAP **berbasis akrual**, diterapkan penuh mulai **2015**. Inventarisasi aset besar-besaran dilakukan di seluruh kementerian dan daerah. Laporan Keuangan Pemerintah Pusat (LKPP) bertahun-tahun memperoleh opini disclaimer atau WDP, dan baru mendapat **WTP** pertama kali untuk tahun 2016. Di tingkat internasional, **IPSAS** yang diturunkan dari IFRS menjadi rujukan banyak negara.
+
+## Tujuan yang berbeda
+
+| | Bisnis (PT KSN) | Pemerintah (Kabupaten Tanah Senja) |
+|---|---|---|
+| Tujuan utama | Laba dan nilai bagi pemegang saham | Pelayanan publik; akuntabilitas atas uang rakyat |
+| Sumber dana | Penjualan, modal, utang | Pajak, retribusi, transfer pusat, pinjaman daerah |
+| Anggaran | Alat internal manajemen | **Peraturan daerah** (APBD) yang mengikat secara hukum |
+| Pemakai | Investor, kreditor | DPRD, masyarakat, pemerintah pusat, BPK |
+| Fokus laporan | Kinerja dan posisi keuangan | Kepatuhan anggaran **dan** kinerja serta posisi keuangan |
+
+Karena anggaran adalah hukum, pemerintah perlu **dua jenis informasi**: apakah uang dipakai sesuai anggaran (basis kas), dan berapa sebenarnya biaya layanan serta kekayaan daerah (basis akrual).
+
+## Siklus APBD
+
+```text
+Perencanaan (RPJMD, RKPD) → KUA-PPAS → RAPBD → pembahasan DPRD → Perda APBD
+      ↓
+Pelaksanaan (DPA per perangkat daerah, SPD, SPP-SPM-SP2D, penatausahaan bendahara)
+      ↓
+Akuntansi dan pelaporan (laporan keuangan unaudited) → pemeriksaan BPK
+      ↓
+Pertanggungjawaban: Raperda pertanggungjawaban pelaksanaan APBD → DPRD
+```
+
+Setiap perangkat daerah (dinas) adalah **entitas akuntansi** yang menyusun laporan sendiri; pemerintah daerah secara keseluruhan adalah **entitas pelaporan** yang mengonsolidasikannya. Bendahara Umum Daerah (BUD) mengelola **Rekening Kas Umum Daerah**.
+
+## Tujuh komponen laporan keuangan
+
+| Kelompok | Laporan | Basis |
+|---|---|---|
+| **Pelaksanaan anggaran** | Laporan Realisasi Anggaran (LRA) | Kas |
+| | Laporan Perubahan Saldo Anggaran Lebih (SAL) | Kas |
+| **Finansial** | Neraca | Akrual |
+| | Laporan Operasional (LO) | Akrual |
+| | Laporan Perubahan Ekuitas (LPE) | Akrual |
+| | Laporan Arus Kas (LAK; disusun entitas yang memiliki fungsi perbendaharaan) | Kas |
+| | Catatan atas Laporan Keuangan (CaLK) | |
+
+## Kasus: Kabupaten Tanah Senja tahun 2034
+
+**Laporan Realisasi Anggaran (Rp miliar, disederhanakan)**
+
+| | Anggaran | Realisasi | % |
+|---|---|---|---|
+| **Pendapatan daerah** | 1.790 | 1.802 | 100,7 |
+| Pendapatan asli daerah (pajak daerah termasuk PBB-P2, retribusi, hasil BUMD, lain-lain) | 170 | 182 | |
+| Pendapatan transfer (dari pusat dan provinsi) | 1.580 | 1.580 | |
+| Lain-lain pendapatan yang sah | 40 | 40 | |
+| **Belanja daerah** | 1.900 | 1.852 | 97,5 |
+| Belanja pegawai | 730 | 720 | |
+| Belanja barang dan jasa | 540 | 522 | |
+| Belanja modal (jalan kebun kopi, irigasi, puskesmas) | 450 | 430 | |
+| Belanja hibah dan bantuan sosial (termasuk hibah alat pengolahan ke koperasi kopi) | 60 | 60 | |
+| Belanja transfer (dana ke desa) | 120 | 120 | |
+| **Surplus (defisit)** | (110) | **(50)** | |
+| **Pembiayaan** | | | |
+| Penerimaan pembiayaan: SiLPA tahun lalu | 70 | 70 | |
+| Penerimaan pinjaman daerah | 40 | 0 | |
+| Pengeluaran pembiayaan: penyertaan modal BUMD | 0 | 0 | |
+| **Pembiayaan neto** | 110 | **70** | |
+| **SiLPA tahun berjalan** | 0 | **20** | |
+
+SiLPA = defisit (50) + pembiayaan neto 70 = **20**. Jawaban "Tebak dulu" nomor 3: **belum tentu**. SiLPA bisa berasal dari pendapatan melebihi target (baik), tetapi juga dari belanja yang tidak terserap karena proyek terlambat atau perencanaan lemah, yang berarti layanan kepada warga tertunda. Analisis harus melihat **penyebabnya**.
+
+## Dua jalur pencatatan
+
+Setiap transaksi dapat memengaruhi jalur **anggaran** (LRA, basis kas) dan jalur **finansial** (neraca dan LO, basis akrual). Berikut ilustrasi yang disederhanakan.
+
+**PBB-P2 PT KSN.** Ketetapan (SPPT) PBB-P2 untuk roastery PT KSN Rp0,35 miliar diterbitkan Maret; dibayar Agustus ([[pbb-bphtb-bea-meterai-dan-pajak-daerah]]).
+
+<Jurnal date="Mar 2034" title="Ketetapan pajak: jalur finansial (Rp miliar)" rows={[['Piutang pajak daerah', 0.35, 0], ['Pendapatan pajak daerah-LO', 0, 0.35]]} note="Hak menagih timbul saat ketetapan diterbitkan; pendapatan-LO diakui." />
+
+<Jurnal date="Agu 2034" title="Penerimaan kas: jalur finansial dan anggaran (Rp miliar)" rows={[['Kas di kas daerah', 0.35, 0], ['Piutang pajak daerah', 0, 0.35], ['Estimasi perubahan SAL', 0.35, 0], ['Pendapatan pajak daerah-LRA', 0, 0.35]]} note="Jalur anggaran mencatat realisasi pendapatan saat kas masuk ke rekening kas umum daerah." />
+
+Jawaban "Tebak dulu" nomor 2: **dua kali dengan basis berbeda**: pendapatan-**LO** pada Maret (hak timbul) dan pendapatan-**LRA** pada Agustus (kas diterima).
+
+**Belanja modal jalan.** Jalan produksi kopi Rp120 miliar selesai dan dibayar.
+
+<Jurnal date="2034" title="Belanja modal jalan (Rp miliar)" rows={[['Aset tetap: jalan, irigasi, dan jaringan', 120, 0], ['Kas di kas daerah', 0, 120], ['Belanja modal jalan-LRA', 120, 0], ['Estimasi perubahan SAL', 0, 120]]} note="Di LRA tercatat sebagai belanja (mengurangi anggaran); di neraca menjadi aset tetap; tidak ada beban di LO saat pembayaran." />
+
+Jawaban "Tebak dulu" nomor 1: **bukan beban** tahun ini di LO; ia adalah **belanja** di LRA dan **aset tetap** di neraca. Bebannya muncul sebagai **penyusutan** sepanjang umur jalan.
+
+## Laporan Operasional dan rekonsiliasi
+
+**Laporan Operasional 2034 (Rp miliar, ringkas)**
+
+| | |
+|---|---|
+| Pendapatan-LO (pajak, retribusi, transfer, lain-lain; akrual) | 1.810 |
+| Beban pegawai | (725) |
+| Beban barang dan jasa (termasuk persediaan terpakai) | (515) |
+| Beban penyusutan dan amortisasi | (260) |
+| Beban hibah, bantuan sosial, dan transfer | (180) |
+| Beban penyisihan piutang | (8) |
+| **Surplus-LO** | **122** |
+
+**Rekonsiliasi surplus-LO dengan defisit-LRA**
+
+| Rp miliar | |
+|---|---|
+| Defisit-LRA | (50) |
+| + Belanja modal (aset, bukan beban) | 430 |
+| − Penyusutan dan amortisasi | (260) |
+| + Kenaikan piutang pendapatan (LO lebih besar dari LRA) | 8 |
+| − Beban akrual lain (pegawai, barang, penyisihan) dikurangi belanja kas terkait | (6) |
+| **Surplus-LO** | **122** |
+
+Jawaban Feynman: LRA mencatat **semua uang yang keluar**, termasuk Rp430 miliar untuk membangun jalan, irigasi, dan puskesmas yang akan dipakai puluhan tahun. LO hanya membebankan bagian yang "terpakai" tahun ini (penyusutan Rp260 miliar). Karena itu kabupaten bisa defisit secara anggaran (mengeluarkan kas lebih banyak dari pendapatan, dibiayai sisa uang tahun lalu) tetapi surplus secara operasional (biaya layanan tahun ini lebih kecil dari pendapatannya). Keduanya benar, untuk pertanyaan yang berbeda.
+
+## Neraca dan aset tetap
+
+Neraca pemerintah daerah memuat aset lancar (kas, piutang pajak dan retribusi, persediaan), investasi jangka panjang (penyertaan modal di BUMD dan bank daerah), **aset tetap** (tanah; peralatan dan mesin; gedung dan bangunan; jalan, irigasi, dan jaringan; aset tetap lainnya; konstruksi dalam pengerjaan), dan kewajiban (utang PFK, pendapatan diterima di muka, pinjaman daerah). Selisihnya adalah **ekuitas** tunggal.
+
+Tantangan khas:
+- **Inventarisasi dan penilaian**: aset lama tanpa dokumen perolehan dinilai dengan nilai wajar saat pertama dicatat.
+- **Aset bersejarah** (misalnya rumah adat atau situs) diungkapkan, tidak selalu dinilai.
+- **Kapitalisasi**: batas nilai kapitalisasi dan pemisahan pemeliharaan dari peningkatan kapasitas.
+- Kepemilikan aset hasil **hibah** kepada koperasi atau desa: setelah diserahkan, aset keluar dari neraca daerah.
+
+## Pemeriksaan BPK
+
+BPK memeriksa laporan keuangan dan memberi opini **WTP**, **WDP**, **TW**, atau **TMP**. Pemeriksaan juga menghasilkan laporan atas **sistem pengendalian intern** dan **kepatuhan** terhadap peraturan. Temuan yang sering muncul di daerah: aset tetap yang tidak tertib, kelebihan pembayaran pekerjaan fisik, belanja hibah tanpa pertanggungjawaban memadai, dan piutang pajak yang tidak didukung data. Opini WTP menyatakan laporan **wajar**, bukan jaminan **bebas korupsi**: kecurangan yang tidak berdampak material pada laporan atau tersembunyi dengan kolusi tetap mungkin terjadi.
+
+## BLUD, BUMD, dan desa
+
+- **BLUD** (Badan Layanan Umum Daerah), misalnya RSUD dan puskesmas, memiliki fleksibilitas mengelola pendapatan layanannya; menyusun laporan dengan SAP dan dapat juga menyusun laporan berbasis SAK untuk keperluan tertentu.
+- **BUMD** (perusahaan daerah, bank daerah, perusahaan air minum) berbentuk perseroan atau perusahaan umum daerah dan memakai **SAK** seperti bisnis; daerah mencatat penyertaannya sebagai investasi.
+- **Keuangan desa**: dana desa dari APBN dan alokasi dana desa dari kabupaten dikelola dengan APBDes dan dipertanggungjawabkan dengan sistem keuangan desa; banyak desa penghasil kopi memakainya untuk jalan usaha tani dan unit pengolahan.
+
+<Recall q="Kenapa pemerintah tetap butuh LRA berbasis kas setelah beralih ke akrual?">
+Karena anggaran pemerintah disusun dan disetujui DPRD dalam bentuk **pagu kas** untuk pendapatan dan belanja. Pertanggungjawaban hukum kepala daerah adalah apakah belanja tidak melampaui pagu dan sesuai peruntukannya. Informasi akrual (LO, neraca) menjawab pertanyaan lain: berapa biaya penuh layanan dan bagaimana kondisi kekayaan daerah. Keduanya saling melengkapi.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Akuntan pemerintah bekerja di kementerian, pemerintah daerah (BPKAD, inspektorat), BPK, BPKP, dan Kementerian Keuangan; banyak lulusan akuntansi juga menjadi auditor BPK.
+- Sistem informasi keuangan pemerintah pusat dan daerah mengotomasi jalur anggaran dan finansial; kualitas data aset dan piutang tetap menjadi pekerjaan manual yang berat.
+- Perusahaan seperti PT KSN berinteraksi dengan akuntansi pemerintah melalui pajak daerah, retribusi, perizinan, hibah, dan kemitraan program.
+- Akuntansi sektor publik juga menjadi materi ujian sertifikasi profesi di bidang pemerintahan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menganggap belanja modal sebagai beban di LO.
+- Mencampur pendapatan-LRA dan pendapatan-LO.
+- Menilai kinerja daerah hanya dari SiLPA atau opini WTP.
+- Lupa penyusutan aset infrastruktur.
+- Mencatat hibah barang kepada pihak lain tetapi tetap mempertahankannya di neraca.
+- Menerapkan logika laba perusahaan pada lembaga yang tujuannya layanan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan pengaruhnya pada LRA dan LO: (a) pembayaran gaji Desember yang baru dibayar Januari; (b) pembelian ambulans Rp1,2 miliar tunai; (c) penerimaan pinjaman daerah Rp40 miliar; (d) penyusutan gedung Rp5 miliar.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **LO**: beban pegawai tahun ini (akrual) dan utang belanja; **LRA**: belanja pegawai tahun depan saat dibayar. (b) **LRA**: belanja modal 1,2; **LO**: tidak ada beban (aset tetap). (c) **LRA**: penerimaan **pembiayaan** (bukan pendapatan); **LO**: tidak ada; neraca: kewajiban. (d) **LO**: beban penyusutan 5; **LRA**: tidak ada.
+</Toggle>
+
+**Tingkat 2.** Kabupaten Tanah Senja menyerahkan hibah mesin pengupas kopi senilai Rp2 miliar kepada koperasi petani. Mesin dibeli tahun yang sama. Bagaimana pencatatan di kabupaten, dan bagaimana koperasi mencatatnya?
+
+<Toggle title="Pembahasan tingkat 2">
+- **Kabupaten**: saat membeli, belanja (umumnya dianggarkan sebagai belanja barang untuk diserahkan kepada masyarakat atau belanja hibah sesuai klasifikasi yang berlaku) di LRA; saat diserahkan, beban hibah di LO dan mesin tidak dicatat sebagai aset tetap daerah. Diperlukan naskah perjanjian hibah dan berita acara serah terima.
+- **Koperasi**: mengakui mesin sebagai aset tetap dan penghasilan hibah sesuai standar akuntansi yang dipakainya; jika ada persyaratan pemakaian, penghasilan diakui sistematis sesuai pemenuhan syarat ([[akuntansi-koperasi]]).
+</Toggle>
+
+**Tingkat 3.** Laporan BPK atas Kabupaten Tanah Senja memberi opini WDP karena aset tetap jalan senilai Rp300 miliar tidak didukung kartu inventaris dan penilaian. Bupati meminta strategi agar memperoleh WTP tahun depan. Susun rencananya.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Inventarisasi fisik** seluruh ruas jalan dengan data geospasial, panjang, kondisi, dan tahun pembangunan; rekonsiliasi dengan data belanja modal historis.
+- **Penilaian** aset tanpa dokumen perolehan dengan penilai (internal atau eksternal) sesuai SAP, lalu koreksi saldo melalui ekuitas dengan pengungkapan.
+- **Kebijakan akuntansi**: batas kapitalisasi, umur manfaat jalan, perlakuan pemeliharaan berkala versus peningkatan.
+- **Pengendalian**: kartu inventaris barang terintegrasi dengan sistem akuntansi, rekonsiliasi berkala antara pengurus barang dan akuntansi, dan reviu inspektorat sebelum laporan diserahkan ke BPK.
+- **Tindak lanjut** rekomendasi BPK secara tertulis dan dipantau. Tujuannya bukan sekadar opini, tetapi data aset yang dipakai untuk merencanakan pemeliharaan jalan kebun kopi.
+</Toggle>
+
+## Benang merah
+
+Di samping pemerintah, banyak lembaga tidak mencari laba: yayasan beasiswa anak petani, lembaga zakat, dan organisasi keagamaan. Mereka memakai SAK, tetapi dengan penyajian khusus untuk menunjukkan dana yang dibatasi penggunaannya oleh donatur. Lanjutkan ke [[akuntansi-entitas-nirlaba]].

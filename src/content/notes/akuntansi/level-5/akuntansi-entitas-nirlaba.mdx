@@ -1,0 +1,202 @@
+---
+title: "Akuntansi Entitas Nirlaba (ISAK 335)"
+icon: 🤝
+subject: akuntansi
+module: akt-5
+order: 2
+part: a
+summary: "Yayasan, perkumpulan, lembaga keagamaan, dan LSM tidak punya pemilik yang menuntut dividen; yang mereka punya adalah donatur yang menuntut dana dipakai sesuai amanat. Catatan ini membahas sejarah standar nirlaba (FASB 116/117, PSAK 45, ISAK 335), konsep aset neto tanpa dan dengan pembatasan, pengakuan sumbangan termasuk janji, sumbangan bersyarat, barang, dan jasa relawan, pelepasan pembatasan, dana abadi (endowment), klasifikasi beban menurut fungsi, laporan keuangan lengkap Yayasan Senja Lestari (yayasan beasiswa anak petani yang didirikan PT KSN), rasio yang dipakai donatur dan jebakan 'overhead rendah', kewajiban audit yayasan, dan perlakuan pajaknya."
+tags: [lanjutan, nirlaba, yayasan, ISAK 335, PSAK 45, aset neto, pembatasan donatur, sumbangan, dana abadi, endowment, pelepasan pembatasan, beban fungsional, overhead, UU Yayasan, CSR, pajak yayasan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1993, label: 'FASB menerbitkan SFAS 116 (sumbangan) dan SFAS 117 (laporan keuangan organisasi nirlaba)' }
+  - { year: 1997, label: 'IAI menerbitkan PSAK 45 tentang Pelaporan Keuangan Organisasi Nirlaba' }
+  - { year: 2001, label: 'UU 16/2001 tentang Yayasan (diubah UU 28/2004) mengatur laporan tahunan dan audit yayasan' }
+  - { year: 2016, label: 'FASB ASU 2016-14 menyederhanakan tiga kelas aset neto menjadi dua: dengan dan tanpa pembatasan donatur' }
+  - { year: 2020, label: 'ISAK 335 berlaku menggantikan PSAK 45 untuk entitas berorientasi nonlaba' }
+sources:
+  - { title: 'ISAK 335 Penyajian Laporan Keuangan Entitas Berorientasi Nonlaba', author: 'DSAK IAI', year: 2019 }
+  - { title: 'Undang-Undang Nomor 28 Tahun 2004 tentang Perubahan atas UU 16/2001 tentang Yayasan', author: 'Republik Indonesia', year: 2004 }
+  - { title: 'ASU 2016-14 Not-for-Profit Entities (Topic 958)', author: 'FASB', year: 2016 }
+  - { title: 'The Nonprofit Starvation Cycle', author: 'Ann Goggins Gregory dan Don Howard', year: 2009 }
+cards:
+  - q: Apa dua kelas aset neto menurut ISAK 335?
+    a: 'Aset neto **tanpa pembatasan** dari pemberi sumber daya dan aset neto **dengan pembatasan** dari pemberi sumber daya (bisa sementara, misalnya untuk program atau waktu tertentu, atau permanen, misalnya dana abadi).'
+  - q: Apa itu pelepasan pembatasan?
+    a: 'Pemindahan jumlah dari aset neto **dengan** pembatasan ke **tanpa** pembatasan ketika syarat donatur terpenuhi (dana dibelanjakan untuk tujuan yang ditentukan atau waktunya tiba). Bebannya selalu dicatat di kolom tanpa pembatasan.'
+  - q: Kapan sumbangan bersyarat diakui sebagai penghasilan?
+    a: 'Ketika **syaratnya terpenuhi**. Selama syarat (hambatan yang harus dilewati, dengan hak donatur menarik kembali dana) belum terpenuhi, dana yang diterima dicatat sebagai **liabilitas**.'
+  - q: Kenapa rasio overhead rendah tidak otomatis berarti yayasan efisien?
+    a: 'Karena organisasi yang menekan overhead terlalu rendah sering kekurangan sistem, staf keuangan, dan pengendalian, sehingga kapasitas programnya justru melemah ("starvation cycle"). Efektivitas diukur dari **hasil program**, bukan hanya rasio biaya.'
+feynman: Jelaskan kepada donatur kenapa yayasan yang "surplus" Rp4,3 miliar tahun ini tetap tidak boleh memakai sebagian besar uang itu untuk menggaji staf.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan kenapa entitas nirlaba memakai **aset neto** sebagai pengganti ekuitas.
+- Mencatat **sumbangan** tanpa pembatasan, dengan pembatasan, bersyarat, dan dalam bentuk barang.
+- Mencatat **pelepasan pembatasan** dan **dana abadi**.
+- Menyusun dan membaca **laporan keuangan yayasan** menurut ISAK 335.
+- Menilai yayasan dengan rasio yang tepat dan memahami kewajiban **audit** serta **pajaknya**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Yayasan menerima hibah Rp1,5 miliar untuk program dua tahun. Apakah seluruhnya diakui sebagai penghasilan tahun ini, atau ditangguhkan?
+2. Dana abadi Rp3 miliar dari keluarga pendiri: bolehkah pokoknya dipakai membayar gaji staf?
+3. Yayasan A memakai 5% dana untuk administrasi, yayasan B 20%. Mana yang lebih baik?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Rujukan utama di sini ISAK 335 dan UU Yayasan. Entitas nirlaba kecil yang tidak memiliki akuntabilitas publik juga dapat memakai SAK untuk entitas privat; ambang audit, kewajiban publikasi, dan perlakuan pajak yayasan bergantung pada peraturan yang berlaku saat itu. Periksa ketentuan terbaru sebelum menerapkannya.
+</Callout>
+
+## 📜 Asal-usul: dari "dana-dana" ke aset neto
+
+Gereja, wakaf, dan perkumpulan amal sudah mengelola harta selama berabad-abad, tetapi pembukuannya mengikuti tradisi **fund accounting**: setiap sumbangan bertujuan khusus dicatat di "dana" tersendiri dengan buku sendiri. Akibatnya laporan keuangan universitas atau rumah sakit nirlaba di Amerika pada 1970-an bisa terdiri dari belasan kolom dana yang sulit dibaca orang luar.
+
+**FASB** menyederhanakannya pada **1993**: **SFAS 116** mengatur pengakuan sumbangan dan **SFAS 117** mewajibkan laporan keuangan entitas secara keseluruhan dengan tiga kelas aset neto (tidak terikat, terikat temporer, terikat permanen). Indonesia mengadopsi pendekatan ini dalam **PSAK 45** (1997). Pada **2016**, FASB menyederhanakan lagi menjadi **dua kelas**: dengan dan tanpa pembatasan donatur. IAI mengikuti arah yang sama dengan **ISAK 335**, berlaku **2020**, yang menggantikan PSAK 45. Intinya: entitas nirlaba memakai SAK yang sama dengan bisnis untuk pengakuan dan pengukuran (aset tetap, sewa, instrumen keuangan), dan ISAK 335 mengatur **penyajian** yang menyesuaikan karakter nirlabanya.
+
+## Kenapa tidak ada "ekuitas"
+
+Ekuitas dalam bisnis adalah klaim residual **pemilik**. Yayasan tidak punya pemilik: pendiri tidak berhak atas kekayaan yayasan dan tidak menerima dividen (UU Yayasan melarang pembagian hasil kegiatan kepada pembina, pengurus, dan pengawas). Selisih aset dan liabilitas disebut **aset neto**, dan yang paling penting bagi pembaca adalah **berapa yang bebas dipakai** dan **berapa yang terikat amanat donatur**.
+
+| Kelas | Contoh | Siapa yang memutuskan penggunaannya |
+|---|---|---|
+| **Tanpa pembatasan** | Sumbangan rutin PT KSN, donasi publik umum, surplus kegiatan | Pengurus yayasan |
+| **Dengan pembatasan, sementara** | Hibah untuk program pelatihan agroforestri 2034–2035 | Donatur menentukan tujuan atau waktu; terlepas setelah dipenuhi |
+| **Dengan pembatasan, permanen** | Dana abadi beasiswa: pokok harus dipertahankan selamanya | Donatur; hanya hasil investasinya yang dapat dipakai |
+
+Pembatasan berasal dari **donatur** (atau pemberi sumber daya), bukan dari keputusan pengurus. Jika pengurus sendiri "menyisihkan" dana untuk gedung baru, dana itu tetap **tanpa pembatasan** (dapat diungkapkan sebagai penyisihan internal).
+
+## Kasus: Yayasan Senja Lestari tahun 2034
+
+PT KSN mendirikan Yayasan Senja Lestari pada 2031 sebagai wadah program sosialnya: beasiswa anak petani kopi dan pelatihan agroforestri. Aset neto awal 2034: tanpa pembatasan Rp800 juta; dengan pembatasan nol. Transaksi 2034 (Rp juta):
+
+1. Sumbangan PT KSN 2.000 dan donasi publik 300, tanpa pembatasan.
+2. Hibah dari sebuah yayasan internasional 1.500 untuk program pelatihan agroforestri 2034–2035. Terpakai 2034: 900.
+3. **Dana abadi** 3.000 dari keluarga pendiri PT KSN: pokok harus dipertahankan; hasil investasinya khusus untuk beasiswa. Diinvestasikan pada sukuk negara; hasil 2034: 180; dipakai untuk beasiswa 150.
+4. Sumbangan barang: 30 laptop untuk pelatihan senilai wajar 120, tanpa pembatasan.
+5. Beban: beasiswa 1.250 (150 di antaranya dari hasil dana abadi), pelatihan 1.000 (900 dari hibah), manajemen dan umum 420, penggalangan dana 130. Total penyusutan 70 sudah termasuk di dalamnya.
+
+### Jurnal kunci
+
+<Jurnal date="2034" title="Hibah program dengan pembatasan (Rp juta)" rows={[['Kas terikat', 1500, 0], ['Penghasilan sumbangan: dengan pembatasan', 0, 1500]]} note="Diakui penuh saat diterima karena tidak bersyarat; pembatasan ditunjukkan dengan kelas aset neto, bukan dengan menangguhkan penghasilan." />
+
+Jawaban "Tebak dulu" nomor 1: **diakui seluruhnya** tahun ini, di kolom **dengan pembatasan**. Ia tidak ditangguhkan sebagai liabilitas karena yayasan sudah berhak atas dana tersebut; donatur hanya membatasi tujuannya. Pengecualiannya adalah **sumbangan bersyarat**: jika perjanjian menyatakan dana harus dikembalikan bila, misalnya, yayasan tidak berhasil melatih minimal 300 petani, dan syarat itu merupakan hambatan yang nyata, dana dicatat sebagai **liabilitas** sampai syaratnya terpenuhi.
+
+<Jurnal date="2034" title="Program dilaksanakan dan pembatasan terlepas (Rp juta)" rows={[['Beban program pelatihan', 900, 0], ['Kas terikat', 0, 900], ['Aset neto dengan pembatasan (pelepasan)', 900, 0], ['Aset neto tanpa pembatasan (pelepasan)', 0, 900]]} note="Beban selalu masuk kolom tanpa pembatasan; pelepasan memindahkan jumlah yang sama dari kolom dengan pembatasan." />
+
+<Jurnal date="2034" title="Dana abadi dan hasil investasinya (Rp juta)" rows={[['Investasi sukuk (dana abadi)', 3000, 0], ['Penghasilan sumbangan: dengan pembatasan permanen', 0, 3000], ['Kas terikat', 180, 0], ['Hasil investasi: dengan pembatasan', 0, 180]]} note="Pokok tetap dibatasi selamanya; hasilnya dibatasi untuk beasiswa sampai dibelanjakan." />
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Pokok dana abadi dibatasi permanen; memakainya untuk gaji melanggar amanat donatur dan bisa menimbulkan tuntutan hukum serta hilangnya kepercayaan. Bahkan hasil investasinya pun terikat untuk beasiswa.
+
+<Jurnal date="2034" title="Sumbangan barang (Rp juta)" rows={[['Aset tetap: peralatan komputer', 120, 0], ['Penghasilan sumbangan barang: tanpa pembatasan', 0, 120]]} note="Diukur pada nilai wajar saat diterima. Jasa relawan umumnya tidak diakui kecuali memenuhi kriteria pengakuan; biasanya cukup diungkapkan." />
+
+## Laporan keuangan Yayasan Senja Lestari
+
+**Laporan Penghasilan Komprehensif tahun 2034 (Rp juta)**
+
+| | Tanpa pembatasan | Dengan pembatasan | Total |
+|---|---|---|---|
+| Sumbangan uang | 2.300 | 4.500 | 6.800 |
+| Sumbangan barang | 120 | | 120 |
+| Hasil investasi | | 180 | 180 |
+| Aset neto yang dibebaskan dari pembatasan | 1.050 | (1.050) | |
+| **Total penghasilan** | **3.470** | **3.630** | **7.100** |
+| Beban program beasiswa | (1.250) | | (1.250) |
+| Beban program pelatihan | (1.000) | | (1.000) |
+| Beban manajemen dan umum | (420) | | (420) |
+| Beban penggalangan dana | (130) | | (130) |
+| **Total beban** | **(2.800)** | | **(2.800)** |
+| **Surplus (perubahan aset neto)** | **670** | **3.630** | **4.300** |
+
+**Laporan Perubahan Aset Neto**
+
+| | Tanpa pembatasan | Dengan pembatasan | Total |
+|---|---|---|---|
+| Saldo awal 2034 | 800 | 0 | 800 |
+| Surplus tahun berjalan | 670 | 3.630 | 4.300 |
+| **Saldo akhir 2034** | **1.470** | **3.630** | **5.100** |
+
+Rincian aset neto dengan pembatasan akhir tahun: sisa hibah pelatihan 600, pokok dana abadi 3.000, hasil dana abadi yang belum dipakai 30.
+
+**Laporan Posisi Keuangan 31 Desember 2034 (Rp juta)**
+
+| Aset | | Liabilitas dan aset neto | |
+|---|---|---|---|
+| Kas dan setara kas tidak terikat | 1.320 | Utang dan beban akrual | 50 |
+| Kas terikat (hibah dan hasil dana abadi) | 630 | Aset neto tanpa pembatasan | 1.470 |
+| Investasi sukuk (dana abadi) | 3.000 | Aset neto dengan pembatasan | 3.630 |
+| Aset tetap neto | 200 | | |
+| **Total aset** | **5.150** | **Total liabilitas dan aset neto** | **5.150** |
+
+Jawaban Feynman: "surplus" Rp4,3 miliar itu sebagian besar adalah **amanat**. Rp3 miliar adalah dana abadi yang pokoknya harus utuh selamanya, Rp600 juta adalah sisa hibah yang wajib dipakai untuk pelatihan tahun depan, dan Rp30 juta adalah hasil investasi untuk beasiswa. Yang benar-benar bebas dipakai pengurus hanya surplus tanpa pembatasan Rp670 juta, dan sebagian besar kas bebasnya pun sudah diperlukan untuk program tahun depan. Itulah gunanya memisahkan aset neto menurut pembatasan.
+
+## Beban menurut fungsi dan sifat
+
+ISAK 335 meminta penyajian beban yang informatif; entitas nirlaba lazim menyajikan beban menurut **fungsi** (program, manajemen dan umum, penggalangan dana) dan mengungkapkan rinciannya menurut **sifat** (gaji, perjalanan, penyusutan) di catatan. Alokasi biaya bersama, misalnya gaji koordinator yang mengurus program dan penggalangan dana, harus memakai dasar yang wajar dan konsisten.
+
+| Rasio 2034 | Perhitungan | Hasil |
+|---|---|---|
+| Rasio beban program | (1.250 + 1.000) ÷ 2.800 | 80,4% |
+| Rasio manajemen dan umum | 420 ÷ 2.800 | 15,0% |
+| Biaya penggalangan per rupiah sumbangan tanpa dana abadi | 130 ÷ (2.300 + 1.500 + 120) | Rp0,033 |
+| Cadangan operasi (bulan) | kas tidak terikat 1.320 ÷ (beban kas bulanan sekitar 228) | sekitar 5,8 bulan |
+
+Jawaban "Tebak dulu" nomor 3: **tidak bisa dinilai dari angka itu saja**. Riset tentang "**nonprofit starvation cycle**" (Gregory dan Howard, 2009) menunjukkan bahwa tekanan donatur agar overhead serendah mungkin membuat banyak organisasi kekurangan staf keuangan, sistem, dan pengendalian, sehingga kualitas program dan akuntabilitas justru menurun. Yayasan B dengan overhead 20% mungkin punya sistem monitoring dampak dan audit yang membuat programnya jauh lebih efektif. Ukuran yang lebih bermakna: **hasil program** (misalnya tingkat kelulusan penerima beasiswa, kenaikan produktivitas kebun peserta pelatihan) dibandingkan biayanya.
+
+<Recall q="Kenapa pelepasan pembatasan tidak menambah total aset neto?">
+Karena pelepasan hanya **memindahkan** jumlah dari kolom dengan pembatasan ke kolom tanpa pembatasan. Penghasilannya sudah diakui saat sumbangan diterima. Di kolom tanpa pembatasan, pelepasan diimbangi beban program yang mendanainya, sehingga program yang dibiayai hibah tidak "merugikan" dana bebas yayasan.
+</Recall>
+
+## Tata kelola, audit, dan pajak
+
+- **UU Yayasan**: pengurus wajib menyusun laporan tahunan yang memuat laporan keuangan. Yayasan yang menerima bantuan negara, bantuan luar negeri, atau pihak lain dalam jumlah tertentu, atau memiliki kekayaan di atas ambang tertentu, wajib diaudit akuntan publik dan mengumumkan ikhtisar laporan tahunannya.
+- **Donatur institusional** (lembaga internasional, perusahaan) biasanya mensyaratkan laporan penggunaan dana per hibah dan audit khusus atas hibah.
+- **Pajak** (sederhanakan, periksa aturan terbaru): sumbangan yang diterima yayasan dari pihak yang tidak memiliki hubungan usaha umumnya bukan objek PPh; sisa lebih yayasan pendidikan atau litbang dapat dikecualikan jika ditanamkan kembali untuk sarana dan prasarana dalam jangka waktu tertentu; penghasilan dari kegiatan usaha tetap dikenai pajak. Bagi PT KSN, sumbangan hanya dapat dibebankan secara fiskal untuk jenis dan syarat tertentu yang diatur peraturan, sehingga sebagian besar sumbangan CSR menjadi **koreksi fiskal positif** ([[pph-badan-dan-rekonsiliasi-fiskal]]).
+- **Hubungan dengan pendiri**: PT KSN tidak mengonsolidasikan yayasan hanya karena mendirikannya. Pengendalian dalam arti PSAK 110 mensyaratkan hak atas imbal hasil variabel, sedangkan yayasan tidak membagikan hasil kepada pendiri. Hubungannya tetap diungkapkan sebagai **pihak berelasi** ([[pengungkapan-pihak-berelasi-segmen-dan-interim]]).
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Akuntan di LSM dan lembaga filantropi mengelola puluhan hibah sekaligus, masing-masing dengan anggaran, periode, dan format laporan sendiri; sistem pelacakan per hibah (grant tracking) menjadi kebutuhan utama.
+- Platform donasi daring membuat penggalangan dana publik makin besar, sekaligus menuntut transparansi dan rekonsiliasi transaksi harian yang ketat.
+- Perusahaan sering menyalurkan CSR melalui yayasan sendiri; auditor memeriksa apakah transaksi dengan pendiri berlangsung wajar dan diungkapkan.
+- Skandal penyalahgunaan dana amal di berbagai negara menunjukkan bahwa pengendalian internal dan pemisahan dana terikat adalah inti kepercayaan publik.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menangguhkan sumbangan tidak bersyarat sebagai liabilitas, atau sebaliknya mengakui sumbangan bersyarat sebagai penghasilan.
+- Mencatat beban program di kolom dengan pembatasan.
+- Menganggap penyisihan oleh pengurus sebagai pembatasan donatur.
+- Memakai pokok dana abadi untuk operasional.
+- Tidak mencatat sumbangan barang, atau mencatat jasa relawan tanpa dasar pengukuran yang andal.
+- Menilai yayasan hanya dari rasio overhead.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan ke tanpa pembatasan, dengan pembatasan sementara, dengan pembatasan permanen, atau liabilitas: (a) donasi publik umum Rp50 juta; (b) hibah Rp400 juta "untuk pembangunan asrama"; (c) sumbangan tanah yang tidak boleh dijual dan harus dipakai selamanya untuk sekolah; (d) dana Rp200 juta yang wajib dikembalikan jika program tidak dimulai sebelum Juni; (e) dana Rp100 juta yang pengurus sisihkan untuk cadangan bencana.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Tanpa pembatasan. (b) Dengan pembatasan sementara, terlepas saat asrama dibangun (atau sesuai kebijakan untuk aset tetap yang dibangun dari dana terikat). (c) Dengan pembatasan permanen. (d) **Liabilitas** sampai syarat terpenuhi (sumbangan bersyarat). (e) Tanpa pembatasan; penyisihan internal cukup diungkapkan.
+</Toggle>
+
+**Tingkat 2.** Tahun 2035 Yayasan Senja Lestari memakai sisa hibah 600 untuk pelatihan, menerima hasil dana abadi 190 dan memakai 200 untuk beasiswa, serta menerima sumbangan PT KSN 2.200. Beban total tanpa pembatasan 3.300 (sudah termasuk 600 dan 200 di atas). Hitung perubahan aset neto per kelas dan saldo akhir 2035.
+
+<Toggle title="Pembahasan tingkat 2">
+- **Dengan pembatasan**: awal 3.630 + hasil 190 − pelepasan (600 + 200) = **3.020** (pokok dana abadi 3.000 + sisa hasil 30 + 190 − 200 = 20).
+- **Tanpa pembatasan**: penghasilan 2.200 + pelepasan 800 = 3.000; beban 3.300; perubahan **(300)**; saldo akhir 1.470 − 300 = **1.170**.
+- Total aset neto 4.190. Defisit tanpa pembatasan menandakan yayasan memakai cadangan bebasnya; pengurus perlu menambah penggalangan dana atau menyesuaikan program.
+</Toggle>
+
+**Tingkat 3.** Dewan pembina mengusulkan agar Yayasan Senja Lestari "meminjam sementara" Rp1 miliar dari pokok dana abadi untuk membangun pusat pelatihan, dan mengembalikannya dari sumbangan lima tahun ke depan. Sebagai kepala keuangan, apa analisismu?
+
+<Toggle title="Pembahasan tingkat 3">
+- **Hukum dan amanat**: pokok dana abadi dibatasi permanen oleh donatur. Memakainya tanpa persetujuan tertulis donatur melanggar perjanjian dan dapat memicu tuntutan atau penarikan dana. Langkah pertama: baca perjanjian dana abadi dan minta persetujuan keluarga donor.
+- **Akuntansi**: jika disetujui sebagai pinjaman internal, harus ada pencatatan piutang antardana, jadwal pengembalian, dan pengungkapan; jika tidak dikembalikan, terjadi pelanggaran pembatasan yang harus diungkapkan.
+- **Pengganti**: kampanye penggalangan dana khusus gedung (capital campaign), hibah infrastruktur dari PT KSN atau pemerintah daerah ([[akuntansi-pemerintahan-sap]]), atau pinjaman bank yang dijamin aset bebas.
+- **Risiko**: hasil dana abadi untuk beasiswa turun selama pokok berkurang, sehingga penerima beasiswa terdampak. Rekomendasi: jangan menyentuh pokok tanpa persetujuan eksplisit donatur.
+</Toggle>
+
+## Benang merah
+
+Yayasan Senja Lestari bekerja erat dengan Koperasi Petani Kopi Gayo, mitra ventura bersama PT KSN. Koperasi juga bukan perusahaan biasa: pemiliknya adalah anggota yang sekaligus pemasok, dan "labanya" dibagi menurut jasa anggota. Lanjutkan ke [[akuntansi-koperasi]].
