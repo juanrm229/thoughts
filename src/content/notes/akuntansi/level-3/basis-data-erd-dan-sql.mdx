@@ -1,0 +1,352 @@
+---
+title: "Basis Data, ERD & SQL untuk Akuntan"
+icon: 🗄️
+subject: akuntansi
+module: akt-3
+order: 32
+part: d
+summary: "Di balik setiap buku besar modern ada basis data relasional. Catatan ini membahas model relasional Codd, tabel, baris, kolom, kunci primer dan kunci tamu, hubungan satu-ke-banyak dan banyak-ke-banyak, diagram hubungan entitas (ERD) dengan notasi crow's foot dan model REA, normalisasi sampai bentuk normal ketiga beserta anomali yang dicegahnya, integritas data dan transaksi ACID, lalu SQL untuk akuntan: SELECT, WHERE, JOIN, GROUP BY, HAVING, subkueri, dan fungsi jendela, diterapkan untuk menyusun neraca saldo dari baris jurnal, menguji keseimbangan debit-kredit, menganalisis penjualan per saluran, mencari penjualan tanpa pengiriman dan faktur ganda, serta skema bintang untuk gudang data dan dasbor. Data contoh berasal dari ERP PT Kopi Senja Nusantara."
+tags: [lanjutan, sistem informasi akuntansi, basis data, model relasional, kunci primer, kunci tamu, ERD, crow's foot, REA, normalisasi, 3NF, integritas referensial, ACID, SQL, JOIN, GROUP BY, fungsi jendela, gudang data, skema bintang]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1970, label: 'Edgar F. Codd (IBM) menerbitkan model relasional basis data' }
+  - { year: 1974, label: 'Chamberlin dan Boyce mengembangkan SEQUEL, cikal bakal SQL' }
+  - { year: 1976, label: 'Peter Chen memperkenalkan diagram hubungan entitas' }
+  - { year: 1979, label: 'Oracle merilis basis data relasional SQL komersial pertama' }
+  - { year: 1982, label: 'William McCarthy mengusulkan model REA untuk sistem akuntansi' }
+  - { year: 1986, label: 'SQL menjadi standar ANSI (ISO 1987)' }
+  - { year: 1996, label: 'Ralph Kimball mempopulerkan pemodelan dimensional dan skema bintang' }
+sources:
+  - { title: 'A Relational Model of Data for Large Shared Data Banks', author: 'E. F. Codd', year: 1970 }
+  - { title: 'The Entity-Relationship Model: Toward a Unified View of Data', author: 'Peter Chen', year: 1976 }
+  - { title: 'The REA Accounting Model: A Generalized Framework for Accounting Systems in a Shared Data Environment', author: 'William E. McCarthy', year: 1982 }
+  - { title: 'The Data Warehouse Toolkit', author: 'Ralph Kimball & Margy Ross', year: 2013 }
+  - { title: 'Accounting Information Systems', author: 'Marshall Romney & Paul Steinbart', note: 'Bab basis data relasional dan pemodelan REA.' }
+cards:
+  - q: Apa beda kunci primer dan kunci tamu?
+    a: '**Kunci primer** mengidentifikasi setiap baris secara unik dalam satu tabel (misalnya no_faktur). **Kunci tamu** adalah kolom di satu tabel yang merujuk kunci primer tabel lain (misalnya id_pelanggan di tabel faktur), sehingga tabel bisa dihubungkan.'
+  - q: Bagaimana hubungan banyak-ke-banyak diimplementasikan?
+    a: 'Dengan **tabel penghubung** yang berisi kunci tamu dari kedua tabel, misalnya tabel baris_faktur menghubungkan faktur dan produk (satu faktur banyak produk, satu produk di banyak faktur).'
+  - q: Apa tiga anomali yang dicegah normalisasi?
+    a: '**Anomali sisip** (tidak bisa mencatat pelanggan baru sebelum ada penjualan), **anomali ubah** (alamat pelanggan harus diubah di banyak baris, bisa tidak konsisten), dan **anomali hapus** (menghapus penjualan terakhir menghilangkan data pelanggan).'
+  - q: Apa syarat bentuk normal ketiga (3NF) secara ringkas?
+    a: 'Setiap kolom bukan-kunci bergantung pada **kunci, seluruh kunci, dan tidak ada selain kunci**: tidak ada kelompok berulang (1NF), tidak ada ketergantungan pada sebagian kunci komposit (2NF), dan tidak ada ketergantungan transitif antar-kolom bukan-kunci (3NF).'
+  - q: Apa urutan logis klausa SQL SELECT?
+    a: 'Ditulis SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY, tetapi **dieksekusi** FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY. Karena itu WHERE menyaring baris sebelum agregasi, HAVING menyaring kelompok setelahnya.'
+  - q: Apa itu skema bintang?
+    a: 'Model gudang data dengan satu **tabel fakta** (ukuran numerik seperti jumlah penjualan, per transaksi atau per hari) di tengah, dikelilingi **tabel dimensi** (waktu, produk, pelanggan, gerai) untuk memotong dan mengelompokkan data di dasbor.'
+feynman: Jelaskan kepada staf akuntansi yang setiap bulan menyalin data dari lima file Excel kenapa menyimpan alamat pelanggan di setiap baris penjualan justru membuat laporannya sering salah.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membaca struktur basis data relasional: tabel, **kunci primer**, **kunci tamu**, kardinalitas.
+- Menggambar **ERD** dengan notasi crow's foot dan memahami model **REA**.
+- **Menormalisasi** tabel sampai 3NF dan menjelaskan anomali yang dicegah.
+- Menulis **SQL** untuk pertanyaan akuntansi dan audit: neraca saldo, analisis penjualan, pengujian pengecualian.
+- Membedakan basis data **transaksi** dan **gudang data** dengan skema bintang.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Tabel penjualan di spreadsheet menyimpan nama, alamat, dan batas kredit pelanggan di **setiap** baris faktur. Masalah apa yang akan muncul ketika pelanggan pindah alamat?
+2. Satu faktur bisa berisi banyak produk, dan satu produk muncul di banyak faktur. Bagaimana menyimpannya dalam tabel?
+3. Bagaimana memeriksa dengan satu kueri bahwa **setiap** jurnal di buku besar seimbang debit dan kreditnya?
+</Callout>
+
+## 📜 Asal-usul: dari pita magnetik ke tabel
+
+Sistem komputer bisnis 1960-an menyimpan data dalam **file berurutan** di pita magnetik atau dalam basis data **hierarkis** (seperti IMS milik IBM, yang dipakai program Apollo). Untuk menjawab pertanyaan baru, programmer harus menulis program baru yang menelusuri struktur data secara fisik. Pada 1970, **Edgar F. Codd**, matematikawan di IBM, menerbitkan makalah yang mengusulkan **model relasional**: data disimpan dalam **tabel** (relasi) yang dihubungkan oleh nilai, bukan oleh penunjuk fisik, dan pengguna cukup menyatakan **apa** yang diinginkan, bukan **bagaimana** mencarinya.
+
+IBM awalnya enggan karena khawatir mengganggu bisnis IMS; Donald Chamberlin dan Raymond Boyce mengembangkan bahasa **SEQUEL** (1974), yang kemudian menjadi **SQL**. Perusahaan kecil bernama Relational Software (kelak **Oracle**) mendahului IBM merilis basis data SQL komersial pada 1979. **Peter Chen** (1976) memberi cara menggambar data: **diagram hubungan entitas**. Pada 1982, **William McCarthy** mengusulkan agar sistem akuntansi dibangun di atas model **REA** (sumber daya, kejadian, agen) di basis data bersama, bukan di atas debit dan kredit ([[sistem-informasi-akuntansi-dan-erp]]). Hari ini hampir semua ERP, sistem kasir, dan aplikasi perbankan menyimpan data dalam basis data relasional, dan SQL tetap menjadi bahasa data paling banyak dipakai lebih dari 50 tahun kemudian.
+
+## Konsep dasar
+
+| Istilah | Arti | Contoh di ERP PT KSN |
+|---|---|---|
+| **Tabel** (entitas) | Kumpulan data tentang satu jenis hal | `pelanggan`, `faktur`, `produk` |
+| **Baris** (record) | Satu kejadian atau satu benda | Faktur INV-2032-08815 |
+| **Kolom** (atribut) | Satu karakteristik | `tanggal`, `jatuh_tempo` |
+| **Kunci primer** | Kolom unik pengenal baris | `no_faktur` |
+| **Kunci tamu** | Kolom yang merujuk kunci primer tabel lain | `faktur.id_pelanggan` → `pelanggan.id_pelanggan` |
+| **Integritas referensial** | Kunci tamu harus merujuk baris yang ada | Tidak bisa membuat faktur untuk pelanggan yang tidak terdaftar |
+
+**Kardinalitas** menyatakan berapa banyak baris yang dapat berhubungan:
+- **Satu-ke-banyak** (1:N): satu pelanggan memiliki banyak faktur; satu faktur hanya untuk satu pelanggan. Kunci tamu diletakkan di sisi "banyak" (`faktur.id_pelanggan`).
+- **Banyak-ke-banyak** (M:N): faktur dan produk. Jawaban "Tebak dulu" nomor 2: dipecah dengan **tabel penghubung** `baris_faktur` (no_faktur, id_produk, kuantitas, harga), sehingga menjadi dua hubungan 1:N.
+- **Satu-ke-satu** (1:1): jarang; misalnya data pegawai dan data sensitif gajinya yang dipisah untuk alasan akses.
+
+## ERD penjualan PT KSN
+
+Notasi **crow's foot**: garis tunggal = satu, cabang tiga ("kaki gagak") = banyak, lingkaran = opsional (nol), garis pendek = wajib.
+
+```text
+ +--------------+        +----------------+        +-----------------+        +-------------+
+ |  PELANGGAN   |        |    FAKTUR      |        |  BARIS_FAKTUR   |        |   PRODUK    |
+ |--------------|        |----------------|        |-----------------|        |-------------|
+ | PK id_pelang.|-||---o<| PK no_faktur   |-||---|<| PK,FK no_faktur |>o---||-| PK id_produk|
+ |    nama      |        |    tanggal     |        | PK,FK id_produk |        |    nama     |
+ |    alamat    |        | FK id_pelang.  |        |    kuantitas    |        |    satuan   |
+ |  batas_kredit|        | FK no_sj       |        |    harga        |        |  harga_daftar|
+ +--------------+        |    jatuh_tempo |        +-----------------+        +-------------+
+                         +----------------+
+                               ||
+                               ||  (setiap faktur dari tepat satu surat jalan;
+                               ||   surat jalan bisa belum difakturkan)
+                              o|
+                         +----------------+        +-----------------+
+                         |  SURAT_JALAN   |        |   PEMBAYARAN    |
+                         |----------------|        |-----------------|
+                         | PK no_sj       |        | PK id_bayar     |
+                         |    tgl_kirim   |        | FK no_faktur    |>o---||- FAKTUR
+                         | FK id_gudang   |        |    tanggal      |
+                         +----------------+        |    jumlah       |
+                                                   +-----------------+
+```
+
+Cara membaca baris pertama: setiap **faktur** milik **tepat satu** pelanggan (`-||`), dan seorang pelanggan memiliki **nol atau banyak** faktur (`o<`), karena pelanggan baru belum tentu sudah bertransaksi.
+
+**Tampilan REA.** Model REA memandang hal yang sama sebagai: **kejadian** Penjualan (faktur dan surat jalan) dan Penerimaan kas (pembayaran) yang saling berhubungan (*duality*: barang keluar ditukar kas masuk), **sumber daya** Persediaan dan Kas, serta **agen** Pelanggan (eksternal) dan Staf penjualan (internal). Piutang tidak perlu disimpan sebagai tabel tersendiri: piutang adalah **selisih** antara penjualan dan penerimaan kas yang dapat **dihitung** kapan saja dengan kueri (lihat kueri umur piutang di [[audit-ti-dan-analitik-data]]).
+
+## Normalisasi
+
+Banyak akuntan memulai dari spreadsheet "datar" seperti ini:
+
+| no_faktur | tanggal | pelanggan | alamat | batas_kredit | produk_1 | qty_1 | produk_2 | qty_2 |
+|---|---|---|---|---|---|---|---|---|
+| INV-815 | 2032-10-14 | Hotel Arunika | Jl. Braga 10, Bandung | 150 juta | House Blend 1 kg | 40 | Single Origin Gayo 1 kg | 15 |
+| INV-816 | 2032-10-14 | Kafe Lumbung | Jl. Kaliurang 5, Yogyakarta | 30 juta | Drip bag | 300 | | |
+| INV-829 | 2032-10-20 | Hotel Arunika | Jl. Braga 10, Bandung | 150 juta | House Blend 1 kg | 60 | | |
+
+**Anomali** yang muncul:
+- **Ubah**: Hotel Arunika pindah ke Jl. Asia Afrika; alamat harus diubah di setiap baris fakturnya. Jika satu terlewat, faktur dan surat jalan dikirim ke alamat lama. Jawaban "Tebak dulu" nomor 1 dan pertanyaan Feynman: data yang sama disimpan berkali-kali pasti suatu saat **tidak konsisten**, dan laporan yang mengambil "alamat" atau "batas kredit" dari baris yang berbeda akan saling bertentangan.
+- **Sisip**: pelanggan baru dengan batas kredit yang sudah disetujui tidak bisa dicatat sebelum ada faktur.
+- **Hapus**: jika satu-satunya faktur Kafe Lumbung dibatalkan dan barisnya dihapus, data pelanggan ikut hilang.
+- **Kelompok berulang** (produk_1, produk_2, ...): faktur dengan 12 produk tidak muat; menjumlahkan kuantitas per produk menjadi rumit.
+
+**Langkah normalisasi**
+
+| Bentuk | Syarat | Hasil untuk contoh |
+|---|---|---|
+| **1NF** | Nilai atomik, tidak ada kelompok berulang | Satu baris per produk per faktur: (no_faktur, id_produk, tanggal, pelanggan, alamat, batas_kredit, qty) dengan kunci komposit (no_faktur, id_produk) |
+| **2NF** | Tidak ada kolom yang bergantung hanya pada **sebagian** kunci komposit | tanggal dan pelanggan bergantung hanya pada no_faktur → pisahkan tabel `faktur`; tinggal `baris_faktur` (no_faktur, id_produk, qty, harga) |
+| **3NF** | Tidak ada ketergantungan **transitif** (kolom bukan-kunci bergantung pada kolom bukan-kunci lain) | Di `faktur`, alamat dan batas_kredit bergantung pada pelanggan, bukan no_faktur → pisahkan tabel `pelanggan`; `faktur` cukup menyimpan id_pelanggan |
+
+Hasilnya adalah empat tabel pada ERD di atas. Ringkasan yang mudah diingat: setiap kolom bergantung pada **kunci, seluruh kunci, dan tidak ada selain kunci**.
+
+**Kapan sengaja tidak normal?** Gudang data dan laporan analitik sering **didenormalisasi** (data digabung) agar kueri cepat, karena datanya hanya dibaca, bukan diubah. Juga ada data yang **harus** dibekukan: **harga** di baris faktur disimpan walaupun ada harga daftar di tabel produk, karena harga daftar bisa berubah, sedangkan faktur harus mencerminkan harga saat transaksi. Begitu juga alamat pengiriman di surat jalan.
+
+## Integritas dan transaksi
+
+- **Batasan** (*constraints*): kunci primer unik, kunci tamu harus ada, kolom wajib tidak boleh kosong, nilai dalam rentang (kuantitas lebih dari nol). Ini adalah **pengendalian input** di tingkat basis data ([[sistem-informasi-akuntansi-dan-erp]]).
+- **Transaksi ACID**: *Atomicity* (semua langkah berhasil atau semua dibatalkan: jurnal tidak boleh tersimpan hanya sisi debitnya), *Consistency*, *Isolation* (dua pengguna yang memposting bersamaan tidak saling mengacaukan), *Durability* (setelah tersimpan, tidak hilang walau listrik padam). Prinsip *atomicity* adalah versi basis data dari **tata buku berpasangan**.
+- **Hak akses** per tabel atau kolom (misalnya kolom gaji hanya untuk HR), dan **log** perubahan.
+
+## SQL untuk akuntan
+
+Struktur tabel buku besar yang disederhanakan: `jurnal` (no_jurnal, tanggal, keterangan, dibuat_oleh, sumber) dan `baris_jurnal` (no_jurnal, no_baris, kode_akun, debit, kredit), serta `akun` (kode_akun, nama_akun, kelompok).
+
+**1. Neraca saldo per 31 Desember 2032**
+
+```sql
+SELECT a.kode_akun,
+       a.nama_akun,
+       SUM(b.debit)  AS total_debit,
+       SUM(b.kredit) AS total_kredit,
+       SUM(b.debit) - SUM(b.kredit) AS saldo
+FROM baris_jurnal b
+JOIN jurnal j ON j.no_jurnal = b.no_jurnal
+JOIN akun a   ON a.kode_akun = b.kode_akun
+WHERE j.tanggal <= DATE '2032-12-31'
+GROUP BY a.kode_akun, a.nama_akun
+ORDER BY a.kode_akun;
+```
+
+`JOIN` menghubungkan tabel lewat kunci; `GROUP BY` mengelompokkan baris per akun; `SUM` menjumlahkan. Total kolom saldo seluruh akun harus **nol** (debit = kredit), yang dapat dicek dengan kueri yang sama tanpa `GROUP BY`.
+
+**2. Jurnal yang tidak seimbang** (jawaban "Tebak dulu" nomor 3)
+
+```sql
+SELECT no_jurnal,
+       SUM(debit) AS d,
+       SUM(kredit) AS k
+FROM baris_jurnal
+GROUP BY no_jurnal
+HAVING SUM(debit) <> SUM(kredit);
+```
+
+`HAVING` menyaring **kelompok** setelah agregasi (berbeda dengan `WHERE` yang menyaring **baris** sebelum agregasi). Hasil kosong berarti setiap jurnal seimbang. ERP yang baik mencegah jurnal tidak seimbang tersimpan, tetapi data hasil migrasi atau antarmuka kadang lolos.
+
+**3. Penjualan per saluran per bulan**
+
+```sql
+SELECT EXTRACT(MONTH FROM f.tanggal) AS bulan,
+       p.saluran,
+       SUM(bf.kuantitas * bf.harga) AS penjualan
+FROM faktur f
+JOIN baris_faktur bf ON bf.no_faktur = f.no_faktur
+JOIN pelanggan p     ON p.id_pelanggan = f.id_pelanggan
+WHERE f.tanggal BETWEEN DATE '2032-01-01' AND DATE '2032-12-31'
+GROUP BY EXTRACT(MONTH FROM f.tanggal), p.saluran
+ORDER BY bulan, p.saluran;
+```
+
+**4. Pengujian pengecualian: surat jalan yang tidak pernah difakturkan, dan faktur tanpa surat jalan**
+
+```sql
+-- Barang terkirim tetapi tidak ditagih (risiko kelengkapan pendapatan)
+SELECT s.no_sj, s.tgl_kirim
+FROM surat_jalan s
+LEFT JOIN faktur f ON f.no_sj = s.no_sj
+WHERE f.no_faktur IS NULL
+  AND s.tgl_kirim <= DATE '2032-12-31';
+
+-- Faktur tanpa surat jalan, atau difakturkan sebelum barang dikirim (risiko keterjadian, pisah batas)
+SELECT f.no_faktur, f.tanggal, s.tgl_kirim
+FROM faktur f
+LEFT JOIN surat_jalan s ON s.no_sj = f.no_sj
+WHERE s.no_sj IS NULL OR f.tanggal < s.tgl_kirim;
+```
+
+`LEFT JOIN` mempertahankan semua baris tabel kiri; baris yang tidak punya pasangan di tabel kanan menghasilkan `NULL`, sehingga `IS NULL` menemukan "yang hilang". Inilah cara mesin menguji **seluruh populasi** tanpa sampling ([[audit-siklus-pendapatan-dan-piutang]]).
+
+**5. Faktur pemasok yang kemungkinan ganda**
+
+```sql
+SELECT a.id_pemasok, a.no_faktur_pemasok, b.no_faktur_pemasok AS mirip, a.jumlah, a.tanggal, b.tanggal AS tgl_lain
+FROM faktur_pemasok a
+JOIN faktur_pemasok b
+  ON  a.id_pemasok = b.id_pemasok
+  AND a.jumlah = b.jumlah
+  AND a.id_faktur < b.id_faktur
+  AND REPLACE(REPLACE(UPPER(a.no_faktur_pemasok), '-', ''), ' ', '')
+    = REPLACE(REPLACE(UPPER(b.no_faktur_pemasok), '-', ''), ' ', '')
+  AND ABS(b.tanggal - a.tanggal) <= 60;
+```
+
+Tabel digabung dengan **dirinya sendiri** (*self-join*) untuk membandingkan setiap faktur dengan faktur lain dari pemasok yang sama ([[audit-siklus-pengeluaran-dan-persediaan]]).
+
+**6. Lima pelanggan terbesar per saluran dengan fungsi jendela**
+
+```sql
+SELECT *
+FROM (
+  SELECT p.saluran, p.nama,
+         SUM(bf.kuantitas * bf.harga) AS penjualan,
+         RANK() OVER (PARTITION BY p.saluran ORDER BY SUM(bf.kuantitas * bf.harga) DESC) AS peringkat
+  FROM faktur f
+  JOIN baris_faktur bf ON bf.no_faktur = f.no_faktur
+  JOIN pelanggan p     ON p.id_pelanggan = f.id_pelanggan
+  GROUP BY p.saluran, p.nama
+) t
+WHERE peringkat <= 5;
+```
+
+Fungsi jendela (`RANK() OVER`, `LEAD`, `SUM() OVER`) menghitung nilai **antarbaris** tanpa meruntuhkan baris menjadi satu kelompok: berguna untuk peringkat, saldo berjalan, dan kesenjangan nomor dokumen.
+
+<Recall q="Kenapa urutan eksekusi SQL penting dipahami akuntan?">
+Karena kesalahan logika paling umum berasal dari sana. `WHERE` dieksekusi **sebelum** `GROUP BY`, sehingga tidak bisa memakai hasil agregasi (gunakan `HAVING`). `SELECT` dieksekusi setelah `GROUP BY`, sehingga alias yang dibuat di `SELECT` biasanya belum dikenal di `WHERE`. `JOIN` yang salah kunci (misalnya menggabungkan faktur dengan pembayaran tanpa agregasi lebih dulu) bisa **menggandakan** baris sehingga total penjualan membengkak: selalu cocokkan total hasil kueri dengan buku besar, persis seperti menguji IPE.
+</Recall>
+
+## Gudang data dan skema bintang
+
+Basis data **transaksi** (OLTP) di ERP dirancang untuk mencatat ribuan transaksi dengan cepat dan konsisten (dinormalisasi). Untuk analisis dan dasbor, data disalin secara berkala ke **gudang data** (OLAP) yang dirancang untuk dibaca dan dirangkum, biasanya dengan **skema bintang** (Kimball):
+
+```text
+                     +----------------+
+                     |  DIM_WAKTU     |
+                     | tanggal, bulan,|
+                     | kuartal, tahun |
+                     +-------+--------+
+                             |
+ +--------------+    +-------+----------------+    +----------------+
+ | DIM_PRODUK   |----|   FAKTA_PENJUALAN      |----| DIM_PELANGGAN  |
+ | produk,      |    | kunci_waktu, kunci_    |    | nama, saluran, |
+ | kategori,    |    | produk, kunci_pelang., |    | kota, segmen   |
+ | asal biji    |    | kunci_gerai, kg,       |    +----------------+
+ +--------------+    | penjualan, HPP, diskon |
+                     +-------+----------------+
+                             |
+                     +-------+--------+
+                     |  DIM_GERAI     |
+                     | gerai, kota,   |
+                     | format         |
+                     +----------------+
+```
+
+Dari satu tabel fakta, dasbor dapat menampilkan margin per asal biji, per kota, per kuartal, atau per gerai hanya dengan memilih dimensi ([[analisis-biaya-volume-laba]] dan [[activity-based-costing]] memakai data semacam ini). Proses penyalinan dan pembersihan data disebut **ETL** (*extract, transform, load*); kualitasnya harus diuji, karena dasbor yang indah dari data yang salah lebih berbahaya daripada tidak ada dasbor.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Lowongan akuntan, auditor, dan analis keuangan makin sering mensyaratkan **SQL dasar**, selain Excel dan Power BI atau Tableau.
+- Tim **FP&A** dan **business intelligence** membangun model data dan dasbor dari gudang data; akuntan berperan memastikan definisi metrik (misalnya "pendapatan bersih" atau "margin kotor") sama dengan laporan keuangan.
+- Auditor TI dan analis data audit menulis kueri untuk pengujian seluruh populasi; memahami struktur tabel ERP (tabel jurnal, dokumen, data induk) adalah keahlian bernilai tinggi.
+- Migrasi ERP gagal paling sering karena **data induk** yang kotor: pelanggan ganda, pemasok tanpa NPWP, kode akun yang tidak konsisten.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menyimpan data yang sama di banyak tempat (spreadsheet datar) sehingga tidak konsisten.
+- Menormalisasi sampai membuang data yang harus dibekukan, seperti harga transaksi di baris faktur.
+- `JOIN` yang menggandakan baris tanpa disadari; tidak mencocokkan total kueri dengan buku besar.
+- Memakai `WHERE` untuk menyaring hasil agregasi, atau lupa `LEFT JOIN` saat mencari data yang hilang.
+- Membandingkan nilai `NULL` dengan `=`, padahal harus `IS NULL`.
+- Mengambil data langsung dari basis data produksi ERP dengan kueri berat pada jam kerja, atau tanpa izin akses.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan kunci primer dan kunci tamu: (a) tabel `pembayaran` (id_bayar, no_faktur, tanggal, jumlah); (b) tabel `baris_po` (no_po, id_produk, kuantitas, harga); (c) tabel `pegawai` (nik, nama, id_gerai, gaji_pokok).
+
+<Toggle title="Pembahasan tingkat 1">
+(a) PK: id_bayar; FK: no_faktur → faktur. (b) PK komposit: (no_po, id_produk); keduanya juga FK ke `po` dan `produk`. (c) PK: nik; FK: id_gerai → gerai.
+</Toggle>
+
+**Tingkat 2.** Normalisasi tabel kehadiran barista berikut sampai 3NF: (tanggal, nik, nama_barista, id_gerai, nama_gerai, kota_gerai, jam_masuk, jam_keluar). Satu barista bisa bertugas di gerai berbeda pada hari berbeda.
+
+<Toggle title="Pembahasan tingkat 2">
+- Kunci: (tanggal, nik).
+- 2NF: nama_barista bergantung hanya pada nik → tabel `barista` (nik, nama_barista).
+- 3NF: nama_gerai dan kota_gerai bergantung pada id_gerai, bukan pada kunci → tabel `gerai` (id_gerai, nama_gerai, kota_gerai).
+- Tersisa `kehadiran` (tanggal, nik, id_gerai, jam_masuk, jam_keluar) dengan FK nik dan id_gerai.
+</Toggle>
+
+**Tingkat 3.** Tulis kueri SQL untuk: (a) total piutang per pelanggan per 31 Desember 2032 (faktur dikurangi pembayaran sampai tanggal itu), hanya yang saldonya melebihi batas kredit; (b) daftar pegawai yang menerima pembayaran gaji setelah tanggal berhenti, dari tabel `pegawai` (nik, tgl_berhenti) dan `pembayaran_gaji` (nik, periode, tgl_bayar, jumlah). Jelaskan risiko kesalahan logika yang harus diwaspadai pada (a).
+
+<Toggle title="Pembahasan tingkat 3">
+(a)
+```sql
+WITH tagihan AS (
+  SELECT f.id_pelanggan, SUM(bf.kuantitas * bf.harga) AS total_faktur
+  FROM faktur f
+  JOIN baris_faktur bf ON bf.no_faktur = f.no_faktur
+  WHERE f.tanggal <= DATE '2032-12-31'
+  GROUP BY f.id_pelanggan
+),
+bayar AS (
+  SELECT f.id_pelanggan, SUM(p.jumlah) AS total_bayar
+  FROM pembayaran p
+  JOIN faktur f ON f.no_faktur = p.no_faktur
+  WHERE p.tanggal <= DATE '2032-12-31'
+  GROUP BY f.id_pelanggan
+)
+SELECT c.id_pelanggan, c.nama, c.batas_kredit,
+       t.total_faktur - COALESCE(b.total_bayar, 0) AS saldo
+FROM pelanggan c
+JOIN tagihan t ON t.id_pelanggan = c.id_pelanggan
+LEFT JOIN bayar b ON b.id_pelanggan = c.id_pelanggan
+WHERE t.total_faktur - COALESCE(b.total_bayar, 0) > c.batas_kredit;
+```
+Risiko: jika `baris_faktur` dan `pembayaran` di-*join* langsung ke `faktur` dalam satu kueri, setiap baris faktur akan dipasangkan dengan setiap pembayaran faktur itu, sehingga total **berlipat**. Karena itu agregasi dilakukan terpisah (CTE `tagihan` dan `bayar`) baru digabung. Pelanggan tanpa pembayaran perlu `LEFT JOIN` dan `COALESCE` agar tidak hilang atau menghasilkan `NULL`. Nota kredit dan PPN juga perlu diperhitungkan agar cocok dengan saldo buku besar.
+
+(b)
+```sql
+SELECT g.nik, g.periode, g.tgl_bayar, g.jumlah, p.tgl_berhenti
+FROM pembayaran_gaji g
+JOIN pegawai p ON p.nik = g.nik
+WHERE p.tgl_berhenti IS NOT NULL
+  AND g.periode > p.tgl_berhenti;
+```
+Ini kueri yang menemukan pembayaran barista Rp9,6 juta setelah berhenti ([[audit-kas-penggajian-aset-tetap-dan-pendanaan]]).
+</Toggle>
+
+## Benang merah
+
+Basis data menyimpan data; SQL bertanya kepadanya. Tetapi sebagian besar analisis harian akuntan, dari rekonsiliasi sampai model anggaran, masih dikerjakan di spreadsheet, sering dengan data yang diekspor dari kueri seperti di atas. Lanjutkan ke [[excel-untuk-akuntan]].

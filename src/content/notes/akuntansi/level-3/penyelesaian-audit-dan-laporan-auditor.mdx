@@ -1,0 +1,263 @@
+---
+title: "Penyelesaian Audit & Laporan Auditor"
+icon: 🖋️
+subject: akuntansi
+module: akt-3
+order: 27
+part: c
+summary: "Minggu-minggu terakhir sebelum tanda tangan menentukan kualitas seluruh audit. Catatan ini membahas peristiwa setelah periode pelaporan (yang memerlukan penyesuaian dan yang tidak), fakta yang baru diketahui setelah laporan terbit, penilaian kelangsungan usaha, litigasi dan surat kepada penasihat hukum, representasi tertulis, evaluasi akumulasi salah saji termasuk pendekatan rollover dan iron curtain, prosedur analitis akhir, reviu mutu perikatan, komunikasi kepada pihak yang bertanggung jawab atas tata kelola dan surat defisiensi pengendalian, struktur laporan auditor menurut SA 700 dengan contoh lengkap untuk PT Kopi Senja Nusantara 2032, hal audit utama, paragraf penekanan dan hal lain, serta dokumentasi dan regulasi akuntan publik di Indonesia."
+tags: [lanjutan, audit, penyelesaian audit, peristiwa setelah periode pelaporan, SA 560, kelangsungan usaha, SA 570, litigasi, SA 501, representasi tertulis, SA 580, evaluasi salah saji, SA 450, SA 260, SA 265, laporan auditor, SA 700, hal audit utama, SA 701, SA 705, SA 706, ISQM 2]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1917, label: 'Federal Reserve menerbitkan pedoman laporan auditor standar pertama di AS' }
+  - { year: 1988, label: 'Laporan auditor AS diperluas: paragraf pengantar, lingkup, dan opini' }
+  - { year: 2011, label: 'UU 5/2011 tentang Akuntan Publik' }
+  - { year: 2015, label: 'IAASB merombak laporan auditor: opini di depan, hal audit utama, kelangsungan usaha' }
+  - { year: 2022, label: 'SA 700 revisi dan SA 701 diterapkan untuk emiten di Indonesia' }
+  - { year: 2022, label: 'ISQM 1 dan ISQM 2 berlaku: manajemen mutu dan reviu mutu perikatan' }
+sources:
+  - { title: 'SA 260, 265, 450, 501, 560, 570, 580, 700, 701, 705, 706, 720', author: 'IAPI / IAASB' }
+  - { title: 'ISQM 1 dan ISQM 2 (SPM 1 dan SPM 2 di Indonesia)', author: 'IAASB / IAPI' }
+  - { title: 'UU 5/2011 tentang Akuntan Publik dan PP 20/2015 tentang Praktik Akuntan Publik', author: 'Republik Indonesia' }
+  - { title: 'PSAK 210 / IAS 10: Peristiwa setelah Periode Pelaporan', author: 'DSAK IAI / IASB' }
+cards:
+  - q: Apa beda peristiwa setelah periode pelaporan yang memerlukan penyesuaian dan yang tidak?
+    a: '**Penyesuaian**: memberi bukti tentang **kondisi yang sudah ada** pada tanggal neraca (misalnya pelanggan pailit karena kondisi keuangan yang memburuk sebelum akhir tahun). **Tidak memerlukan penyesuaian**: kondisi yang **timbul setelah** tanggal neraca (kebakaran, akuisisi, dividen diumumkan); diungkapkan jika material.'
+  - q: Tanggal berapa yang dipakai untuk laporan auditor?
+    a: 'Tanggal ketika auditor telah memperoleh **bukti yang cukup dan tepat**, termasuk bukti bahwa laporan keuangan lengkap telah disusun dan pihak berwenang menyatakan **bertanggung jawab** atasnya. Representasi tertulis bertanggal sama atau sedekat mungkin.'
+  - q: Apa akibat manajemen menolak memberikan representasi tertulis yang diwajibkan?
+    a: 'Auditor meragukan integritas manajemen dan keandalan bukti lain; untuk representasi yang diwajibkan SA 580 (tanggung jawab atas laporan keuangan dan kelengkapan informasi), auditor **menolak memberikan opini**.'
+  - q: Apa beda pendekatan rollover dan iron curtain dalam mengevaluasi salah saji?
+    a: '**Rollover**: hanya salah saji yang berasal dari laba rugi tahun berjalan (termasuk pembalikan tahun lalu). **Iron curtain**: dampak kumulatif terhadap neraca akhir tahun. Praktik yang baik mengevaluasi **keduanya**.'
+  - q: Apa itu hal audit utama (KAM)?
+    a: 'Hal yang menurut pertimbangan auditor **paling signifikan** dalam audit periode berjalan, dipilih dari hal yang dikomunikasikan kepada pihak tata kelola. Wajib untuk entitas tercatat; menjelaskan kenapa hal itu penting dan bagaimana ditangani. Bukan opini terpisah.'
+  - q: Apa beda paragraf penekanan suatu hal dan paragraf hal lain?
+    a: '**Penekanan suatu hal**: menarik perhatian pada hal yang **sudah disajikan atau diungkapkan** dalam laporan keuangan dan fundamental bagi pemahaman. **Hal lain**: hal yang **tidak** disajikan dalam laporan keuangan tetapi relevan bagi pemahaman audit atau laporan auditor.'
+feynman: Jelaskan kepada direktur keuangan kenapa auditor menunda tanda tangan laporan hanya karena surat dari pengacara perusahaan belum datang, padahal semua angka sudah final.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menangani **peristiwa setelah periode pelaporan** dan fakta yang baru diketahui.
+- Mengevaluasi **kelangsungan usaha**, **litigasi**, dan **representasi tertulis**.
+- Mengevaluasi **akumulasi salah saji** dan menyelesaikan prosedur akhir.
+- Mengomunikasikan temuan kepada **pihak tata kelola**.
+- Menyusun **laporan auditor** dan memilih bentuk opini serta paragraf tambahan yang tepat.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Satu gudang kedai PT KSN terbakar pada Februari 2033, sebelum laporan auditor ditandatangani. Apakah angka 2032 disesuaikan?
+2. Laporan auditor diberi tanggal apa: tanggal pekerjaan lapangan selesai, tanggal dikirim ke klien, atau tanggal lain?
+3. Direktur utama menolak menandatangani surat representasi karena "semua angka sudah diperiksa auditor". Apa akibatnya?
+</Callout>
+
+## 📜 Asal-usul: dari satu kalimat ke laporan berhalaman-halaman
+
+Laporan auditor awal abad ke-20 sering hanya satu kalimat: auditor "telah memeriksa buku dan menyatakan neraca ini benar". Kata **"benar"** kemudian diganti **"wajar"** karena laporan keuangan penuh estimasi dan tidak pernah tepat mutlak. Pada 1917 Federal Reserve menerbitkan bentuk laporan standar; selama puluhan tahun laporan auditor menjadi teks baku yang nyaris tidak pernah dibaca, sehingga disebut **"lulus atau gagal"**: hanya bentuk opininya yang diperhatikan.
+
+Setelah krisis 2008, investor mengeluh bahwa laporan auditor bank-bank yang kemudian runtuh tidak mengatakan apa pun tentang risiko yang dihadapi auditor. IAASB merombak laporan auditor pada **2015**: **opini diletakkan di awal**, tanggung jawab auditor dijelaskan lebih rinci, ada bagian khusus **kelangsungan usaha**, dan untuk entitas tercatat auditor wajib mengungkapkan **hal audit utama** (*key audit matters*). Indonesia mengadopsinya melalui SA 700 (revisi) dan SA 701, diterapkan untuk emiten mulai sekitar periode 2022. Bersamaan dengan itu, **ISQM 1 dan 2** (2022) mengganti pengendalian mutu dengan **manajemen mutu** berbasis risiko di tingkat KAP.
+
+## Peta minggu-minggu terakhir
+
+| Prosedur | Standar | PT KSN 2032 |
+|---|---|---|
+| Peristiwa setelah periode pelaporan | SA 560, PSAK 210 | Dua peristiwa yang tidak memerlukan penyesuaian, diungkapkan |
+| Kelangsungan usaha | SA 570 | Tidak ada keraguan signifikan |
+| Litigasi dan klaim | SA 501 | Satu gugatan; liabilitas kontinjensi diungkapkan |
+| Representasi tertulis | SA 580 | Ditandatangani direktur utama dan direktur keuangan |
+| Evaluasi salah saji | SA 450 | Tidak dikoreksi 50, di bawah materialitas |
+| Analitis akhir | SA 520 | Konsisten dengan pemahaman |
+| Reviu mutu perikatan | ISQM 2 | Dilakukan sesuai kebijakan KAP (entitas bukan tercatat, tetapi berisiko sedang) |
+| Komunikasi tata kelola dan defisiensi | SA 260, SA 265 | Satu defisiensi signifikan, tujuh defisiensi lain |
+| Laporan auditor | SA 700 | Opini tanpa modifikasian |
+
+## Peristiwa setelah periode pelaporan
+
+Auditor menjalankan prosedur dari tanggal neraca sampai **tanggal laporan**: menanyakan kepada manajemen, membaca notulen rapat direksi dan RUPS, membaca laporan keuangan interim terbaru, menelaah penerimaan dan pengeluaran kas, serta menanyakan litigasi baru.
+
+| Peristiwa (Januari–Maret 2033) | Jenis | Perlakuan |
+|---|---|---|
+| Kafe pelanggan yang tutup Desember menyetujui pembayaran hanya 25% pada Februari | **Penyesuaian**: bukti tentang kondisi pelanggan pada 31 Desember | Mendukung estimasi auditor (cadangan 70%), sehingga selisih 50 diperkuat; manajemen tetap menolak mengoreksi karena tidak material |
+| Kebakaran gudang kecil di belakang kedai Kemang, 9 Februari 2033; kerugian persediaan dan peralatan Rp210 juta, diasuransikan sebagian | **Tidak memerlukan penyesuaian**: kondisi timbul setelah tanggal neraca | Diungkapkan (sifat, estimasi dampak keuangan, klaim asuransi) |
+| Pembelian ruko Bandung, Februari 2033, Rp3.391 juta ([[pbb-bphtb-bea-meterai-dan-pajak-daerah]]) | **Tidak memerlukan penyesuaian** | Diungkapkan karena material |
+| Rencana dividen yang akan diusulkan ke RUPS April 2033 | **Tidak memerlukan penyesuaian** | Tidak diakui sebagai liabilitas 2032; diungkapkan jika diumumkan sebelum laporan terbit |
+
+Jawaban "Tebak dulu" nomor 1: **tidak disesuaikan**. Kebakaran adalah kondisi yang **timbul setelah** 31 Desember; persediaan dan peralatan pada tanggal itu memang ada dan bernilai sebagaimana dicatat. Yang dilakukan adalah **pengungkapan** karena informasinya relevan bagi pengguna. Pengecualian: jika peristiwa setelah tanggal neraca begitu parah sehingga asumsi **kelangsungan usaha** tidak lagi tepat, seluruh dasar penyusunan laporan keuangan berubah ([[kebijakan-estimasi-dan-kesalahan]] dan PSAK 210).
+
+**Fakta yang baru diketahui setelah laporan terbit.** Misalkan pada Mei 2033 audit internal menemukan kecurangan pembeli lapangan senilai Rp640 juta yang terjadi sepanjang 2032 ([[audit-siklus-pengeluaran-dan-persediaan]]). Auditor tidak wajib mencari setelah tanggal laporan, tetapi jika mengetahuinya, ia membahasnya dengan manajemen, menentukan apakah laporan keuangan perlu **diubah**, dan jika diubah, memperluas prosedur dan menerbitkan **laporan auditor baru** (atau bertanggal ganda). Jika manajemen menolak mengubah padahal perlu, auditor mengambil langkah untuk mencegah pengguna terus mengandalkan laporan auditor lama, dengan nasihat hukum.
+
+## Kelangsungan usaha
+
+Manajemen menilai kemampuan PT KSN melanjutkan usaha **minimal 12 bulan** sejak tanggal neraca; auditor mengevaluasi penilaian itu. Indikator yang diperiksa: rugi berulang, arus kas operasi negatif, pelanggaran kovenan, utang jatuh tempo tanpa pembiayaan, kehilangan pelanggan atau pemasok utama, litigasi besar, dan perubahan regulasi.
+
+Untuk PT KSN 2032: laba sebelum pajak Rp6.500 juta, arus kas operasi positif, kovenan terpenuhi dengan ruang yang lebar (DSCR 9,6, [[audit-kas-penggajian-aset-tetap-dan-pendanaan]]), dan rencana roastery Medan dibiayai dari kas dan kredit yang sudah disetujui. **Tidak ada** ketidakpastian material.
+
+| Kesimpulan auditor | Dampak pada laporan |
+|---|---|
+| Asumsi tepat, tidak ada ketidakpastian material | Tidak ada paragraf khusus |
+| Asumsi tepat, ada **ketidakpastian material**, diungkapkan memadai | Opini tanpa modifikasian + bagian **"Ketidakpastian Material terkait Kelangsungan Usaha"** |
+| Ada ketidakpastian material, **tidak** diungkapkan memadai | Opini **wajar dengan pengecualian** atau **tidak wajar** |
+| Asumsi kelangsungan usaha **tidak tepat** | Opini **tidak wajar** (jika laporan tetap disusun dengan basis kelangsungan usaha) |
+
+## Litigasi dan surat kepada penasihat hukum
+
+Auditor mengirim **surat permintaan konfirmasi** kepada penasihat hukum PT KSN (melalui manajemen, tetapi jawaban dikirim langsung ke auditor) tentang perkara yang sedang berjalan, penilaian kemungkinan hasil, dan estimasi dampak keuangan. Jawaban untuk PT KSN:
+
+> Mantan distributor di Surabaya menggugat PT KSN atas pemutusan kontrak sepihak dengan tuntutan Rp420 juta. Menurut kami, kemungkinan PT KSN dikalahkan **kecil tetapi tidak dapat diabaikan** (*possible*), dan jika kalah, jumlahnya kemungkinan jauh di bawah tuntutan.
+
+Perlakuannya: bukan provisi (tidak kemungkinan besar), melainkan **liabilitas kontinjensi** yang diungkapkan ([[liabilitas-provisi-dan-kontinjensi]]). Jawaban pertanyaan Feynman: tanpa surat pengacara, auditor tidak punya bukti dari pihak yang paling tahu tentang perkara yang bisa memunculkan liabilitas besar; manajemen cenderung optimistis, dan perkara yang tidak diungkapkan bisa membuat laporan keuangan menyesatkan. Jika pengacara menolak menjawab atau dilarang manajemen, itu **pembatasan lingkup**.
+
+## Representasi tertulis
+
+Surat representasi dibuat manajemen kepada auditor, **bertanggal sama** dengan laporan auditor, dan memuat antara lain:
+- Manajemen bertanggung jawab atas penyusunan laporan keuangan sesuai SAK dan atas pengendalian internal;
+- **Semua informasi dan akses** telah diberikan, dan semua transaksi telah dicatat;
+- Pengungkapan atas kecurangan atau dugaan kecurangan, ketidakpatuhan terhadap peraturan, pihak berelasi, litigasi, dan peristiwa setelah tanggal neraca;
+- Keyakinan bahwa salah saji yang **tidak dikoreksi** (dilampirkan: kerugian kredit Rp50 juta) tidak material, secara individual maupun agregat;
+- Asumsi signifikan dalam estimasi akuntansi wajar.
+
+Jawaban "Tebak dulu" nomor 3: representasi **bukan** pengganti bukti, tetapi wajib. Penolakan untuk representasi yang diwajibkan SA 580 (tanggung jawab atas laporan keuangan dan kelengkapan informasi) membuat auditor **menolak memberikan opini**, karena menimbulkan keraguan mendasar atas integritas manajemen dan atas semua bukti lain yang diberikannya.
+
+## Evaluasi akumulasi salah saji
+
+| Salah saji 2032 (Rp juta) | Dampak laba | Status |
+|---|---|---|
+| Pisah batas penjualan | (60) | Dikoreksi |
+| Kehilangan persediaan | (75) | Dikoreksi |
+| Akrual listrik dan gas | (42) | Dikoreksi |
+| Kerugian kredit ekspektasian | (50) | **Tidak dikoreksi** |
+| Proyeksi MUS persediaan, rabat, NRV (masing-masing di bawah 16) | (±24) | Tidak diakumulasi; dipertimbangkan secara agregat |
+
+Salah saji yang tidak dikoreksi **50** (ditambah salah saji kecil yang secara agregat sekitar 24) berada jauh di bawah materialitas keseluruhan **330**. Auditor juga memeriksa faktor **kualitatif**: apakah salah saji itu mengubah laba menjadi rugi, memengaruhi kepatuhan kovenan, menyembunyikan tren, menaikkan bonus manajemen, atau menyangkut pihak berelasi? Tidak ada.
+
+**Rollover vs iron curtain.** Misalkan tahun 2031 ada salah saji tidak dikoreksi berupa akrual bonus yang terlalu besar 30 (laba 2031 terlalu kecil). Pada 2032 akrual itu terbalik ke laba 2032 (laba 2032 terlalu besar 30).
+- **Rollover** (dampak pada laba tahun berjalan): 50 + 30 = **80**.
+- **Iron curtain** (neraca akhir tahun): akrual 2031 sudah terbalik, sehingga neraca 31 Desember 2032 hanya mengandung salah saji kerugian kredit **50**.
+
+Evaluasi kedua pendekatan menghindari salah saji yang "dibiarkan menumpuk" di neraca selama bertahun-tahun karena setiap tahun dampak labanya kecil. Keduanya di bawah 330.
+
+**Analitis akhir.** Auditor membaca laporan keuangan final dan membandingkan rasio-rasio utama dengan pemahamannya: margin kotor, DSO naik dari 46 ke 55 hari (sudah dijelaskan oleh pelanggan hotel baru dengan termin lebih panjang dan kafe yang tutup), DIO 51 hari, dan tarif pajak efektif 20,94% ([[pph-badan-dan-rekonsiliasi-fiskal]]). Tidak ada hubungan yang tidak dapat dijelaskan.
+
+## Reviu mutu dan komunikasi tata kelola
+
+**Reviu mutu perikatan** (ISQM 2) dilakukan oleh rekan KAP yang tidak terlibat dalam perikatan: menelaah pertimbangan signifikan (estimasi kerugian kredit, defisiensi ITGC, penilaian risiko kecurangan), kesimpulan, dan rancangan laporan. Wajib untuk entitas tercatat dan perikatan lain yang ditetapkan kebijakan KAP; laporan tidak boleh diberi tanggal sebelum reviu selesai.
+
+**Komunikasi kepada pihak tata kelola** (dewan komisaris PT KSN; komite audit jika ada) mencakup lingkup dan waktu audit, temuan signifikan, kesulitan selama audit, salah saji yang dikoreksi dan tidak dikoreksi, independensi, dan **defisiensi pengendalian**:
+
+| Defisiensi | Klasifikasi | Rekomendasi |
+|---|---|---|
+| Akses *superuser* tanpa reviu log; admin TI dapat memposting jurnal | **Signifikan** (dapat memungkinkan perubahan data tanpa terdeteksi di seluruh sistem) | Cabut hak posting admin; reviu log bulanan oleh pihak independen |
+| PO dikirim sebelum persetujuan | Lainnya | Konfigurasi ERP agar PO tidak dapat dicetak sebelum disetujui |
+| Rekonsiliasi POS tanpa tindak lanjut selisih | Lainnya | Ambang tindak lanjut dan eskalasi |
+| CUEC reviu akses POS tidak dijalankan | Lainnya | Reviu akses kuartalan |
+| Akun ERP pegawai keluar masih aktif; perubahan tanpa uji pengguna | Lainnya | Integrasi HR–TI; tiket perubahan wajib bukti uji |
+| Pemberhentian pegawai di gerai tidak diteruskan ke HR | Lainnya | Formulir digital dengan notifikasi otomatis |
+| Perubahan rekening pemasok tanpa bukti verifikasi | Lainnya | Verifikasi telepon balik terdokumentasi |
+| Pembuangan persediaan tanpa berita acara; harga pembeli lapangan di atas acuan | Lainnya | Prosedur penghapusan persediaan; reviu harga dan rotasi pembeli |
+
+Defisiensi **signifikan** dikomunikasikan **tertulis** kepada pihak tata kelola; defisiensi lain dapat disampaikan kepada manajemen dalam **surat manajemen**.
+
+## Laporan auditor PT KSN 2032
+
+Jawaban "Tebak dulu" nomor 2: laporan diberi tanggal ketika auditor telah memperoleh **bukti yang cukup dan tepat**, termasuk bahwa laporan keuangan **lengkap** (dengan catatan) telah disusun dan direksi menyatakan bertanggung jawab atasnya, dan setelah reviu mutu selesai. Bukan tanggal lapangan selesai, bukan tanggal dikirim. Untuk PT KSN: **24 Maret 2033**, sama dengan tanggal surat representasi dan surat pernyataan direksi.
+
+<Toggle title="Contoh laporan auditor (fiktif)">
+
+**LAPORAN AUDITOR INDEPENDEN**
+
+Laporan No. 00118/WR/2033
+
+**Pemegang Saham, Dewan Komisaris, dan Direksi PT Kopi Senja Nusantara**
+
+**Opini**
+
+Kami telah mengaudit laporan keuangan PT Kopi Senja Nusantara ("Perusahaan"), yang terdiri dari laporan posisi keuangan tanggal 31 Desember 2032, serta laporan laba rugi dan penghasilan komprehensif lain, laporan perubahan ekuitas, dan laporan arus kas untuk tahun yang berakhir pada tanggal tersebut, serta catatan atas laporan keuangan, termasuk informasi kebijakan akuntansi material.
+
+Menurut opini kami, laporan keuangan terlampir menyajikan secara wajar, dalam semua hal yang material, posisi keuangan Perusahaan tanggal 31 Desember 2032, serta kinerja keuangan dan arus kasnya untuk tahun yang berakhir pada tanggal tersebut, sesuai dengan Standar Akuntansi Keuangan di Indonesia.
+
+**Basis opini**
+
+Kami melaksanakan audit kami berdasarkan Standar Audit yang ditetapkan oleh Institut Akuntan Publik Indonesia. Tanggung jawab kami menurut standar tersebut diuraikan lebih lanjut dalam paragraf Tanggung jawab auditor terhadap audit atas laporan keuangan. Kami independen terhadap Perusahaan berdasarkan ketentuan etika yang relevan dalam audit kami atas laporan keuangan di Indonesia, dan kami telah memenuhi tanggung jawab etika lain sesuai dengan ketentuan tersebut. Kami yakin bahwa bukti audit yang telah kami peroleh adalah cukup dan tepat untuk menyediakan suatu basis bagi opini kami.
+
+**Tanggung jawab manajemen dan pihak yang bertanggung jawab atas tata kelola**
+
+Manajemen bertanggung jawab atas penyusunan dan penyajian wajar laporan keuangan sesuai dengan Standar Akuntansi Keuangan di Indonesia, dan atas pengendalian internal yang dianggap perlu untuk memungkinkan penyusunan laporan keuangan yang bebas dari kesalahan penyajian material, baik yang disebabkan oleh kecurangan maupun kesalahan. Dalam penyusunan laporan keuangan, manajemen bertanggung jawab untuk menilai kemampuan Perusahaan dalam mempertahankan kelangsungan usahanya ... Pihak yang bertanggung jawab atas tata kelola bertanggung jawab untuk mengawasi proses pelaporan keuangan Perusahaan.
+
+**Tanggung jawab auditor terhadap audit atas laporan keuangan**
+
+Tujuan kami adalah untuk memperoleh keyakinan memadai tentang apakah laporan keuangan secara keseluruhan bebas dari kesalahan penyajian material, baik yang disebabkan oleh kecurangan maupun kesalahan, dan untuk menerbitkan laporan auditor yang mencakup opini kami. Keyakinan memadai merupakan suatu tingkat keyakinan tinggi, namun bukan merupakan suatu jaminan bahwa audit yang dilaksanakan berdasarkan Standar Audit akan selalu mendeteksi kesalahan penyajian material ketika hal tersebut ada ... (diikuti uraian: pertimbangan profesional dan skeptisisme, identifikasi risiko, pemahaman pengendalian internal, evaluasi kebijakan dan estimasi, kesimpulan atas kelangsungan usaha, evaluasi penyajian, dan komunikasi dengan pihak tata kelola).
+
+KAP Wiratama & Rekan
+Izin Usaha No. KEP-xxx/KM.1/20xx
+
+*(tanda tangan)*
+
+Ratna Wiratama, CPA
+Izin Akuntan Publik No. AP.xxxx
+
+Jakarta, 24 Maret 2033
+</Toggle>
+
+Beberapa catatan tentang laporan di atas:
+- **Opini di depan**, lalu basis opini. Urutan ini adalah inti reformasi 2015.
+- **Hal audit utama** tidak wajib karena PT KSN bukan entitas tercatat. Seandainya wajib, kandidatnya adalah **pengakuan pendapatan di akhir periode** (pisah batas dan rabat) dan **penilaian piutang**, dengan uraian kenapa signifikan dan bagaimana ditangani (konfirmasi, process mining, uji pisah batas, uji rabat, penilaian individual). KAM **bukan** opini terpisah atas pos itu, dan tidak boleh dipakai untuk menggantikan modifikasi opini.
+- Tidak ada **paragraf penekanan**: kebakaran Februari 2033 diungkapkan, tetapi tidak fundamental bagi pemahaman pengguna. Jika peristiwanya besar (misalnya roastery utama terbakar), auditor dapat menambahkan paragraf **penekanan suatu hal** yang merujuk ke catatan pengungkapannya.
+- Jika PT KSN menerbitkan laporan tahunan yang berisi laporan keuangan, auditor membaca **informasi lain** (SA 720) untuk inkonsistensi material dan melaporkannya dalam bagian tersendiri.
+
+**Ringkasan bentuk opini** ([[audit-proses-bukti-dan-opini]]):
+
+| Masalah | Material tetapi tidak pervasif | Material dan pervasif |
+|---|---|---|
+| Laporan keuangan mengandung salah saji material | Wajar dengan pengecualian | **Tidak wajar** |
+| Tidak dapat memperoleh bukti yang cukup dan tepat | Wajar dengan pengecualian | **Tidak menyatakan opini** |
+
+## Dokumentasi dan regulasi di Indonesia
+
+- **Dokumentasi** audit harus memungkinkan auditor berpengalaman yang tidak terlibat memahami prosedur, bukti, dan kesimpulan; berkas final **dirakit dalam 60 hari** setelah tanggal laporan, setelah itu tidak boleh dihapus dan tambahan apa pun harus didokumentasikan (SA 230). Masa simpan mengikuti standar mutu dan peraturan yang berlaku.
+- **Akuntan publik** (AP) memperoleh izin dari Menteri Keuangan dan berpraktik melalui **KAP** (UU 5/2011); pembinaan dan pemeriksaan mutu oleh **PPPK** Kementerian Keuangan, dan untuk sektor jasa keuangan dan pasar modal juga oleh **OJK**. Ada pembatasan pemberian jasa audit oleh AP yang sama kepada entitas tertentu untuk beberapa tahun buku berturut-turut (rotasi), dengan ketentuan rinci yang berbeda antara peraturan Kementerian Keuangan dan OJK.
+- **Kewajiban audit**: UU Perseroan Terbatas mewajibkan laporan keuangan diaudit antara lain bagi perseroan yang menghimpun dana masyarakat, menerbitkan surat pengakuan utang, perseroan terbuka, BUMN, dan perseroan dengan **aset atau peredaran usaha minimal Rp50 miliar**. PT KSN (peredaran Rp46 miliar) diaudit karena **diminta bank** pemberi kredit dan pemegang saham, dan dalam waktu dekat akan melewati ambang itu.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Musim **"busy season"** Januari–Maret di KAP: tim menyelesaikan peristiwa setelah tanggal neraca, surat pengacara, representasi, reviu mutu, dan tanda tangan; emiten wajib menyampaikan laporan tahunan teraudit ke OJK paling lambat akhir bulan ketiga setelah tahun buku.
+- Laporan auditor emiten di Indonesia kini memuat **hal audit utama**; membacanya adalah cara cepat memahami area paling berisiko dalam laporan keuangan suatu perusahaan.
+- **Komite audit** menjadi pengguna utama komunikasi auditor; pertemuan tanpa kehadiran manajemen adalah praktik baik.
+- Inspeksi PPPK dan OJK, serta sanksi atas AP dalam kasus seperti gagal bayar perusahaan asuransi dan emiten, menekankan pentingnya dokumentasi dan skeptisisme pada tahap penyelesaian.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menyesuaikan angka untuk peristiwa yang timbul setelah tanggal neraca, atau sebaliknya tidak menyesuaikan untuk bukti kondisi yang sudah ada.
+- Memberi tanggal laporan sebelum representasi, surat pengacara, atau reviu mutu selesai.
+- Menganggap salah saji di bawah materialitas otomatis tidak material, tanpa faktor kualitatif dan agregasi dengan tahun lalu.
+- Memakai hal audit utama atau paragraf penekanan sebagai pengganti modifikasi opini.
+- Mengirim surat defisiensi signifikan hanya secara lisan.
+- Mengubah berkas audit setelah masa perakitan tanpa dokumentasi.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Penyesuaian atau tidak? (a) Putusan pengadilan Februari mewajibkan PT KSN membayar ganti rugi atas perkara yang sudah berjalan sejak 2032; (b) harga kopi dunia anjlok Februari sehingga sebagian persediaan dijual rugi; (c) pelanggan dinyatakan pailit Januari karena kesulitan yang sudah berlangsung sejak pertengahan 2032; (d) PT KSN menerbitkan saham baru Maret 2033; (e) ditemukan bahwa persediaan 31 Desember dihitung dua kali.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Penyesuaian**: putusan memberi bukti atas kewajiban yang sudah ada pada tanggal neraca. (b) Umumnya **tidak memerlukan penyesuaian** jika penurunan harga mencerminkan kondisi baru setelah tanggal neraca; tetapi harga jual setelah tanggal neraca juga dipakai sebagai bukti NRV, sehingga perlu pertimbangan apakah penurunan itu mencerminkan kondisi pada 31 Desember. (c) **Penyesuaian**. (d) **Tidak memerlukan penyesuaian**; diungkapkan. (e) **Penyesuaian**: koreksi kesalahan atas kondisi pada tanggal neraca.
+</Toggle>
+
+**Tingkat 2.** Tentukan bentuk laporan: (a) manajemen menolak mengungkapkan gugatan yang menurut pengacara kemungkinan kalahnya besar, nilai Rp900 juta (materialitas 330); (b) auditor tidak dapat mengakses data ERP sama sekali karena penyedia menghentikan layanan setelah sengketa pembayaran, dan catatan alternatif tidak ada; (c) laporan keuangan mengungkapkan secara memadai ketidakpastian material atas kelangsungan usaha karena utang bank jatuh tempo tanpa kepastian refinancing.
+
+<Toggle title="Pembahasan tingkat 2">
+(a) Seharusnya diakui sebagai **provisi** (kemungkinan besar), bukan sekadar diungkapkan; tidak diakui dan tidak diungkapkan → salah saji material. Jika terbatas pada satu pos → **wajar dengan pengecualian**; jika auditor menilai dampaknya pervasif (misalnya mengubah laba menjadi rugi besar dan memicu masalah kelangsungan usaha) → tidak wajar.
+(b) Pembatasan lingkup yang material dan **pervasif** → **tidak menyatakan opini**.
+(c) Opini **tanpa modifikasian** dengan bagian **"Ketidakpastian Material terkait Kelangsungan Usaha"**.
+</Toggle>
+
+**Tingkat 3.** Pada Maret 2034, sebelum laporan auditor 2033 ditandatangani, PT KSN menerima SP2DK atas tahun pajak 2032 ([[pemeriksaan-keberatan-dan-sengketa-pajak]]) dan audit internal sedang menyelidiki dugaan kecurangan pembeli lapangan di Medan senilai Rp300 juta yang belum selesai. Direktur keuangan ingin laporan ditandatangani tepat waktu karena tenggat bank. Apa yang harus dipertimbangkan auditor, dan bagaimana dampaknya terhadap laporan dan representasi?
+
+<Toggle title="Pembahasan tingkat 3">
+- **SP2DK**: menilai apakah ada eksposur pajak yang perlu diakui atau diungkapkan menurut ISAK 123 dan PSAK 237; pajak dan sanksi atas butir yang kemungkinan besar dikoreksi diestimasi. Ini peristiwa yang memberi bukti atas kondisi yang sudah ada (perlakuan pajak 2032), sehingga dapat memerlukan penyesuaian estimasi pada laporan 2033.
+- **Dugaan kecurangan Rp300 juta** (dekat dengan materialitas, dan menyangkut integritas pengendalian): auditor tidak boleh menandatangani sebelum memahami sifat dan cakupan masalah, dampaknya terhadap penilaian risiko, dan apakah ada pihak manajemen yang terlibat. Mungkin perlu memperluas prosedur di Medan dan menunggu hasil awal investigasi.
+- **Representasi**: manajemen harus menyatakan telah mengungkapkan semua dugaan kecurangan yang diketahuinya, termasuk penyelidikan ini.
+- **Tenggat bank** bukan alasan menurunkan kualitas. Jika bukti belum cukup, pilihannya: menunda tanda tangan (dan manajemen meminta perpanjangan kepada bank), atau jika ketidakpastian tidak dapat diselesaikan dan dampaknya material, memodifikasi opini karena pembatasan lingkup. Semua ini dikomunikasikan kepada dewan komisaris. Tekanan dari klien untuk menandatangani juga merupakan **ancaman intimidasi** terhadap independensi yang harus dikelola ([[etika-profesi-akuntan]]).
+</Toggle>
+
+## Benang merah
+
+Audit sudah selesai, tetapi satu hal yang muncul di setiap tahap belum kita bahas tuntas: orang-orang yang **sengaja** menyembunyikan sesuatu. Pembeli lapangan yang menggelembungkan harga, kasir yang mem-*void* transaksi, manajer yang mencatat pendapatan lebih awal demi bonus. Lanjutkan ke [[fraud-dan-akuntansi-forensik]].

@@ -223,6 +223,7 @@ a.chip:hover { filter: brightness(0.96); }
 .prose code { font-family: var(--mono); font-size: 0.86em; background: var(--gray-bg); color: var(--red-tx); padding: 0.15em 0.35em; border-radius: 4px; }
 .prose pre { font-family: var(--mono); font-size: 14px; line-height: 1.6; padding: 18px 20px; border-radius: var(--radius); overflow-x: auto; background: var(--gray-bg) !important; }
 .prose pre code { background: none; color: inherit; padding: 0; }
+.prose pre[data-language='text'] { font-size: 12px; line-height: 1.45; }
 [data-theme='dark'] .astro-code, [data-theme='dark'] .astro-code span { color: var(--shiki-dark) !important; }
 .prose table { width: 100%; border-collapse: collapse; margin: 1.4em 0; font-size: 15px; display: block; overflow-x: auto; }
 .prose th, .prose td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; vertical-align: top; }

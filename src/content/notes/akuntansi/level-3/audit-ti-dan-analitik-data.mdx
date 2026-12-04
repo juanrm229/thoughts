@@ -1,0 +1,246 @@
+---
+title: "Audit TI & Analitik Data"
+icon: 💻
+subject: akuntansi
+module: akt-3
+order: 26
+part: c
+summary: "Hampir semua bukti audit hari ini lahir dari sistem. Catatan ini membahas cara auditor memahami lingkungan TI menurut SA 315 (revisi), menguji pengendalian umum TI (akses, manajemen perubahan, operasi) dan dampak defisiensinya, menguji pengendalian aplikasi otomatis dengan test of one, menilai keandalan informasi yang dihasilkan entitas (IPE), memakai laporan SOC 1 untuk sistem awan pihak ketiga beserta pengendalian pelengkap di sisi pengguna, pengujian jurnal (journal entry testing) seluruh populasi sesuai SA 240, process mining siklus pendapatan, analitik duplikasi dan kesenjangan, kueri SQL sederhana untuk auditor, serta peluang dan risiko kecerdasan buatan dalam audit, dengan data ERP dan POS PT Kopi Senja Nusantara 2032."
+tags: [lanjutan, audit, audit TI, ITGC, pengendalian umum TI, pengendalian aplikasi, test of one, IPE, SOC 1, ISAE 3402, CUEC, journal entry testing, SA 240, SA 315, process mining, analitik data, CAAT, SQL, kecerdasan buatan, UU PDP]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1969, label: 'EDP Auditors Association berdiri (kelak ISACA)' }
+  - { year: 1973, label: 'Equity Funding: komputer dipakai untuk menciptakan polis fiktif; audit "di sekitar komputer" gagal' }
+  - { year: 1992, label: 'SAS 70 untuk laporan auditor organisasi jasa (digantikan SSAE 16/18 dan ISAE 3402)' }
+  - { year: 2002, label: 'SAS 99 mewajibkan pengujian jurnal untuk menanggapi risiko pengabaian pengendalian oleh manajemen' }
+  - { year: 2009, label: 'ISAE 3402 untuk laporan pengendalian organisasi jasa' }
+  - { year: 2019, label: 'ISA 315 (revisi): pemahaman TI dan pengendalian umum TI diperluas (SA 315 revisi di Indonesia)' }
+  - { year: 2022, label: 'UU 27/2022 Pelindungan Data Pribadi' }
+sources:
+  - { title: 'SA 315 (Revisi) / ISA 315 (Revised 2019): Mengidentifikasi dan Menilai Risiko Kesalahan Penyajian Material', author: 'IAPI / IAASB' }
+  - { title: 'SA 240 / ISA 240 dan SA 402 / ISA 402 (organisasi jasa)', author: 'IAPI / IAASB' }
+  - { title: 'ISAE 3402: Assurance Reports on Controls at a Service Organization', author: 'IAASB', year: 2009 }
+  - { title: 'COBIT 2019 dan ITAF', author: 'ISACA', year: 2019 }
+  - { title: 'Process Mining: Data Science in Action', author: 'Wil van der Aalst', year: 2016 }
+cards:
+  - q: Apa tiga area utama pengendalian umum TI yang diuji auditor?
+    a: '**Akses** (siapa bisa masuk dan mengubah apa, termasuk akses istimewa), **manajemen perubahan** (program dan konfigurasi diubah dengan uji dan persetujuan), dan **operasi TI** (job batch, backup, insiden). Pengembangan sistem baru sering diperlakukan sebagai bagian dari manajemen perubahan.'
+  - q: Kenapa defisiensi ITGC penting bagi auditor laporan keuangan?
+    a: 'Karena pengendalian aplikasi otomatis dan laporan sistem hanya dapat diandalkan sepanjang tahun jika lingkungan TI-nya terkendali. Jika akses atau perubahan tidak terkendali, auditor harus mencari pengendalian kompensasi atau memperluas pengujian substantif.'
+  - q: Apa itu test of one?
+    a: 'Menguji pengendalian **otomatis** cukup dengan satu (atau sedikit) transaksi per skenario, karena komputer melakukan hal yang sama setiap kali, **dengan syarat** ITGC efektif sehingga konfigurasi tidak berubah sepanjang periode.'
+  - q: Apa itu IPE dan bagaimana mengujinya?
+    a: '**Information produced by the entity**: laporan dari sistem klien (umur piutang, register aset) yang dipakai sebagai bukti. Auditor menguji **kelengkapan dan akurasinya**: sumber data, logika laporan, parameter, dan rekonsiliasi totalnya ke buku besar.'
+  - q: Apa beda SOC 1 Tipe 1 dan Tipe 2?
+    a: '**Tipe 1**: desain pengendalian organisasi jasa pada satu tanggal. **Tipe 2**: desain **dan efektivitas operasi** selama suatu periode. Untuk mengandalkan pengendalian, auditor pengguna memerlukan Tipe 2 yang mencakup periode yang relevan, plus surat jembatan dan pengujian CUEC.'
+  - q: Apa yang diwajibkan SA 240 terkait pengujian jurnal?
+    a: 'Menguji **kelayakan jurnal** di buku besar dan penyesuaian lain dalam penyusunan laporan keuangan, terutama yang dibuat **akhir periode**, sebagai tanggapan atas risiko **pengabaian pengendalian oleh manajemen**, yang dianggap ada di setiap audit.'
+feynman: Jelaskan kepada auditor senior yang terbiasa dengan kertas kenapa ia tidak boleh begitu saja mencetak laporan umur piutang dari ERP klien lalu memakainya untuk menguji cadangan kerugian kredit.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Memahami lingkungan TI klien dan menilai risiko yang timbul dari TI.
+- Menguji **ITGC** dan menilai dampak defisiensinya.
+- Menguji **pengendalian aplikasi** dan **IPE**.
+- Memakai **laporan SOC 1** untuk sistem awan pihak ketiga.
+- Merancang dan mengevaluasi **pengujian jurnal**, **process mining**, dan analitik seluruh populasi.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Sistem kasir PT KSN adalah aplikasi awan milik penyedia. Auditor tidak bisa memeriksa server penyedia. Bagaimana auditor menilai pengendaliannya?
+2. Laporan umur piutang dicetak dari ERP. Bolehkah auditor langsung memakainya sebagai dasar menguji cadangan kerugian kredit?
+3. Jika auditor sudah menguji **semua** jurnal dengan analitik data, apakah ia tidak perlu memeriksa dokumen apa pun lagi?
+</Callout>
+
+## 📜 Asal-usul: dari audit "di sekitar komputer"
+
+Ketika komputer masuk ke perusahaan pada 1960-an, banyak auditor memperlakukannya sebagai kotak hitam: mereka mencocokkan **masukan** (dokumen sumber) dengan **keluaran** (cetakan laporan) dan mengabaikan apa yang terjadi di dalamnya. Pendekatan ini disebut **audit di sekitar komputer**. Kasus **Equity Funding** (1973) menghancurkannya: perusahaan asuransi itu memakai komputer untuk menciptakan **puluhan ribu polis fiktif** lengkap dengan catatan yang konsisten, lalu menjualnya ke perusahaan reasuransi. Dokumen dan cetakan cocok satu sama lain; yang palsu justru sistemnya.
+
+Sejak itu berkembang **audit melalui komputer**: menguji pengendalian di dalam sistem, dan **audit dengan komputer**: memakai perangkat lunak (CAAT) untuk menganalisis data klien. Asosiasi auditor sistem (kelak **ISACA**) lahir pada 1969 dan menerbitkan kerangka **COBIT**. Ketika perusahaan mulai menyerahkan pemrosesan ke pihak lain (penggajian, pusat data, kini awan), muncul **laporan organisasi jasa** (SAS 70, lalu ISAE 3402). Setelah Enron, SAS 99 mewajibkan **pengujian jurnal** karena manipulasi besar sering dilakukan manajemen puncak dengan jurnal manual. **ISA 315 (revisi 2019)** memperluas kewajiban memahami TI dan ITGC, dan kini analitik seluruh populasi, *process mining*, serta kecerdasan buatan mengubah cara audit dikerjakan.
+
+## Memahami lingkungan TI PT KSN
+
+| Sistem | Fungsi | Hosting | Relevansi audit |
+|---|---|---|---|
+| ERP berbasis awan | Buku besar, pembelian, penjualan B2B, persediaan, aset tetap | SaaS (penyedia ERP) | Sangat tinggi: sumber hampir semua angka |
+| POS kedai | Penjualan tunai dan QRIS | SaaS (penyedia POS lokal) | Tinggi: kelengkapan pendapatan kedai |
+| HRIS dan penggajian | Data pegawai, absensi, gaji, PPh 21 | Aplikasi di server PT KSN | Tinggi: beban gaji |
+| Internet banking | Pembayaran | Bank | Tinggi: otorisasi pembayaran |
+| Spreadsheet | Perhitungan kerugian kredit, imbalan kerja, rekonsiliasi | Lokal | Sedang: model akhir tahun ([[excel-untuk-akuntan]]) |
+
+Auditor menilai **risiko yang timbul dari penggunaan TI**: akses tidak sah ke data, perubahan program tanpa otorisasi, kegagalan antarmuka (misalnya penjualan POS tidak semuanya masuk ke ERP), dan ketergantungan pada spreadsheet tanpa kontrol.
+
+## Menguji pengendalian umum TI
+
+Auditor (sering dibantu **spesialis TI** di KAP) menguji ITGC untuk ERP dan HRIS. Hasil 2032:
+
+| Area | Pengujian | Temuan |
+|---|---|---|
+| **Akses pengguna** | Mencocokkan daftar 210 pengguna aktif ERP dengan data pegawai keluar dari HR | **7 akun pegawai yang sudah keluar masih aktif**; log menunjukkan tidak ada yang masuk setelah tanggal keluar |
+| **Akses istimewa** | Menelaah 4 akun *superuser* dan bukti reviu log aktivitasnya | Satu akun dipakai konsultan implementasi; log aktivitas **tidak pernah direviu**; admin TI juga memiliki hak memposting jurnal (**benturan pemisahan tugas**) |
+| **Manajemen perubahan** | Sampel 15 dari 38 perubahan konfigurasi dan program: tiket, uji pengguna, persetujuan | **2 perubahan tanpa bukti uji pengguna**, salah satunya pembaruan tabel tarif TER PPh 21 |
+| **Operasi** | Backup harian, uji pemulihan, pemantauan *job* antarmuka POS ke ERP | Efektif; ada laporan rekonsiliasi harian antarmuka |
+
+**Dampak.** Defisiensi akses dan perubahan berarti auditor tidak bisa begitu saja mengandalkan pengendalian otomatis yang terkait:
+- Untuk **tabel TER PPh 21**, auditor menghitung ulang PPh 21 seluruh pegawai untuk dua bulan dengan analitik (prosedur substantif); hasilnya sesuai, sehingga perubahan tanpa uji itu kebetulan benar.
+- Untuk **admin TI yang dapat memposting jurnal**, auditor menambah kriteria pengujian jurnal: semua jurnal yang dibuat pengguna TI diuji 100% (hasilnya: 3 jurnal koreksi migrasi data yang disetujui kepala akuntansi).
+- Akun pegawai keluar yang tidak dipakai mengurangi kekhawatiran; tetap dilaporkan sebagai defisiensi.
+
+Semua temuan dimasukkan dalam **surat komunikasi defisiensi pengendalian** kepada manajemen dan komite audit ([[penyelesaian-audit-dan-laporan-auditor]]).
+
+## Pengendalian aplikasi dan test of one
+
+Pengendalian **otomatis** yang relevan: blokir batas kredit, pencocokan tiga arah dengan toleransi 2%, perhitungan penyusutan otomatis, dan penomoran faktur berurutan. Karena komputer konsisten, auditor cukup menguji **satu transaksi per skenario** (misalnya satu pesanan di bawah batas kredit dan satu di atasnya; satu faktur di dalam toleransi dan satu di luar), dengan syarat ITGC manajemen perubahan memastikan konfigurasi tidak berubah selama tahun. Jika konfigurasi berubah pada bulan Juni, auditor menguji konfigurasi sebelum dan sesudahnya. Pendekatan **baseline** dipakai tahun berikutnya: jika tidak ada perubahan sejak diuji dan ITGC efektif, pengujian ulang penuh tidak selalu diperlukan.
+
+## Menilai informasi yang dihasilkan entitas (IPE)
+
+Jawaban "Tebak dulu" nomor 2 dan pertanyaan Feynman: **tidak boleh langsung**. Laporan umur piutang adalah **IPE**; jika logikanya salah (misalnya umur dihitung dari tanggal posting, bukan tanggal jatuh tempo), atau parameternya keliru (tanggal cetak 15 Januari, bukan 31 Desember), atau datanya tidak lengkap (filter cabang tertentu), maka cadangan yang diuji berdasarkan laporan itu ikut salah, dan auditor tidak menyadarinya. Pengujian IPE:
+1. **Kelengkapan**: total laporan dicocokkan dengan saldo piutang di buku besar.
+2. **Akurasi**: sampel faktur dicocokkan dengan tanggal dan jumlah di dokumen sumber.
+3. **Logika dan parameter**: auditor memeriksa parameter cetak, atau lebih kuat lagi, **menyusun ulang** laporan dari data tingkat faktur dengan kuerinya sendiri.
+
+Untuk PT KSN, auditor mengekstrak tabel faktur dan pembayaran, menyusun ulang umur piutang dengan SQL, dan mendapatkan hasil yang berbeda hanya 0,1% dari laporan ERP. Laporan klien dinyatakan andal.
+
+```sql
+-- Menyusun ulang umur piutang per 31 Desember 2032 dari data tingkat faktur
+SELECT pelanggan,
+       SUM(CASE WHEN DATE '2032-12-31' - jatuh_tempo <= 0  THEN sisa ELSE 0 END) AS belum_jatuh_tempo,
+       SUM(CASE WHEN DATE '2032-12-31' - jatuh_tempo BETWEEN 1 AND 30 THEN sisa ELSE 0 END) AS lewat_1_30,
+       SUM(CASE WHEN DATE '2032-12-31' - jatuh_tempo BETWEEN 31 AND 90 THEN sisa ELSE 0 END) AS lewat_31_90,
+       SUM(CASE WHEN DATE '2032-12-31' - jatuh_tempo > 90 THEN sisa ELSE 0 END) AS lewat_90
+FROM (
+  SELECT f.pelanggan, f.jatuh_tempo,
+         f.nilai - COALESCE(SUM(p.jumlah), 0) AS sisa
+  FROM faktur f
+  LEFT JOIN pembayaran p
+         ON p.no_faktur = f.no_faktur AND p.tanggal <= DATE '2032-12-31'
+  WHERE f.tanggal <= DATE '2032-12-31'
+  GROUP BY f.no_faktur, f.pelanggan, f.jatuh_tempo, f.nilai
+) s
+WHERE sisa <> 0
+GROUP BY pelanggan;
+```
+
+Bahasa SQL dan struktur tabel dibahas lebih lanjut di [[basis-data-erd-dan-sql]].
+
+## Sistem awan dan laporan SOC 1
+
+Jawaban "Tebak dulu" nomor 1: auditor memakai **laporan SOC 1 (ISAE 3402 / SSAE 18)** yang diterbitkan auditor independen penyedia POS, sesuai **SA 402** tentang entitas yang memakai organisasi jasa.
+
+| Hal yang diperiksa dalam laporan | PT KSN 2032 |
+|---|---|
+| Jenis | **Tipe 2** (efektivitas operasi), bukan sekadar Tipe 1 |
+| Periode | 1 Januari–30 September 2032 → auditor meminta **surat jembatan** (*bridge letter*) dari penyedia untuk Oktober–Desember yang menyatakan tidak ada perubahan atau kegagalan pengendalian signifikan, ditambah prosedur tambahan |
+| Opini auditor penyedia | Tanpa modifikasi; dua pengecualian minor dalam pengujian akses, ditanggapi penyedia |
+| Ruang lingkup | Pusat data subservis (penyedia infrastruktur awan) **dikecualikan** (*carve-out*); auditor menilai apakah risikonya relevan |
+| **CUEC** (pengendalian pelengkap di sisi pengguna) | Laporan menyatakan pengguna harus **mereviu akses POS** secara berkala dan **merekonsiliasi** penjualan POS dengan setoran bank. PT KSN melakukan rekonsiliasi (dengan tiga defisiensi tindak lanjut), tetapi **tidak pernah mereviu akses POS** |
+
+Karena CUEC akses tidak dijalankan, auditor tidak sepenuhnya mengandalkan pengendalian akses POS dan bertumpu pada prosedur substantif atas pendapatan kedai: ekspektasi berbasis volume, rekonsiliasi POS–bank, dan analisis void ([[audit-siklus-pendapatan-dan-piutang]]).
+
+## Pengujian jurnal
+
+SA 240 mengasumsikan risiko **pengabaian pengendalian oleh manajemen** di setiap audit, karena manajemen dapat langsung membuat jurnal yang melewati pengendalian rutin. Langkahnya:
+
+1. **Kelengkapan populasi**: ekstrak seluruh jurnal 2032 dari ERP (186.400 baris dalam 41.250 jurnal), jumlahkan per akun, dan cocokkan dengan neraca saldo awal dan akhir. Tanpa langkah ini, jurnal yang "disembunyikan" tidak akan pernah diuji.
+2. **Pahami** proses penjurnalan: 96% jurnal otomatis dari subledger; 1.650 jurnal manual.
+3. **Kriteria risiko** dirancang berdasarkan pemahaman klien dan risiko kecurangan.
+4. **Uji** jurnal yang terpilih: dokumen pendukung, otorisasi, kewajaran bisnis.
+
+| Kriteria (jurnal manual) | Terpilih | Hasil |
+|---|---|---|
+| Diposting setelah 31 Desember ke periode 2032 (penyesuaian penutupan) | 64 | Semua diuji; didukung; termasuk koreksi audit |
+| Dibuat oleh pengguna di luar departemen akuntansi | 3 | Koreksi migrasi oleh admin TI, disetujui; benturan tugas dilaporkan |
+| Angka bulat ≥ Rp100 juta | 14 | Didukung (alokasi anggaran dan reklasifikasi) |
+| Debit ke pendapatan atau kredit ke pendapatan dengan lawan selain piutang/kas | 6 | Reklasifikasi rabat dan koreksi pisah batas; didukung |
+| Akhir pekan atau hari libur dan ≥ Rp50 juta | 9 | Didukung (penutupan buku akhir tahun) |
+| Tanpa keterangan | 21 | Diuji sampel 10; didukung, rekomendasi keterangan wajib |
+| Kombinasi akun tidak lazim (misalnya debit persediaan, kredit beban) | 5 | Alokasi overhead yang dikapitalisasi; didukung |
+
+Auditor juga menguji **estimasi akuntansi** untuk bias manajemen (cadangan kerugian kredit, NRV, imbalan kerja: apakah semuanya condong ke arah yang menaikkan laba?) dan **transaksi signifikan yang tidak biasa** di luar kegiatan normal.
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Analitik hanya **menyaring** jurnal yang berisiko; jurnal yang terpilih tetap harus didukung bukti (dokumen, otorisasi, penjelasan yang masuk akal). Analitik juga tidak membuktikan kelengkapan transaksi yang **tidak pernah masuk ke sistem** (misalnya penjualan tunai yang tidak dimasukkan ke POS). Data yang diuji harus diuji keandalannya terlebih dahulu (ITGC dan IPE).
+
+## Process mining dan analitik siklus
+
+**Process mining** merekonstruksi urutan aktivitas aktual dari **log peristiwa** ERP (pesanan dibuat, disetujui, barang keluar, faktur dibuat, pembayaran diterima). Untuk 9.800 pesanan B2B 2032:
+
+| Varian proses | Jumlah | Catatan |
+|---|---|---|
+| Pesanan → persetujuan kredit → barang keluar → faktur → pembayaran | 8.930 (91,1%) | Jalur normal |
+| Pesanan → faktur → barang keluar | 186 (1,9%) | **Faktur sebelum barang keluar** |
+| Pesanan diubah harganya setelah persetujuan | 74 (0,8%) | Diuji: perubahan karena negosiasi ulang, disetujui |
+| Lain-lain (pembatalan, pengiriman parsial) | 610 | Wajar |
+
+Dari 186 kasus faktur sebelum pengiriman, sebagian besar adalah pesanan **pembayaran di muka** yang memang ditagih lebih dulu (faktur uang muka). Tetapi **12 kasus** terjadi pada 27–31 Desember untuk pelanggan dengan syarat kredit. Auditor menguji ke-12 kasus itu dan menemukan faktur jaringan hotel A **Rp180 juta** yang barangnya baru dikirim 2 Januari: temuan pisah batas yang sama dengan pengujian dokumen ([[audit-proses-bukti-dan-opini]]). *Process mining* menunjukkan **di mana** harus mencari; dokumenlah yang membuktikan.
+
+Analitik lain yang dijalankan: pembayaran ganda dan pemasok fiktif ([[audit-siklus-pengeluaran-dan-persediaan]]), pegawai hantu ([[audit-kas-penggajian-aset-tetap-dan-pendanaan]]), kesenjangan nomor faktur dan surat jalan, serta uji Benford dan void kasir ([[fraud-dan-akuntansi-forensik]]).
+
+```sql
+-- Kesenjangan nomor faktur penjualan 2032 (nomor yang hilang dari urutan)
+SELECT no_urut + 1 AS awal_kesenjangan,
+       berikutnya - 1 AS akhir_kesenjangan
+FROM (
+  SELECT no_urut, LEAD(no_urut) OVER (ORDER BY no_urut) AS berikutnya
+  FROM faktur
+  WHERE EXTRACT(YEAR FROM tanggal) = 2032
+) t
+WHERE berikutnya - no_urut > 1;
+```
+
+## Kecerdasan buatan dan tata kelola data
+
+KAP besar kini memakai kecerdasan buatan untuk membaca kontrak sewa dan kredit secara massal, mengklasifikasikan transaksi berisiko, dan merangkum dokumen. Prinsip yang tetap berlaku:
+- **Tanggung jawab tetap pada auditor**: hasil alat harus dipahami, diuji, dan didokumentasikan; KAP harus memvalidasi alat yang dipakai sebagai bagian dari sistem manajemen mutu (ISQM 1).
+- Model bahasa dapat **mengarang** jawaban yang meyakinkan; setiap angka dan kutipan harus dicocokkan dengan sumber.
+- **Kerahasiaan**: data klien tidak boleh dimasukkan ke layanan yang tidak disetujui KAP. Data penggajian berisi **data pribadi** (NIK, gaji, rekening) yang dilindungi **UU 27/2022 tentang Pelindungan Data Pribadi**; ekstraksi dan penyimpanannya harus dibatasi, dienkripsi, dan dihapus sesuai kebijakan retensi.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **IT auditor** di KAP menguji ITGC, membaca laporan SOC, dan membantu tim audit memakai data; sertifikasi yang umum adalah **CISA**.
+- **Data analyst** audit menulis SQL dan Python untuk ekstraksi dan pengujian seluruh populasi; perangkat seperti IDEA, ACL/Galvanize, Power BI, dan Alteryx sering dipakai.
+- Audit internal perusahaan besar menjalankan **pemantauan berkelanjutan** (*continuous auditing*): skrip harian yang menandai pembayaran ganda, perubahan data induk, dan transaksi di luar kebijakan.
+- Regulator menemukan banyak kelemahan pada pengujian IPE dan pengujian jurnal yang tidak memastikan kelengkapan populasi.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengandalkan pengendalian otomatis tanpa menguji ITGC yang menopangnya.
+- Memakai laporan sistem tanpa menguji kelengkapan dan akurasinya (IPE).
+- Menerima laporan SOC 1 Tipe 1, atau Tipe 2 yang periodenya tidak mencakup tahun buku, tanpa surat jembatan; mengabaikan CUEC.
+- Menguji jurnal tanpa memastikan populasi lengkap (rekonsiliasi ke neraca saldo).
+- Menganggap hasil analitik sebagai bukti akhir tanpa menguji dokumen.
+- Menyimpan data pribadi klien tanpa pengamanan, atau memakai alat AI yang tidak disetujui.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan sebagai ITGC atau pengendalian aplikasi: (a) reviu akses pengguna kuartalan; (b) blokir pesanan melebihi batas kredit; (c) persetujuan perubahan program; (d) penomoran faktur otomatis berurutan; (e) uji pemulihan backup; (f) pencocokan tiga arah.
+
+<Toggle title="Pembahasan tingkat 1">
+ITGC: (a), (c), (e). Aplikasi: (b), (d), (f).
+</Toggle>
+
+**Tingkat 2.** Laporan SOC 1 Tipe 2 penyedia penggajian mencakup 1 April 2032–31 Maret 2033, dengan opini dimodifikasi karena akses administrator tidak dibatasi selama Juni–Agustus 2032. CUEC: pengguna harus menyetujui setiap perubahan data induk gaji. Apa yang dilakukan auditor PT KSN untuk tahun buku 2032?
+
+<Toggle title="Pembahasan tingkat 2">
+- Periode Januari–Maret 2032 **tidak tercakup**: perlu laporan periode sebelumnya, atau prosedur lain untuk triwulan pertama.
+- Opini dimodifikasi untuk Juni–Agustus: pengendalian akses penyedia **tidak dapat diandalkan** selama periode itu. Auditor menilai dampaknya: apakah ada perubahan data gaji tidak sah? Lakukan prosedur substantif (analitik penggajian, pegawai hantu, rekonsiliasi dengan HR dan BPJS) dengan perhatian khusus pada Juni–Agustus.
+- Uji **CUEC** di PT KSN: apakah setiap perubahan data induk gaji disetujui? Ambil sampel perubahan sepanjang tahun.
+- Komunikasikan risikonya kepada manajemen; PT KSN sebaiknya meminta rencana perbaikan dari penyedia.
+</Toggle>
+
+**Tingkat 3.** Rancang lima kriteria pengujian jurnal yang **spesifik** untuk risiko PT KSN tahun 2033, ketika roastery Medan mulai beroperasi, KSN Global berdiri di Singapura, dan bonus manajer penjualan dihitung dari pendapatan kuartalan. Jelaskan risiko yang dijawab setiap kriteria.
+
+<Toggle title="Pembahasan tingkat 3">
+Contoh jawaban:
+1. **Jurnal manual ke pendapatan pada lima hari kerja terakhir setiap kuartal** → manipulasi pendapatan untuk target bonus kuartalan.
+2. **Jurnal antarperusahaan dengan KSN Global** yang tidak berasal dari subledger penjualan, terutama penyesuaian harga akhir tahun → harga transfer dan eliminasi konsolidasi ([[transfer-pricing-dan-pajak-internasional]]).
+3. **Jurnal yang memindahkan biaya dari plant Medan ke aset dalam konstruksi atau persediaan** setelah pabrik beroperasi → kapitalisasi biaya yang seharusnya beban (risiko gaya WorldCom).
+4. **Jurnal ke akun cadangan (kerugian kredit, NRV, garansi) yang mengurangi cadangan** pada akhir tahun → bias estimasi untuk menaikkan laba.
+5. **Jurnal oleh pengguna baru di Medan dengan akses posting langsung ke buku besar** atau di luar jam kerja → pemisahan tugas yang belum matang di lokasi baru.
+
+Setiap kriteria harus dikaitkan dengan risiko yang dinilai, dijalankan atas populasi yang sudah direkonsiliasi, dan hasilnya diuji ke dokumen.
+</Toggle>
+
+## Benang merah
+
+Siklus sudah diuji, sistem sudah dinilai, salah saji sudah dikumpulkan. Sebelum menandatangani laporan, auditor masih harus menelaah peristiwa setelah tanggal neraca, kelangsungan usaha, litigasi, representasi manajemen, dan menyusun laporan auditor itu sendiri. Lanjutkan ke [[penyelesaian-audit-dan-laporan-auditor]].

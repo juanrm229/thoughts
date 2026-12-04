@@ -1,0 +1,236 @@
+---
+title: "Sampling Audit: Atribut, MUS & Nonstatistik"
+icon: 🎲
+subject: akuntansi
+module: akt-3
+order: 22
+part: c
+summary: "Auditor hampir tidak pernah memeriksa semua transaksi; pertanyaannya adalah berapa yang harus diperiksa, bagaimana memilihnya, dan apa yang boleh disimpulkan dari hasilnya. Catatan ini membahas risiko sampling dan nonsampling, kapan sampling tidak tepat (item kunci, populasi kecil, analitik penuh), sampling atribut untuk uji pengendalian (tingkat penyimpangan yang dapat ditoleransi, batas atas penyimpangan), sampling unit moneter (MUS) untuk uji substantif (interval, item kunci, tainting, proyeksi, presisi dasar, tambahan presisi, batas atas salah saji), variabel klasik secara ringkas, sampling nonstatistik dan pemilihan acak, sistematis, serta sembarang, dan dokumentasi menurut SA 530, semuanya dengan data audit PT Kopi Senja Nusantara 2032."
+tags: [lanjutan, audit, sampling audit, SA 530, ISA 530, risiko sampling, sampling atribut, uji pengendalian, tingkat penyimpangan, MUS, PPS, sampling unit moneter, tainting, batas atas salah saji, stratifikasi, item kunci]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1933, label: 'Pengujian dengan sampel (test checking) mulai diterima sebagai praktik audit, menggantikan pemeriksaan rinci seluruh transaksi' }
+  - { year: 1955, label: 'Lawrence Vance dan John Neter memperkenalkan sampling statistik untuk auditor' }
+  - { year: 1962, label: 'AICPA menyatakan sampling statistik sesuai dengan standar auditing yang berlaku umum' }
+  - { year: 1972, label: 'Haskins & Sells dan Deloitte mengembangkan sampling unit dolar' }
+  - { year: 1981, label: 'SAS 39 Audit Sampling (AS)' }
+  - { year: 2009, label: 'ISA 530 versi clarity; diadopsi IAPI sebagai SA 530 mulai 2013' }
+sources:
+  - { title: 'SA 530 / ISA 530: Sampling Audit', author: 'IAPI / IAASB' }
+  - { title: 'Audit Sampling: Audit Guide', author: 'AICPA', note: 'Tabel ukuran sampel dan faktor keandalan.' }
+  - { title: 'Auditing and Assurance Services', author: 'Arens, Elder, Beasley, Hogan', note: 'Bab sampling atribut dan MUS.' }
+  - { title: 'Statistical Sampling for Accounting and Auditing', author: 'John Neter & James Loebbecke', year: 1975 }
+cards:
+  - q: Apa dua arah risiko sampling dalam uji pengendalian dan uji substantif?
+    a: 'Uji pengendalian: menyimpulkan pengendalian **lebih efektif** dari kenyataannya (berbahaya: efektivitas audit) atau kurang efektif (inefisien). Uji substantif: menyimpulkan **tidak ada salah saji material padahal ada** (berbahaya) atau sebaliknya (inefisien).'
+  - q: Apa itu risiko nonsampling?
+    a: 'Risiko kesimpulan salah yang **bukan** karena sampel, misalnya prosedur yang tidak tepat, salah menafsirkan bukti, atau gagal mengenali penyimpangan. Tidak dapat diukur secara statistik; dikendalikan dengan perencanaan, supervisi, dan reviu.'
+  - q: Bagaimana menghitung ukuran sampel MUS dasar?
+    a: 'n = nilai buku populasi × **faktor keandalan** ÷ (salah saji yang dapat ditoleransi − salah saji yang diharapkan × faktor ekspansi). Interval = nilai buku ÷ n.'
+  - q: Apa itu tainting dalam MUS?
+    a: 'Persentase salah saji terhadap nilai buku item yang diuji: (nilai buku − nilai audit) ÷ nilai buku. Untuk item lebih kecil dari interval, proyeksi salah saji = **tainting × interval**.'
+  - q: Bagaimana batas atas salah saji MUS dibentuk?
+    a: '**Presisi dasar** (faktor keandalan nol salah saji × interval) + **salah saji yang diproyeksikan** + **tambahan presisi** atas setiap salah saji (berurutan dari tainting terbesar) + salah saji aktual di item kunci. Dibandingkan dengan salah saji yang dapat ditoleransi.'
+  - q: Kapan sampling tidak tepat?
+    a: 'Untuk **item kunci** (bernilai besar atau berisiko tinggi yang diuji 100%), populasi kecil, populasi yang dapat diuji seluruhnya dengan **analitik data**, dan prosedur yang bukan pengujian item (misalnya prosedur analitis atau observasi).'
+feynman: Jelaskan kepada pemilik usaha kenapa auditor berani menyatakan persediaannya wajar setelah hanya memeriksa 66 dari 1.250 item, dan kenapa hasil satu item yang salah Rp1 juta bisa membuat auditor menghitung "kemungkinan salah saji" puluhan juta.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membedakan **risiko sampling** dan **nonsampling**, serta tahu kapan sampling tidak tepat.
+- Merancang dan mengevaluasi **sampling atribut** untuk uji pengendalian.
+- Merancang dan mengevaluasi **MUS** untuk uji substantif: ukuran sampel, interval, proyeksi, batas atas.
+- Memilih sampel secara **acak**, **sistematis**, atau **sembarang**, dan mendokumentasikannya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Auditor menguji 60 pesanan pembelian dan hanya menemukan 1 tanpa persetujuan (1,7%). Batas toleransinya 5%. Bolehkah auditor mengandalkan pengendalian itu?
+2. Dalam MUS, item bernilai Rp150 juta dan item Rp2 juta: mana yang lebih mungkin terpilih? Kenapa?
+3. Sampel acak 66 item persediaan menemukan salah saji total Rp4 juta. Apakah auditor cukup menyimpulkan "salah saji persediaan Rp4 juta"?
+</Callout>
+
+## 📜 Asal-usul: dari memeriksa semua ke memeriksa dengan cerdas
+
+Auditor abad ke-19 memeriksa **semua** transaksi: setiap jurnal ditelusuri, setiap penjumlahan dihitung ulang. Ketika perusahaan membesar pada awal abad ke-20, cara itu tidak lagi mungkin. Auditor mulai melakukan **test checking**: memeriksa sebagian, lalu menyimpulkan tentang keseluruhan, tetapi jumlah dan pilihannya berdasarkan intuisi. Krisis 1929 dan kasus McKesson & Robbins (1938) menunjukkan bahwa intuisi saja tidak cukup.
+
+Pada 1950-an, **Lawrence Vance** dan **John Neter** membawa statistika ke audit: risiko kesimpulan yang salah bisa **diukur dan dikendalikan**. AICPA menyatakan sampling statistik sesuai standar pada 1962. Masalahnya, populasi akuntansi sangat **miring**: sedikit item bernilai besar, banyak item kecil, dan salah saji jarang terjadi. Pada awal 1970-an, kantor akuntan **Haskins & Sells** (kelak Deloitte) mengembangkan **sampling unit dolar**: setiap rupiah, bukan setiap item, menjadi unit sampel, sehingga item besar otomatis lebih mungkin terpilih. Metode ini, yang kini disebut **MUS** atau **PPS** (*probability proportional to size*), menjadi metode substantif paling populer. ISA 530 (2009), diadopsi sebagai **SA 530** di Indonesia, mengatur prinsipnya tanpa mewajibkan statistik.
+
+Hari ini, analitik data memungkinkan auditor menguji **seluruh populasi** untuk banyak atribut. Sampling tidak hilang: ia dipakai untuk hal yang memerlukan pemeriksaan bukti fisik atau pertimbangan, seperti mencocokkan dokumen, menghitung barang, dan menilai harga.
+
+## Risiko sampling dan nonsampling
+
+| | Uji pengendalian | Uji rincian substantif |
+|---|---|---|
+| **Risiko yang mengancam efektivitas** | Menyimpulkan pengendalian efektif padahal tidak (*risk of overreliance*) | Menyimpulkan tidak ada salah saji material padahal ada (*risk of incorrect acceptance*) |
+| **Risiko yang mengancam efisiensi** | Menyimpulkan pengendalian tidak efektif padahal efektif | Menyimpulkan ada salah saji material padahal tidak (*risk of incorrect rejection*) |
+
+Risiko efektivitas lebih serius karena bisa berujung pada opini yang salah. Risiko efisiensi "hanya" membuat auditor bekerja lebih banyak, dan biasanya terkoreksi oleh pengujian tambahan.
+
+**Risiko nonsampling** muncul bukan karena sampel: auditor memakai prosedur yang salah (misalnya menguji keberadaan padahal risikonya kelengkapan), tidak mengenali penyimpangan, atau salah menafsirkan dokumen. Memperbesar sampel tidak mengurangi risiko ini; yang menguranginya adalah **perencanaan, pelatihan, supervisi, dan reviu**.
+
+## Kapan tidak memakai sampling
+
+- **Item kunci**: saldo atau transaksi yang **lebih besar dari materialitas pelaksanaan** atau berisiko tinggi (pihak berelasi, jurnal manual akhir tahun, transaksi tidak biasa) diuji **100%**.
+- **Populasi kecil** atau homogen yang lebih murah diuji seluruhnya.
+- **Analitik data** atas seluruh populasi: misalnya mencocokkan semua faktur dengan surat jalan secara elektronik ([[audit-ti-dan-analitik-data]]).
+- **Prosedur analitis substantif** dan **observasi** bukan sampling.
+
+## Bagian 1: sampling atribut untuk uji pengendalian
+
+Uji pengendalian menjawab "seberapa sering pengendalian **gagal** berfungsi?", diukur sebagai **tingkat penyimpangan**.
+
+**Kasus.** KAP Wiratama & Rekan ingin mengandalkan pengendalian **persetujuan pesanan pembelian** PT KSN (setiap PO di atas Rp10 juta harus disetujui manajer pengadaan di ERP sebelum dikirim ke pemasok). Populasi 2032: **4.800 PO**.
+
+| Parameter | Nilai | Alasan |
+|---|---|---|
+| Penyimpangan | PO di atas Rp10 juta tanpa persetujuan sebelum tanggal kirim | Definisi harus jelas sebelum pengujian |
+| Tingkat penyimpangan yang dapat ditoleransi (TDR) | **5%** | Auditor berencana mengandalkan pengendalian secara substansial |
+| Tingkat penyimpangan yang diharapkan | **0%** | Tahun lalu tidak ada penyimpangan |
+| Risiko mengandalkan berlebihan | **5%** (keyakinan 95%) | Kebijakan KAP |
+
+Dengan model Poisson, ukuran sampel = faktor keandalan untuk 0 penyimpangan ÷ TDR. Faktor keandalan pada keyakinan 95%:
+
+| Jumlah penyimpangan ditemukan | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| Faktor keandalan (95%) | 3,00 | 4,75 | 6,30 | 7,76 |
+
+Ukuran sampel = 3,00 ÷ 5% = **60 PO** (tabel AICPA memberi 59; besarnya populasi hampir tidak berpengaruh bila populasi besar).
+
+**Pemilihan.** Auditor mengekspor daftar 4.800 PO dari ERP, memastikan kelengkapannya (nomor urut dan total cocok dengan buku besar pembelian), lalu memilih **60 nomor acak** dengan fungsi acak di spreadsheet (benih acak dicatat agar dapat diulang).
+
+**Hasil.** Ditemukan **1 penyimpangan**: PO pembelian biji kopi Rp45 juta disetujui **tiga hari setelah** dikirim ke pemasok. Tingkat penyimpangan sampel 1/60 = **1,7%**.
+
+**Evaluasi.** Yang dibandingkan dengan TDR bukan tingkat sampel, melainkan **batas atas penyimpangan** (*upper deviation limit*): 4,75 ÷ 60 = **7,9%**. Karena 7,9% **lebih besar dari** 5%, auditor **tidak dapat** menyimpulkan dengan keyakinan 95% bahwa tingkat penyimpangan populasi di bawah 5%.
+
+Jawaban "Tebak dulu" nomor 1: **tidak**, walaupun tingkat sampelnya hanya 1,7%. Dengan sampel 60, satu penyimpangan berarti tingkat sebenarnya **bisa saja** setinggi 7,9%. Pilihan auditor:
+1. **Mengurangi ketergantungan** pada pengendalian dan memperluas uji substantif (misalnya menambah sampel pencarian liabilitas tidak tercatat dan uji pisah batas pembelian).
+2. **Memperluas sampel** pengendalian, misalnya menjadi 100: jika tetap hanya 1 penyimpangan, batas atasnya 4,75%, di bawah 5%. Ini hanya masuk akal jika auditor yakin penyimpangan tadi kebetulan.
+3. Menyelidiki **sifat** penyimpangan: apakah kesalahan atau kesengajaan, dan apakah ada pola (misalnya selalu pengguna yang sama). Satu penyimpangan yang disengaja jauh lebih serius daripada tingkatnya.
+
+PT KSN juga perlu mendengar temuan ini sebagai **defisiensi pengendalian**: ERP mengizinkan PO dikirim sebelum persetujuan, artinya pengendalian aplikasinya tidak dikonfigurasi dengan benar ([[sistem-informasi-akuntansi-dan-erp]]).
+
+<Recall q="Kenapa populasi 4.800 dan 48.000 memerlukan ukuran sampel yang hampir sama?">
+Karena ketepatan sampel ditentukan oleh **jumlah item dalam sampel**, bukan proporsinya terhadap populasi. Mencicipi satu sendok sup sudah cukup untuk panci kecil maupun besar, asalkan supnya diaduk (sampel acak). Ukuran populasi baru berpengaruh signifikan jika sampel merupakan bagian besar dari populasi (misalnya lebih dari 10%), dan pengaruhnya justru **mengurangi** ukuran sampel.
+</Recall>
+
+## Bagian 2: MUS untuk uji substantif
+
+**Kasus.** Auditor menguji **penilaian** persediaan PT KSN 31 Desember 2032: apakah harga pokok per unit setiap lot benar (dicocokkan dengan faktur pembelian, kartu biaya standar, dan perhitungan varians yang dikapitalisasi, [[biaya-standar-dan-analisis-varians]]). Keberadaan sudah diuji melalui observasi stock opname ([[audit-proses-bukti-dan-opini]]).
+
+| Parameter | Nilai |
+|---|---|
+| Populasi: nilai buku persediaan setelah koreksi kehilangan | **Rp4.500 juta**, 1.250 lot/item |
+| Salah saji yang dapat ditoleransi (= materialitas pelaksanaan) | **245** |
+| Salah saji yang diharapkan | **25** |
+| Risiko penerimaan keliru | 5% → faktor keandalan **3,00**, faktor ekspansi **1,6** |
+
+**Ukuran sampel**
+
+| | |
+|---|---|
+| n = 4.500 × 3,00 ÷ (245 − 25 × 1,6) | 13.500 ÷ 205 = 65,9 → **66** |
+| **Interval sampling** = 4.500 ÷ 66 | 68,2 → dibulatkan **68** |
+
+**Pemilihan sistematis atas rupiah.** Auditor mengurutkan daftar persediaan, menghitung **saldo kumulatif**, memilih titik awal acak antara 1 dan 68 (misalnya 23), lalu memilih item yang memuat rupiah ke-23, ke-91, ke-159, dan seterusnya. Item bernilai Rp150 juta "menutupi" rentang rupiah yang panjang, sehingga **pasti** terpilih (lebih besar dari interval), sedangkan item Rp2 juta hanya punya peluang sekitar 2/68 = 3%. Jawaban "Tebak dulu" nomor 2. Item yang nilainya **lebih besar dari interval** disebut **item kunci** dan salah sajinya dihitung **aktual**, tidak diproyeksikan. Item bersaldo nol atau negatif tidak mungkin terpilih, sehingga perlu prosedur terpisah: kelemahan utama MUS untuk menguji **kelengkapan** dan **understatement**.
+
+**Hasil pengujian**
+
+| Item | Nilai buku | Nilai audit | Salah saji | Catatan |
+|---|---|---|---|---|
+| Lot Gayo G-118 (item kunci, lebih besar dari interval) | 152 | 149 | 3 | Varians harga belum dialokasikan sebagian; aktual |
+| Kemasan *drip bag* K-077 | 10 | 9 | 1 | Harga faktur lama dipakai; **tainting** 1 ÷ 10 = **10%** |
+| 64 item lain | | | 0 | |
+
+**Evaluasi**
+
+| Komponen | Perhitungan | Rp juta |
+|---|---|---|
+| Salah saji aktual di item kunci | | 3,0 |
+| Proyeksi salah saji item biasa | 10% × 68 | 6,8 |
+| **Salah saji yang paling mungkin** | | **9,8** |
+| Presisi dasar | 3,00 × 68 | 204,0 |
+| Tambahan presisi untuk salah saji pertama | (4,75 − 3,00 − 1) × 6,8 = 0,75 × 6,8 | 5,1 |
+| **Batas atas salah saji** | 3,0 + 6,8 + 204,0 + 5,1 | **218,9** |
+
+Batas atas **218,9** lebih kecil dari salah saji yang dapat ditoleransi **245**: auditor dapat menyimpulkan dengan keyakinan 95% bahwa salah saji penilaian persediaan tidak melebihi materialitas pelaksanaan. Salah saji yang paling mungkin 9,8 berada **di bawah ambang jelas tidak signifikan (16)**, sehingga tidak diakumulasi dalam ikhtisar salah saji. (Ini konsisten dengan ikhtisar empat salah saji di audit 2032.)
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Salah saji aktual dalam sampel (4) bukan kesimpulan tentang populasi. Auditor harus **memproyeksikan** ke populasi (9,8) dan mempertimbangkan **ketidakpastian sampling** (batas atas 218,9). Jawaban pertanyaan Feynman: item K-077 yang salah Rp1 juta mewakili interval Rp68 juta; jika 10% rupiah dalam interval itu salah, proyeksinya Rp6,8 juta, dan ketidakpastiannya menambah presisi.
+
+**Bagaimana jika batas atas melebihi 245?** Misalnya ditemukan tiga item dengan tainting besar sehingga batas atas 290. Pilihan: meminta manajemen **menyelidiki dan mengoreksi** seluruh populasi (misalnya menghitung ulang semua harga pokok kemasan), **memperluas sampel**, atau melakukan prosedur alternatif. Jika manajemen menolak dan salah saji yang diproyeksikan material, opini terancam dimodifikasi ([[penyelesaian-audit-dan-laporan-auditor]]).
+
+<Recall q="Kenapa faktor ekspansi dan salah saji yang diharapkan menambah ukuran sampel?">
+Karena jika auditor memperkirakan akan menemukan salah saji, batas atas akan bertambah oleh proyeksi dan tambahan presisi dari salah saji itu. Agar batas atas tetap di bawah salah saji yang dapat ditoleransi, ruang untuk presisi dasar harus dikurangi, artinya interval lebih kecil dan sampel lebih besar. Jika salah saji yang diharapkan mendekati salah saji yang dapat ditoleransi, ukuran sampel meledak; itu tanda MUS bukan metode yang tepat, dan auditor lebih baik meminta klien memperbaiki populasinya atau memakai metode variabel.
+</Recall>
+
+## Bagian 3: variabel klasik, secara ringkas
+
+**Sampling variabel klasik** (estimasi rata-rata per unit, selisih, dan rasio) memakai distribusi normal untuk mengestimasi nilai populasi atau total salah saji dengan rentang keyakinan. Kelebihannya: cocok untuk populasi dengan **banyak salah saji**, saldo nol dan negatif, serta understatement. Kelemahannya: memerlukan ukuran sampel lebih besar untuk populasi yang sangat miring kecuali **distratifikasi**, dan perhitungannya lebih rumit. Dalam praktik, MUS dipakai untuk saldo aset yang berisiko overstatement dengan sedikit salah saji, sedangkan variabel klasik dipakai misalnya untuk menilai koreksi besar yang diusulkan klien (misalnya penyesuaian harga persediaan secara massal).
+
+## Bagian 4: sampling nonstatistik dan metode pemilihan
+
+SA 530 tidak mewajibkan statistik. **Sampling nonstatistik** tetap merupakan sampling jika item dipilih sehingga setiap unit punya peluang terpilih dan hasilnya diproyeksikan ke populasi. Bedanya: risiko sampling tidak diukur secara kuantitatif, sehingga ukuran sampel ditentukan dengan pertimbangan (banyak KAP memakai tabel internal yang berbasis statistik).
+
+| Metode pemilihan | Cara | Catatan |
+|---|---|---|
+| **Acak** | Nomor acak dari perangkat lunak | Paling objektif; dapat dipakai untuk statistik |
+| **Sistematis** | Interval tetap dari titik awal acak (seperti MUS) | Waspadai pola dalam populasi (misalnya setiap PO ke-50 selalu PO akhir bulan) |
+| **Sembarang** (*haphazard*) | Auditor memilih tanpa pola sadar | Hanya untuk nonstatistik; mudah bias (cenderung memilih dokumen yang mudah dijangkau atau bernilai menarik) |
+| **Blok** | Semua item dalam satu periode | Jarang tepat untuk sampling, karena tidak mewakili populasi |
+
+**Pemilihan terarah** (misalnya "semua pembayaran di atas Rp100 juta" atau "semua jurnal manual 31 Desember") **bukan sampling**: hasilnya tidak boleh diproyeksikan ke sisa populasi, sehingga sisa populasi perlu diuji dengan cara lain atau dinilai tidak material.
+
+**Dokumentasi** minimal: tujuan pengujian, definisi populasi dan cara memastikan kelengkapannya, definisi penyimpangan atau salah saji, parameter risiko, metode pemilihan (termasuk benih acak), hasil, proyeksi, evaluasi, dan kesimpulan.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- KAP besar memiliki **perangkat sampling** di dalam perangkat lunak audit yang menghitung ukuran sampel, memilih item, dan mengevaluasi hasil MUS secara otomatis; auditor junior tetap harus memahami logikanya agar dapat menjelaskan hasil yang janggal.
+- **Inspeksi regulator** (PPPK Kementerian Keuangan, OJK, PCAOB) sering menemukan sampel yang terlalu kecil, populasi yang tidak dipastikan kelengkapannya, atau penyimpangan yang dianggap "kebetulan" tanpa bukti.
+- Kombinasi yang umum: analitik data untuk seluruh populasi menyaring transaksi berisiko, yang diuji terarah, lalu sisa populasi diuji dengan sampel yang lebih kecil.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Membandingkan **tingkat penyimpangan sampel**, bukan batas atasnya, dengan tingkat yang dapat ditoleransi.
+- Tidak memastikan **kelengkapan populasi** sebelum memilih sampel.
+- Menganggap penyimpangan sebagai "anomali" tanpa bukti agar tidak perlu memperluas pengujian.
+- Mengambil kesimpulan dari salah saji aktual dalam sampel tanpa **proyeksi**.
+- Memakai MUS untuk menguji kelengkapan atau saldo yang banyak bernilai nol atau negatif.
+- Menyebut pemilihan terarah sebagai sampling lalu memproyeksikan hasilnya.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan apakah risikonya sampling atau nonsampling: (a) auditor menguji 40 faktur dan semuanya benar, padahal populasi berisi 8% faktur tanpa persetujuan; (b) auditor tidak menyadari bahwa tanda tangan persetujuan dipalsukan; (c) auditor menguji keberadaan piutang padahal risiko utamanya pendapatan tidak dicatat.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Sampling**: sampel kebetulan tidak memuat penyimpangan. (b) **Nonsampling**: gagal mengenali penyimpangan. (c) **Nonsampling**: prosedur tidak sesuai tujuan (asersi yang salah).
+</Toggle>
+
+**Tingkat 2.** Uji pengendalian pencocokan tiga arah (PO, penerimaan barang, faktur) sebelum pembayaran: TDR 6%, diharapkan 0%, keyakinan 95%. (a) Hitung ukuran sampel. (b) Dalam sampel ditemukan 2 penyimpangan. Hitung batas atas dan simpulkan.
+
+<Toggle title="Pembahasan tingkat 2">
+(a) n = 3,00 ÷ 6% = **50**.
+(b) Batas atas = 6,30 ÷ 50 = **12,6%**, jauh di atas 6%. Pengendalian **tidak dapat diandalkan** seperti rencana. Auditor menyelidiki sifat penyimpangan, menurunkan ketergantungan, dan memperluas uji substantif atas pengeluaran dan utang usaha. Defisiensi dikomunikasikan ke manajemen.
+</Toggle>
+
+**Tingkat 3.** MUS atas piutang usaha PT KSN: nilai buku Rp5.400 juta, salah saji yang dapat ditoleransi 245, diharapkan 0, keyakinan 95%. Hasil: item kunci Rp310 juta dengan nilai audit Rp300 juta; item A nilai buku 40, nilai audit 30; item B nilai buku 12, nilai audit 11,4. (a) Ukuran sampel dan interval. (b) Batas atas salah saji. (c) Kesimpulan.
+
+<Toggle title="Pembahasan tingkat 3">
+(a) n = 5.400 × 3,00 ÷ 245 = 66,1 → **67**; interval = 5.400 ÷ 67 = 80,6 → **80**.
+
+(b) Item kunci: salah saji aktual **10**. Item A: tainting 10/40 = 25% → proyeksi 25% × 80 = **20**. Item B: tainting 0,6/12 = 5% → proyeksi **4**.
+
+| Komponen | Rp juta |
+|---|---|
+| Aktual item kunci | 10,0 |
+| Proyeksi: 20 + 4 | 24,0 |
+| Presisi dasar: 3,00 × 80 | 240,0 |
+| Tambahan presisi salah saji pertama (tainting terbesar, A): 0,75 × 20 | 15,0 |
+| Tambahan presisi kedua (B): (6,30 − 4,75 − 1) × 4 = 0,55 × 4 | 2,2 |
+| **Batas atas** | **291,2** |
+
+(c) Batas atas 291,2 **melebihi** 245. Salah saji paling mungkin 34 (di atas 16, diakumulasi). Auditor meminta manajemen menyelidiki penyebab (misalnya potongan harga yang belum dicatat sebagai nota kredit), mengoreksi item yang ditemukan, dan menelaah populasi sejenis; lalu mengevaluasi ulang atau memperluas sampel. Perhatikan bahwa diharapkan 0 tetapi ditemukan tiga salah saji: perencanaannya terlalu optimistis.
+</Toggle>
+
+## Benang merah
+
+Sampling adalah alat; ia dipakai di dalam setiap siklus transaksi. Siklus pertama dan paling berisiko dalam hampir setiap audit adalah pendapatan, karena di sanalah standar audit **mengasumsikan** adanya risiko kecurangan. Lanjutkan ke [[audit-siklus-pendapatan-dan-piutang]].

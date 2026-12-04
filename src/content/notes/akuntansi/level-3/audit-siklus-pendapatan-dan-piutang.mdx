@@ -1,0 +1,219 @@
+---
+title: "Audit Siklus Pendapatan & Piutang"
+icon: 🧾
+subject: akuntansi
+module: akt-3
+order: 23
+part: c
+summary: "Siklus pendapatan adalah tempat standar audit mengasumsikan adanya risiko kecurangan. Catatan ini mengikuti tim KAP Wiratama & Rekan mengaudit pendapatan dan piutang PT Kopi Senja Nusantara 2032 dari empat saluran (B2B, ekspor, kedai, marketplace): peta aktivitas, dokumen, dan pengendalian; risiko spesifik (target penjualan, rabat volume, bill-and-hold, pisah batas, uang tunai kedai); uji pengendalian berbasis ERP; prosedur analitis substantif dengan ekspektasi yang dibangun dari data nonkeuangan; konfirmasi piutang positif dan negatif beserta analisis jawaban yang berbeda; pengujian rabat sebagai imbalan variabel; penilaian kerugian kredit ekspektasian; nota kredit setelah tanggal neraca; ekspor dan Incoterms; serta program audit lengkap per asersi."
+tags: [lanjutan, audit, siklus pendapatan, piutang usaha, SA 240, risiko kecurangan pendapatan, konfirmasi, SA 505, pisah batas, prosedur analitis substantif, rabat, imbalan variabel, kerugian kredit ekspektasian, Incoterms, kas kedai, program audit]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1938, label: 'Kasus McKesson & Robbins: piutang dan persediaan fiktif; konfirmasi dan observasi menjadi prosedur standar (1939)' }
+  - { year: 1991, label: 'SAS 67 (AS): konfirmasi piutang diwajibkan kecuali ada alasan kuat' }
+  - { year: 2002, label: 'SAS 99: risiko kecurangan pendapatan diasumsikan ada' }
+  - { year: 2009, label: 'ISA 505 Konfirmasi Eksternal (clarity)' }
+  - { year: 2018, label: 'IFRS 15 berlaku (PSAK 72 di Indonesia mulai 2020): audit pendapatan berbasis lima langkah' }
+sources:
+  - { title: 'SA 240, SA 330, SA 505, SA 520 (Prosedur Analitis)', author: 'IAPI / IAASB' }
+  - { title: 'PSAK 115 / IFRS 15: Pendapatan dari Kontrak dengan Pelanggan', author: 'DSAK IAI / IASB' }
+  - { title: 'Auditing and Assurance Services', author: 'Arens, Elder, Beasley, Hogan', note: 'Bab siklus penjualan dan penagihan.' }
+  - { title: 'Fraudulent Financial Reporting 1998–2007 (COSO)', author: 'Beasley et al.', year: 2010, note: 'Lebih dari separuh kasus melibatkan pengakuan pendapatan yang tidak semestinya.' }
+cards:
+  - q: Kenapa SA 240 mengasumsikan risiko kecurangan pendapatan?
+    a: 'Karena tekanan target dan insentif (bonus, harga saham, perjanjian utang) paling mudah dipenuhi dengan memanipulasi pendapatan; studi COSO menemukan lebih dari separuh kasus kecurangan laporan keuangan melibatkan pendapatan. Asumsi ini hanya boleh dibantah dengan alasan yang didokumentasikan.'
+  - q: Apa syarat konfirmasi yang dapat diandalkan?
+    a: 'Auditor **mengendalikan** seluruh proses: memilih pihak, memastikan alamat, mengirim, dan menerima jawaban **langsung**, tanpa perantara klien. Jawaban yang melewati klien atau tidak dapat diverifikasi keasliannya kehilangan keandalan.'
+  - q: Apa beda konfirmasi positif dan negatif?
+    a: '**Positif**: pihak diminta menjawab dalam semua keadaan (setuju atau tidak). **Negatif**: hanya menjawab jika tidak setuju; hanya tepat bila risiko rendah, banyak saldo kecil yang homogen, tingkat pengecualian diharapkan rendah, dan pihak yang dikonfirmasi diperkirakan memperhatikan.'
+  - q: Apa prosedur alternatif jika konfirmasi tidak dijawab?
+    a: 'Memeriksa **penerimaan kas setelah tanggal neraca** untuk faktur yang membentuk saldo, dan dokumen pendukung (pesanan, surat jalan yang ditandatangani pelanggan, faktur).'
+  - q: Bagaimana membangun ekspektasi prosedur analitis substantif yang kuat?
+    a: 'Dari data yang **independen** dari catatan pendapatan dan sudah diuji keandalannya, misalnya volume nonkeuangan (gelas terpakai, kg terkirim) × harga rata-rata, lalu membandingkan dengan pencatatan dan menyelidiki selisih di atas **ambang** yang ditetapkan sebelumnya.'
+  - q: Bukti apa yang dicari untuk pisah batas ekspor FOB?
+    a: '**Tanggal muat** di bill of lading atau dokumen pemberitahuan ekspor, karena pada syarat FOB kendali beralih saat barang dimuat di atas kapal.'
+feynman: Jelaskan kepada staf penjualan kenapa auditor menghubungi pelanggannya langsung untuk menanyakan saldo utang mereka, padahal staf itu bisa saja memberikan rekap yang sama.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Memetakan **aktivitas, dokumen, pengendalian, dan asersi** siklus pendapatan.
+- Mengidentifikasi risiko salah saji dan **risiko kecurangan** pendapatan yang spesifik untuk klien.
+- Merancang **uji pengendalian** dan **prosedur analitis substantif** dengan ekspektasi yang kuat.
+- Melaksanakan dan mengevaluasi **konfirmasi** piutang.
+- Menguji **pisah batas**, **rabat**, **kerugian kredit ekspektasian**, dan **nota kredit** setelah tanggal neraca.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kenapa auditor yang harus mengirim dan menerima konfirmasi piutang, bukan bagian penagihan klien?
+2. Pelanggan menjawab konfirmasi dengan saldo Rp12 juta lebih kecil dari catatan PT KSN. Apakah itu otomatis salah saji?
+3. Penjualan tunai di kedai tidak memiliki faktur atau pelanggan yang bisa dikonfirmasi. Bagaimana auditor mendapat keyakinan atas kelengkapannya?
+</Callout>
+
+## 📜 Asal-usul: pelajaran dari McKesson & Robbins
+
+Pada 1938, terungkap bahwa perusahaan farmasi **McKesson & Robbins** melaporkan piutang dan persediaan fiktif sekitar **19 juta dolar**, seperlima total asetnya. Presidennya, Philip Musica (yang memakai nama samaran F. Donald Coster), menciptakan pelanggan dan gudang Kanada yang tidak pernah ada, lengkap dengan faktur dan surat jalan palsu. Auditor memeriksa dokumen dengan teliti, tetapi **tidak pernah** menghubungi pelanggan atau melihat gudangnya. Dokumen yang dibuat klien sendiri ternyata mudah dipalsukan.
+
+Setahun kemudian, AICPA mewajibkan dua prosedur yang masih menjadi standar: **konfirmasi piutang** langsung kepada pelanggan dan **observasi stock opname**. Prinsipnya sederhana: bukti dari **pihak ketiga independen** yang diperoleh **langsung** oleh auditor lebih andal daripada dokumen internal klien. Puluhan tahun kemudian, skandal pendapatan seperti Enron, WorldCom, dan banyak kasus *channel stuffing* menunjukkan bahwa pendapatan adalah sasaran favorit manipulasi; SAS 99 (2002) dan SA 240 menetapkan bahwa auditor **mengasumsikan** adanya risiko kecurangan dalam pengakuan pendapatan.
+
+## Peta siklus PT KSN
+
+| Aktivitas | Dokumen / data | Pengendalian kunci | Asersi utama |
+|---|---|---|---|
+| Menerima pesanan | Pesanan penjualan di ERP, kontrak hotel | Data induk pelanggan dikelola fungsi terpisah; harga dari daftar harga yang disetujui | Keterjadian |
+| Persetujuan kredit | Batas kredit di data induk | ERP memblokir pesanan yang melampaui batas kredit (otomatis) | Penilaian |
+| Pengiriman | Surat jalan, bukti terima pelanggan, B/L untuk ekspor | Gudang hanya mengirim berdasarkan pesanan yang disetujui | Keterjadian, pisah batas |
+| Penagihan | Faktur penjualan dan faktur pajak | Faktur dibuat otomatis dari surat jalan yang dikonfirmasi; nomor urut | Kelengkapan, akurasi |
+| Pencatatan | Jurnal otomatis ke buku besar | Rekonsiliasi subledger piutang dengan buku besar bulanan | Kelengkapan, akurasi |
+| Penerimaan kas | Mutasi bank, *virtual account* per pelanggan | Pencocokan otomatis; penerimaan tidak dipegang bagian penagihan | Keberadaan |
+| Nota kredit dan rabat | Nota kredit, perhitungan rabat | Persetujuan manajer penjualan dan keuangan | Keterjadian, akurasi |
+| Penghapusan piutang | Memo penghapusan | Persetujuan direksi | Penilaian |
+| **Kedai**: penjualan tunai dan QRIS | Sistem kasir (POS), laporan Z harian, setoran bank | Rekonsiliasi harian POS–kas–bank; void dan diskon perlu PIN supervisor | Kelengkapan |
+| **Marketplace** | Laporan penyelesaian (*settlement*) platform | Rekonsiliasi pesanan, komisi, dan dana yang dicairkan | Kelengkapan, penyajian |
+
+Komposisi pendapatan 2032 (ilustrasi, Rp juta, setelah koreksi audit): B2B domestik 31.500, ekspor 4.500, kedai 7.000, marketplace 3.000; total **46.000**. Piutang usaha 31 Desember 2032 setelah koreksi **5.400** (bruto), cadangan kerugian kredit ekspektasian **260**.
+
+## Risiko yang dinilai
+
+| Risiko | Kenapa relevan untuk PT KSN | Tanggapan |
+|---|---|---|
+| **Pendapatan dicatat lebih awal** (kecurangan diasumsikan) | Tim penjualan B2B dibonus per kuartal; kuartal IV menyumbang 32% penjualan | Pisah batas diperluas, nota kredit Januari–Februari, pengujian jurnal manual ke pendapatan |
+| **Rabat volume** salah diakrualkan | Kontrak jaringan hotel memberi rabat 3% jika volume tahunan melewati ambang | Hitung ulang rabat per kontrak (imbalan variabel, [[pendapatan-dari-kontrak]]) |
+| **Bill-and-hold** | Hotel kadang meminta stok disimpan di gudang PT KSN | Uji kriteria bill-and-hold: permintaan pelanggan, barang dipisahkan dan siap, tidak bisa dipakai untuk pelanggan lain |
+| **Kelengkapan kas kedai** | Transaksi tunai, banyak kasir | Analitis berbasis volume, rekonsiliasi POS–bank, analisis void |
+| **Penilaian piutang** | DSO naik dari 46 menjadi 55 hari; beberapa kafe tutup | Uji model kerugian kredit ekspektasian dan penerimaan setelah tanggal neraca |
+| **Ekspor** | Pisah batas tergantung Incoterms; kurs | Cocokkan tanggal muat; uji kurs transaksi |
+
+## Uji pengendalian
+
+| Pengendalian | Cara menguji | Hasil 2032 |
+|---|---|---|
+| ERP memblokir pesanan melebihi batas kredit (otomatis) | **Test of one**: auditor mencoba memasukkan pesanan uji melebihi batas di lingkungan uji yang identik; ditambah pengujian ITGC manajemen perubahan untuk memastikan konfigurasi tidak berubah sepanjang tahun ([[audit-ti-dan-analitik-data]]) | Efektif |
+| Faktur dibuat dari surat jalan yang dikonfirmasi | Sampel atribut 60 faktur ditelusuri ke surat jalan yang ditandatangani pelanggan ([[sampling-audit]]) | 0 penyimpangan; batas atas 5% → efektif |
+| Rekonsiliasi harian POS kedai | Sampel 25 hari × gerai; periksa rekonsiliasi, tanda tangan, dan tindak lanjut selisih | 3 rekonsiliasi tanpa tindak lanjut selisih lebih dari Rp500.000 → defisiensi |
+| Nota kredit disetujui | Sampel 40 nota kredit | Efektif |
+
+## Prosedur analitis substantif: pendapatan kedai
+
+Penjualan tunai tidak dapat dikonfirmasi ke pelanggan. Auditor membangun **ekspektasi independen** dari data nonkeuangan yang dapat diandalkan: **gelas** yang dipakai, karena setiap minuman memakai satu gelas (atau cangkir untuk minum di tempat, yang dicatat terpisah di POS).
+
+| Ekspektasi pendapatan kedai 2032 | |
+|---|---|
+| Gelas dan cangkir terpakai: pembelian 263.000 − kenaikan persediaan 3.000 (pembelian diuji ke faktur pemasok; persediaan dihitung saat opname) | 260.000 |
+| Dikurangi pemborosan dan uji resep (3%, berdasarkan catatan pemborosan dan wawancara kepala gerai) | (7.800) |
+| Minuman terjual | 252.200 |
+| × Harga rata-rata per minuman setelah diskon (dari analisis bauran POS, diuji ke daftar harga) | Rp27.750 |
+| Pendapatan minuman yang diharapkan | Rp6.999 juta |
+| + Penjualan makanan dan produk kemasan di kedai (diuji terpisah dengan pengiriman dari gudang pusat) | Rp63 juta |
+| **Ekspektasi** | **Rp7.062 juta** |
+| **Tercatat** | **Rp7.000 juta** |
+| **Selisih** | **Rp62 juta (0,9%)** |
+
+Ambang selisih yang dapat diterima tanpa penyelidikan lanjutan ditetapkan **sebelum** perhitungan: **Rp100 juta** (di bawah materialitas pelaksanaan 245, mempertimbangkan presisi ekspektasi). Selisih 62 di bawah ambang, sehingga auditor menerima pencatatan dengan keyakinan dari prosedur ini, ditambah rekonsiliasi POS–bank dan analisis void. Jawaban "Tebak dulu" nomor 3: kelengkapan kas kedai diuji dengan **ekspektasi berbasis volume** (gelas, kg susu, kg biji kopi), **rekonsiliasi** POS dengan setoran bank, dan **analisis void dan diskon** per kasir ([[fraud-dan-akuntansi-forensik]]).
+
+Seandainya selisihnya Rp400 juta, auditor tidak boleh langsung menyimpulkan salah saji; ia harus mencari penjelasan, **menguatkan** penjelasan itu dengan bukti, dan jika tidak ada penjelasan yang memadai, memperluas pengujian rinci (misalnya per gerai dan per bulan untuk menemukan gerai yang menyimpang).
+
+**Analitis lain**: margin kotor bulanan per saluran (lonjakan margin Desember menandakan pendapatan tanpa harga pokok, konsisten dengan temuan pisah batas), DSO per segmen pelanggan, dan pendapatan per kg yang dikirim dibandingkan dengan daftar harga.
+
+## Konfirmasi piutang
+
+**Desain.** Konfirmasi **positif** (risiko tinggi, saldo individual besar) atas saldo 31 Desember 2032: **25 pelanggan terbesar** (78% saldo, item kunci) dan **15 pelanggan acak** dari sisanya. Auditor mengambil alamat dan kontak dari sumber independen (situs resmi pelanggan, bukan hanya data induk klien), mengirim melalui platform konfirmasi elektronik atau pos yang dikendalikan KAP, dan meminta jawaban langsung ke KAP. Manajemen menandatangani surat permintaan, tetapi tidak menyentuh prosesnya.
+
+Jawaban "Tebak dulu" nomor 1 dan pertanyaan Feynman: jika klien yang mengirim atau menerima jawaban, klien bisa mengubah alamat ke "pelanggan" palsu atau menyunting jawaban, seperti di McKesson & Robbins. Rekap dari staf penjualan adalah bukti **internal**; konfirmasi adalah bukti **eksternal** yang diperoleh langsung, sehingga jauh lebih andal untuk asersi **keberadaan** piutang.
+
+**Hasil** (Rp juta):
+
+| Kategori | Jumlah | Nilai tercatat | Analisis |
+|---|---|---|---|
+| Dijawab, setuju | 29 | 3.812 | Bukti cukup |
+| Dijawab, berbeda | 5 | 641 | Lihat tabel pengecualian |
+| Tidak dijawab setelah pengiriman kedua | 6 | 286 | Prosedur alternatif |
+| **Jumlah** | **40** | **4.739** | 88% saldo |
+
+**Pengecualian:**
+
+| Pelanggan | Selisih | Penyebab | Salah saji? |
+|---|---|---|---|
+| 3 kafe | 46 | Pembayaran 30–31 Desember, diterima PT KSN 2 Januari (**dalam perjalanan**) | **Tidak**: perbedaan waktu, dikonfirmasi dengan mutasi bank Januari |
+| Jaringan hotel A | 180 | Membantah faktur 30 Desember, barang diterima 2 Januari | **Ya**: konsisten dengan temuan pisah batas, sudah dikoreksi |
+| Jaringan hotel B | 12 | Hotel memotong rabat volume 3% yang menurut mereka sudah tercapai | **Ya**: lihat pengujian rabat |
+
+Jawaban "Tebak dulu" nomor 2: **tidak otomatis**. Setiap perbedaan diselidiki; banyak yang hanya perbedaan **waktu** (pembayaran atau barang dalam perjalanan). Yang menjadi salah saji adalah perbedaan karena kesalahan atau kecurangan, dan auditor juga menilai apakah pengecualian itu menunjukkan masalah **sistemik** (misalnya rabat tidak diakrualkan untuk pelanggan lain juga).
+
+**Tidak dijawab (6 pelanggan, 286):** auditor memeriksa **penerimaan kas Januari–Februari 2033** yang mencocokkan faktur spesifik penyusun saldo: 241 sudah dibayar. Sisa 45 dari satu kafe yang sudah tutup: ditelusuri ke pesanan, surat jalan bertanda tangan, dan korespondensi penagihan; keberadaannya didukung, tetapi **penilaiannya** dipertanyakan (lihat kerugian kredit ekspektasian).
+
+## Rabat volume sebagai imbalan variabel
+
+Kontrak dengan jaringan hotel B: rabat 3% atas seluruh pembelian tahunan jika volume melewati 20 ton. PT KSN mengakrualkan rabat **45** berdasarkan proyeksi Oktober bahwa ambang mungkin tidak tercapai di semua hotel. Auditor menghitung ulang dengan data pengiriman aktual setahun: volume 22,5 ton, penjualan Rp1.900 juta → rabat seharusnya 3% × 1.900 = **57**. Selisih **12** (pendapatan terlalu besar). Di bawah ambang jelas tidak signifikan (16), sehingga tidak diakumulasi, tetapi auditor memeriksa **semua** kontrak rabat lain dan tidak menemukan selisih serupa, lalu merekomendasikan agar akrual rabat dihitung ulang setiap bulan dari data aktual.
+
+## Kerugian kredit ekspektasian dan nota kredit
+
+Auditor menguji **matriks provisi** klien ([[piutang-dan-kerugian-kredit]]): keakuratan umur piutang (sampel faktur diuji tanggalnya), dasar tingkat kerugian historis, dan penyesuaian informasi masa depan. Pelanggan yang sudah tutup dinilai secara **individual**. Selisih pertimbangan **50** (kafe yang tutup dicadangkan 20%, menurut auditor seharusnya 70%) adalah salah saji yang tidak dikoreksi dalam ikhtisar audit 2032 ([[audit-proses-bukti-dan-opini]]).
+
+**Nota kredit setelah tanggal neraca.** Auditor menelaah semua nota kredit Januari–Februari 2033 di atas Rp5 juta. Pembatalan penjualan Desember dalam jumlah besar adalah tanda pendapatan dicatat lebih awal atau fiktif. Ditemukan nota kredit untuk retur kualitas normal; tidak ada pola pembatalan penjualan akhir tahun selain faktur hotel A yang sudah dikoreksi.
+
+## Ekspor, marketplace, dan jurnal manual
+
+- **Ekspor ke Jepang** (FOB Belawan): auditor mencocokkan tanggal faktur dengan **tanggal muat** di B/L dan dokumen pemberitahuan ekspor untuk pengiriman sekitar akhir tahun; kurs dicocokkan dengan kurs spot tanggal transaksi dan piutang valas dijabarkan dengan kurs penutup (valuta asing dibahas lebih dalam di Level 4).
+- **Marketplace**: rekonsiliasi pesanan di sistem PT KSN dengan laporan penyelesaian platform; komisi platform dicatat sebagai **beban penjualan** (PT KSN adalah prinsipal yang mengendalikan barang), bukan dikurangkan dari pendapatan.
+- **Jurnal manual ke akun pendapatan**: seluruh populasi diekstrak; yang dibuat setelah 25 Desember, oleh pengguna yang tidak biasa, atau tanpa dokumen pendukung diuji 100%.
+
+## Program audit per asersi
+
+| Asersi | Prosedur utama |
+|---|---|
+| **Keterjadian** pendapatan | Penelusuran dari faktur ke surat jalan dan pesanan; konfirmasi; nota kredit setelah tanggal neraca; jurnal manual |
+| **Kelengkapan** pendapatan | Penelusuran dari surat jalan ke faktur (arah sebaliknya); analitis berbasis volume; rekonsiliasi POS dan marketplace; uji urutan nomor surat jalan |
+| **Akurasi** | Harga dicocokkan dengan daftar harga dan kontrak; perhitungan rabat; kurs |
+| **Pisah batas** | Dokumen pengiriman 5 hari kerja sebelum dan sesudah tanggal neraca; tanggal muat ekspor |
+| **Keberadaan** piutang | Konfirmasi; penerimaan setelah tanggal neraca |
+| **Penilaian** piutang | Uji matriks provisi, umur piutang, penilaian individual |
+| **Penyajian** | Klasifikasi piutang pihak berelasi, piutang yang dijaminkan, pengungkapan disagregasi pendapatan |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Konfirmasi kini banyak dikirim melalui **platform konfirmasi elektronik** yang memverifikasi identitas responden; bank di Indonesia juga menyediakan konfirmasi elektronik.
+- Auditor junior biasanya mengerjakan konfirmasi, penelusuran dokumen, dan pisah batas; senior merancang ekspektasi analitis dan menilai pengecualian.
+- Untuk ritel dan F&B, analitik POS seluruh populasi (transaksi per jam, void per kasir, diskon) menggantikan banyak pengujian sampel manual.
+- Banyak penyajian kembali laporan keuangan perusahaan tercatat di dunia berawal dari pendapatan: bill-and-hold palsu, perjanjian sampingan (*side letter*) dengan hak retur, dan pendapatan kontrak jangka panjang yang terlalu optimistis.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Membiarkan klien mengirim atau mengumpulkan jawaban konfirmasi.
+- Menganggap semua perbedaan konfirmasi sebagai perbedaan waktu tanpa membuktikannya.
+- Membangun ekspektasi analitis dari data yang berasal dari sistem pendapatan itu sendiri (berputar-putar), atau menetapkan ambang setelah melihat hasilnya.
+- Hanya menguji keterjadian (dari buku ke dokumen) dan lupa kelengkapan (dari dokumen ke buku).
+- Mengabaikan nota kredit dan retur setelah tanggal neraca.
+- Lupa bahwa rabat dan diskon bersyarat adalah imbalan variabel yang harus diestimasi.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Pasangkan prosedur dengan asersinya: (a) menelusuri surat jalan ke faktur; (b) menelusuri faktur ke surat jalan; (c) konfirmasi saldo; (d) menelaah umur piutang; (e) memeriksa tanggal B/L ekspor akhir Desember.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Kelengkapan pendapatan. (b) Keterjadian pendapatan. (c) Keberadaan piutang (dan sebagian hak). (d) Penilaian piutang. (e) Pisah batas.
+</Toggle>
+
+**Tingkat 2.** Bangun ekspektasi pendapatan kedai berdasarkan **susu**: susu segar terpakai 2032 sebanyak 52.000 liter (diuji ke faktur dan persediaan), 62% minuman memakai susu dengan rata-rata 0,32 liter per minuman, pemborosan 4%. Bandingkan dengan jumlah minuman 252.200 dari analisis gelas.
+
+<Toggle title="Pembahasan tingkat 2">
+- Susu untuk minuman = 52.000 × (1 − 4%) = 49.920 liter.
+- Minuman bersusu = 49.920 ÷ 0,32 = **156.000**.
+- Total minuman = 156.000 ÷ 62% = **251.613**.
+
+Hasilnya hanya berbeda 0,2% dari analisis gelas (252.200). Dua ekspektasi independen yang saling **menguatkan** meningkatkan keyakinan bahwa pendapatan kedai lengkap. Jika keduanya menunjuk angka yang jauh lebih tinggi dari pencatatan, itu indikasi kuat penjualan yang tidak dicatat (misalnya kasir yang menjual tanpa memasukkan ke POS).
+</Toggle>
+
+**Tingkat 3.** Pada audit 2033, auditor menemukan bahwa pada 28 Desember 2033 PT KSN mencatat penjualan Rp600 juta ke distributor baru di Makassar dengan syarat pembayaran 180 hari (biasanya 30 hari), barang dikirim ke gudang pihak ketiga yang disewa PT KSN sendiri, dan kontrak berisi klausul distributor boleh mengembalikan barang yang tidak terjual sampai Juni 2034. Manajer penjualan menerima bonus jika penjualan 2033 melebihi target Rp500 juta. Analisis risiko, perlakuan PSAK 115, dan prosedur audit yang diperlukan.
+
+<Toggle title="Pembahasan tingkat 3">
+**Tanda bahaya**: akhir tahun, pelanggan baru, syarat kredit tidak biasa, barang tidak keluar dari kendali PT KSN (gudang sewaan PT KSN), hak retur luas, dan insentif bonus yang tepat dipicu oleh transaksi ini. Pola klasik **channel stuffing** atau bahkan penjualan fiktif.
+
+**PSAK 115**: kendali belum beralih jika barang tetap di gudang yang dikendalikan PT KSN; dengan hak retur luas dan tanpa histori, imbalan variabel hampir seluruhnya harus dibatasi (*constraint*), sehingga kemungkinan besar pendapatan **belum** boleh diakui; transaksi bisa merupakan **konsinyasi**.
+
+**Prosedur**: konfirmasi langsung ke distributor termasuk syarat dan perjanjian sampingan; periksa keberadaan dan legalitas distributor (akta, alamat, pemilik; apakah pihak berelasi); inspeksi gudang dan penghitungan barang; periksa penerimaan kas dan retur setelah tanggal neraca; wawancara pihak di luar penjualan (gudang, logistik); tinjau email dan persetujuan transaksi; libatkan spesialis forensik jika ada indikasi kesengajaan. Komunikasikan kepada komite audit karena menyangkut potensi kecurangan oleh manajemen ([[fraud-dan-akuntansi-forensik]]).
+</Toggle>
+
+## Benang merah
+
+Pendapatan adalah sisi masuk. Sisi keluarnya adalah pembelian biji kopi dari petani dan pemasok, utang usaha, dan persediaan yang menumpuk di gudang, tempat salah saji dan kecurangan pengadaan bersembunyi. Lanjutkan ke [[audit-siklus-pengeluaran-dan-persediaan]].

@@ -1,0 +1,287 @@
+---
+title: "Dokumentasi Sistem: Narasi, Flowchart, DFD & BPMN"
+icon: 🗂️
+subject: akuntansi
+module: akt-3
+order: 31
+part: d
+summary: "Sebelum sistem bisa diaudit, diperbaiki, atau diganti, ia harus bisa digambar. Catatan ini membahas kenapa akuntan mendokumentasikan proses (pengendalian internal, audit, implementasi ERP, pelatihan), lalu empat alat utama: narasi, flowchart dokumen dan sistem dengan lajur (swimlane), diagram arus data (DFD) dari diagram konteks sampai level 1 beserta aturan keseimbangannya, dan BPMN 2.0 dengan event, aktivitas, dan gateway. Semuanya diterapkan pada proses penjualan B2B dan penutupan kas harian kedai PT Kopi Senja Nusantara, lengkap dengan cara menandai titik pengendalian, menghubungkannya ke matriks risiko dan pengendalian, melakukan walkthrough, dan menemukan kelemahan pemisahan tugas dari gambar."
+tags: [lanjutan, sistem informasi akuntansi, dokumentasi sistem, narasi proses, flowchart, flowchart dokumen, swimlane, DFD, diagram konteks, BPMN, walkthrough, matriks risiko dan pengendalian, RACI, pemisahan tugas]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1921, label: 'Frank dan Lillian Gilbreth memperkenalkan flow process chart untuk menganalisis pekerjaan' }
+  - { year: 1947, label: 'Goldstine dan von Neumann memakai flowchart untuk merancang program komputer' }
+  - { year: 1970, label: 'ANSI menstandarkan simbol flowchart (kemudian ISO 5807 pada 1985)' }
+  - { year: 1979, label: 'Tom DeMarco mempopulerkan diagram arus data dalam analisis terstruktur' }
+  - { year: 2004, label: 'BPMN 1.0 diterbitkan; BPMN 2.0 menjadi standar OMG pada 2011 dan ISO 19510 pada 2013' }
+sources:
+  - { title: 'Accounting Information Systems', author: 'Marshall Romney & Paul Steinbart', note: 'Bab dokumentasi sistem: narasi, flowchart, DFD, BPMN.' }
+  - { title: 'Structured Analysis and System Specification', author: 'Tom DeMarco', year: 1979 }
+  - { title: 'Business Process Model and Notation (BPMN) 2.0', author: 'Object Management Group', year: 2011 }
+  - { title: 'ISO 5807: Information processing — Documentation symbols and conventions', author: 'ISO', year: 1985 }
+cards:
+  - q: Apa beda flowchart dan DFD?
+    a: '**Flowchart** menunjukkan **bagaimana** proses berjalan secara fisik: siapa melakukan apa, dokumen apa berpindah ke mana, urutan dan keputusan. **DFD** menunjukkan **data apa** mengalir di antara entitas, proses, dan penyimpanan data, tanpa urutan waktu atau siapa pelakunya.'
+  - q: Apa empat simbol DFD?
+    a: '**Entitas eksternal** (sumber atau tujuan data di luar sistem), **proses** (mengubah data), **penyimpanan data**, dan **arus data**.'
+  - q: Apa aturan keseimbangan (balancing) dalam DFD?
+    a: 'Arus data masuk dan keluar suatu proses pada diagram induk harus **sama** dengan arus data masuk dan keluar diagram anak yang merincinya.'
+  - q: Apa itu black hole, miracle, dan gray hole dalam DFD?
+    a: '**Black hole**: proses dengan masukan tetapi tanpa keluaran. **Miracle**: keluaran tanpa masukan. **Gray hole**: keluaran yang tidak mungkin dihasilkan dari masukan yang ada.'
+  - q: Apa tiga jenis gateway BPMN yang paling sering dipakai?
+    a: '**Eksklusif** (XOR, pilih satu jalur), **paralel** (AND, semua jalur sekaligus), dan **inklusif** (OR, satu atau lebih jalur).'
+  - q: Apa itu walkthrough dalam audit?
+    a: 'Menelusuri **satu transaksi** dari awal sampai tercatat di laporan keuangan, memakai dokumen dan sistem yang sebenarnya serta bertanya kepada pelaksana, untuk memastikan pemahaman dan dokumentasi proses sesuai kenyataan dan pengendalian telah diterapkan.'
+feynman: Jelaskan kepada kepala gerai kenapa auditor meminta ia menceritakan langkah demi langkah penutupan kas setiap malam, lalu menggambarnya, padahal SOP tertulis sudah ada.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menulis **narasi proses** yang dapat diaudit.
+- Menggambar **flowchart dokumen dengan lajur** dan menandai **titik pengendalian**.
+- Menyusun **DFD** diagram konteks dan level 0, serta memeriksa aturannya.
+- Membaca dan menggambar **BPMN** sederhana dengan gateway.
+- Memakai dokumentasi untuk **walkthrough** dan menemukan kelemahan pengendalian.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Untuk menunjukkan kepada auditor **siapa** memegang surat jalan rangkap tiga dan ke mana masing-masing rangkap pergi, alat mana yang paling cocok: flowchart atau DFD?
+2. Di sebuah DFD ada panah langsung dari penyimpanan data "Piutang" ke penyimpanan data "Kas". Apa yang salah?
+3. SOP tertulis menyatakan kasir tidak boleh menghitung kas sendiri. Kenapa auditor tetap perlu melihat prosesnya langsung?
+</Callout>
+
+## 📜 Asal-usul: menggambar pekerjaan
+
+Pada 1921, pasangan insinyur **Frank dan Lillian Gilbreth** memperkenalkan *flow process chart* kepada American Society of Mechanical Engineers: setiap langkah pekerjaan digambar dengan simbol (operasi, inspeksi, transportasi, penundaan, penyimpanan) agar pemborosan terlihat. Dua dekade kemudian, **Herman Goldstine dan John von Neumann** memakai diagram serupa untuk merancang program komputer pertama. Pada 1970 simbol flowchart distandarkan oleh ANSI dan kemudian **ISO 5807** (1985); akuntan dan auditor mengadopsinya untuk menggambar alur dokumen dan pengendalian.
+
+Ketika sistem informasi membesar pada 1970-an, analis membutuhkan cara menggambar **data**, bukan langkah fisik. **Tom DeMarco** (1979) dan Gane & Sarson mempopulerkan **diagram arus data** dalam analisis terstruktur. Pada 2000-an, organisasi ingin satu notasi yang dipahami pebisnis dan dapat dieksekusi sistem alur kerja; lahirlah **BPMN** (2004), yang versi 2.0-nya menjadi standar OMG (2011) dan ISO 19510. Setelah Sarbanes-Oxley (2002) mewajibkan manajemen menilai pengendalian internal, ribuan perusahaan mendokumentasikan prosesnya dengan narasi, flowchart, dan matriks risiko-pengendalian; praktik itu kini menjadi standar juga di Indonesia untuk emiten dan perusahaan yang diaudit.
+
+## Kenapa akuntan mendokumentasikan proses
+
+| Pengguna | Kebutuhan |
+|---|---|
+| **Manajemen** | Menilai dan memperbaiki pengendalian internal, menetapkan tanggung jawab, melatih pegawai baru |
+| **Auditor eksternal** | Memahami entitas dan pengendaliannya (SA 315), merancang pengujian, melakukan walkthrough |
+| **Auditor internal** | Mengidentifikasi risiko dan celah pengendalian |
+| **Tim implementasi ERP** | Memetakan proses saat ini (*as-is*) dan rancangan (*to-be*), menyusun kebutuhan sistem |
+| **Analis proses** | Menemukan pemborosan, langkah duplikatif, dan hambatan |
+
+Empat alat utama saling melengkapi:
+
+| Alat | Menjawab | Kelebihan | Kelemahan |
+|---|---|---|---|
+| **Narasi** | Apa yang terjadi, dengan kata-kata | Mudah ditulis, kaya konteks | Sulit diikuti untuk proses panjang; celah tersembunyi dalam kalimat |
+| **Flowchart dokumen/sistem** | Siapa melakukan apa, dokumen apa ke mana, urutannya | Sangat baik untuk pengendalian dan pemisahan tugas | Rumit untuk proses besar; tidak menunjukkan struktur data |
+| **DFD** | Data apa mengalir di mana | Baik untuk analisis dan perancangan sistem | Tidak menunjukkan urutan, pelaku, atau pengendalian |
+| **BPMN** | Urutan aktivitas, keputusan, dan peristiwa, lintas peran | Standar internasional, bisa dieksekusi mesin alur kerja | Notasinya kaya sehingga perlu dipelajari |
+
+## Narasi: penjualan B2B PT KSN
+
+Narasi yang baik memakai kalimat aktif, menyebut **pelaku**, **dokumen** (dengan jumlah rangkap), **sistem**, dan **pengendalian**, dan diberi nomor langkah.
+
+> 1. Staf penjualan menerima pesanan dari hotel melalui email atau portal pelanggan dan memasukkannya sebagai pesanan penjualan di ERP. 2. ERP memeriksa batas kredit pelanggan; pesanan yang melampaui batas diblokir dan memerlukan persetujuan manajer keuangan **(K1)**. 3. Pesanan yang disetujui menghasilkan daftar ambil di gudang. 4. Petugas gudang mengambil dan mengemas barang, lalu mengonfirmasi pengiriman di ERP; ERP mencetak surat jalan rangkap tiga **(K2: nomor urut tercetak)**. Rangkap 1 dibawa sopir dan ditandatangani pelanggan, rangkap 2 diarsip gudang, rangkap 3 dikembalikan sopir ke bagian piutang. 5. Bagian piutang mencocokkan surat jalan bertanda tangan dengan pesanan di ERP dan menerbitkan faktur serta faktur pajak dari data surat jalan **(K3)**. 6. Pelanggan membayar ke *virtual account*; ERP mencocokkan pembayaran dengan faktur secara otomatis **(K4)**. 7. Setiap bulan, akuntan merekonsiliasi buku pembantu piutang dengan buku besar, dan kepala akuntansi mereviunya **(K5)**.
+
+Kode K1–K5 menghubungkan narasi dengan **matriks risiko dan pengendalian** ([[pengendalian-internal-dan-coso]]).
+
+## Flowchart dokumen dengan lajur
+
+**Simbol utama** (ISO 5807 dan konvensi audit):
+
+| Simbol | Arti |
+|---|---|
+| Persegi panjang dengan sisi bawah bergelombang | **Dokumen** (diberi nomor rangkap: 1, 2, 3) |
+| Persegi panjang | **Proses manual atau terkomputerisasi** |
+| Trapesium terbalik | **Operasi manual** (dalam beberapa konvensi) |
+| Belah ketupat | **Keputusan** |
+| Segitiga terbalik | **Arsip** (file); huruf di dalamnya: A = alfabetis, N = numerik, T = tanggal |
+| Silinder | **Basis data / penyimpanan online** |
+| Jajaran genjang | **Input/output** data |
+| Lingkaran kecil | **Penghubung** di halaman yang sama |
+| Segi lima seperti rumah terbalik | **Penghubung** ke halaman lain |
+| Oval | **Awal / akhir** (terminal) |
+
+**Pedoman**: satu lajur untuk setiap fungsi; alur dari kiri ke kanan dan atas ke bawah; **setiap dokumen harus berakhir** di arsip, keluar ke pihak luar, atau dimusnahkan (tidak ada dokumen yang "menggantung"); tandai titik pengendalian; usahakan muat dalam satu halaman per subproses.
+
+Flowchart penjualan B2B PT KSN (disederhanakan; simbol digambar dengan teks):
+
+```text
+ PELANGGAN        PENJUALAN            ERP                 GUDANG              PIUTANG (AR)
+ ---------        ---------            ---                 ------              ------------
+ (Mulai)
+ [Pesanan] -----> [Input pesanan] ---> <Batas kredit ok?>
+                                         | tidak -> blokir, persetujuan
+                                         |          manajer keuangan (K1)
+                                         | ya
+                                         v
+                                       [Daftar ambil] ---> [Ambil & kemas]
+                                                                 |
+                                       (Surat jalan    <-- [Konfirmasi kirim]
+                                        bernomor, K2)            |
+                                         |                       v
+                                         +-------------> Surat jalan 1,2,3
+                                                         1 -> sopir -> pelanggan (tanda tangan)
+                                                         2 -> arsip gudang (N)
+ [Terima barang,                                         3 -> kembali via sopir --> [Cocokkan SJ
+  tanda tangan SJ 1] <------------------------------------                           dengan pesanan]
+                                                                                        |
+                                       [Faktur + faktur pajak] <------------------- [Buat faktur
+                                         |                                           dari SJ (K3)]
+ [Faktur] <------------------------------+                                              |
+ [Bayar ke VA] ------------------------> [Cocokkan otomatis (K4)]                 arsip SJ 3 (N)
+                                         |
+                                       [Buku pembantu piutang] --> rekonsiliasi bulanan (K5)
+ (Selesai)
+```
+
+Jawaban "Tebak dulu" nomor 1: **flowchart dokumen dengan lajur**. Ia menunjukkan siapa memegang setiap rangkap dan ke mana rangkap itu pergi, sehingga auditor bisa melihat apakah ada dokumen yang tidak pernah kembali (misalnya surat jalan rangkap 3 tidak kembali ke AR, sehingga barang terkirim tetapi tidak ditagih).
+
+**Membaca kelemahan dari gambar.** Perhatikan jika satu lajur memuat dua fungsi yang seharusnya terpisah: misalnya lajur "Penjualan" juga bisa mengubah **data induk batas kredit** dan **membuat nota kredit**. Staf penjualan yang dibonus dari penjualan dapat menaikkan batas kredit pelanggannya sendiri dan menghapus tagihan dengan nota kredit. Flowchart membuat benturan seperti ini terlihat, karena aktivitas yang tidak cocok berada di lajur yang sama.
+
+## Diagram arus data
+
+**Simbol** (notasi DeMarco/Yourdon; notasi Gane & Sarson memakai bentuk berbeda dengan makna sama):
+
+| Simbol | Arti | Contoh |
+|---|---|---|
+| Persegi | Entitas eksternal | Pelanggan, Bank, DJP |
+| Lingkaran (atau persegi bersudut bulat) | Proses | 3.0 Tagih pelanggan |
+| Dua garis sejajar (atau persegi terbuka) | Penyimpanan data | D4 Piutang |
+| Panah berlabel | Arus data | Faktur, pembayaran |
+
+**Diagram konteks** (level tertinggi): seluruh sistem sebagai satu proses.
+
+```text
+                    pesanan, pembayaran
+   +-------------+ -------------------->  ( 0  Sistem penjualan )  ---- data faktur pajak ---->  +-----+
+   |  PELANGGAN  |                        (    dan penagihan    )                                | DJP |
+   +-------------+ <--------------------  (                     )                                +-----+
+                    faktur, surat jalan        ^             |
+                                               |             | laporan penjualan,
+   +-------------+      mutasi rekening        |             | umur piutang
+   |    BANK     | ----------------------------+             v
+   +-------------+                                     +-------------+
+                                                       |  MANAJEMEN  |
+                                                       +-------------+
+```
+
+**DFD level 0**: proses 0 dipecah menjadi subproses utama, dan penyimpanan data mulai terlihat.
+
+```text
+ PELANGGAN --pesanan--> (1.0 Terima pesanan) --pesanan disetujui--> = D2 Pesanan =
+                              |   ^                                       |
+                              v   | data kredit                           v
+                        = D1 Pelanggan =                       (2.0 Kirim barang) --surat jalan--> PELANGGAN
+                                                                    |        |
+                                                     data stok <--> = D3 Persediaan =
+                                                                    | data pengiriman
+                                                                    v
+ DJP <--data faktur pajak-- (3.0 Tagih pelanggan) <------------------+
+                                   |  --faktur--> PELANGGAN
+                                   v
+                             = D4 Piutang = <--------> (4.0 Terima pembayaran) <--mutasi rekening-- BANK
+                                   |                         ^
+                                   v                         | pembayaran
+                         (5.0 Laporkan) --laporan--> MANAJEMEN    PELANGGAN
+```
+
+**Aturan yang harus diperiksa**
+- **Keseimbangan**: arus masuk ke proses 0 di diagram konteks (pesanan, pembayaran, mutasi rekening) dan arus keluar (faktur, surat jalan, data faktur pajak, laporan) harus muncul semua di level 0, tidak lebih dan tidak kurang.
+- Setiap proses memiliki **masukan dan keluaran**: tidak ada *black hole* (masukan tanpa keluaran), *miracle* (keluaran tanpa masukan), atau *gray hole* (keluaran yang tidak mungkin dari masukannya, misalnya proses "Tagih pelanggan" menghasilkan "laporan pajak tahunan" padahal hanya menerima data pengiriman).
+- Data **tidak boleh** mengalir langsung antar-penyimpanan data, dari entitas eksternal ke penyimpanan data, atau antar-entitas eksternal: harus melalui **proses**. Jawaban "Tebak dulu" nomor 2: panah langsung dari "Piutang" ke "Kas" berarti data berpindah tanpa ada yang memprosesnya; harus ada proses, misalnya "4.0 Terima pembayaran", yang membaca piutang dan mencatat penerimaan.
+- Nama proses berupa **kata kerja + objek** ("Tagih pelanggan"), nama arus dan penyimpanan berupa **kata benda**.
+
+Level 1 merinci satu proses level 0, misalnya 3.0 menjadi 3.1 Cocokkan surat jalan, 3.2 Hitung harga, diskon, dan pajak, 3.3 Terbitkan faktur dan faktur pajak, 3.4 Kirim faktur; arus masuk dan keluarnya harus seimbang dengan proses 3.0.
+
+## BPMN: penutupan kas harian kedai
+
+**Elemen inti BPMN 2.0**
+
+| Elemen | Bentuk | Contoh |
+|---|---|---|
+| **Pool dan lane** | Kolam = organisasi; lajur = peran | Pool "Kedai Kemang", lane Kasir, Supervisor, Akuntansi pusat |
+| **Event** | Lingkaran: tipis = awal, tebal = akhir, ganda = antara (misalnya timer) | "Kedai tutup 22.00" (timer) |
+| **Aktivitas / tugas** | Persegi bersudut bulat | "Cetak laporan Z" |
+| **Gateway** | Belah ketupat: X = eksklusif, + = paralel, O = inklusif | "Selisih lebih dari Rp50.000?" |
+| **Arus urutan** | Panah utuh | |
+| **Arus pesan** | Panah putus-putus antar-pool | Bank mengirim notifikasi setoran |
+| **Objek data** | Lembaran dengan sudut terlipat | Berita acara selisih kas |
+
+Proses (ditulis sebagai teks, setiap baris satu elemen):
+
+```text
+ Lane KASIR        : (O Timer 22.00 kedai tutup) -> [Tutup sesi POS] -> [Hitung kas laci, isi formulir]
+ Lane SUPERVISOR   : -> [Cetak laporan Z dari POS] -> [Hitung ulang kas bersama kasir (K6)]
+                     -> <X Selisih > Rp50.000?>
+                          ya   -> [Buat berita acara, tanda tangan kasir & supervisor]
+                                  -> [Kirim BA ke akuntansi pusat]  ...arus pesan...>  Pool PUSAT
+                          tidak-> (gabung)
+                     -> <+ paralel>
+                          -> [Masukkan kas ke kantong setoran bersegel, nomor segel dicatat (K7)]
+                          -> [Unggah foto laporan Z dan formulir ke sistem]
+                     -> <+ gabung> -> (O akhir tebal: kas siap disetor)
+ Lane AKUNTANSI    : (O pesan: data POS & mutasi bank H+1) -> [Rekonsiliasi otomatis POS-kas-bank (K8)]
+                     -> <X Selisih?> ya -> [Investigasi & tindak lanjut] ; tidak -> (O selesai)
+```
+
+Gateway **eksklusif** memilih satu jalur (ada atau tidak ada selisih material). Gateway **paralel** menunjukkan dua tugas yang dikerjakan bersamaan dan baru dianggap selesai jika keduanya selesai. Arus pesan ke pool Pusat menunjukkan komunikasi antarorganisasi atau antarunit yang tidak dikendalikan satu alur.
+
+Jawaban pertanyaan Feynman dan "Tebak dulu" nomor 3: SOP menggambarkan proses **yang seharusnya**; auditor perlu memastikan proses **yang sebenarnya**. Saat kepala gerai bercerita dan auditor menggambarnya, sering terlihat bahwa supervisor "hanya menandatangani" tanpa menghitung, atau kasir yang sama yang menyegel dan membawa kantong setoran. Pengendalian yang tertulis tetapi tidak dijalankan sama dengan tidak ada.
+
+## Dari gambar ke pengujian: walkthrough dan RCM
+
+1. **Walkthrough**: auditor memilih satu transaksi (misalnya pesanan hotel tanggal 14 Oktober 2032), menelusurinya dari email pesanan sampai jurnal dan saldo piutang, memeriksa dokumen dan layar ERP yang sebenarnya, dan bertanya kepada setiap pelaksana: "Apa yang Anda lakukan jika batas kredit terlampaui? Apa yang Anda lakukan jika surat jalan tidak kembali?" Pertanyaan "bagaimana jika" mengungkap pengendalian yang hanya ada di atas kertas.
+2. **Matriks risiko dan pengendalian (RCM)**: setiap titik K pada flowchart dimasukkan ke RCM bersama risiko yang dijawabnya, asersi, jenis (preventif/detektif, manual/otomatis), frekuensi, pemilik, dan prosedur pengujian.
+3. **Matriks RACI** melengkapi gambar dengan tanggung jawab: siapa *Responsible*, *Accountable*, *Consulted*, *Informed* untuk setiap aktivitas. Jika satu orang R dan A untuk aktivitas yang saling bertentangan (membuat dan menyetujui), ada masalah pemisahan tugas.
+
+| Kode | Risiko | Pengendalian | Jenis | Pengujian ([[audit-siklus-pendapatan-dan-piutang]]) |
+|---|---|---|---|---|
+| K1 | Penjualan ke pelanggan berisiko kredit tinggi | Blokir batas kredit otomatis | Preventif, otomatis | Test of one + ITGC |
+| K2 | Pengiriman tidak tertagih | Surat jalan bernomor urut tercetak | Detektif | Analitik kesenjangan nomor |
+| K3 | Faktur tidak sesuai barang dikirim | Faktur dibuat dari data surat jalan | Preventif, otomatis | Sampel atribut |
+| K4 | Pembayaran salah dicatat | Pencocokan otomatis VA | Preventif, otomatis | Test of one |
+| K5 | Selisih buku pembantu dan buku besar | Rekonsiliasi bulanan direviu | Detektif, manual | Periksa 2 bulan |
+| K6–K8 | Kas kedai hilang | Hitung bersama, segel, rekonsiliasi | Preventif dan detektif | Sampel hari × gerai |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Konsultan risiko dan pengendalian** serta auditor internal menghabiskan banyak waktu membuat narasi, flowchart, dan RCM, terutama di emiten, bank, dan perusahaan yang bersiap IPO.
+- Tim implementasi ERP memakai **BPMN** untuk proses *as-is* dan *to-be*; banyak sistem alur kerja dan otomasi proses (RPA) bisa membaca BPMN langsung.
+- Perangkat seperti Visio, Lucidchart, draw.io, Signavio, dan Camunda umum dipakai; **process mining** kini dapat menghasilkan peta proses aktual secara otomatis dari log sistem ([[audit-ti-dan-analitik-data]]).
+- Dokumentasi yang usang adalah temuan klasik: gambar menunjukkan proses lama sebelum ERP diganti.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Flowchart tanpa lajur, sehingga tidak terlihat siapa melakukan apa.
+- Dokumen yang "menggantung" tanpa tujuan akhir.
+- Mencampur flowchart dan DFD: DFD dengan keputusan dan urutan waktu, atau flowchart tanpa dokumen.
+- DFD yang tidak seimbang antarlevel, atau arus data antar-penyimpanan tanpa proses.
+- Menggambar proses dari SOP, bukan dari kenyataan, tanpa walkthrough.
+- Tidak menandai titik pengendalian, sehingga gambar tidak bisa dihubungkan ke RCM.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Alat mana yang paling tepat? (a) Menunjukkan kepada tim TI data apa yang perlu disimpan sistem penagihan baru; (b) menunjukkan kepada auditor siapa menyetujui dan siapa mencatat retur penjualan; (c) merancang alur persetujuan pembelian yang akan dijalankan mesin alur kerja; (d) menjelaskan pengecualian khusus yang jarang terjadi kepada manajer baru.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **DFD** (dan ERD, catatan berikutnya). (b) **Flowchart dokumen dengan lajur**. (c) **BPMN**. (d) **Narasi** (pengecualian sering lebih jelas dijelaskan dengan kata-kata).
+</Toggle>
+
+**Tingkat 2.** Temukan kesalahan pada DFD berikut: (i) proses "2.0 Hitung gaji" menerima data absensi dan tarif gaji, tetapi tidak menghasilkan arus apa pun; (ii) arus "data pegawai baru" mengalir langsung dari entitas HRD ke penyimpanan D1 Data pegawai; (iii) proses "3.0 Bayar gaji" menghasilkan "laporan BPJS" padahal hanya menerima "daftar gaji disetujui"; (iv) diagram konteks memiliki arus keluar "SPT Masa PPh 21 ke DJP", tetapi level 0 tidak memilikinya.
+
+<Toggle title="Pembahasan tingkat 2">
+(i) **Black hole**: proses tanpa keluaran. (ii) Entitas eksternal ke penyimpanan data tanpa **proses**: tambahkan proses "1.0 Rekam data pegawai". (iii) **Gray hole**: laporan BPJS memerlukan data iuran dan data pegawai yang tidak masuk ke proses 3.0. (iv) **Tidak seimbang**: arus di diagram konteks harus muncul di level 0.
+</Toggle>
+
+**Tingkat 3.** Narasi proses pembelian biji kopi lokal di gudang Bekasi: "Staf pembelian mencari pemasok, menegosiasikan harga, membuat PO di ERP, dan menyetujuinya sendiri jika di bawah Rp50 juta. Saat barang datang, staf pembelian yang sama mencocokkan kuantitas di surat jalan pemasok dengan PO dan mengonfirmasi penerimaan di ERP, karena petugas gudang sering sibuk. Faktur diterima bagian utang, dicocokkan otomatis dengan PO dan penerimaan, lalu dibayar." Gambarkan kelemahannya dengan flowchart lajur (cukup sebut lajur dan aktivitas), jelaskan risikonya, dan usulkan perbaikan.
+
+<Toggle title="Pembahasan tingkat 3">
+Lajur **Pembelian**: cari pemasok, negosiasi, buat PO, setujui PO (di bawah Rp50 juta), **konfirmasi penerimaan barang**. Lajur **Gudang**: kosong. Lajur **Utang**: terima faktur, pencocokan tiga arah otomatis, bayar.
+
+**Kelemahan**: lajur Pembelian berisi otorisasi (setujui PO), pencatatan kejadian (konfirmasi penerimaan), dan hubungan dengan pemasok. Pencocokan tiga arah menjadi tidak berarti karena PO dan penerimaan dibuat orang yang sama. Risiko: pembelian fiktif atau kuantitas digelembungkan bersama pemasok (kolusi), dibayar otomatis; PO dipecah agar di bawah Rp50 juta.
+
+**Perbaikan**: penerimaan barang hanya oleh gudang dengan *blind receiving* dan timbangan terintegrasi; persetujuan PO oleh atasan untuk semua nilai (atau minimal oleh orang lain); ERP mencegah pengguna yang sama membuat PO dan konfirmasi penerimaan; analitik pemecahan PO; rotasi pembeli dan konfirmasi harga dengan acuan pasar ([[audit-siklus-pengeluaran-dan-persediaan]]).
+</Toggle>
+
+## Benang merah
+
+DFD menunjukkan **penyimpanan data** seperti D1 Pelanggan dan D4 Piutang, tetapi tidak menunjukkan bagaimana data itu disusun di dalam: tabel apa, kolom apa, dan bagaimana tabel-tabel itu terhubung sehingga satu pertanyaan seperti "siapa pelanggan dengan piutang lewat 90 hari terbesar?" bisa dijawab dalam hitungan detik. Lanjutkan ke [[basis-data-erd-dan-sql]].

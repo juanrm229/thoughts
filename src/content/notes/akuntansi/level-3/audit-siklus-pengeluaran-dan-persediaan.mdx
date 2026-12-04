@@ -1,0 +1,221 @@
+---
+title: "Audit Siklus Pengeluaran & Persediaan"
+icon: 🛒
+subject: akuntansi
+module: akt-3
+order: 24
+part: c
+summary: "Sisi keluar perusahaan: pembelian, utang usaha, dan persediaan. Catatan ini membahas peta siklus pengadaan sampai pembayaran, risiko khas (liabilitas tidak tercatat, pemasok fiktif, pembayaran ganda, kolusi harga, pembelian tunai dari petani), uji pengendalian pencocokan tiga arah dan data induk pemasok, kenapa pencarian liabilitas tidak tercatat dan rekonsiliasi laporan pemasok lebih penting daripada konfirmasi saldo utang, pisah batas pembelian dan barang dalam perjalanan, serta audit persediaan secara utuh: observasi, harga pokok (MUS), alokasi overhead dan kapasitas normal, varians standar, nilai realisasi neto biji kopi yang menua, dan persediaan di pihak ketiga, dengan data audit PT Kopi Senja Nusantara 2032."
+tags: [lanjutan, audit, siklus pengeluaran, utang usaha, pengadaan, pencocokan tiga arah, liabilitas tidak tercatat, data induk pemasok, pembayaran ganda, pisah batas pembelian, persediaan, stock opname, nilai realisasi neto, kapasitas normal, barang dalam perjalanan, SA 501]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1939, label: 'Setelah McKesson & Robbins, observasi persediaan menjadi prosedur wajib' }
+  - { year: 1973, label: 'Equity Funding: polis dan aset fiktif; auditor terlalu bergantung pada dokumen klien' }
+  - { year: 1985, label: 'Crazy Eddie: persediaan digelembungkan dan utang disembunyikan' }
+  - { year: 1992, label: 'Phar-Mor: persediaan fiktif ratusan juta dolar menembus observasi yang lemah' }
+  - { year: 2009, label: 'SA 501 / ISA 501: pertimbangan spesifik atas persediaan, litigasi, dan segmen' }
+sources:
+  - { title: 'SA 330, SA 501, SA 505, SA 540', author: 'IAPI / IAASB' }
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB' }
+  - { title: 'Auditing and Assurance Services', author: 'Arens, Elder, Beasley, Hogan', note: 'Bab siklus akuisisi dan pembayaran serta siklus persediaan.' }
+  - { title: 'Occupational Fraud: Report to the Nations', author: 'ACFE', note: 'Skema penagihan (billing) dan korupsi pengadaan.' }
+cards:
+  - q: Asersi apa yang paling berisiko untuk utang usaha dan kenapa?
+    a: '**Kelengkapan**. Manajemen yang ingin laba tinggi cenderung **menyembunyikan** utang dan beban, bukan menambahnya. Prosedur yang dimulai dari saldo tercatat (konfirmasi saldo) tidak akan menemukan utang yang tidak dicatat.'
+  - q: Apa itu pencarian liabilitas tidak tercatat?
+    a: 'Menelaah **pembayaran setelah tanggal neraca** dan **tagihan yang diterima kemudian**, lalu menentukan apakah kewajibannya sudah ada pada tanggal neraca dan sudah dicatat.'
+  - q: Kenapa pemasok bersaldo nol bisa dipilih untuk konfirmasi utang?
+    a: 'Karena tujuannya **kelengkapan**: pemasok dengan transaksi besar sepanjang tahun tetapi saldo nol atau kecil di akhir tahun bisa jadi tagihannya belum dicatat.'
+  - q: Apa itu pencocokan tiga arah?
+    a: 'Pembayaran hanya disetujui jika **pesanan pembelian**, **bukti penerimaan barang**, dan **faktur pemasok** cocok dalam jumlah, harga, dan barang, dalam toleransi yang ditetapkan.'
+  - q: Kapan barang dalam perjalanan masuk persediaan pembeli?
+    a: 'Saat **kendali/risiko** beralih menurut syarat penyerahan: **FOB titik pengiriman** (dan Incoterms seperti FOB, FCA) → milik pembeli sejak dikirim; **FOB tujuan** (seperti DAP, DDP) → baru milik pembeli saat diterima.'
+  - q: Bagaimana menguji NRV persediaan?
+    a: 'Bandingkan harga pokok dengan **harga jual setelah tanggal neraca** dikurangi biaya penyelesaian dan penjualan; telaah persediaan **lambat bergerak** dan **menua**; pahami kebijakan penurunan nilai klien dan uji asumsinya.'
+feynman: Jelaskan kepada kepala gudang kenapa auditor memilih karung acak dari lantai gudang lalu mencarinya di daftar, bukan hanya mengambil daftar lalu mencari karungnya di gudang.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Memetakan siklus **pengadaan sampai pembayaran** dan risiko khasnya, termasuk kecurangan pengadaan.
+- Menguji pengendalian **pencocokan tiga arah** dan **data induk pemasok**.
+- Merancang prosedur untuk **kelengkapan** utang usaha.
+- Mengaudit **persediaan** dari keberadaan sampai penilaian: harga pokok, overhead, varians, NRV, dan persediaan di pihak ketiga.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kenapa mengirim konfirmasi ke pemasok yang saldonya besar kurang berguna untuk menemukan utang yang tidak dicatat?
+2. Kenapa auditor kadang memilih pemasok yang saldonya **nol** untuk dikonfirmasi?
+3. Biji kopi Ethiopia yang dikirim dengan syarat FOB Djibouti pada 20 Desember masih di laut pada 31 Desember. Apakah termasuk persediaan PT KSN?
+</Callout>
+
+## 📜 Asal-usul: persediaan yang tidak pernah ada
+
+Setelah McKesson & Robbins, observasi persediaan menjadi wajib, tetapi para pelaku belajar menembusnya. **Crazy Eddie** (1980-an), jaringan toko elektronik di New York, menggelembungkan persediaan dengan memindahkan barang antartoko sebelum dihitung dan menahan nota debit kepada pemasok agar utang tampak kecil. **Phar-Mor** (1992), jaringan apotek diskon di Amerika, menyembunyikan kerugian ratusan juta dolar dengan persediaan fiktif: auditor memberi tahu lebih dulu toko mana yang akan dihitung, sehingga manajemen sempat "mengisi" toko itu, dan auditor hanya menguji dari daftar ke rak, tidak sebaliknya.
+
+Pelajaran yang kini menjadi standar (SA 501): auditor **hadir** saat penghitungan, memilih lokasi dan item **secara tidak terduga**, menguji **dua arah**, mencatat dokumen pisah batas, dan memahami kenapa utang usaha harus diuji dari luar catatan klien.
+
+## Peta siklus pengeluaran PT KSN
+
+| Aktivitas | Dokumen / data | Pengendalian kunci | Risiko jika gagal |
+|---|---|---|---|
+| Data induk pemasok | Formulir pemasok, NPWP, rekening | Dibuat dan diubah oleh fungsi terpisah dari pembelian dan pembayaran; perubahan rekening diverifikasi dengan telepon balik ke nomor resmi | Pemasok fiktif, pengalihan pembayaran |
+| Permintaan dan pesanan | Permintaan pembelian, PO | Persetujuan berjenjang; harga dari kontrak atau tender | Pembelian tidak sah, harga digelembungkan |
+| Penerimaan | Bukti penerimaan barang (BPB), timbangan, uji kadar air | Gudang mencatat kuantitas aktual tanpa melihat kuantitas di PO (*blind receiving*) | Barang tidak diterima tetapi dibayar |
+| Faktur | Faktur pemasok dan faktur pajak | **Pencocokan tiga arah** otomatis di ERP; toleransi 2% | Tagihan salah atau fiktif |
+| Pembayaran | Proposal pembayaran, transfer bank | Dua otorisasi di internet banking; pembayaran hanya ke rekening di data induk | Pembayaran ganda, pengalihan |
+| **Pembelian dari petani** | Tanda terima timbang, registrasi petani | Pembayaran nontunai ke rekening atas nama petani; harga acuan harian | Petani fiktif, bobot digelembungkan |
+
+Data 2032 (ilustrasi, Rp juta): pembelian bahan baku dan kemasan **19.400**, utang usaha 31 Desember **3.100** (setelah koreksi akrual), persediaan **4.500** setelah koreksi kehilangan.
+
+## Risiko kecurangan pengadaan
+
+Skema yang paling sering ditemukan dalam survei ACFE di sisi pengeluaran:
+- **Pemasok fiktif** (*shell company*) yang didaftarkan pegawai; tagihan dibayar untuk barang yang tidak pernah ada.
+- **Kolusi dan suap** (*kickback*): pembeli menyetujui harga di atas pasar dan menerima imbalan dari pemasok.
+- **Pembayaran ganda** yang disengaja, lalu pemasok "mengembalikan" ke rekening pribadi.
+- **Pengalihan rekening**: email palsu meminta perubahan rekening pemasok (*business email compromise*).
+- Di lapangan kopi: **petani fiktif** dan **bobot digelembungkan** oleh pembeli lapangan ([[studi-kasus-roastery-kedua]]).
+
+## Uji pengendalian
+
+| Pengendalian | Pengujian | Hasil |
+|---|---|---|
+| Persetujuan PO | Sampel atribut 60 PO ([[sampling-audit]]) | 1 penyimpangan; batas atas 7,9% melebihi 5% → **tidak diandalkan** penuh |
+| Pencocokan tiga arah otomatis | Uji konfigurasi toleransi di ERP + ITGC manajemen perubahan; analitik seluruh faktur yang dibayar tanpa BPB | Efektif; 0 faktur dibayar tanpa BPB |
+| Perubahan data induk pemasok | Ekstrak **log perubahan** seluruh tahun; uji 100% perubahan rekening bank (23 perubahan) ke bukti verifikasi telepon balik | 2 perubahan tanpa bukti verifikasi → defisiensi; rekening ternyata sah |
+| Pembayaran ke petani | Sampel 40 pembayaran: registrasi petani, tanda terima timbang, harga acuan | Efektif |
+
+Karena pengendalian persetujuan PO tidak dapat diandalkan sepenuhnya, auditor **memperluas** pengujian substantif atas pembelian dan utang.
+
+## Analitik seluruh populasi
+
+| Pengujian | Hasil |
+|---|---|
+| **Pembayaran ganda**: pemasok sama, jumlah sama, nomor faktur sama atau mirip (misalnya "INV-0815" dan "INV0815") dalam 60 hari | 2 pembayaran ganda Rp8,4 juta (kesalahan input, bukan kecurangan); sudah ditagih kembali ke pemasok |
+| Kecocokan alamat, nomor telepon, atau rekening pemasok dengan data **pegawai** | Tidak ada |
+| Pemasok baru dengan pembayaran besar di bulan pertama | 3 pemasok; diperiksa legalitas dan transaksinya; sah |
+| Harga per kg biji kopi lokal per pembeli lapangan dibandingkan harga acuan harian | Satu pembeli lapangan konsisten 4%–6% di atas acuan selama 3 bulan; dirujuk ke audit internal |
+| Faktur dengan angka bulat dan nomor berurutan dari pemasok yang sama | Tidak ada pola janggal |
+
+Temuan pembeli lapangan bukan salah saji material, tetapi indikasi kemungkinan **kolusi harga**. Auditor mengomunikasikannya kepada manajemen dan komite audit, dan mempertimbangkan dampaknya terhadap penilaian risiko kecurangan ([[fraud-dan-akuntansi-forensik]]).
+
+## Kelengkapan utang usaha
+
+Jawaban "Tebak dulu" nomor 1: konfirmasi saldo yang **tercatat** menguji **keberadaan** (apakah utang itu benar ada), padahal risiko utama utang adalah **kelengkapan**. Jika tagihan Rp500 juta tidak dicatat, ia tidak muncul di daftar, sehingga tidak akan terpilih untuk dikonfirmasi. Prosedur kelengkapan harus dimulai dari **luar** catatan klien:
+
+1. **Pencarian liabilitas tidak tercatat**: menelaah semua pembayaran Januari–Februari 2033 di atas Rp5 juta dan tagihan yang diterima setelah 31 Desember. Temuan audit 2032: tagihan listrik dan gas Desember **Rp42 juta** belum diakrualkan ([[audit-proses-bukti-dan-opini]]).
+2. **Rekonsiliasi laporan pemasok** (*vendor statement*): untuk pemasok utama, auditor mencocokkan laporan saldo dari pemasok dengan catatan PT KSN. Laporan pemasok adalah bukti eksternal, tetapi jika diterima melalui klien, auditor memastikan keasliannya (misalnya meminta langsung untuk sebagian).
+3. **Konfirmasi utang** kepada pemasok yang dipilih berdasarkan **volume transaksi**, bukan saldo, termasuk yang saldonya **nol**. Jawaban "Tebak dulu" nomor 2: pemasok kemasan dengan pembelian Rp2,1 miliar setahun tetapi saldo nol pada 31 Desember adalah kandidat utama tagihan yang belum dicatat.
+4. **Analitis akrual**: beban listrik, sewa, dan jasa per bulan; bulan Desember yang lebih rendah dari pola adalah tanda akrual yang terlewat (persis cara akrual listrik 42 ditemukan).
+
+<Recall q="Kenapa pisah batas pembelian bisa salah ke dua arah?">
+Jika barang **sudah diterima** sebelum 31 Desember tetapi tagihannya baru dicatat Januari, persediaan dan utang sama-sama terlalu kecil (atau jika barang sudah dipakai, beban terlalu kecil dan laba terlalu besar). Jika tagihan dicatat Desember padahal barang baru diterima Januari (dan kendali belum beralih), persediaan dan utang terlalu besar. Auditor mencatat nomor **BPB terakhir** saat stock opname, lalu memeriksa bahwa BPB sampai nomor itu tercatat di 2032 dan sesudahnya di 2033.
+</Recall>
+
+## Audit persediaan
+
+Persediaan menyentuh hampir semua asersi dan biasanya salah satu pos terbesar di neraca perusahaan manufaktur.
+
+### Keberadaan dan kelengkapan: observasi
+
+Ringkasan prosedur pada 31 Desember 2032 di gudang Bekasi dan delapan kedai:
+- Menelaah **instruksi penghitungan** klien (tim berpasangan, label hitung bernomor, area dibekukan, barang rusak dipisahkan).
+- **Uji hitung dua arah**: dari daftar ke lantai (keberadaan) dan dari lantai ke daftar (kelengkapan). Jawaban pertanyaan Feynman: jika auditor hanya mulai dari daftar, karung yang **ada di gudang tetapi tidak tercatat** tidak akan pernah ditemukan; memilih dari lantai menguji kelengkapan, dan memilih dari daftar menguji keberadaan.
+- Mencatat **dokumen pisah batas** (BPB dan surat jalan terakhir).
+- Mengamati kondisi barang: karung lembap, kemasan rusak, biji sangrai mendekati kedaluwarsa.
+- Kedai dipilih **tanpa pemberitahuan** sebelumnya (tiga dari delapan).
+
+Temuan: 900 kg biji Toraja **Rp75 juta** hilang karena dibuang tanpa berita acara (dikoreksi).
+
+### Barang dalam perjalanan dan di pihak ketiga
+
+| Situasi | Perlakuan | Bukti |
+|---|---|---|
+| Biji Ethiopia, **FOB Djibouti**, dimuat 20 Desember, tiba 14 Januari | **Termasuk** persediaan PT KSN 31 Desember (kendali beralih saat dimuat); utang dan PPN impor saat barang diimpor | B/L bertanggal 20 Desember, faktur pemasok, polis asuransi |
+| Biji sangrai di **gudang fulfillment marketplace** | Termasuk persediaan (PT KSN pemilik; platform hanya menyimpan) | Konfirmasi dari operator gudang; rekonsiliasi dengan catatan PT KSN |
+| Biji milik roastery lain yang dititipkan untuk disangrai (maklun) | **Tidak termasuk** | Kontrak maklun; dipisahkan saat penghitungan |
+
+Jawaban "Tebak dulu" nomor 3: **ya**, dengan FOB titik muat, kendali dan risiko beralih saat barang di atas kapal; PT KSN harus mencatat persediaan dalam perjalanan dan utang kepada pemasok.
+
+### Penilaian: harga pokok, overhead, dan varians
+
+1. **Harga pokok per unit** diuji dengan MUS: batas atas salah saji 218,9 di bawah 245 ([[sampling-audit]]).
+2. **Overhead pabrik** dialokasikan berdasarkan **kapasitas normal** (PSAK 202): auditor membandingkan kapasitas yang dipakai sebagai penyebut tarif overhead dengan jam mesin aktual dan anggaran. Jika produksi jauh di bawah normal, overhead tetap yang tidak terserap harus **dibebankan**, bukan dikapitalisasi ([[konsep-biaya-dan-hpp-manufaktur]]). Produksi 2032 mendekati normal; tidak ada masalah.
+3. **Varians biaya standar**: jika signifikan, varians dialokasikan antara harga pokok penjualan dan persediaan akhir agar persediaan mendekati biaya aktual ([[biaya-standar-dan-analisis-varians]]). Auditor menghitung ulang alokasi klien: varians tidak menguntungkan Rp360 juta, 12% berkaitan dengan produksi yang masih di persediaan akhir → **43** dikapitalisasi. Perhitungan klien sesuai.
+
+### Penilaian: nilai realisasi neto
+
+Biji kopi beras menurun mutunya setelah sekitar 12 bulan (aroma memudar, kadar air berubah); biji sangrai paling baik dalam 3 bulan. Auditor:
+- Mengekstrak **umur lot** seluruh persediaan dari ERP dan menguji akurasi tanggal penerimaan untuk sampel.
+- Membandingkan harga pokok dengan **harga jual setelah tanggal neraca** (faktur Januari–Februari 2033).
+- Menilai lot yang menua secara individual.
+
+| Lot Toraja panen 2030, 2,4 ton (Rp juta) | Klien | Auditor |
+|---|---|---|
+| Harga pokok: 2.400 kg × Rp72.000 | 172,8 | 172,8 |
+| Estimasi harga jual sebagai grade komersial | Rp61.000/kg | Rp60.000/kg (harga penjualan Februari 2033) |
+| Biaya penjualan | Rp3.000/kg | Rp3.000/kg |
+| NRV | 139,2 | 136,8 |
+| **Penurunan nilai** | **33,6** | **36,0** |
+
+Selisih 2,4 di bawah ambang jelas tidak signifikan, tidak diakumulasi. Auditor juga menguji kebijakan penurunan nilai biji sangrai lebih dari 90 hari (dicadangkan 50%) terhadap realisasi penjualan diskon historis.
+
+## Program audit per asersi
+
+| Asersi | Utang usaha dan pembelian | Persediaan |
+|---|---|---|
+| Keberadaan / keterjadian | Penelusuran pembelian ke BPB dan PO; konfirmasi | Uji hitung dari daftar ke lantai |
+| Kelengkapan | Pencarian liabilitas tidak tercatat; rekonsiliasi laporan pemasok; konfirmasi berbasis volume; analitis akrual | Uji hitung dari lantai ke daftar; persediaan di pihak ketiga dan dalam perjalanan |
+| Pisah batas | BPB sekitar tanggal neraca | Dokumen penerimaan dan pengiriman terakhir |
+| Penilaian / akurasi | Harga dan kuantitas faktur vs PO dan BPB | Harga pokok (MUS), overhead, varians, NRV |
+| Hak dan kewajiban | Kontrak pemasok | Barang titipan, konsinyasi, jaminan bank atas persediaan |
+| Penyajian | Pihak berelasi, utang valas | Kebijakan dan penurunan nilai diungkapkan; persediaan yang dijaminkan |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Auditor junior biasanya ditugaskan ke stock opname malam tahun baru; senior merancang instruksi dan menilai hasilnya.
+- Untuk gudang besar, auditor memakai **drone** dan pemindai untuk menghitung stok curah, atau data RFID sebagai pembanding.
+- **Analitik pengadaan** (pembayaran ganda, pemasok fiktif, pemisahan PO di bawah batas persetujuan) dijalankan rutin oleh audit internal maupun eksternal.
+- Penipuan perubahan rekening pemasok melalui email adalah salah satu kerugian terbesar perusahaan saat ini; verifikasi telepon balik menjadi pengendalian standar.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menguji utang hanya dengan konfirmasi saldo besar, sehingga utang tidak tercatat lolos.
+- Uji hitung satu arah saja, atau memberi tahu klien lokasi yang akan dihitung.
+- Lupa barang dalam perjalanan dengan syarat FOB titik muat, atau barang titipan pihak lain yang ikut dihitung.
+- Mengkapitalisasi overhead tetap pada kapasitas rendah, atau mengabaikan varians standar yang besar.
+- Menerima kebijakan NRV klien tanpa membandingkan dengan harga jual setelah tanggal neraca.
+- Mengabaikan log perubahan data induk pemasok.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Asersi apa yang diuji? (a) Memeriksa pembayaran Januari untuk tagihan Desember; (b) memilih karung di gudang lalu mencarinya di daftar; (c) membandingkan harga jual Februari dengan harga pokok; (d) memeriksa B/L pengiriman 28 Desember; (e) mencocokkan log perubahan rekening pemasok dengan bukti verifikasi.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Kelengkapan utang. (b) Kelengkapan persediaan. (c) Penilaian persediaan (NRV). (d) Pisah batas / hak atas persediaan dalam perjalanan. (e) Pengendalian atas keterjadian pembayaran (mencegah pembayaran ke pihak yang tidak sah).
+</Toggle>
+
+**Tingkat 2.** Pada pencarian liabilitas tidak tercatat, auditor menemukan: (a) pembayaran 10 Januari 2033 Rp36 juta untuk jasa servis mesin roasting yang dilakukan 18 Desember 2032, belum diakrualkan; (b) pembayaran 15 Januari Rp120 juta uang muka mesin pengemas yang akan dikirim Maret 2033; (c) tagihan 5 Februari Rp58 juta untuk kemasan yang diterima 29 Desember, sudah masuk hitungan persediaan tetapi belum dicatat utangnya. Tentukan dampak dan koreksi.
+
+<Toggle title="Pembahasan tingkat 2">
+- (a) Liabilitas sudah ada 31 Desember: beban pemeliharaan dan utang terlalu kecil **36**; laba terlalu besar 36. Koreksi: Beban pemeliharaan 36 / Beban akrual 36 (PPh 23 dipotong saat pembayaran).
+- (b) **Bukan** liabilitas 2032: kewajiban timbul saat 2033; tidak ada koreksi.
+- (c) Persediaan sudah dihitung, tetapi utang belum dicatat: utang terlalu kecil **58** dan, jika pencatatan persediaan memakai hasil hitung fisik dengan lawan HPP, HPP terlalu kecil 58 sehingga laba terlalu besar 58. Koreksi: Persediaan/HPP sesuai sistem pencatatan, kredit Utang usaha 58 (PPN masukan dicatat terpisah).
+
+Total salah saji (a) + (c) = 94: di atas 16, diakumulasi, dan karena sudah diketahui, diminta dikoreksi.
+</Toggle>
+
+**Tingkat 3.** Analitik menunjukkan pembeli lapangan "D" membeli biji kopi rata-rata 5% di atas harga acuan selama 3 bulan, dan 40% pembeliannya dari tiga "petani" yang semuanya memakai rekening di bank dan cabang yang sama serta nomor telepon yang mirip. Total pembelian D dari tiga petani itu Rp640 juta. Apa langkah auditor eksternal, dan bagaimana dampaknya terhadap audit?
+
+<Toggle title="Pembahasan tingkat 3">
+Ini indikasi **petani fiktif** atau rekening yang dikuasai satu orang (mungkin D sendiri), ditambah harga digelembungkan. Langkah:
+1. Komunikasikan segera kepada manajemen tingkat yang tepat (di atas D) dan komite audit (SA 240).
+2. Minta manajemen melakukan investigasi (biasanya dengan auditor internal atau spesialis forensik); auditor eksternal menilai kompetensi dan hasilnya, tidak melakukan investigasi sendiri atas nama klien kecuali ditugaskan.
+3. Prosedur auditor: kunjungi atau verifikasi independen identitas ketiga petani (NIK, lokasi kebun), periksa apakah biji yang dibayar benar diterima (BPB, timbangan, rendemen lot), dan bandingkan dengan pola pembeli lain.
+4. Dampak: estimasi kerugian (misalnya jika fiktif seluruhnya, persediaan atau HPP 2032 mengandung pembelian yang tidak pernah ada senilai sampai 640) → berpotensi **material** (di atas 330). Nilai ulang risiko kecurangan, keandalan representasi manajemen, dan pengendalian pembelian lapangan; pertimbangkan pengungkapan dan dampak pada opini. Jika melibatkan tindak pidana, manajemen mempertimbangkan pelaporan kepada aparat penegak hukum.
+</Toggle>
+
+## Benang merah
+
+Pendapatan dan pengeluaran sudah diaudit. Masih ada empat area yang setiap audit pasti sentuh: kas di bank, gaji ratusan pegawai, aset tetap seperti mesin roasting Rp1,2 miliar, dan utang bank beserta perjanjiannya. Lanjutkan ke [[audit-kas-penggajian-aset-tetap-dan-pendanaan]].

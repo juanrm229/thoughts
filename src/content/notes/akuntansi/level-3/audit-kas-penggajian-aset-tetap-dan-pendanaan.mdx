@@ -1,0 +1,227 @@
+---
+title: "Audit Kas, Penggajian, Aset Tetap & Pendanaan"
+icon: 🏦
+subject: akuntansi
+module: akt-3
+order: 25
+part: c
+summary: "Empat area yang hadir di hampir setiap audit. Kas: konfirmasi bank standar, pengujian rekonsiliasi bank dengan laporan bank pisah batas, transfer antarbank dan kiting, penghitungan kas kecil mendadak. Penggajian: pengendalian HR, analitik beban gaji, pegawai hantu, rekonsiliasi gaji dengan PPh 21 dan BPJS, bonus dan imbalan kerja. Aset tetap: penambahan, kapitalisasi vs beban, penyusutan dengan analitis, inspeksi fisik, pelepasan, dan indikator penurunan nilai. Pendanaan: konfirmasi pinjaman, uji bunga, perjanjian utang dan klasifikasi lancar menurut PSAK 201, ekuitas dan dividen, serta sewa. Semuanya dengan data audit PT Kopi Senja Nusantara 2032."
+tags: [lanjutan, audit, kas, konfirmasi bank, rekonsiliasi bank, kiting, kas kecil, penggajian, pegawai hantu, PPh 21, aset tetap, kapitalisasi, penyusutan, penurunan nilai, pinjaman bank, covenant, klasifikasi lancar, ekuitas, sewa]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1966, label: 'Formulir konfirmasi bank standar dikembangkan bersama asosiasi bank dan akuntan di AS' }
+  - { year: 2002, label: 'WorldCom: beban jaringan miliaran dolar dikapitalisasi sebagai aset tetap' }
+  - { year: 2008, label: 'Satyam: saldo kas dan deposito fiktif lebih dari 1 miliar dolar; konfirmasi bank palsu' }
+  - { year: 2019, label: 'Wirecard (terungkap 2020): kas 1,9 miliar euro di rekening escrow yang tidak pernah ada' }
+  - { year: 2024, label: 'Amandemen IAS 1 tentang liabilitas dengan kovenan berlaku (PSAK 201 di Indonesia 2024)' }
+sources:
+  - { title: 'SA 330, SA 500, SA 505, SA 540', author: 'IAPI / IAASB' }
+  - { title: 'PSAK 201 / IAS 1: Penyajian Laporan Keuangan (klasifikasi liabilitas lancar dan kovenan)', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 216, PSAK 236, PSAK 219, PSAK 116', author: 'DSAK IAI / IASB' }
+  - { title: 'Auditing and Assurance Services', author: 'Arens, Elder, Beasley, Hogan', note: 'Bab kas, penggajian, aset tetap, dan pendanaan.' }
+cards:
+  - q: Apa saja yang ditanyakan dalam konfirmasi bank standar?
+    a: 'Saldo semua rekening (termasuk yang tidak tercatat di buku klien), **pinjaman** dan fasilitas, bunga, **jaminan** dan agunan, garansi bank, L/C, kontrak derivatif, dan pejabat yang berwenang. Dikirim untuk semua bank tempat klien berhubungan, termasuk rekening bersaldo nol atau ditutup selama tahun.'
+  - q: Apa fungsi laporan bank pisah batas?
+    a: 'Laporan bank **beberapa minggu setelah** tanggal neraca yang diperoleh langsung dari bank untuk menguji pos rekonsiliasi: setoran dalam perjalanan harus masuk di awal Januari, dan cek beredar harus dicairkan dengan tanggal dan jumlah yang wajar.'
+  - q: Apa itu kiting?
+    a: 'Memanfaatkan jeda antara pencatatan transfer antarbank di buku dan di bank untuk **menghitung kas yang sama dua kali** pada tanggal neraca. Dideteksi dengan **jadwal transfer antarbank** sekitar tanggal neraca.'
+  - q: Bagaimana mendeteksi pegawai hantu?
+    a: 'Cocokkan daftar gaji dengan data HR, absensi, BPJS, NIK di bukti potong PPh 21; cari **rekening sama** untuk beberapa pegawai, pegawai tanpa potongan BPJS atau cuti, dan pembayaran setelah tanggal berhenti; sesekali hadiri pembagian gaji atau verifikasi fisik.'
+  - q: Bagaimana klasifikasi pinjaman jangka panjang jika kovenan dilanggar per tanggal neraca?
+    a: 'Menjadi **liabilitas jangka pendek** jika entitas tidak memiliki hak menunda penyelesaian minimal 12 bulan **pada tanggal pelaporan**. Keringanan (*waiver*) yang diperoleh **setelah** tanggal pelaporan tidak mengubah klasifikasi; cukup diungkapkan.'
+  - q: Apa prosedur analitis yang efisien untuk penyusutan?
+    a: 'Hitung ekspektasi per kelompok aset: (saldo awal + penambahan tertimbang waktu − pelepasan) ÷ umur manfaat, bandingkan dengan beban tercatat, selidiki selisih di atas ambang.'
+feynman: Jelaskan kepada pemilik usaha kenapa auditor masih meminta konfirmasi langsung dari bank padahal ia sudah menyerahkan rekening koran asli setiap bulan, dengan merujuk kasus seperti Wirecard.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengaudit **kas**: konfirmasi bank, rekonsiliasi, pisah batas, kiting, kas kecil.
+- Mengaudit **penggajian** dengan analitik dan mendeteksi pegawai hantu.
+- Mengaudit **aset tetap**: penambahan, kapitalisasi, penyusutan, pelepasan, penurunan nilai.
+- Mengaudit **pendanaan**: pinjaman, bunga, kovenan, ekuitas, sewa.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Saldo BCA menurut jawaban konfirmasi bank berbeda Rp38 juta dari saldo buku PT KSN. Apakah itu salah saji?
+2. Bagaimana auditor menemukan "pegawai hantu" di antara 140 pegawai tanpa menemui semuanya?
+3. PT KSN melanggar kovenan pinjaman pada 31 Desember, lalu bank memberi keringanan tertulis pada 15 Januari. Apakah pinjaman tetap disajikan jangka panjang?
+</Callout>
+
+## 📜 Asal-usul: ketika kas pun bisa palsu
+
+Kas sering dianggap pos paling "aman": uang di bank tinggal dicocokkan dengan rekening koran. Skandal-skandal besar membuktikan sebaliknya. Pada 2009, pendiri **Satyam Computer Services** di India mengaku bahwa lebih dari **1 miliar dolar** kas dan deposito di laporan keuangannya tidak pernah ada; rekening koran dan konfirmasi bank dipalsukan dan dikirim melalui jalur yang dikuasai manajemen. Pada 2020, **Wirecard** di Jerman mengakui bahwa **1,9 miliar euro** yang katanya disimpan di rekening *escrow* di Filipina tidak ada; selama bertahun-tahun auditor menerima dokumen dari pihak perantara, bukan konfirmasi langsung dari bank.
+
+Di sisi aset tetap, **WorldCom** (2002) mengkapitalisasi beban sewa jaringan sekitar **3,8 miliar dolar** sebagai aset tetap, sehingga beban berubah menjadi aset dan rugi menjadi laba. Pelajarannya untuk empat area di catatan ini: bukti harus diperoleh **langsung** dari sumber independen, dan pertanyaan "kenapa ini aset, bukan beban?" harus diajukan untuk setiap penambahan yang signifikan.
+
+## Kas
+
+### Konfirmasi bank
+
+Auditor mengirim **konfirmasi bank** kepada **semua** bank tempat PT KSN berhubungan, termasuk rekening bersaldo kecil dan yang ditutup selama tahun, melalui jalur yang dikendalikan auditor (banyak bank di Indonesia kini menyediakan konfirmasi elektronik). Isinya meliputi saldo, pinjaman, jaminan, garansi bank, L/C, dan pejabat berwenang. Konfirmasi bank sering mengungkap hal yang tidak ada di buku: rekening yang dibuka cabang tanpa sepengetahuan kantor pusat, deposito yang dijaminkan, atau garansi bank untuk tender.
+
+### Menguji rekonsiliasi bank
+
+Rekonsiliasi BCA operasional 31 Desember 2032 yang disiapkan klien (Rp juta):
+
+| | |
+|---|---|
+| Saldo menurut bank (cocok dengan jawaban konfirmasi) | 1.842 |
+| + Setoran dalam perjalanan: setoran tunai kedai 31 Desember | 96 |
+| − Cek/giro beredar: dua giro ke pemasok | (58) |
+| **Saldo menurut buku** | **1.880** |
+
+Jawaban "Tebak dulu" nomor 1: perbedaan **38** antara saldo bank dan buku **belum tentu** salah saji; perbedaan itu dijelaskan oleh **pos rekonsiliasi** (96 − 58 = 38). Yang diuji auditor adalah **kebenaran pos-pos itu**:
+- Auditor meminta **laporan bank pisah batas** (1–15 Januari 2033) langsung dari bank.
+- **Setoran dalam perjalanan 96**: harus muncul di laporan bank pada hari kerja pertama atau kedua Januari, dengan rincian yang cocok dengan slip setoran kedai. Setoran yang baru muncul seminggu kemudian adalah tanda bahaya (kas diambil lalu diganti, atau penerimaan Januari yang dicatat sebagai Desember).
+- **Giro beredar 58**: harus dicairkan di awal Januari ke penerima yang sama dengan jumlah yang sama. Giro yang ditulis Desember tetapi baru **dikirim** ke pemasok pada pertengahan Januari menunjukkan pembayaran yang dicatat lebih awal untuk "mempercantik" utang usaha (rasio lancar), sehingga auditor memeriksa tanggal penyerahan giro.
+- Auditor juga menguji **penjumlahan** rekonsiliasi dan saldo buku ke buku besar.
+
+**Bukti kas empat kolom** (*proof of cash*) dipakai jika risikonya tinggi: merekonsiliasi saldo awal, penerimaan, pengeluaran, dan saldo akhir antara bank dan buku untuk satu bulan, sehingga penerimaan atau pengeluaran yang tidak dicatat sama sekali ikut terdeteksi.
+
+### Transfer antarbank dan kiting
+
+**Kiting** memanfaatkan jeda waktu. Misalnya pada 31 Desember seseorang mentransfer Rp200 juta dari rekening A ke rekening B, mencatat penerimaan di B tahun ini, tetapi baru mencatat pengurangan di A tahun depan; kas Rp200 juta terhitung **dua kali**. Auditor menyusun **jadwal transfer antarbank** untuk 10 hari sebelum dan sesudah tanggal neraca: untuk setiap transfer, tanggal pengeluaran dan penerimaan menurut buku dan menurut bank harus berada di periode yang sama. Untuk PT KSN, empat transfer di sekitar akhir tahun semuanya tercatat konsisten.
+
+### Kas kecil dan kas kedai
+
+Auditor menghitung kas kecil kantor dan kas laci tiga kedai **secara mendadak** dan **serentak** (agar uang tidak dipindahkan dari satu tempat ke tempat lain untuk menutupi kekurangan), di hadapan penanggung jawab, dengan berita acara bertanda tangan. Kas kecil biasanya tidak material, tetapi pengendaliannya mencerminkan disiplin keseluruhan ([[pengendalian-internal-dan-kas-kecil]]).
+
+## Penggajian
+
+PT KSN memiliki **140 pegawai** (roastery 55, kedai 64, kantor 21); beban gaji dan tunjangan 2032 sekitar **Rp11.200 juta**.
+
+### Pengendalian
+
+| Pengendalian | Tujuan |
+|---|---|
+| Data induk pegawai (pegawai baru, kenaikan gaji, berhenti) diubah oleh HR, bukan oleh penggajian | Mencegah pegawai hantu dan kenaikan tidak sah |
+| Absensi elektronik (sidik jari atau wajah) terhubung ke penggajian | Gaji sesuai kehadiran |
+| Daftar gaji ditinjau dan disetujui kepala departemen dan keuangan setiap bulan; perubahan dibandingkan dengan bulan lalu | Mendeteksi anomali |
+| Pembayaran melalui transfer ke rekening atas nama pegawai | Jejak audit |
+| Rekonsiliasi gaji dengan SPT Masa PPh 21 dan iuran BPJS | Kelengkapan dan akurasi |
+
+### Analitik beban gaji
+
+| Ekspektasi beban gaji 2032 (Rp juta) | |
+|---|---|
+| Rata-rata pegawai per bulan (dari data HR, diuji ke laporan BPJS) × rata-rata gaji dan tunjangan tetap bulanan per kategori, × 12 | 9.940 |
+| THR satu bulan gaji (diuji ke kebijakan dan Permenaker) | 820 |
+| Bonus kinerja (diuji ke perhitungan dan persetujuan direksi) | 450 |
+| **Ekspektasi** | **11.210** |
+| **Tercatat** | **11.200** |
+
+Selisih 10 (0,1%) jauh di bawah ambang. Auditor juga merekonsiliasi total bruto gaji dengan **bukti potong PPh 21** dan SPT Masa ([[pph-21-dan-penggajian]]), serta dengan dasar iuran **BPJS**.
+
+### Pegawai hantu dan pembayaran tidak sah
+
+Jawaban "Tebak dulu" nomor 2: auditor tidak perlu menemui 140 orang. Dengan analitik seluruh populasi:
+
+| Uji | Hasil PT KSN 2032 |
+|---|---|
+| Rekening bank yang sama untuk lebih dari satu pegawai | Tidak ada |
+| Pegawai di daftar gaji tanpa iuran BPJS atau tanpa NIK di bukti potong | Tidak ada |
+| Pegawai tanpa absensi, cuti, atau lembur sepanjang tahun | 2 orang; ternyata manajer yang dikecualikan dari absensi menurut kebijakan |
+| **Pembayaran setelah tanggal berhenti** (data HR) | **1 orang**: barista kedai yang mengundurkan diri Oktober masih dibayar November–Desember, total **Rp9,6 juta**; kepala gerai lupa memproses formulir berhenti ke HR |
+| Kenaikan gaji di atas 15% tanpa memo persetujuan | Tidak ada |
+
+Pembayaran Rp9,6 juta tidak material dan sudah ditagih kembali, tetapi merupakan **defisiensi pengendalian**: proses pemberhentian di gerai tidak terhubung ke HR. Auditor juga memastikan rekening penerima memang rekening barista tersebut (bukan rekening orang lain), untuk menyingkirkan kemungkinan kecurangan.
+
+**Imbalan kerja jangka panjang** (pesangon dan pensiun menurut UU Cipta Kerja) dihitung aktuaris. Auditor menilai **kompetensi dan objektivitas aktuaris**, menguji **data pegawai** yang diberikan kepada aktuaris (data yang salah menghasilkan liabilitas yang salah), dan menilai kewajaran asumsi tingkat diskonto, kenaikan gaji, dan tingkat pengunduran diri ([[imbalan-kerja]]).
+
+## Aset tetap
+
+### Penambahan
+
+Penambahan aset tetap 2032 (Rp juta):
+
+| Penambahan | Nilai | Pendekatan |
+|---|---|---|
+| Mesin roasting impor (1 Juli) | 1.200 | Item kunci: periksa kontrak, invoice, dokumen impor, biaya yang dikapitalisasi, berita acara instalasi dan uji coba; inspeksi fisik dan nomor seri ([[aset-tetap-dan-biaya-perolehan]]) |
+| Sedan direktur (Desember) | 728 | Item kunci: faktur dealer, BPKB atas nama PT KSN, PPN yang tidak dapat dikreditkan ikut dikapitalisasi ([[ppn-dan-faktur-pajak]]); pertimbangkan pengungkapan pihak berelasi jika ada pemakaian pribadi |
+| Mesin pengemas (Oktober) | 600 | Item kunci |
+| Renovasi dua kedai | 340 | Sampel atas komponen di atas Rp10 juta; kontrak, berita acara serah terima, foto |
+| Lain-lain (peralatan kedai, komputer) | 212 | Sampel; plus uji kapitalisasi minimum sesuai kebijakan |
+
+**Kapitalisasi vs beban.** Auditor menelaah akun **beban pemeliharaan dan perbaikan** untuk pengeluaran besar yang mungkin seharusnya dikapitalisasi (misalnya *overhaul* besar yang memperpanjang umur), dan sebaliknya menelaah penambahan untuk pos yang seharusnya beban (pelatihan operator, biaya peresmian, perbaikan rutin). Inilah pertanyaan WorldCom. Untuk PT KSN, *overhaul* drum mesin lama Rp85 juta dibebankan; auditor menilai bahwa pekerjaan itu memulihkan, bukan meningkatkan, kapasitas dan tidak memperpanjang umur secara signifikan, sehingga pembebanan dapat diterima.
+
+### Penyusutan dengan analitis
+
+| Ekspektasi penyusutan mesin 2032 (Rp juta) | |
+|---|---|
+| Saldo awal mesin yang masih disusutkan 6.800 ÷ umur 10 tahun | 680 |
+| Mesin roasting 1.200 ÷ 10 × 6/12 | 60 |
+| Mesin pengemas 600 ÷ 8 × 3/12 | 18,75 |
+| Dikurangi mesin lama yang dijual April: 400 ÷ 10 × 9/12 | (30) |
+| **Ekspektasi** | **728,75** |
+| **Tercatat** | **731** |
+
+Selisih 2,25 dapat diterima. Auditor juga menilai apakah **umur manfaat** masih wajar (misalnya banyak aset yang sudah habis disusutkan tetapi masih dipakai menandakan umur terlalu pendek, [[penyusutan-revaluasi-dan-penghentian]]).
+
+### Pelepasan dan penurunan nilai
+
+- **Pelepasan**: mesin roasting lama dijual April 2032; auditor memeriksa perjanjian jual beli, penerimaan kas, penghentian pengakuan biaya dan akumulasi penyusutan, dan menghitung ulang laba pelepasan. Auditor juga mencari aset yang **sudah tidak ada** tetapi masih tercatat, dengan mencocokkan register aset dengan inspeksi fisik untuk sampel.
+- **Indikator penurunan nilai**: satu kedai di pusat perbelanjaan merugi dua tahun berturut-turut karena pengunjung turun. Itu indikator, sehingga PT KSN harus menguji kedai itu sebagai **unit penghasil kas** ([[penurunan-nilai-aset]]). Auditor menguji proyeksi arus kas terhadap kinerja aktual dan rencana manajemen, tingkat diskonto, dan analisis sensitivitas.
+
+## Pendanaan
+
+### Pinjaman bank dan kovenan
+
+PT KSN memiliki **kredit investasi** untuk mesin dan renovasi, saldo 31 Desember 2032 **Rp2.400 juta**, bunga 9% per tahun, angsuran pokok Rp600 juta per tahun. Kovenan: **DSCR minimal 1,25** dan **rasio utang terhadap ekuitas maksimal 2,5**.
+
+Prosedur:
+- **Konfirmasi** saldo, bunga, jadwal, jaminan (mesin dan tanah Bekasi), dan status kovenan langsung ke bank (bagian dari konfirmasi bank).
+- **Uji bunga**: rata-rata saldo × 9% dibandingkan dengan beban bunga tercatat; bunga yang terkait aset dalam konstruksi dikapitalisasi ([[aset-tetap-dan-biaya-perolehan]]).
+- **Hitung ulang kovenan** dengan definisi di perjanjian kredit (bukan definisi umum): misalnya DSCR = EBITDA ÷ (bunga + angsuran pokok) = (6.500 + 216 + 1.150) ÷ (216 + 600) = 7.866 ÷ 816 = **9,6**, jauh di atas 1,25.
+- **Klasifikasi**: angsuran yang jatuh tempo dalam 12 bulan (600) disajikan sebagai **liabilitas jangka pendek**, sisanya jangka panjang.
+
+Jawaban "Tebak dulu" nomor 3: jika kovenan **dilanggar pada tanggal pelaporan** dan bank berhak menagih seketika, seluruh pinjaman disajikan **jangka pendek**, karena PT KSN tidak memiliki hak menunda penyelesaian minimal 12 bulan **pada tanggal itu**. Keringanan yang diperoleh 15 Januari tidak mengubah klasifikasi; ia diungkapkan sebagai peristiwa setelah periode pelaporan yang **tidak memerlukan penyesuaian**. Hanya keringanan yang diperoleh **sebelum atau pada** tanggal pelaporan dan memberi masa tenggang minimal 12 bulan yang mempertahankan klasifikasi jangka panjang. Amandemen PSAK 201 juga mewajibkan pengungkapan kovenan yang harus dipenuhi dalam 12 bulan ke depan dan risiko pelanggarannya. Klasifikasi ini dapat memicu keraguan atas **kelangsungan usaha** ([[penyelesaian-audit-dan-laporan-auditor]]).
+
+### Ekuitas, dividen, dan sewa
+
+- **Ekuitas**: cocokkan modal saham dengan akta dan daftar pemegang saham (AHU), periksa notulen RUPS untuk dividen dan penggunaan laba, pastikan dividen dicatat saat **diumumkan** RUPS dan PPh atas dividen dipotong ([[ekuitas]]).
+- **Sewa** kedai: uji daftar kontrak sewa (kelengkapan: bandingkan dengan pembayaran sewa di buku besar dan daftar gerai), perhitungan aset hak guna dan liabilitas sewa, suku bunga pinjaman inkremental, dan modifikasi sewa ([[sewa]]).
+- **Pihak berelasi**: pinjaman dari atau kepada pemegang saham dan direksi diidentifikasi dari konfirmasi, notulen, dan mutasi bank; diungkapkan menurut PSAK 224.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Auditor junior biasanya memegang kas, aset tetap, dan pendanaan pada audit pertamanya; konfirmasi bank elektronik mempersingkat proses yang dulu bisa memakan berminggu-minggu.
+- Setelah Wirecard, regulator dan KAP di seluruh dunia memperketat aturan: konfirmasi harus langsung dari bank, dan saldo di pihak perantara (*escrow*, *trustee*) memerlukan prosedur tambahan.
+- Analitik penggajian seluruh populasi menjadi praktik standar, termasuk di audit internal perusahaan dengan banyak gerai.
+- Pelanggaran kovenan menjelang akhir tahun sering memicu negosiasi intensif dengan bank sebelum 31 Desember, karena keringanan setelahnya terlambat untuk klasifikasi.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menerima konfirmasi atau rekening koran yang melewati tangan klien.
+- Tidak mengirim konfirmasi ke bank bersaldo nol atau rekening yang ditutup.
+- Memeriksa pos rekonsiliasi tanpa laporan bank pisah batas.
+- Hanya menguji daftar gaji yang disediakan penggajian tanpa mencocokkannya dengan data HR dan BPJS.
+- Menguji penambahan aset tetap tetapi lupa menelaah beban perbaikan, atau sebaliknya.
+- Menghitung kovenan dengan definisi umum, bukan definisi dalam perjanjian kredit; menganggap keringanan setelah tanggal neraca menyelamatkan klasifikasi jangka panjang.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Pasangkan prosedur dengan tujuannya: (a) jadwal transfer antarbank; (b) laporan bank pisah batas; (c) mencocokkan daftar gaji dengan data BPJS; (d) menelaah beban perbaikan; (e) menghitung ulang kovenan; (f) inspeksi fisik penambahan mesin.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Mendeteksi kiting (keberadaan kas). (b) Menguji pos rekonsiliasi bank. (c) Mendeteksi pegawai hantu (keterjadian beban gaji). (d) Kelengkapan aset tetap / keterjadian beban (kapitalisasi yang terlewat atau beban yang dikapitalisasi). (e) Penyajian dan klasifikasi pinjaman. (f) Keberadaan aset tetap.
+</Toggle>
+
+**Tingkat 2.** Rekonsiliasi rekening Mandiri penggajian per 31 Desember 2032 menunjukkan: saldo bank Rp210 juta, cek beredar Rp35 juta, saldo buku Rp175 juta. Laporan bank pisah batas menunjukkan cek beredar itu terdiri dari satu cek Rp35 juta ke "Koperasi Karyawan", dicairkan 28 Januari 2033 dan **ditulis bertanggal** 31 Desember tetapi nomor ceknya lebih besar dari cek-cek yang ditulis pada pertengahan Januari. Apa yang mungkin terjadi?
+
+<Toggle title="Pembahasan tingkat 2">
+Nomor cek yang lebih besar dari cek pertengahan Januari menunjukkan cek itu **sebenarnya ditulis pada akhir Januari** dan diberi tanggal mundur. Kemungkinannya: pembayaran Januari sengaja dicatat sebagai pengeluaran Desember untuk menurunkan saldo kas (misalnya menutupi kekurangan kas), atau utang kepada koperasi dicatat lebih awal. Bisa juga kesalahan administrasi. Auditor menyelidiki: periksa register cek, otorisasi, dokumen pendukung pembayaran ke koperasi, dan tanya pihak yang menandatangani. Jika pengeluaran itu tidak terjadi pada 2032, saldo buku seharusnya 210 dan ada salah saji (pengeluaran atau utang yang tercatat lebih awal); jika ada indikasi kesengajaan, perlakukan sebagai risiko kecurangan.
+</Toggle>
+
+**Tingkat 3.** Pada 31 Desember 2033, DSCR PT KSN turun menjadi 1,15 (kovenan 1,25) karena biaya roastery Medan. Bank memberi keringanan tertulis pada 20 Desember 2033 yang berlaku sampai 31 Maret 2034 saja. Saldo pinjaman Rp3.600 juta, angsuran tahun 2034 Rp900 juta. Tentukan klasifikasi, pengungkapan, dan pertimbangan auditor.
+
+<Toggle title="Pembahasan tingkat 3">
+- Keringanan diperoleh **sebelum** tanggal pelaporan, tetapi hanya sampai 31 Maret 2034, **kurang dari 12 bulan**. Setelah itu bank dapat menagih jika kovenan tidak dipenuhi. PT KSN tidak memiliki hak menunda penyelesaian minimal 12 bulan, sehingga **seluruh Rp3.600 juta disajikan jangka pendek**.
+- Pengungkapan: kovenan, pelanggaran, keringanan dan batas waktunya, rencana manajemen (negosiasi ulang, tambahan modal), dan dampaknya terhadap likuiditas.
+- Auditor: reklasifikasi ini dapat membuat liabilitas lancar melebihi aset lancar. Auditor mengevaluasi **kelangsungan usaha**: arus kas proyeksi, dukungan pemegang saham, kemungkinan bank memperpanjang keringanan (korespondensi dengan bank). Jika ada ketidakpastian material yang diungkapkan memadai, laporan auditor memuat bagian **"Ketidakpastian Material terkait Kelangsungan Usaha"**; jika tidak diungkapkan memadai, opini dimodifikasi.
+</Toggle>
+
+## Benang merah
+
+Hampir semua prosedur di catatan ini mengandalkan data dari sistem: daftar gaji dari HRIS, register aset dari ERP, transfer dari internet banking. Jika sistemnya bisa diubah tanpa jejak, data yang diuji pun tidak dapat dipercaya. Lanjutkan ke [[audit-ti-dan-analitik-data]].
