@@ -1,0 +1,221 @@
+---
+title: "Studi Kasus: Ekspansi Grup KSN dan Investor Baru"
+icon: 🏁
+subject: akuntansi
+module: akt-4
+order: 16
+part: d
+summary: "Proyek penutup Level 4 berbasis masalah. Januari 2036: PT KSN kini grup dengan entitas anak di Bali dan Singapura, asosiasi, ventura bersama, dan operasi bersama, sedang membangun roastery Makassar, dan menerima tawaran investor modal ventura sebagai langkah menuju penawaran umum. Kamu berperan sebagai manajer keuangan grup dan menyelesaikan tujuh tugas: konsolidasi 2035 dengan KNP dan earn-out, OCI dari penjabaran dan lindung nilai, klasifikasi dan valuasi tawaran investor, pendanaan dan covenant, penyajian PSAK 118 dan MPM, kesiapan penawaran umum termasuk pihak berelasi dan keberlanjutan, serta dilema etika atas ukuran kinerja."
+tags: [mahir, studi kasus, problem based learning, konsolidasi, KNP, earn-out, OCI, selisih kurs penjabaran, lindung nilai, modal ventura, valuasi, struktur modal, covenant, PSAK 118, MPM, IPO, pihak berelasi, keberlanjutan, etika]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 2034, label: 'Simulasi: PT KSN mengakuisisi 80% RBL dan mendirikan KSN Global' }
+  - { year: 2035, label: 'Simulasi: kepemilikan RBL menjadi 90%; pembangunan roastery Makassar dimulai' }
+  - { year: 2036, label: 'Simulasi: tawaran investor modal ventura dan persiapan penawaran umum' }
+sources:
+  - { title: 'Seluruh catatan Level 4 bagian A sampai D', author: 'Catatan ini' }
+  - { title: 'Problem-Based Learning: An Approach to Medical Education', author: 'Howard Barrows & Robyn Tamblyn', year: 1980, note: 'Dasar metode pembelajaran berbasis masalah.' }
+cards:
+  - q: Ke mana pengukuran ulang imbalan kontinjensi (earn-out) yang diklasifikasikan sebagai liabilitas dicatat setelah periode pengukuran?
+    a: 'Ke **laba rugi** (kategori operasi menurut PSAK 118), **bukan** ke goodwill.'
+  - q: Apakah penyesuaian dasar cadangan lindung nilai ke persediaan melewati OCI?
+    a: '**Tidak**. Jumlahnya dipindahkan langsung dari cadangan ekuitas ke biaya persediaan; bukan reklasifikasi melalui OCI.'
+  - q: Bagaimana biaya penerbitan saham baru dicatat?
+    a: 'Sebagai **pengurang ekuitas** (setelah efek pajak jika ada), bukan beban di laba rugi, untuk biaya inkremental yang langsung terkait penerbitan.'
+  - q: Kenapa transaksi pihak berelasi menjadi perhatian utama sebelum penawaran umum?
+    a: 'Investor publik perlu yakin transaksi dengan pemilik, direksi, dan keluarganya **wajar** dan diungkapkan; regulator pasar modal mengatur transaksi afiliasi dan benturan kepentingan.'
+feynman: Ceritakan kepada calon investor dalam lima menit bagaimana PT KSN tumbuh dari satu roastery menjadi grup, dan bagaimana setiap angka penting di laporan keuangan grup (goodwill, KNP, OCI, EBITDA disesuaikan) dihasilkan.
+---
+
+<Callout icon="🎯" color="blue" title="Tujuan studi kasus">
+Memakai **seluruh** Level 4 dalam satu rangkaian keputusan: akuntansi grup, valuta asing dan lindung nilai, instrumen keuangan, valuasi, pendanaan, pelaporan mutakhir, dan etika. Kerjakan setiap tugas sendiri dulu, baru buka pembahasannya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Earn-out RBL ternyata akan dibayar lebih besar dari perkiraan, sehingga liabilitasnya naik Rp330 juta. Apakah goodwill bertambah?
+2. Investor menyetor Rp20 miliar untuk saham baru. Apakah PT KSN mencatat keuntungan?
+3. Sewa ruko kantor pusat dari istri direktur utama sudah berjalan sejak 2030. Apakah ini masalah untuk penawaran umum?
+</Callout>
+
+## Latar: rapat direksi Januari 2036
+
+Dua tahun setelah akuisisi RBL, grup PT KSN terdiri dari:
+
+```text
+                           PT Kopi Senja Nusantara (induk)
+     ┌──────────────┬──────────────┼───────────────┬────────────────┬───────────────┐
+  RBL 90%      KSN Global 100%   PT Gula Aren   PT Kopi Gayo     Wet mill Toraja
+ (anak, Bali)  (anak, Singapura)  Nusantara 30%  Bersama 50%      50% dengan
+  KNP 10%       mata uang SGD    (asosiasi)     (ventura bersama) CV Toraja Sapan
+                                                                  (operasi bersama)
+```
+
+Roastery Makassar sedang dibangun (investasi Rp5 miliar, beroperasi 2036). Sebuah dana modal ventura menawarkan **Rp20 miliar untuk 20% saham baru** dalam bentuk saham preferen Seri A, dengan rencana penawaran umum sekitar 2038–2039. Direktur utama memintamu, sebagai manajer keuangan grup, menyiapkan analisis untuk rapat direksi dan komisaris.
+
+## Lembar data
+
+| Data | Nilai |
+|---|---|
+| Kepemilikan RBL | 80% sejak 1 Jan 2034; +10% pada 1 Jan 2035 seharga Rp1.000 juta → 90% |
+| KNP RBL 1 Jan 2035 setelah pembelian | Rp814,08 juta ([[konsolidasi-laporan-keuangan]]) |
+| Laba RBL 2035 / dividen RBL 2035 | Rp1.500 juta / Rp500 juta |
+| Realisasi penyesuaian nilai wajar 2035 | Bangunan 20, merek 100, hubungan pelanggan 120; pajak 22% |
+| Laba belum direalisasi hulu (RBL ke kedai PT KSN) akhir 2035 | Rp60 juta sebelum pajak |
+| Earn-out RBL | Nilai wajar akhir 2034 Rp600 juta; akhir 2035 Rp930 juta (EBITDA RBL 2035 Rp2.700 juta); dibayar Rp1.000 juta pada 2036 ([[kombinasi-bisnis]]) |
+| KSN Global 2035 | Selisih kurs penjabaran 2035 −Rp57,6 juta ([[penjabaran-laporan-keuangan-entitas-asing]]) |
+| Futures kopi | Cadangan lindung nilai 31 Des 2034 Rp350 juta; 2035: −170 di OCI, lalu Rp180 juta ke persediaan ([[derivatif-dan-akuntansi-lindung-nilai]]) |
+| Forward valas ekspor | Cadangan 31 Des 2034 −Rp60 juta; 2035: kerugian tambahan Rp21 juta lalu −Rp81 juta direklasifikasi ke pendapatan |
+| Valuasi PT KSN (ekuitas, pra-investasi) | Rentang Rp95–105 miliar ([[valuasi-perusahaan]]) |
+| Syarat awal Seri A | Dividen kumulatif 6% wajib jika ada laba; hak jual kembali plus 8% per tahun jika belum IPO pada 2041; konversi tetap-untuk-tetap |
+| Biaya hukum dan penasihat penerbitan saham | Rp300 juta |
+| Pihak berelasi | Sewa ruko dari Ny. R (pasangan direktur utama) Rp360 juta per tahun; jasa pengiriman PT Logistik Senja Ekspres (dikendalikan komisaris utama) Rp480 juta per tahun ([[pengungkapan-pihak-berelasi-segmen-dan-interim]]) |
+
+## Tugas 1: KNP dan earn-out dalam konsolidasi 2035
+
+Hitung (a) laba RBL yang disesuaikan dan bagian KNP 2035; (b) saldo KNP akhir 2035; (c) perlakuan kenaikan earn-out Rp330 juta.
+
+<Toggle title="Pembahasan tugas 1">
+**(a) Laba KNP 2035**
+
+| Rp juta | |
+|---|---|
+| Laba RBL | 1.500,0 |
+| Realisasi nilai wajar setelah pajak: 240 × 78% | (187,2) |
+| Laba hulu belum direalisasi setelah pajak: 60 × 78% | (46,8) |
+| Laba RBL disesuaikan | 1.266,0 |
+| **KNP 10%** | **126,6** |
+
+Laba hulu dialokasikan proporsional karena laba itu milik RBL; ini berbeda dengan laba hilir 2034 yang seluruhnya dibebankan ke induk (pembalikannya pada 2035 juga seluruhnya ke induk).
+
+**(b) Saldo KNP akhir 2035** = 814,08 + 126,6 − 10% × 500 = **890,68**.
+
+**(c) Earn-out**: liabilitas imbalan kontinjensi diukur ulang pada nilai wajar; karena perubahan terjadi **setelah periode pengukuran** dan disebabkan peristiwa setelah tanggal akuisisi (kinerja RBL lebih baik), kerugian **330 diakui di laba rugi** (kategori operasi menurut PSAK 118), **bukan** menambah goodwill. Pada 2036, pembayaran 1.000 menimbulkan rugi tambahan 70. Jawaban "Tebak dulu" nomor 1: **tidak**; goodwill tetap 3.515,2 (diuji penurunan nilai setiap tahun).
+</Toggle>
+
+## Tugas 2: penghasilan komprehensif lain 2035
+
+Susun pos OCI konsolidasian 2035 dari penjabaran KSN Global dan dua lindung nilai, dan jelaskan saldo cadangan lindung nilai akhir 2035.
+
+<Toggle title="Pembahasan tugas 2">
+| OCI 2035 (Rp juta) | Dapat direklasifikasi? | Jumlah |
+|---|---|---|
+| Selisih kurs penjabaran KSN Global | Ya | (57,6) |
+| Lindung nilai arus kas futures kopi: perubahan nilai efektif | Ya (tetapi diselesaikan dengan penyesuaian dasar) | (170,0) |
+| Lindung nilai arus kas forward valas: perubahan nilai efektif | Ya | (21,0) |
+| Forward valas: reklasifikasi ke pendapatan | | 81,0 |
+| **Jumlah OCI sebelum pajak** | | **(167,6)** |
+
+**Cadangan lindung nilai**:
+- Futures: 350 − 170 = 180, lalu **180 dipindahkan langsung ke persediaan** (penyesuaian dasar), tidak melalui OCI → saldo 0.
+- Forward: −60 − 21 + 81 = 0.
+
+Jadi cadangan lindung nilai akhir 2035 = **0**, dan penyesuaian dasar 180 muncul di laporan perubahan ekuitas sebagai pemindahan, bukan di OCI. Selisih kurs penjabaran kumulatif: 111,4 − 57,6 = **53,8**. Efek pajak tangguhan atas pos OCI (jika ada) disajikan terpisah per pos sesuai standar.
+</Toggle>
+
+## Tugas 3: tawaran investor
+
+(a) Bagaimana Seri A dengan syarat awal diklasifikasikan? (b) Berapa nilai pra-investasi yang tersirat dari tawaran, dan bagaimana posisi negosiasi PT KSN? (c) Usulkan syarat alternatif dan hitung kepemilikan investor. (d) Bagaimana mencatat setoran dan biaya penerbitan?
+
+<Toggle title="Pembahasan tugas 3">
+**(a) Klasifikasi.** Hak jual kembali yang bergantung pada IPO (di luar kendali PT KSN) dan dividen wajib jika ada laba menciptakan **kewajiban kontraktual**: komponen **liabilitas** dominan; opsi konversi tetap-untuk-tetap menjadi komponen ekuitas (instrumen majemuk) ([[instrumen-keuangan-lanjutan]]). Rasio utang grup akan melonjak dan berpotensi melanggar covenant bank.
+
+**(b) Valuasi.** Rp20 miliar untuk 20% saham baru → pasca-investasi Rp100 miliar, **pra-investasi Rp80 miliar**, sekitar 16–24% di bawah rentang valuasi Rp95–105 miliar.
+
+**(c) Usulan.** Hapus hak jual kembali (diganti hak *tag-along* dan *drag-along* saat penjualan), dividen preferen **diskresioner**, konversi tetap-untuk-tetap, dan kursi komisaris untuk investor. Dengan pra-investasi Rp95 miliar: kepemilikan investor = 20 ÷ (95 + 20) = **17,4%**; pendiri tetap 82,6%. Instrumen menjadi **ekuitas**, rasio utang tetap sehat, dan investor mendapat perlindungan tata kelola sebagai ganti hak jual kembali.
+
+**(d) Pencatatan** (jika ekuitas):
+
+<Jurnal date="Mar 2036" title="Penerbitan saham preferen Seri A (Rp juta)" rows={[['Kas', 20000, 0], ['Modal saham preferen Seri A', 0, 20000], ['Tambahan modal disetor (biaya penerbitan)', 300, 0], ['Kas', 0, 300]]} note="Setoran modal bukan penghasilan; biaya inkremental penerbitan mengurangi ekuitas. Pembagian antara modal ditempatkan dan agio mengikuti nilai nominal di akta." />
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Setoran modal adalah transaksi dengan pemilik yang menambah ekuitas, bukan penghasilan.
+</Toggle>
+
+## Tugas 4: pendanaan, covenant, dan kebijakan dividen
+
+Model kasus dasar menunjukkan revolver Rp4,2–4,3 miliar di akhir 2035–2036, plafon rekening koran Rp3 miliar, dan skenario harga kopi yang menaikkan kebutuhan hingga Rp7,9 miliar ([[perencanaan-dan-model-keuangan]]). Bank mensyaratkan utang neto ÷ EBITDA ≤ 3× dan DSCR ≥ 1,25×. Rekomendasikan struktur pendanaan 2036–2037 dan kebijakan dividen, dengan mempertimbangkan rencana akuisisi jaringan kafe Surabaya senilai Rp15 miliar.
+
+<Toggle title="Pembahasan tugas 4">
+- **Masalah**: kebutuhan musiman dan investasi bercampur di satu revolver yang terlalu kecil; akuisisi Surabaya dengan 100% utang membuat DSCR sekitar 1,30× ([[analisis-laporan-keuangan]]), terlalu tipis dalam skenario harga kopi.
+- **Struktur yang disarankan**:
+  - Pinjaman investasi berjangka Rp5 miliar, tenor 7 tahun, untuk Makassar (mencocokkan umur aset).
+  - Rekening koran dinaikkan ke Rp5 miliar khusus kebutuhan musiman ([[manajemen-modal-kerja]]).
+  - Setoran Seri A Rp20 miliar untuk akuisisi Surabaya dan cadangan, sehingga utang neto ÷ EBITDA tetap sekitar 1× dan WACC berada di zona datar kurva ([[biaya-modal-dan-struktur-modal]]).
+  - Program lindung nilai harga kopi untuk 50–70% kebutuhan musim berikutnya.
+- **Dividen**: turunkan rasio pembayaran ke sekitar 30% selama 2036–2037 (masa investasi), naikkan kembali setelah 2038 ketika arus kas bebas besar; perjanjian investor biasanya juga membatasi dividen sebelum IPO.
+- **Uji**: kerjakan ulang model dengan struktur baru dan pastikan seluruh covenant terpenuhi dalam skenario harga kopi, termasuk puncak musiman bulanan.
+</Toggle>
+
+## Tugas 5: PSAK 118 dan MPM untuk materi investor
+
+Direktur utama ingin memakai "EBITDA disesuaikan" dan "laba inti" di materi investor. Definisikan keduanya, tentukan pos penyesuaian 2035 yang wajar, dan jelaskan pengungkapan yang wajib.
+
+<Toggle title="Pembahasan tugas 5">
+- **EBITDA disesuaikan** = laba usaha + penyusutan dan amortisasi + biaya akuisisi + realisasi nilai wajar persediaan dari akuisisi ± pengukuran ulang earn-out (330 pada 2035).
+- **Laba inti** = laba tahun berjalan yang diatribusikan ke pemilik induk − bagian laba asosiasi tidak berulang (jika ada) ± pengukuran ulang earn-out setelah pajak dan KNP ± amortisasi takberwujud dari akuisisi setelah pajak.
+- Keduanya **MPM** karena merupakan subtotal penghasilan dan beban yang dipakai dalam komunikasi publik dan bukan subtotal yang ditentukan PSAK 118.
+- Pengungkapan dalam satu catatan: definisi, alasan manajemen, pernyataan bahwa ukuran ini belum tentu sebanding dengan entitas lain, **rekonsiliasi** ke laba usaha dan laba tahun berjalan, **efek pajak** dan **efek KNP** setiap penyesuaian, serta perubahan definisi ([[pelaporan-kinerja-psak-118]]).
+- Kehati-hatian: jangan memakai label "tidak berulang" untuk biaya yang akan terus muncul selama strategi akuisisi berjalan; tunjukkan juga angka tanpa penyesuaian dengan penekanan setara.
+</Toggle>
+
+## Tugas 6: kesiapan penawaran umum
+
+Susun daftar kesenjangan utama yang harus ditutup PT KSN sebelum penawaran umum sekitar 2038–2039, mencakup pelaporan keuangan, tata kelola, pihak berelasi, pajak, dan keberlanjutan.
+
+<Toggle title="Pembahasan tugas 6">
+| Area | Kesenjangan | Tindakan |
+|---|---|---|
+| **Laporan keuangan** | Perlu laporan keuangan konsolidasian yang diaudit KAP terdaftar di OJK untuk beberapa periode, tepat waktu | Tunjuk KAP terdaftar, percepat tutup buku konsolidasi, perkuat tim pelaporan ([[penyelesaian-audit-dan-laporan-auditor]]) |
+| **Kebijakan akuntansi** | Pertimbangan signifikan (pengendalian de facto, klasifikasi Seri A, MPM, uji penurunan nilai goodwill) perlu memo kebijakan | Memo kebijakan untuk setiap area dan reviu komite audit |
+| **Pengendalian internal** | Konsolidasi dan rekonsiliasi antarperusahaan masih manual; akses ERP | Perkuat pengendalian atas pelaporan keuangan, otomasi rekonsiliasi ([[audit-ti-dan-analitik-data]]) |
+| **Tata kelola** | Belum ada komisaris independen, komite audit, unit audit internal, sekretaris perusahaan | Bentuk sesuai ketentuan pasar modal; piagam komite |
+| **Pihak berelasi** | Sewa ruko dari Ny. R dan jasa pengiriman dari perusahaan komisaris utama | Uji kewajaran harga (penilai independen), perjanjian tertulis, kebijakan persetujuan transaksi afiliasi, pengungkapan lengkap; pertimbangkan membeli ruko atau tender ulang jasa logistik |
+| **Pajak** | Dokumentasi harga transfer dengan KSN Global dan RBL; potensi sengketa | Perbarui local file dan master file; selesaikan risiko pajak yang diketahui ([[transfer-pricing-dan-pajak-internasional]], [[pemeriksaan-keberatan-dan-sengketa-pajak]]) |
+| **Keberlanjutan** | Laporan keberlanjutan perlu memenuhi kewajiban bagi emiten dan selaras PSPK | Inventarisasi emisi, data ketertelusuran, asurans terbatas ([[pelaporan-keberlanjutan]]) |
+| **Hukum dan korporasi** | Perjanjian pemegang saham dengan investor Seri A dan pemegang saham minoritas RBL | Penyelarasan hak saat IPO (konversi Seri A, hak minoritas RBL) |
+
+Jawaban "Tebak dulu" nomor 3: **bukan masalah selama wajar dan transparan**, tetapi harus ditangani serius. Investor publik akan menilai apakah harga sewa sesuai pasar, apakah ada benturan kepentingan, dan bagaimana transaksi semacam ini disetujui ke depan. Transaksi afiliasi dan benturan kepentingan emiten diatur ketentuan pasar modal, termasuk kewajiban keterbukaan dan, untuk nilai tertentu, penilaian independen.
+</Toggle>
+
+## Tugas 7: dilema etika
+
+Menjelang rapat dengan investor, direktur keuangan memintamu: (i) menyajikan kerugian earn-out 330 dan biaya restrukturisasi kedai Rp150 juta sebagai "pos luar biasa" di bawah laba usaha agar margin usaha terlihat stabil; dan (ii) menunda pengakuan penurunan nilai persediaan biji kopi Rp200 juta yang rusak karena kelembapan gudang Medan sampai setelah perjanjian investasi ditandatangani. Apa yang kamu lakukan?
+
+<Toggle title="Pembahasan tugas 7">
+- **(i)** PSAK 118 tidak mengenal "pos luar biasa"; kerugian earn-out dan biaya restrukturisasi berada di kategori **operasi** dan tidak boleh dipindahkan di bawah laba usaha. Yang sah: menyajikannya di laba usaha, lalu jika manajemen ingin menunjukkan pandangannya, memakai **MPM** dengan rekonsiliasi dan pengungkapan lengkap.
+- **(ii)** Persediaan rusak harus diturunkan ke **NRV** pada periode terjadinya ([[persediaan-nrv-dan-estimasi]]). Menunda pengakuan untuk memengaruhi keputusan investor adalah **salah saji yang disengaja**, berpotensi kecurangan pelaporan keuangan dan pelanggaran dalam perjanjian investasi (representasi dan jaminan), dengan risiko hukum bagi perusahaan dan individu ([[fraud-dan-akuntansi-forensik]]).
+- **Langkah**: jelaskan standar dan risikonya kepada direktur keuangan secara tertulis; tawarkan alternatif penyajian yang sah (MPM, penjelasan naratif tentang penyebab dan langkah perbaikan gudang); jika tekanan berlanjut, eskalasi ke komite audit atau dewan komisaris sesuai kebijakan pelaporan pelanggaran. Prinsip integritas, objektivitas, dan perilaku profesional mengharuskan akuntan tidak terkait dengan informasi yang menyesatkan ([[etika-profesi-akuntan]]).
+- Catatan praktis: investor yang menemukan masalah ini saat uji tuntas akan kehilangan kepercayaan jauh lebih besar daripada dampak Rp200 juta itu sendiri.
+</Toggle>
+
+## Peta tugas ke catatan Level 4
+
+| Tugas | Catatan yang dipakai |
+|---|---|
+| 1. KNP dan earn-out | [[kombinasi-bisnis]], [[konsolidasi-laporan-keuangan]], [[entitas-asosiasi-dan-ventura-bersama]] |
+| 2. OCI | [[transaksi-valuta-asing]], [[penjabaran-laporan-keuangan-entitas-asing]], [[derivatif-dan-akuntansi-lindung-nilai]] |
+| 3. Tawaran investor | [[instrumen-keuangan-lanjutan]], [[valuasi-perusahaan]] |
+| 4. Pendanaan | [[analisis-laporan-keuangan]], [[nilai-waktu-uang-dan-penganggaran-modal]], [[biaya-modal-dan-struktur-modal]], [[manajemen-modal-kerja]], [[perencanaan-dan-model-keuangan]] |
+| 5. PSAK 118 dan MPM | [[pelaporan-kinerja-psak-118]] |
+| 6. Kesiapan penawaran umum | [[pelaporan-keberlanjutan]] dan catatan audit, pajak, serta pihak berelasi di Level 2–3 |
+| 7. Etika | [[etika-profesi-akuntan]], [[fraud-dan-akuntansi-forensik]] |
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Proses penggalangan dana dan persiapan penawaran umum melibatkan **tim keuangan perusahaan, KAP, konsultan hukum, penjamin emisi, dan penilai** selama berbulan-bulan; laporan keuangan dan uji tuntas menjadi pusatnya.
+- Manajer keuangan grup mengoordinasikan konsolidasi, treasury, pajak, dan pelaporan kepada investor sekaligus; kemampuan menjelaskan angka secara jujur dan konsisten adalah aset terpenting.
+- Banyak perusahaan keluarga di Indonesia menghadapi tantangan yang sama: merapikan transaksi pihak berelasi, membangun tata kelola, dan memisahkan kepentingan pribadi dari perusahaan sebelum masuk pasar modal.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum dalam proyek seperti ini">
+- Mencatat perubahan earn-out ke goodwill setelah periode pengukuran.
+- Memasukkan penyesuaian dasar lindung nilai ke OCI.
+- Menerima syarat investor tanpa menganalisis dampaknya pada klasifikasi dan covenant.
+- Membiayai kebutuhan musiman, investasi, dan akuisisi dengan satu fasilitas pendek.
+- Memakai MPM untuk menyembunyikan biaya yang berulang.
+- Mengabaikan transaksi pihak berelasi dan tata kelola sampai mendekati penawaran umum.
+- Menunda pengakuan kerugian demi momen transaksi.
+</Callout>
+
+## Benang merah
+
+Selamat, Level 4 selesai. Kamu kini dapat menyusun laporan grup lintas negara, menangani instrumen keuangan dan lindung nilai, membaca dan menilai perusahaan, mengambil keputusan pendanaan, serta mengikuti standar pelaporan terbaru. Perjalanan PT KSN menyentuh banyak dunia lain: koperasi petani, pemerintah daerah yang memungut pajak, lembaga zakat yang menerima donasi, dan bank syariah yang menawarkan pembiayaan. Level berikutnya membahas akuntansi di sektor-sektor itu dan teori di balik semua standar.

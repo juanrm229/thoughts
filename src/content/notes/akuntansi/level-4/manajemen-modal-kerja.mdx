@@ -1,0 +1,243 @@
+---
+title: "Manajemen Modal Kerja & Kas"
+icon: 🔄
+subject: akuntansi
+module: akt-4
+order: 11
+part: c
+summary: "Perusahaan yang untung bisa bangkrut karena kehabisan kas. Catatan ini membahas siklus konversi kas dan berapa kas yang terikat di dalamnya, overtrading dan kasus W.T. Grant, manajemen kas (saldo kas target, anggaran kas bulanan musiman, pengumpulan kas grup), manajemen piutang (kebijakan kredit, biaya diskon tunai, analisis perubahan termin, umur piutang, asuransi kredit, anjak piutang), manajemen persediaan (EOQ, stok pengaman, titik pesan ulang, analisis ABC, musim panen kopi), manajemen utang usaha (diskon tunai, memperpanjang termin, pembayaran petani, pembiayaan pemasok), serta pembiayaan modal kerja (kebijakan konservatif, moderat, agresif; kredit modal kerja dan rekening koran). Kasusnya: PT KSN 2034–2035 setelah akuisisi RBL."
+tags: [mahir, manajemen keuangan, modal kerja, siklus konversi kas, manajemen kas, anggaran kas, cash pooling, kebijakan kredit, diskon tunai, piutang, EOQ, stok pengaman, titik pesan ulang, analisis ABC, utang usaha, pembiayaan pemasok, kredit modal kerja, rekening koran, overtrading, W.T. Grant]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1913, label: 'Ford Harris menerbitkan model kuantitas pesanan ekonomis (EOQ)' }
+  - { year: 1952, label: 'William Baumol menerapkan logika EOQ pada saldo kas' }
+  - { year: 1966, label: 'Miller dan Orr: model saldo kas dengan batas atas dan bawah' }
+  - { year: 1975, label: 'W.T. Grant bangkrut walau bertahun-tahun melaporkan laba' }
+  - { year: 1980, label: 'Largay dan Stickney menunjukkan arus kas operasi W.T. Grant negatif bertahun-tahun' }
+sources:
+  - { title: 'Principles of Corporate Finance', author: 'Brealey, Myers, Allen', note: 'Bab manajemen modal kerja.' }
+  - { title: 'Cash Flow Analysis and the Bankruptcy of W.T. Grant', author: 'James A. Largay III, Clyde P. Stickney', year: 1980, note: 'Financial Analysts Journal.' }
+  - { title: 'How Many Parts to Make at Once', author: 'Ford W. Harris', year: 1913 }
+  - { title: 'Short-Term Financial Management', author: 'Maness, Zietlow' }
+cards:
+  - q: Berapa kas yang terikat dalam siklus konversi kas?
+    a: 'Kira-kira **CCC × biaya (atau penjualan) per hari**. Mengurangi satu hari CCC melepaskan kas sebesar penjualan atau HPP harian terkait.'
+  - q: Berapa biaya tidak mengambil diskon 2/10 n/30?
+    a: 'Sekitar **37% per tahun** (sederhana: 2/98 × 365/20) atau **44,6%** efektif. Jauh di atas bunga bank, sehingga diskon hampir selalu layak diambil.'
+  - q: Apa rumus EOQ?
+    a: 'EOQ = √(2 × D × S ÷ H), dengan D permintaan tahunan, S biaya per pesanan, H biaya simpan per unit per tahun.'
+  - q: Apa itu overtrading?
+    a: 'Pertumbuhan penjualan yang lebih cepat daripada kemampuan pendanaan modal kerja: piutang dan persediaan tumbuh, kas habis, walaupun laba akuntansi naik.'
+  - q: Apa prinsip pencocokan (matching) dalam pembiayaan modal kerja?
+    a: 'Aset **permanen** (termasuk modal kerja permanen) dibiayai dana **jangka panjang**; kebutuhan **musiman** dibiayai dana **jangka pendek** seperti rekening koran.'
+feynman: Jelaskan kepada pemilik kedai kenapa memberi pelanggan hotel termin 60 hari bisa terasa seperti "meminjamkan uang tanpa bunga", dan kapan itu tetap layak.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung kas yang terikat dalam **siklus konversi kas** dan dampak perbaikannya.
+- Menyusun **anggaran kas musiman** dan menentukan fasilitas kredit.
+- Menganalisis **kebijakan kredit** dan **diskon tunai**.
+- Menerapkan **EOQ, stok pengaman, dan titik pesan ulang**.
+- Memilih **kebijakan pembiayaan** modal kerja.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Laba PT KSN naik terus, tetapi kas turun. Mungkinkah perusahaan ini kesulitan membayar gaji?
+2. Pemasok kemasan menawarkan diskon 2% jika dibayar dalam 10 hari, atau penuh dalam 30 hari. PT KSN punya rekening koran berbunga 11%. Ambil diskon?
+3. Apakah sebaiknya PT KSN membayar petani Gayo selambat mungkin untuk menghemat kas?
+</Callout>
+
+## 📜 Asal-usul: perusahaan yang untung sampai bangkrut
+
+**W.T. Grant** adalah salah satu jaringan toko serba ada terbesar di AS, dengan lebih dari seribu gerai. Pada awal 1970-an perusahaan ini agresif membuka toko baru dan memberi kredit konsumen yang longgar. Laporan laba ruginya menunjukkan **laba** setiap tahun sampai 1973, dan sahamnya diperdagangkan dengan kelipatan laba yang tinggi. Tetapi piutang dan persediaan membengkak jauh lebih cepat dari penjualan, sehingga **arus kas operasinya negatif** hampir setiap tahun sejak akhir 1960-an; kekurangan kas ditutup dengan utang jangka pendek. Pada 1975 Grant bangkrut, salah satu kebangkrutan ritel terbesar saat itu. Analisis **Largay dan Stickney** (1980) menunjukkan bahwa tanda bahaya terlihat jelas di arus kas bertahun-tahun sebelumnya, sementara analis yang hanya melihat laba terkejut. Kasus ini menjadi alasan utama standar mewajibkan **laporan arus kas** ([[laporan-arus-kas]]).
+
+Alat-alat kuantitatif modal kerja lebih tua lagi: **Ford Harris** merumuskan **EOQ** pada 1913 untuk pabrik, **Baumol** (1952) menerapkan logikanya pada saldo kas, dan **Miller-Orr** (1966) membuat model kas dengan batas atas dan bawah.
+
+## Siklus konversi kas PT KSN
+
+```text
+Beli biji kopi ──── persediaan 62,5 hari ────► Jual ──── piutang 43,6 hari ────► Kas masuk
+     │                                                                              ▲
+     └── utang usaha 44,8 hari ──► Bayar pemasok                                    │
+                                   └──────────── siklus konversi kas 61,3 hari ─────┘
+```
+
+Dengan data 2034 ([[analisis-laporan-keuangan]]): penjualan per hari 72.000 ÷ 365 = **197,3**; HPP per hari 43.200 ÷ 365 = **118,4** (Rp juta). Modal kerja operasi neto (piutang + persediaan − utang usaha) = 8.600 + 7.400 − 5.300 = **10.700**.
+
+**Target perbaikan 2035**
+
+| Komponen | 2034 | Target | Perubahan hari | Kas dilepas (Rp juta) |
+|---|---|---|---|---|
+| Hari piutang | 43,6 | 38,0 | −5,6 × 197,3 | 1.105 |
+| Hari persediaan | 62,5 | 50,0 | −12,5 × 118,4 | 1.479 |
+| Hari utang | 44,8 | 45,0 | (dipertahankan) | 0 |
+| **Jumlah** | | | | **≈ 2.584** |
+
+Kas Rp2,6 miliar setara dengan hampir seperempat pinjaman bank PT KSN. Pada bunga 9,5%, penghematannya sekitar Rp245 juta per tahun, ditambah risiko persediaan usang dan piutang macet yang lebih kecil.
+
+Jawaban "Tebak dulu" nomor 1: **mungkin sekali**. Laba diakui saat penjualan, tetapi kas baru masuk setelah piutang ditagih; sementara itu biji kopi, gaji, dan pajak harus dibayar. Perusahaan yang tumbuh cepat membutuhkan modal kerja tambahan setiap tahun; jika tidak didanai, ia mengalami **overtrading**. Jika pertumbuhan pendapatan PT KSN 20% per tahun dan modal kerja sekitar 15% dari pendapatan, setiap tahun diperlukan tambahan modal kerja sekitar 3% dari pendapatan, atau lebih dari Rp2 miliar.
+
+## Manajemen kas
+
+**Motif memegang kas**: transaksi, berjaga-jaga, dan spekulasi. Kas yang terlalu banyak menganggur menurunkan ROIC; terlalu sedikit berisiko gagal bayar.
+
+PT KSN menetapkan **saldo kas minimum Rp2.000 juta** (sekitar dua minggu pengeluaran operasi) dan menyusun **anggaran kas bulanan** karena pembelian kopi bersifat musiman: panen raya Gayo umumnya akhir tahun hingga awal tahun, ketika koperasi meminta pembayaran tunai.
+
+**Anggaran kas Oktober 2034–Maret 2035 (Rp juta)**
+
+| | Okt | Nov | Des | Jan | Feb | Mar |
+|---|---|---|---|---|---|---|
+| Kas awal | 6.000 | 6.150 | 5.000 | 4.300 | 2.000 | 2.000 |
+| Penerimaan dari pelanggan | 6.000 | 6.100 | 7.350 | 5.800 | 5.700 | 6.200 |
+| Pembelian biji kopi | (2.800) | (4.200) | (4.800) | (4.500) | (3.600) | (2.000) |
+| Gaji dan operasional (Maret termasuk THR) | (2.400) | (2.400) | (2.400) | (2.400) | (2.400) | (3.400) |
+| Pajak dan lain-lain | (500) | (500) | (700) | (500) | (500) | (500) |
+| Angsuran dan bunga bank | (150) | (150) | (150) | (1.700) | (150) | (150) |
+| **Arus kas bersih** | **150** | **(1.150)** | **(700)** | **(3.300)** | **(950)** | **150** |
+| Kas sebelum pembiayaan | 6.150 | 5.000 | 4.300 | 1.000 | 1.050 | 2.150 |
+| Penarikan (pelunasan) rekening koran | | | | 1.000 | 950 | (150) |
+| **Kas akhir** | **6.150** | **5.000** | **4.300** | **2.000** | **2.000** | **2.000** |
+| Saldo rekening koran | 0 | 0 | 0 | 1.000 | 1.950 | 1.800 |
+
+Kebutuhan puncak sekitar **Rp2 miliar** pada Februari. PT KSN mengajukan fasilitas **rekening koran Rp3 miliar** untuk memberi ruang bagi ketidakpastian (bunga sederhana diabaikan dalam tabel). Anggaran kas ini memakai teknik yang sama dengan penganggaran di Level 3 ([[penganggaran]]), tetapi dengan fokus pada waktu arus kas.
+
+**Pengumpulan kas grup** (*cash pooling*). Dengan RBL dan KSN Global, saldo kas tersebar di beberapa entitas: satu entitas bisa menarik rekening koran berbunga 11% sementara yang lain menyimpan kas di giro berbunga 1%. Pengumpulan kas **fisik** memindahkan saldo setiap hari ke rekening induk; pengumpulan **nosional** menghitung bunga atas saldo neto tanpa memindahkan dana. Keduanya menimbulkan pinjaman antarperusahaan yang harus berbunga wajar dan didokumentasikan ([[transfer-pricing-dan-pajak-internasional]]), dan RBL yang memiliki KNP 20% memerlukan persetujuan pemegang saham minoritas atas kebijakan ini.
+
+## Manajemen piutang
+
+**Kebijakan kredit** menetapkan siapa yang mendapat kredit (penilaian 5C pelanggan), berapa batasnya, berapa lama termin, dan bagaimana penagihannya.
+
+### Analisis perubahan termin
+
+Grup hotel Arunika, pelanggan B2B besar dengan pembelian Rp4.000 juta per tahun pada termin 30 hari, menawarkan menambah pembelian **Rp3.000 juta** per tahun jika termin diperpanjang menjadi **60 hari**. Margin kontribusi 32%; biaya modal 12%; perkiraan tambahan kerugian kredit 1% dari penjualan tambahan; tambahan biaya administrasi Rp20 juta.
+
+| Rp juta per tahun | |
+|---|---|
+| Tambahan margin kontribusi: 32% × 3.000 | 960 |
+| Tambahan investasi piutang: penjualan baru 3.000 × 60/365 = 493; penjualan lama 4.000 × (60 − 30)/365 = 329; jumlah 822 | |
+| Biaya modal atas tambahan piutang: 12% × 822 | (99) |
+| Tambahan kerugian kredit: 1% × 3.000 | (30) |
+| Tambahan biaya administrasi | (20) |
+| **Manfaat neto** | **811** |
+
+Layak diterima. Analisis yang lebih tepat menghitung investasi piutang atas penjualan **baru** pada **biaya variabel** (68%), karena hanya itu kas yang dikeluarkan PT KSN; hasilnya makin menguntungkan. Pertanyaan kualitatif: apakah pelanggan lain akan meminta termin yang sama, dan apakah konsentrasi risiko pada satu grup hotel dapat diterima?
+
+Jawaban Feynman: memberi termin 60 hari memang seperti meminjamkan uang senilai dua bulan pembelian tanpa bunga, karena PT KSN sudah membayar biji, kemasan, dan gaji tetapi baru menerima kas dua bulan kemudian. Itu tetap layak jika keuntungan dari penjualan tambahan lebih besar daripada biaya "pinjaman" itu (biaya modal atas piutang) ditambah risiko tidak dibayar.
+
+### Pemantauan dan pengamanan
+
+- **Umur piutang** dan matriks provisi kerugian kredit ([[piutang-dan-kerugian-kredit]]); DSO dihitung bulanan per saluran (B2B, ekspor, marketplace).
+- **Diskon tunai** kepada pelanggan (misalnya 1/10 n/30) mempercepat kas tetapi mahal; hitung biaya efektifnya seperti di bagian utang usaha.
+- **Asuransi kredit** atau **letter of credit** untuk pembeli ekspor baru.
+- **Anjak piutang**: mempercepat kas, tetapi perhatikan regres dan klasifikasinya ([[instrumen-keuangan-lanjutan]]).
+
+## Manajemen persediaan
+
+### EOQ untuk kemasan
+
+Kemasan kantong valve PT KSN: permintaan tahunan D = **400.000** kantong; biaya per pesanan S = **Rp1,5 juta** (administrasi, pengiriman, pemeriksaan mutu); biaya simpan H = **Rp600** per kantong per tahun (gudang, modal, risiko rusak).
+
+- **EOQ** = √(2 × 400.000 × 1.500.000 ÷ 600) = √2.000.000.000 = **44.721 kantong**.
+- Frekuensi pesanan: 400.000 ÷ 44.721 ≈ **8,9 kali** per tahun.
+- Biaya simpan = 44.721 ÷ 2 × 600 ≈ Rp13,4 juta; biaya pesan ≈ 8,94 × 1,5 ≈ Rp13,4 juta. Pada EOQ keduanya **sama**, dan total biaya minimum sekitar Rp26,8 juta.
+
+### Stok pengaman dan titik pesan ulang
+
+Pemakaian rata-rata 400.000 ÷ 300 hari kerja ≈ **1.333** kantong per hari, simpangan baku harian **300**, waktu tunggu **14 hari**, tingkat layanan 95% (z = 1,65).
+
+- **Stok pengaman** = z × σ × √L = 1,65 × 300 × √14 ≈ **1.852** kantong.
+- **Titik pesan ulang** = pemakaian selama waktu tunggu + stok pengaman = 1.333 × 14 + 1.852 ≈ **20.519** kantong.
+
+### Biji kopi hijau: tidak cocok dengan EOQ
+
+Biji hijau dibeli **musiman** saat panen dan disimpan berbulan-bulan (biji hijau yang disimpan baik dapat bertahan sekitar setahun). Keputusannya adalah **berapa banyak** stok musiman yang dibeli dengan harga apa, bukan seberapa sering memesan. Pertimbangan: kebutuhan produksi hingga panen berikutnya, kapasitas gudang yang terkontrol kelembapannya, risiko harga (dilindungi futures, [[derivatif-dan-akuntansi-lindung-nilai]]), risiko mutu, dan pendanaan dengan rekening koran. Karena itu DIO PT KSN wajar lebih tinggi dari distributor biasa, dan target 50 hari harus realistis terhadap pola panen.
+
+**Analisis ABC**: kelompok A (sekitar 20% jenis barang yang menyerap sekitar 80% nilai, misalnya biji single origin premium) dipantau ketat dengan hitung fisik sering; kelompok C (barang kecil seperti sedotan dan gula sachet) dikendalikan sederhana. Lihat juga JIT dan lean di [[manajemen-persediaan-jit-dan-lean]].
+
+## Manajemen utang usaha
+
+**Diskon tunai pemasok.** Syarat 2/10 n/30 berarti PT KSN "meminjam" 98% dari tagihan selama 20 hari tambahan dengan "bunga" 2%:
+
+- Biaya sederhana tahunan = 2/98 × 365/20 = **37,2%**.
+- Biaya efektif = (1 + 2/98)^(365/20) − 1 = **44,6%**.
+
+Jawaban "Tebak dulu" nomor 2: **ambil diskon**, bahkan jika harus menarik rekening koran berbunga 11%, karena biaya tidak mengambil diskon jauh lebih tinggi.
+
+**Memperpanjang termin.** Membayar lebih lambat menurunkan CCC, tetapi ada batasnya: denda, hilangnya diskon, reputasi, dan prioritas pasokan saat barang langka.
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Petani dan koperasi kecil sangat bergantung pada kas saat panen; menunda pembayaran memindahkan beban pendanaan ke pihak yang paling lemah dan paling mahal biaya dananya, merusak hubungan pasokan jangka panjang, dan bertentangan dengan komitmen keberlanjutan PT KSN ([[pelaporan-keberlanjutan]]). Pendekatan yang lebih baik: membayar petani tepat waktu, bahkan memberi uang muka panen, dan membiayainya dengan fasilitas bank PT KSN yang lebih murah, atau memfasilitasi **pembiayaan rantai pasok** melalui bank yang menilai risiko PT KSN sebagai pembeli.
+
+**Pembiayaan pemasok** (*reverse factoring*): pemasok menerima kas lebih awal dari bank, PT KSN membayar bank pada tanggal jatuh tempo. Menguntungkan semua pihak jika dirancang wajar, tetapi harus diungkapkan dan dinilai apakah utang usaha berubah menjadi pinjaman ([[instrumen-keuangan-lanjutan]]).
+
+## Pembiayaan modal kerja
+
+```text
+Kebutuhan dana
+   ▲        ╱╲        ╱╲        ╱╲          ← kebutuhan musiman (panen kopi)
+   │   ────╱──╲──────╱──╲──────╱──╲────
+   │  ╱                                     ← modal kerja permanen (tumbuh)
+   │ ╱
+   │──────────────────────────────────────  ← aset tetap
+   └──────────────────────────────────────► waktu
+```
+
+| Kebijakan | Cara | Risiko dan biaya |
+|---|---|---|
+| **Konservatif** | Dana jangka panjang membiayai aset tetap, modal kerja permanen, dan sebagian kebutuhan musiman | Aman, tetapi kas menganggur di luar musim dan biaya lebih tinggi |
+| **Moderat (pencocokan)** | Jangka panjang untuk aset tetap dan modal kerja permanen; jangka pendek untuk musiman | Seimbang; pilihan PT KSN |
+| **Agresif** | Sebagian modal kerja permanen dibiayai jangka pendek | Murah saat suku bunga rendah, tetapi berisiko jika bank tidak memperpanjang fasilitas |
+
+**Fasilitas bank untuk modal kerja** di Indonesia antara lain **kredit modal kerja** dengan skema **rekening koran** (penarikan dan pelunasan fleksibel sampai plafon, bunga atas saldo terpakai), pinjaman tetap berjangka pendek (*demand loan*), *trust receipt* untuk impor, dan fasilitas pembiayaan ekspor. Bank biasanya menetapkan plafon berdasarkan kebutuhan modal kerja dari proyeksi, mensyaratkan jaminan piutang dan persediaan, serta covenant rasio lancar.
+
+<Recall q="Kenapa kebutuhan musiman sebaiknya dibiayai dana jangka pendek, bukan pinjaman 5 tahun?">
+Karena kebutuhan itu hanya ada beberapa bulan. Jika dibiayai pinjaman jangka panjang, kas berlebih menganggur di luar musim sementara bunga tetap dibayar penuh. Rekening koran hanya dibebani bunga atas saldo yang dipakai, sehingga biaya mengikuti kebutuhan. Sebaliknya, membiayai modal kerja permanen dengan dana jangka pendek berisiko karena kebutuhan itu tidak pernah hilang, sedangkan fasilitas jangka pendek bisa tidak diperpanjang saat bank memperketat kredit.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Treasury** dan **credit control** adalah fungsi tersendiri di perusahaan menengah-besar: memantau posisi kas harian, prakiraan kas 13 minggu, batas kredit pelanggan, dan penagihan.
+- Program peningkatan modal kerja sering menjadi proyek konsultan dengan target CCC dan pelepasan kas yang terukur.
+- Di sektor pertanian Indonesia, pembiayaan rantai pasok dan uang muka panen memengaruhi loyalitas petani dan mutu pasokan.
+- Bank meminta **proyeksi arus kas** dan perhitungan kebutuhan modal kerja saat mengajukan atau memperpanjang kredit modal kerja.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menilai kesehatan perusahaan dari laba tanpa melihat arus kas dan modal kerja.
+- Memakai rasio tahunan untuk bisnis musiman tanpa melihat pola bulanan.
+- Memperpanjang termin pelanggan tanpa analisis biaya dan risiko.
+- Tidak mengambil diskon pemasok yang biayanya jauh di atas bunga bank.
+- Menekan pemasok kecil dengan termin panjang demi angka CCC.
+- Membiayai modal kerja permanen dengan fasilitas jangka pendek tanpa rencana cadangan.
+- Membiarkan kas grup tersebar tanpa pengumpulan kas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Hitung biaya efektif tahunan dari: (a) 1/10 n/30; (b) 2/10 n/60; (c) 3/15 n/45. Mana yang paling layak diambil jika bunga bank 11%?
+
+<Toggle title="Pembahasan tingkat 1">
+(a) 1/99 × 365/20 = 18,4% sederhana; efektif (1 + 1/99)^18,25 − 1 = **20,1%**. (b) 2/98 × 365/50 = 14,9%; efektif (1 + 2/98)^7,3 − 1 = **15,9%**. (c) 3/97 × 365/30 = 37,6%; efektif (1 + 3/97)^12,17 − 1 = **44,9%**. Semuanya di atas 11%, sehingga semua diskon layak diambil; (c) paling mahal jika dilewatkan.
+</Toggle>
+
+**Tingkat 2.** Volume penjualan PT KSN direncanakan naik 25% pada 2035 dengan CCC tetap 61,3 hari. Perkirakan tambahan modal kerja operasi neto yang perlu didanai, dan bandingkan dengan arus kas bebas 2034 sebesar 2.960.
+
+<Toggle title="Pembahasan tingkat 2">
+- Modal kerja operasi neto 2034 = 10.700 (sekitar 14,9% dari pendapatan).
+- Jika proporsional, 2035 = 10.700 × 1,25 = 13.375; **tambahan sekitar 2.675**.
+- Hampir menyamai seluruh arus kas bebas 2034. Tanpa perbaikan CCC, pertumbuhan 25% akan menyerap hampir semua kas bebas, sehingga dividen dan investasi baru perlu dibiayai utang. Program perbaikan CCC (melepas sekitar 2.584) kira-kira dapat mendanai pertumbuhan itu sendiri.
+</Toggle>
+
+**Tingkat 3.** Direktur penjualan ingin memberi semua pelanggan B2B termin 60 hari (dari rata-rata 40 hari) untuk mengejar pertumbuhan, dengan perkiraan tambahan penjualan 8%. Penjualan B2B 2034 sekitar Rp40 miliar, margin kontribusi 32%, biaya modal 12%, tambahan kerugian kredit 0,8% dari seluruh penjualan B2B. Analisis kelayakannya dan dampaknya terhadap anggaran kas musiman.
+
+<Toggle title="Pembahasan tingkat 3">
+- Tambahan margin kontribusi: 32% × 8% × 40.000 = **1.024**.
+- Piutang baru: 43.200 × 60/365 = 7.101; lama: 40.000 × 40/365 = 4.384; tambahan **2.717**; biaya modal 12% = **326** (lebih rendah jika memakai biaya variabel).
+- Tambahan kerugian kredit: 0,8% × 43.200 = **346**.
+- Manfaat neto ≈ 1.024 − 326 − 346 = **352**: positif tetapi tipis dan sangat sensitif terhadap asumsi pertumbuhan dan kerugian kredit.
+- **Kas**: tambahan piutang 2.717 harus didanai di awal, tepat ketika pembelian panen memuncak; anggaran kas Januari–Februari akan membutuhkan rekening koran sekitar 4,7 miliar, melebihi plafon 3 miliar.
+- Rekomendasi: termin diferensiasi hanya untuk pelanggan dengan peringkat kredit baik dan komitmen volume, uji coba terbatas, atau gabungkan dengan diskon tunai untuk pembayaran cepat.
+</Toggle>
+
+## Benang merah
+
+Penganggaran modal, biaya modal, dan modal kerja adalah bagian-bagian; direksi butuh gambaran utuh lima tahun ke depan: berapa pendapatan, laba, kebutuhan dana, dan utang PT KSN jika rencana ekspansi dijalankan. Lanjutkan ke [[perencanaan-dan-model-keuangan]].

@@ -1,0 +1,207 @@
+---
+title: "Pelaporan Kinerja Baru: PSAK 118 / IFRS 18"
+icon: 🆕
+subject: akuntansi
+module: akt-4
+order: 14
+part: d
+summary: "Selama puluhan tahun setiap perusahaan mendefinisikan sendiri laba usahanya, sehingga investor sulit membandingkan. IFRS 18, diadopsi di Indonesia sebagai PSAK 118 dan berlaku untuk periode yang dimulai 1 Januari 2027, menggantikan PSAK 201 (IAS 1). Catatan ini membahas latar belakang, lima kategori laba rugi (operasi, investasi, pendanaan, pajak penghasilan, operasi dihentikan), subtotal wajib laba usaha serta laba sebelum pendanaan dan pajak, perlakuan khusus untuk entitas dengan aktivitas bisnis utama tertentu, ukuran kinerja yang ditetapkan manajemen (MPM) dan rekonsiliasinya, prinsip agregasi dan disagregasi termasuk pengungkapan beban menurut sifat, perubahan terkait laporan arus kas, serta transisi. Kasusnya: menyajikan ulang laporan laba rugi dan arus kas PT KSN 2034 dalam format PSAK 118 dan menyusun catatan MPM untuk EBITDA disesuaikan."
+tags: [mahir, pelaporan keuangan, PSAK 118, IFRS 18, PSAK 201, IAS 1, laba usaha, kategori operasi, kategori investasi, kategori pendanaan, MPM, ukuran kinerja yang ditetapkan manajemen, EBITDA disesuaikan, agregasi, disagregasi, beban menurut sifat, laporan arus kas, transisi]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1997, label: 'IAS 1 versi revisi besar menetapkan struktur laporan keuangan' }
+  - { year: 2015, label: 'ESMA menerbitkan pedoman ukuran kinerja alternatif (APM) di Eropa' }
+  - { year: 2016, label: 'IASB memulai proyek Primary Financial Statements' }
+  - { year: 2019, label: 'Draf eksposur General Presentation and Disclosures' }
+  - { year: 2024, label: 'IFRS 18 diterbitkan (April); DSAK IAI mengadopsinya sebagai PSAK 118' }
+  - { year: 2027, label: 'PSAK 118 / IFRS 18 berlaku untuk periode yang dimulai 1 Januari 2027' }
+sources:
+  - { title: 'IFRS 18: Presentation and Disclosure in Financial Statements', author: 'IASB', year: 2024 }
+  - { title: 'IFRS 18 Basis for Conclusions dan Effects Analysis', author: 'IASB', year: 2024 }
+  - { title: 'PSAK 118: Penyajian dan Pengungkapan dalam Laporan Keuangan', author: 'DSAK IAI' }
+  - { title: 'ESMA Guidelines on Alternative Performance Measures', author: 'European Securities and Markets Authority', year: 2015 }
+cards:
+  - q: Apa lima kategori laba rugi menurut PSAK 118?
+    a: '**Operasi**, **investasi**, **pendanaan**, **pajak penghasilan**, dan **operasi dihentikan**.'
+  - q: Apa dua subtotal baru yang wajib?
+    a: '**Laba usaha** (*operating profit*) dan **laba sebelum pendanaan dan pajak penghasilan**, selain laba atau rugi.'
+  - q: Di kategori mana bagian laba entitas asosiasi yang dicatat dengan metode ekuitas?
+    a: 'Kategori **investasi**, sehingga berada **di luar** laba usaha.'
+  - q: Apa itu MPM?
+    a: 'Subtotal penghasilan dan beban yang dipakai entitas dalam **komunikasi publik di luar laporan keuangan** untuk menyampaikan pandangan manajemen tentang kinerja, dan **tidak** termasuk subtotal yang ditentukan PSAK. Wajib diungkapkan dalam satu catatan dengan **rekonsiliasi**, efek pajak, dan efek KNP.'
+  - q: Apa yang wajib diungkapkan jika beban disajikan menurut fungsi?
+    a: 'Jumlah tertentu **menurut sifat** dalam catatan, antara lain penyusutan, amortisasi, imbalan kerja, rugi penurunan nilai, dan penurunan nilai persediaan, beserta pos fungsi yang memuatnya.'
+feynman: Jelaskan kepada investor kenapa "laba usaha" dua perusahaan kopi kini lebih dapat dibandingkan setelah PSAK 118, padahal angkanya dihitung dari transaksi yang sama.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan **kenapa** IFRS 18 / PSAK 118 diterbitkan.
+- Mengklasifikasikan penghasilan dan beban ke **lima kategori**.
+- Menyusun laporan laba rugi dengan **subtotal wajib**.
+- Menyusun catatan **MPM** dengan rekonsiliasi yang benar.
+- Menerapkan prinsip **agregasi dan disagregasi** serta perubahan laporan arus kas.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Bolehkah PT KSN memasukkan bagian laba asosiasi PT Gula Aren Nusantara ke laba usaha, dengan alasan GAN adalah pemasok strategis?
+2. PT KSN menyebut "EBITDA disesuaikan" di presentasi investor. Apakah angka itu kini harus muncul di laporan keuangan?
+3. Apakah PSAK 118 mengubah laba bersih PT KSN?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+IFRS 18 diterbitkan IASB pada April 2024 dan berlaku untuk periode pelaporan tahunan yang dimulai pada atau setelah **1 Januari 2027**, dengan penerapan retrospektif. Di Indonesia, DSAK IAI mengadopsinya sebagai **PSAK 118**. Rincian berikut adalah ringkasan untuk belajar; untuk penerapan, rujuk teks standar resmi dan panduan penerapan terbaru. Dalam simulasi, PT KSN yang tahun bukunya di dekade 2030-an sudah menerapkan PSAK 118; catatan ini menunjukkan format lengkapnya dan perbedaannya dari PSAK 201.
+</Callout>
+
+## 📜 Asal-usul: seribu definisi laba usaha
+
+**IAS 1** hanya mewajibkan sedikit pos di laporan laba rugi dan **tidak mendefinisikan laba usaha**. Akibatnya, dua perusahaan di industri yang sama bisa melaporkan "laba usaha" dengan isi berbeda: satu memasukkan bagian laba asosiasi, yang lain tidak; satu memasukkan selisih kurs, yang lain di bawahnya. Di luar laporan keuangan, perusahaan ramai memakai **ukuran kinerja alternatif** (EBITDA disesuaikan, laba inti, laba sebelum pos khusus) dengan definisi masing-masing, sering kali lebih tinggi dari angka standar. Regulator pasar modal seperti **ESMA** di Eropa (2015) menerbitkan pedoman, tetapi ukuran-ukuran itu tetap berada di luar laporan yang diaudit.
+
+Survei IASB kepada investor menunjukkan tiga keluhan utama: laporan laba rugi sulit dibandingkan, ukuran kinerja manajemen tidak transparan, dan informasi terlalu teragregasi (pos "lain-lain" yang besar). Setelah proyek *Primary Financial Statements* sejak 2016 dan draf eksposur 2019, IASB menerbitkan **IFRS 18** pada April 2024, perubahan terbesar pada struktur laporan laba rugi dalam beberapa dekade. IFRS 18 tidak mengubah pengakuan dan pengukuran, hanya **penyajian dan pengungkapan**.
+
+## Lima kategori
+
+| Kategori | Isi (untuk entitas umum seperti PT KSN) |
+|---|---|
+| **Operasi** | Kategori "sisa": semua penghasilan dan beban yang tidak masuk kategori lain, termasuk yang tidak biasa atau tidak berulang, selisih kurs atas pos operasi, rugi penurunan nilai aset operasi |
+| **Investasi** | Bagian laba asosiasi dan ventura bersama (metode ekuitas); penghasilan dari **kas dan setara kas**; penghasilan dan beban dari aset yang menghasilkan imbal hasil secara individual dan terpisah dari sumber daya lain (misalnya investasi saham, properti investasi) |
+| **Pendanaan** | Penghasilan dan beban dari liabilitas yang timbul dari transaksi **semata-mata pendanaan** (misalnya bunga pinjaman bank, obligasi); bunga dan efek perubahan suku bunga atas liabilitas lain (misalnya pembalikan diskonto provisi dan liabilitas imbalan kerja) |
+| **Pajak penghasilan** | Beban pajak penghasilan kini dan tangguhan |
+| **Operasi dihentikan** | Sesuai PSAK 105 |
+
+**Subtotal wajib**: **laba usaha** (operasi), **laba sebelum pendanaan dan pajak penghasilan** (operasi + investasi), dan **laba atau rugi**.
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. PSAK 118 menempatkan bagian laba entitas yang dicatat dengan metode ekuitas di kategori **investasi**, apa pun hubungan strategisnya. Inilah salah satu sumber ketidakterbandingan yang ingin dihapus.
+
+**Entitas dengan aktivitas bisnis utama tertentu.** Bank yang memberi pinjaman sebagai bisnis utama memasukkan penghasilan bunga dan beban bunga terkait ke kategori **operasi**; perusahaan investasi memasukkan hasil investasinya ke operasi. Pengecualian ini menjaga agar laba usaha bank tetap bermakna.
+
+**Selisih kurs** diklasifikasikan ke kategori yang sama dengan pos yang menimbulkannya: selisih kurs piutang ekspor ke operasi, selisih kurs pinjaman dolar ke pendanaan ([[transaksi-valuta-asing]]).
+
+## Laporan laba rugi PT KSN 2034 dalam format PSAK 118
+
+| Rp juta | 2034 | Kategori |
+|---|---|---|
+| Pendapatan | 72.000 | |
+| Harga pokok penjualan | (43.200) | |
+| **Laba kotor** | **28.800** | |
+| Beban penjualan dan distribusi | (11.520) | |
+| Beban umum dan administrasi | (8.180) | |
+| **Laba usaha** | **9.100** | **Operasi** |
+| Bagian laba asosiasi dan ventura bersama | 435 | Investasi |
+| Penghasilan bunga dari kas dan setara kas | 150 | Investasi |
+| **Laba sebelum pendanaan dan pajak penghasilan** | **9.685** | |
+| Beban bunga pinjaman bank | (480) | Pendanaan |
+| Beban bunga liabilitas sewa | (200) | Pendanaan |
+| Bunga neto liabilitas imbalan kerja | (80) | Pendanaan |
+| **Laba sebelum pajak penghasilan** | **8.925** | |
+| Beban pajak penghasilan | (1.825) | Pajak penghasilan |
+| **Laba tahun berjalan** | **7.100** | |
+| Diatribusikan ke pemilik entitas induk / KNP | 6.913 / 187 | |
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Laba bersih tetap 7.100; yang berubah adalah susunan dan subtotal di atasnya, serta pengungkapan. Jawaban Feynman: sebelum PSAK 118, "laba usaha" perusahaan A mungkin sudah memasukkan bagian laba asosiasi dan penghasilan bunga, sedangkan perusahaan B tidak, sehingga margin usaha keduanya tidak sebanding walaupun bisnisnya sama. PSAK 118 menetapkan **batas yang sama** untuk semua entitas: laba usaha hanya memuat hasil operasi, investasi dan pendanaan dipisahkan. Investor kini dapat langsung membandingkan margin usaha, dan menganalisis struktur pendanaan secara terpisah.
+
+## Ukuran kinerja yang ditetapkan manajemen (MPM)
+
+MPM adalah subtotal penghasilan dan beban yang:
+1. dipakai dalam **komunikasi publik di luar laporan keuangan** (paparan publik, siaran pers, laporan tahunan, presentasi investor);
+2. dipakai untuk menyampaikan **pandangan manajemen** tentang kinerja entitas secara keseluruhan; dan
+3. **bukan** subtotal yang ditentukan PSAK atau tercantum sebagai pengecualian (misalnya laba kotor dan subtotal sejenis, serta laba usaha sebelum penyusutan, amortisasi, dan penurunan nilai).
+
+Ukuran seperti rasio, metrik operasional (jumlah kedai, pendapatan per kedai), atau ukuran arus kas **bukan** MPM karena bukan subtotal penghasilan dan beban.
+
+Jawaban "Tebak dulu" nomor 2: **ya, sebagai pengungkapan**. EBITDA disesuaikan PT KSN mengeluarkan biaya akuisisi dan realisasi nilai wajar persediaan, sehingga bukan subtotal yang dikecualikan. Jika dipakai dalam komunikasi publik, ia harus diungkapkan dalam **satu catatan** dengan definisi, alasan manajemen memakainya, rekonsiliasi ke subtotal PSAK terdekat, serta **efek pajak** dan **efek KNP** setiap pos rekonsiliasi. Ia tidak menjadi baris di muka laporan laba rugi.
+
+**Catatan MPM: EBITDA disesuaikan 2034 (Rp juta)**
+
+| | Jumlah | Efek pajak penghasilan | Efek KNP |
+|---|---|---|---|
+| **Laba usaha** (subtotal PSAK 118) | 9.100 | | |
+| Penyusutan dan amortisasi | 2.100 | (462) | (34) |
+| Biaya akuisisi RBL | 250 | (55) | 0 |
+| Realisasi nilai wajar persediaan RBL dalam HPP | 100 | (22) | (16) |
+| **EBITDA disesuaikan** | **11.550** | | |
+
+Penjelasan kolom: efek pajak dihitung dengan tarif 22% sesuai cara pos tersebut akan dikenai pajak (biaya akuisisi diasumsikan dapat dikurangkan di tingkat PT KSN); efek KNP adalah bagian KNP 20% atas pos setelah pajak yang terjadi di RBL (misalnya nilai wajar persediaan RBL: 20% × 78 ≈ 16; penyusutan dan amortisasi terkait RBL sekitar 220 setelah pajak → 34 bagian KNP, perkiraan). Pengungkapan ini membuat investor dapat melihat persis apa yang dikeluarkan manajemen dan berapa dampaknya terhadap laba milik pemegang saham induk. Perubahan definisi MPM harus diungkapkan beserta alasannya, dan angka pembanding disajikan ulang.
+
+## Agregasi dan disagregasi
+
+PSAK 118 memperkenalkan prinsip **agregasi dan disagregasi** berdasarkan **karakteristik bersama**: pos yang karakteristiknya berbeda tidak boleh digabung jika informasinya material. Label "lain-lain" hanya dipakai jika tidak ada label yang lebih tepat, dan isinya harus dijelaskan.
+
+**Beban menurut sifat.** PT KSN menyajikan beban **menurut fungsi** (HPP, penjualan, umum). PSAK 118 mewajibkan pengungkapan dalam satu catatan jumlah menurut sifat untuk:
+
+| Rp juta (ilustrasi) | HPP | Penjualan | Umum | Jumlah |
+|---|---|---|---|---|
+| Penyusutan | 1.150 | 260 | 270 | 1.680 |
+| Amortisasi | 0 | 0 | 420 | 420 |
+| Imbalan kerja | 4.300 | 3.900 | 3.600 | 11.800 |
+| Rugi penurunan nilai (termasuk kerugian kredit) | 0 | 90 | 0 | 90 |
+| Penurunan nilai persediaan | 60 | 0 | 0 | 60 |
+
+Informasi ini membantu analis memproyeksikan biaya dan menghitung EBITDA dengan konsisten.
+
+## Laporan arus kas
+
+Bersamaan dengan PSAK 118, standar laporan arus kas diubah agar konsisten:
+
+| | Sebelum (banyak pilihan) | Sesudah (entitas umum) |
+|---|---|---|
+| Titik awal metode tidak langsung | Laba sebelum pajak atau laba bersih | **Laba usaha** |
+| Bunga dibayar | Operasi atau pendanaan | **Pendanaan** |
+| Bunga dan dividen diterima | Operasi atau investasi | **Investasi** |
+| Dividen dibayar | Operasi atau pendanaan | **Pendanaan** |
+
+Jika PT KSN sebelumnya mengklasifikasikan bunga dibayar 760 di operasi dan dividen GAN 120 serta bunga 150 diterima di operasi, arus kas operasi 2034 dalam format baru menjadi 7.560 + 760 − 120 − 150 = **8.050**. Analis harus memperhatikan perubahan ini saat membandingkan rasio arus kas antarperiode ([[laporan-arus-kas]]).
+
+## Transisi
+
+- Berlaku untuk periode tahunan yang dimulai **1 Januari 2027**; penerapan dini diizinkan.
+- Diterapkan **retrospektif**: angka pembanding disajikan ulang.
+- Pada tahun pertama, entitas mengungkapkan rekonsiliasi untuk periode pembanding antara pos laporan laba rugi yang disajikan menurut standar lama dan menurut PSAK 118.
+- Persiapan praktis: memetakan akun buku besar ke kategori baru, menyesuaikan sistem pelaporan dan konsolidasi, mengidentifikasi MPM di seluruh komunikasi publik, dan menyiapkan data beban menurut sifat.
+
+<Recall q="Kenapa PSAK 118 tidak melarang EBITDA disesuaikan, tetapi mewajibkannya diungkapkan dengan rekonsiliasi?">
+Karena IASB mengakui bahwa ukuran manajemen sering berguna: manajemen memakainya untuk mengelola bisnis dan investor ingin melihat bisnis dari sudut pandang manajemen. Masalahnya bukan keberadaan ukuran itu, tetapi **transparansinya**: definisi yang berubah-ubah, penyesuaian yang selalu menaikkan laba, dan letaknya di luar laporan yang diaudit. Dengan membawa MPM ke dalam catatan atas laporan keuangan, lengkap dengan rekonsiliasi, efek pajak, dan efek KNP, ukuran itu menjadi bagian dari laporan yang **diaudit** dan dapat diuji investor.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Perusahaan menyiapkan **proyek implementasi PSAK 118**: pemetaan bagan akun, perubahan templat konsolidasi, dan penyesuaian laporan manajemen.
+- Tim **investor relations** dan akuntansi harus menyelaraskan istilah di paparan publik dengan catatan MPM; setiap ukuran baru di presentasi investor berpotensi menjadi MPM.
+- Auditor akan menguji kelengkapan identifikasi MPM dan rekonsiliasinya.
+- Analis dan penyedia data menyesuaikan basis data mereka karena subtotal laba usaha kini lebih seragam.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memasukkan bagian laba asosiasi atau penghasilan bunga kas ke laba usaha.
+- Menganggap pos tidak biasa (biaya akuisisi, rugi penurunan nilai) boleh dikeluarkan dari laba usaha; di PSAK 118 pos itu tetap di kategori operasi.
+- Menyajikan EBITDA disesuaikan di muka laporan laba rugi sebagai subtotal.
+- Lupa efek pajak dan efek KNP dalam rekonsiliasi MPM.
+- Menggabungkan pos besar ke "lain-lain" tanpa penjelasan.
+- Tidak menyesuaikan klasifikasi bunga dan dividen di laporan arus kas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan untuk PT KSN: (a) laba selisih kurs atas piutang ekspor; (b) rugi selisih kurs atas pinjaman USD; (c) dividen dari saham emiten yang diukur FVOCI; (d) pembalikan diskonto provisi pembongkaran kedai sewaan; (e) rugi penurunan nilai goodwill; (f) keuntungan penjualan properti investasi.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Operasi**. (b) **Pendanaan**. (c) **Investasi**. (d) **Pendanaan** (bunga atas liabilitas yang bukan dari transaksi semata-mata pendanaan). (e) **Operasi**. (f) **Investasi** (aset yang menghasilkan imbal hasil secara terpisah).
+</Toggle>
+
+**Tingkat 2.** Di siaran pers, PT KSN melaporkan "laba inti" = laba tahun berjalan − bagian laba asosiasi − keuntungan nilai wajar properti investasi + rugi penurunan nilai goodwill. Apakah ini MPM? Apa saja yang harus diungkapkan?
+
+<Toggle title="Pembahasan tingkat 2">
+**Ya**: subtotal penghasilan dan beban, dipakai di komunikasi publik, menyampaikan pandangan manajemen, bukan subtotal yang ditentukan atau dikecualikan. Ungkapkan dalam satu catatan: definisi dan alasan pemakaian, bahwa ukuran ini memberi pandangan manajemen dan belum tentu sebanding dengan ukuran serupa entitas lain, rekonsiliasi ke subtotal PSAK paling mirip (laba tahun berjalan), efek pajak dan efek KNP setiap pos rekonsiliasi, cara menghitung efek pajak, serta perubahan definisi dan penyajian ulang pembanding jika ada.
+</Toggle>
+
+**Tingkat 3.** Sebuah grup ritel kopi regional (bukan PT KSN) memiliki unit pembiayaan konsumen yang memberi cicilan mesin kopi rumahan kepada pelanggan, dengan penghasilan bunga signifikan, dan juga meminjam dari bank untuk mendanai unit itu. Bagaimana PSAK 118 memengaruhi klasifikasi penghasilan dan beban bunganya? Apa pertimbangan utamanya?
+
+<Toggle title="Pembahasan tingkat 3">
+- Pertanyaan kunci: apakah memberi pembiayaan kepada pelanggan merupakan **aktivitas bisnis utama** grup. PSAK 118 memberi panduan untuk entitas yang menyediakan pembiayaan kepada pelanggan sebagai aktivitas bisnis utama, termasuk produsen yang memberi pembiayaan untuk produknya.
+- Jika ya: penghasilan bunga dari pembiayaan pelanggan masuk **operasi**, dan entitas menentukan kebijakan untuk beban bunga dari pendanaan terkait (operasi atau pendanaan) sesuai ketentuan standar, lalu menerapkannya konsisten.
+- Jika tidak (pembiayaan hanya pelengkap kecil): penghasilan bunga masuk investasi dan beban bunga pinjaman masuk pendanaan.
+- Penilaian ini adalah pertimbangan signifikan yang harus diungkapkan, dan dinilai ulang jika model bisnis berubah.
+</Toggle>
+
+## Benang merah
+
+PSAK 118 memperbaiki cara kinerja keuangan disajikan. Tetapi pembeli kopi di Eropa, bank, dan investor PT KSN kini juga bertanya hal yang tidak ada di laporan laba rugi: berapa emisi karbon rantai pasoknya, apakah kopinya bebas deforestasi, dan bagaimana perubahan iklim mengancam kebun arabika Gayo. Lanjutkan ke [[pelaporan-keberlanjutan]].

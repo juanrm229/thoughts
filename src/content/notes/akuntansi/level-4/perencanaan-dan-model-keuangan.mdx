@@ -1,0 +1,236 @@
+---
+title: "Perencanaan Keuangan, FP&A & Model Tiga Laporan"
+icon: 📈
+subject: akuntansi
+module: akt-4
+order: 12
+part: c
+summary: "Direksi tidak memutuskan berdasarkan laporan tahun lalu, tetapi berdasarkan proyeksi. Catatan ini membahas peran FP&A, perencanaan strategis versus anggaran tahunan versus prakiraan bergulir, perencanaan berbasis pendorong, struktur model keuangan tiga laporan (asumsi, perhitungan, keluaran), keterkaitan laba rugi, neraca, dan arus kas, fasilitas kredit sebagai penyeimbang (plug), sirkularitas bunga, pemeriksaan keseimbangan, praktik baik pemodelan, analisis skenario dan sensitivitas, serta pelaporan varians dan KPI kepada direksi. Kasusnya: model lima tahun PT KSN 2035–2039 dengan roastery Makassar, pembayaran earn-out RBL, dan skenario kenaikan harga kopi."
+tags: [mahir, manajemen keuangan, FP&A, perencanaan keuangan, model keuangan, model tiga laporan, prakiraan bergulir, anggaran berbasis pendorong, revolver, sirkularitas, skenario, sensitivitas, KPI, analisis varians, Excel, FAST standard]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1979, label: 'VisiCalc, spreadsheet elektronik pertama, mengubah cara perusahaan menyusun proyeksi' }
+  - { year: 1985, label: 'Microsoft Excel versi pertama dirilis' }
+  - { year: 1998, label: 'Gerakan Beyond Budgeting mengkritik anggaran tahunan yang kaku' }
+  - { year: 2012, label: 'Laporan JPMorgan "London Whale" menyoroti kesalahan model spreadsheet' }
+  - { year: 2014, label: 'Standar pemodelan FAST dipublikasikan' }
+sources:
+  - { title: 'Financial Modeling', author: 'Simon Benninga' }
+  - { title: 'The FAST Standard', author: 'FAST Standard Organisation', note: 'Prinsip model yang Flexible, Appropriate, Structured, Transparent.' }
+  - { title: 'Beyond Budgeting', author: 'Jeremy Hope, Robin Fraser', year: 2003 }
+  - { title: 'Report of JPMorgan Chase & Co. Management Task Force Regarding 2012 CIO Losses', author: 'JPMorgan Chase', year: 2013 }
+cards:
+  - q: Apa beda anggaran tahunan dan prakiraan bergulir?
+    a: '**Anggaran** adalah target tetap untuk satu tahun fiskal, dipakai untuk akuntabilitas. **Prakiraan bergulir** diperbarui berkala (misalnya setiap kuartal) dan selalu melihat ke depan dengan horizon tetap (misalnya 12–18 bulan), dipakai untuk keputusan.'
+  - q: Apa fungsi revolver (fasilitas kredit) dalam model tiga laporan?
+    a: 'Sebagai **penyeimbang**: jika kas sebelum pembiayaan di bawah saldo minimum, model menarik revolver; jika berlebih, revolver dilunasi. Ini menjaga neraca seimbang tanpa angka tempelan.'
+  - q: Kenapa model keuangan sering sirkular?
+    a: 'Bunga bergantung pada saldo utang rata-rata, saldo utang bergantung pada kas, dan kas bergantung pada laba setelah bunga. Diselesaikan dengan iterasi, atau bunga dihitung dari saldo awal periode.'
+  - q: Apa tiga pemeriksaan wajib dalam model tiga laporan?
+    a: '(1) **Neraca seimbang** setiap periode; (2) **kas di arus kas = kas di neraca**; (3) **saldo laba** awal + laba − dividen = saldo laba akhir.'
+  - q: Apa itu perencanaan berbasis pendorong?
+    a: 'Proyeksi dibangun dari **pendorong operasional** (volume, harga, jumlah kedai, pendapatan per kedai, hari piutang), bukan dari kenaikan persentase atas angka tahun lalu, sehingga asumsi dapat diuji dan dikaitkan dengan tanggung jawab manajer.'
+feynman: Jelaskan kenapa model keuangan yang menunjukkan laba naik setiap tahun tetap bisa memperingatkan direksi tentang masalah serius.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan peran **FP&A** dan siklus perencanaan.
+- Membangun **model tiga laporan** yang saling terkait dan seimbang.
+- Memakai **revolver** sebagai penyeimbang dan menangani **sirkularitas**.
+- Menyusun **skenario dan sensitivitas** yang berguna bagi keputusan.
+- Menyajikan **varians dan KPI** kepada direksi.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Model menunjukkan laba PT KSN naik setiap tahun sampai 2039. Apakah berarti tidak perlu tambahan pendanaan?
+2. Jika neraca proyeksi tidak seimbang selisih Rp12 juta, bolehkah ditambahkan baris "lain-lain" agar seimbang?
+3. Apakah anggaran tahunan masih perlu jika sudah ada prakiraan bergulir?
+</Callout>
+
+## 📜 Asal-usul: dari kertas berkolom ke spreadsheet
+
+Sebelum 1979, proyeksi keuangan disusun di **kertas kerja berkolom** dengan kalkulator; mengubah satu asumsi berarti menghitung ulang berjam-jam. **VisiCalc** (1979), spreadsheet elektronik pertama, membuat analis bisa bertanya "bagaimana jika?" dan melihat hasilnya seketika; konon banyak orang membeli komputer Apple II hanya untuk menjalankannya. **Excel** (1985) kemudian menjadi alat standar.
+
+Kemudahan ini punya sisi gelap. Kasus kerugian perdagangan **"London Whale"** di JPMorgan (2012) antara lain melibatkan model risiko berbasis spreadsheet dengan langkah penyalinan manual dan kesalahan rumus yang membuat risiko tampak lebih kecil. Penelitian tentang spreadsheet juga berulang kali menemukan bahwa sebagian besar spreadsheet besar mengandung kesalahan. Komunitas pemodel lalu merumuskan standar praktik seperti **FAST** (*Flexible, Appropriate, Structured, Transparent*). Di sisi manajemen, gerakan **Beyond Budgeting** (akhir 1990-an) mengkritik anggaran tahunan yang kaku dan mendorong **prakiraan bergulir** serta target relatif.
+
+## FP&A dan siklus perencanaan
+
+**FP&A** (*Financial Planning & Analysis*) adalah fungsi yang menghubungkan strategi dengan angka: menyusun rencana, memantau realisasi, menjelaskan varians, dan memodelkan keputusan.
+
+| Alat | Horizon | Tujuan | Di PT KSN |
+|---|---|---|---|
+| **Rencana strategis** | 3–5 tahun | Arah, investasi besar, pendanaan | Model 2035–2039 |
+| **Anggaran tahunan** | 1 tahun | Target, alokasi sumber daya, akuntabilitas | Anggaran 2035 per entitas dan kedai ([[penganggaran]]) |
+| **Prakiraan bergulir** | 12–18 bulan, diperbarui kuartalan | Prakiraan terbaik untuk keputusan | Prakiraan Q2 2035–Q3 2036 |
+| **Prakiraan kas 13 minggu** | 3 bulan | Likuiditas harian dan mingguan | Treasury ([[manajemen-modal-kerja]]) |
+
+Jawaban "Tebak dulu" nomor 3: **masih perlu**, untuk fungsi yang berbeda. Anggaran adalah **komitmen** yang menjadi dasar penilaian kinerja dan insentif; prakiraan bergulir adalah **perkiraan jujur** yang boleh berubah. Mencampur keduanya mendorong manajer membuat prakiraan yang "aman" agar mudah dicapai.
+
+**Berbasis pendorong.** Pendapatan kedai diproyeksikan dari jumlah kedai × transaksi per hari × nilai transaksi rata-rata × hari buka, bukan "naik 10%". Pendapatan B2B dari jumlah pelanggan aktif × volume per pelanggan × harga per kg. Dengan begitu setiap asumsi punya pemilik (manajer penjualan B2B, manajer operasional kedai) dan dapat diuji terhadap realisasi.
+
+## Struktur model tiga laporan
+
+```text
+┌────────────┐     ┌──────────────────────────────────────────┐     ┌──────────────┐
+│  ASUMSI    │────►│  PERHITUNGAN                             │────►│  KELUARAN    │
+│ pertumbuhan│     │  Pendapatan & beban → LABA RUGI          │     │ ringkasan    │
+│ margin     │     │       │ laba bersih                      │     │ rasio        │
+│ capex      │     │       ▼                                  │     │ grafik       │
+│ hari NWC   │     │  ARUS KAS: laba + penyusutan − ΔNWC      │     │ covenant     │
+│ bunga,pajak│     │       − capex − dividen ± utang          │     │ valuasi      │
+│ dividen    │     │       │ kas akhir                        │     └──────────────┘
+└────────────┘     │       ▼                                  │
+                   │  NERACA: kas, aset tetap, NWC, utang,    │
+                   │          saldo laba ── CEK: A = L + E    │
+                   └──────────────────────────────────────────┘
+```
+
+**Keterkaitan kunci**
+- **Laba bersih** → saldo laba di neraca, dan baris pertama arus kas operasi (metode tidak langsung).
+- **Penyusutan** → beban di laba rugi, penambah di arus kas, pengurang aset tetap.
+- **Belanja modal** → arus kas investasi, penambah aset tetap.
+- **Perubahan modal kerja** (dari hari piutang, persediaan, utang usaha) → arus kas operasi dan pos neraca.
+- **Utang**: penarikan dan pelunasan di arus kas pendanaan; saldo di neraca; bunga di laba rugi.
+- **Dividen** → arus kas pendanaan dan pengurang saldo laba.
+
+**Revolver sebagai penyeimbang.** Model menghitung kas sebelum pembiayaan diskresioner. Jika di bawah saldo minimum (PT KSN: Rp3.000 juta setelah grup membesar), selisihnya ditarik dari revolver; jika berlebih, revolver dilunasi lebih dulu. Dengan begitu neraca selalu seimbang secara alami.
+
+**Sirkularitas.** Bunga dihitung dari saldo utang **rata-rata**, padahal saldo revolver bergantung pada kas setelah bunga. Pilihannya: aktifkan **iterasi** di Excel dengan sakelar pemutus sirkular, atau hitung bunga dari saldo **awal** periode (lebih sederhana dan stabil, sedikit kurang akurat).
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Selisih neraca adalah gejala **kesalahan** keterkaitan (misalnya perubahan pos neraca yang tidak masuk arus kas). Baris tempelan menyembunyikan kesalahan yang bisa membesar di periode berikutnya. Cari dan perbaiki sumbernya; model yang baik memiliki baris pemeriksaan yang bernilai nol di setiap periode.
+
+## Model PT KSN 2035–2039
+
+**Asumsi utama (kasus dasar)**
+
+| Asumsi | Nilai |
+|---|---|
+| Pertumbuhan organik pendapatan (di luar Makassar) | 12%, 12%, 11%, 10%, 9% |
+| Roastery Makassar (mulai 2036) | Pendapatan dan EBITDA dari studi kelayakan ([[nilai-waktu-uang-dan-penganggaran-modal]]) |
+| Margin EBITDA bisnis yang ada | 16% (sesuai EBITDA disesuaikan 2034) |
+| Penyusutan dan amortisasi | 3% dari pendapatan bisnis yang ada + 625 Makassar |
+| Belanja modal | 3,5% dari pendapatan bisnis yang ada; Makassar 5.000 pada 2035 |
+| Modal kerja operasi neto | 14% dari pendapatan pada 2035, 13% sejak 2036 (program perbaikan) |
+| Bunga | 9% atas utang rata-rata; 2% atas kas |
+| Pajak | 22% |
+| Dividen | 35% dari laba tahun sebelumnya yang diatribusikan ke pemilik |
+| Arus kas khusus | Pembelian 10% saham RBL 1.000 (2035); earn-out RBL 1.000 (2036) ([[kombinasi-bisnis]]) |
+| Pinjaman berjangka | Angsuran 2.600 per tahun |
+| Kas minimum | 3.000; kekurangan ditarik dari revolver |
+
+**Keluaran ringkas (Rp juta, dibulatkan)**
+
+| | 2034A | 2035 | 2036 | 2037 | 2038 | 2039 |
+|---|---|---|---|---|---|---|
+| Pendapatan | 72.000 | 80.640 | 97.817 | 113.002 | 126.777 | 136.702 |
+| EBITDA | 11.200 | 12.902 | 14.751 | 18.020 | 20.824 | 22.412 |
+| Margin EBITDA | 15,6% | 16,0% | 15,1% | 15,9% | 16,4% | 16,4% |
+| Laba ke pemilik induk | 6.913 | 7.462 | 8.214 | 10.812 | 13.114 | 14.353 |
+| Arus kas operasi | 7.560 | 9.222 | 10.051 | 12.401 | 15.187 | 17.224 |
+| Belanja modal | (4.600) | (7.822) | (3.161) | (3.509) | (3.860) | (4.207) |
+| Arus kas bebas | 2.960 | 1.399 | 6.890 | 8.892 | 11.327 | 13.017 |
+| Saldo revolver akhir tahun | 0 | 4.164 | 4.333 | 1.768 | 0 | 0 |
+| Utang neto | 10.900 | 13.764 | 11.333 | 6.168 | (520) | (8.087) |
+| Utang neto ÷ EBITDA | 0,97× | 1,07× | 0,77× | 0,34× | kas neto | kas neto |
+| DSCR | 2,3× | 2,25× | 2,61× | 3,38× | 4,28× | 9,26× |
+
+**Apa yang dikatakan model?**
+1. Tahun **2035–2036 adalah masa paling ketat**: investasi Makassar, pembelian saham RBL, earn-out, dan pertumbuhan modal kerja menyerap kas. Revolver mencapai sekitar **Rp4,3 miliar di akhir tahun**, padahal itu belum termasuk puncak musiman panen (sekitar Rp2 miliar lagi). Fasilitas rekening koran Rp3 miliar **tidak cukup**.
+2. Sejak 2037 PT KSN menghasilkan kas bebas besar dan menjadi **kas neto** pada 2038. Ini membuka pilihan: akuisisi berikutnya, dividen lebih besar, atau persiapan penawaran umum ([[studi-kasus-ekspansi-grup-ksn]]).
+
+Jawaban "Tebak dulu" nomor 1 dan pertanyaan Feynman: laba naik tidak berarti kas cukup. Model memperlihatkan **waktu** kebutuhan kas: di tahun-tahun investasi, arus kas bebas hampir habis walaupun laba tumbuh, sehingga perusahaan perlu fasilitas yang lebih besar atau pinjaman investasi khusus untuk Makassar **sebelum** kekurangan terjadi. Nilai model bukan pada angka 2039, tetapi pada peringatan dini bahwa 2035–2036 rawan.
+
+## Skenario dan sensitivitas
+
+| Skenario | Asumsi | Revolver puncak (akhir tahun) | Utang neto ÷ EBITDA puncak | DSCR terendah |
+|---|---|---|---|---|
+| Dasar | Seperti di atas | 4.333 (2036) | 1,07× | 2,25× |
+| **Harga kopi melonjak** | Margin EBITDA turun 3 poin sepanjang periode | 7.912 (2036) | 1,50× | 1,83× |
+| Pertumbuhan rendah | Pertumbuhan organik 5% per tahun | 4.257 (2036) | 1,12× | 2,12× |
+
+Skenario harga kopi paling berbahaya: kebutuhan revolver hampir dua kali lipat dan DSCR mendekati batas covenant jika digabung dengan puncak musiman. Ini memberi argumen kuantitatif untuk **program lindung nilai** harga kopi ([[derivatif-dan-akuntansi-lindung-nilai]]) dan untuk mengatur **pinjaman investasi terpisah** Rp5 miliar untuk Makassar dengan tenor 5–7 tahun, sehingga revolver tetap untuk kebutuhan musiman.
+
+Pertumbuhan rendah, sebaliknya, tidak terlalu menekan kas di awal karena kebutuhan modal kerja juga lebih kecil; masalahnya baru terasa pada nilai perusahaan.
+
+## Praktik baik pemodelan
+
+| Prinsip | Contoh |
+|---|---|
+| Pisahkan **asumsi**, **perhitungan**, dan **keluaran** | Semua asumsi di satu lembar dengan warna input (misalnya biru) |
+| **Satu rumus per baris**, konsisten di semua kolom | Tidak ada rumus khusus di kolom 2037 |
+| Tidak ada **angka yang ditanam** di dalam rumus | `=C10*Asumsi!$D$5`, bukan `=C10*1,12` |
+| **Pemeriksaan** di setiap periode | Neraca seimbang, kas cocok, saldo laba cocok |
+| Alur kiri-ke-kanan, atas-ke-bawah | Memudahkan penelusuran |
+| **Sakelar skenario** | Satu sel memilih dasar, pesimis, atau optimis |
+| Dokumentasi dan **kontrol versi** | Catatan perubahan, siapa mengubah apa |
+| **Tinjauan independen** untuk model penting | Model kelayakan untuk bank ditinjau orang lain |
+
+Fitur Excel yang membantu: tabel data untuk sensitivitas dua variabel, *Scenario Manager*, *Goal Seek* untuk titik impas, dan Power Query untuk menarik data aktual dari ERP ([[excel-untuk-akuntan]]). Banyak perusahaan juga memakai perangkat lunak perencanaan khusus yang terhubung ke ERP.
+
+## Pelaporan varians dan KPI
+
+Setiap bulan FP&A membandingkan **aktual** dengan **anggaran** dan **prakiraan**, menjelaskan penyebabnya, dan mengusulkan tindakan.
+
+| Januari 2035 (Rp juta) | Aktual | Anggaran | Varians | Penjelasan |
+|---|---|---|---|---|
+| Pendapatan B2B | 3.420 | 3.300 | +120 (M) | Pelanggan hotel baru di Bali |
+| Pendapatan kedai | 690 | 750 | −60 (TM) | Hujan deras dan renovasi kedai Kemang |
+| Margin kotor | 39,2% | 40,5% | −1,3 poin (TM) | Harga ICE naik; lindung nilai menutup sebagian |
+| Beban penjualan | 1.010 | 1.050 | +40 (M) | Penundaan kampanye digital |
+
+(M = menguntungkan, TM = tidak menguntungkan.) Varians biaya produksi dirinci dengan analisis harga dan efisiensi ([[biaya-standar-dan-analisis-varians]]).
+
+**Dasbor KPI** untuk direksi biasanya memuat: pertumbuhan pendapatan organik, margin kotor dan EBITDA, pendapatan per kedai, pelanggan B2B aktif dan tingkat retensi, CCC, arus kas bebas, utang neto ÷ EBITDA, dan ROIC. KPI yang baik **sedikit**, terkait strategi, dan punya pemilik.
+
+<Recall q="Kenapa revolver lebih baik daripada mengasumsikan kas boleh negatif dalam model?">
+Kas negatif tidak mungkin terjadi di dunia nyata; perusahaan harus meminjam atau gagal bayar. Dengan revolver, model memperlihatkan **berapa besar dan kapan** pinjaman dibutuhkan, menghitung **bunganya**, dan memungkinkan pengecekan terhadap **plafon** fasilitas dan **covenant**. Itulah informasi yang dibutuhkan direktur keuangan untuk bernegosiasi dengan bank sebelum kekurangan terjadi.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Analis FP&A** adalah salah satu jalur karier paling umum bagi akuntan yang ingin lebih dekat ke pengambilan keputusan; pekerjaan sehari-hari meliputi anggaran, prakiraan, analisis varians, dan model keputusan.
+- **Bankir investasi** dan tim **M&A** membangun model tiga laporan untuk penilaian dan pembiayaan akuisisi; bank kreditor meminta model proyeksi untuk menguji covenant.
+- Perusahaan yang akan melakukan penawaran umum menyiapkan proyeksi untuk uji tuntas dan materi investor, walaupun tidak selalu dipublikasikan.
+- Kemampuan Excel dan pemodelan sering diuji dalam wawancara kerja keuangan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memproyeksikan laba rugi saja tanpa neraca dan arus kas.
+- Menambal neraca yang tidak seimbang dengan angka tempelan.
+- Asumsi "tongkat hoki" (pertumbuhan dan margin melonjak di tahun-tahun akhir) tanpa dasar pendorong.
+- Lupa modal kerja, angsuran utang, atau arus kas khusus (earn-out, pembelian saham KNP).
+- Mengabaikan pola musiman di dalam tahun.
+- Model tanpa dokumentasi, angka tertanam di rumus, dan tanpa tinjauan.
+- Mencampur anggaran (target) dengan prakiraan (perkiraan terbaik).
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Dalam model, pendapatan 2035 naik 8.640, modal kerja operasi neto 14% dari pendapatan, dan pada 2034 modal kerja 10.700. Hitung perubahan modal kerja 2035 dan pengaruhnya terhadap arus kas operasi.
+
+<Toggle title="Pembahasan tingkat 1">
+Modal kerja 2035 = 14% × 80.640 = 11.290; perubahan = 11.290 − 10.700 = **590**, mengurangi arus kas operasi sebesar 590. (Program perbaikan menahan kenaikan; tanpa itu, pada 14,9% modal kerja menjadi sekitar 12.015, kenaikan 1.315.)
+</Toggle>
+
+**Tingkat 2.** Neraca proyeksi 2036 tidak seimbang: aset lebih besar Rp1.000 juta dari liabilitas dan ekuitas. Apa saja kemungkinan penyebabnya? Sebutkan minimal empat dan cara memeriksanya.
+
+<Toggle title="Pembahasan tingkat 2">
+- Pembayaran earn-out 1.000 dicatat sebagai pengurang liabilitas imbalan kontinjensi tetapi tidak sebagai arus kas keluar (atau sebaliknya). Cek: setiap perubahan pos neraca harus muncul di arus kas.
+- Belanja modal masuk ke aset tetap tetapi tidak dikurangkan di arus kas investasi.
+- Dividen dikurangkan dari saldo laba tetapi tidak dari kas (atau sebaliknya).
+- Rumus kolom 2036 berbeda dari kolom lain (misalnya merujuk sel yang salah).
+- Cara memeriksa: hitung selisih per periode untuk menemukan tahun pertama tidak seimbang, lalu bandingkan perubahan setiap pos neraca dengan baris arus kasnya; selisih yang sama persis (1.000) sering menunjuk satu transaksi tertentu.
+</Toggle>
+
+**Tingkat 3.** Direksi bertanya: "Berapa besar kita boleh menaikkan rasio dividen tanpa membuat utang neto ÷ EBITDA melewati 1,5× dalam skenario harga kopi melonjak?" Jelaskan langkah pemodelan yang akan kamu lakukan dan informasi apa yang akan disajikan.
+
+<Toggle title="Pembahasan tingkat 3">
+- Jadikan rasio dividen sebagai **input** yang dapat diubah; pastikan skenario harga kopi aktif.
+- Pakai **tabel data** satu variabel (rasio dividen 20%–60%) dengan keluaran utang neto ÷ EBITDA puncak, revolver puncak, dan DSCR terendah; atau **Goal Seek** untuk mencari rasio dividen yang membuat puncak tepat 1,5×.
+- Dari model, skenario harga kopi dengan dividen 35% sudah mencapai 1,50×, sehingga **tidak ada ruang** menaikkan dividen di 2035–2036 dalam skenario itu; dividen dapat dinaikkan mulai 2037 saat leverage turun.
+- Sajikan: grafik rasio per tahun untuk beberapa rasio dividen, batas covenant, dan rekomendasi kebijakan dividen bertahap (misalnya 30% pada 2035–2036, 40–50% setelahnya), beserta asumsi dan keterbatasannya.
+</Toggle>
+
+## Benang merah
+
+Model proyeksi menjawab "berapa kas dan laba di masa depan". Investor yang akan masuk ke PT KSN bertanya lebih lanjut: berapa **nilai** seluruh perusahaan hari ini, dan berapa harga yang pantas untuk sahamnya? Lanjutkan ke [[valuasi-perusahaan]].

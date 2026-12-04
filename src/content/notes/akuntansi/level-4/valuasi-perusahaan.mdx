@@ -1,0 +1,237 @@
+---
+title: "Valuasi Perusahaan"
+icon: 💎
+subject: akuntansi
+module: akt-4
+order: 13
+part: c
+summary: "Berapa nilai PT KSN? Pertanyaan ini muncul saat investor masuk, saat akuisisi, saat uji penurunan nilai goodwill, dan saat penawaran umum. Catatan ini membahas konsep nilai (nilai wajar, nilai investasi, harga), pendekatan pendapatan dengan DCF (arus kas bebas perusahaan, nilai terminal dengan pertumbuhan konstan dan kelipatan keluar, konsistensi pertumbuhan dan reinvestasi), jembatan dari nilai perusahaan ke nilai ekuitas (utang, sewa, liabilitas mirip utang, KNP, investasi nonkonsolidasi), pendekatan pasar dengan kelipatan perusahaan sebanding dan transaksi sebanding, diskon likuiditas dan premi pengendalian, model laba residual yang menghubungkan nilai dengan akuntansi, penilaian per bagian, pendekatan aset, ringkasan rentang nilai, serta standar penilai. Kasusnya: valuasi PT KSN per 1 Januari 2035 menjelang masuknya investor modal ventura."
+tags: [mahir, manajemen keuangan, valuasi, DCF, FCFF, nilai terminal, Gordon, kelipatan keluar, EV/EBITDA, P/E, perusahaan sebanding, transaksi sebanding, diskon likuiditas, DLOM, premi pengendalian, laba residual, sum of the parts, nilai perusahaan, nilai ekuitas, SPI, modal ventura, pre-money, post-money]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1938, label: 'John Burr Williams, The Theory of Investment Value: nilai sebagai dividen didiskonto' }
+  - { year: 1961, label: 'Miller dan Modigliani menghubungkan dividen, laba, dan arus kas dalam valuasi' }
+  - { year: 1995, label: 'Ohlson merumuskan model laba residual berbasis angka akuntansi' }
+  - { year: 2000, label: 'Kejatuhan dot-com: valuasi berbasis "kelipatan klik" runtuh' }
+  - { year: 2017, label: 'International Valuation Standards versi baru berlaku' }
+sources:
+  - { title: 'Valuation: Measuring and Managing the Value of Companies', author: 'McKinsey & Company (Koller, Goedhart, Wessels)' }
+  - { title: 'Investment Valuation', author: 'Aswath Damodaran' }
+  - { title: 'The Theory of Investment Value', author: 'John Burr Williams', year: 1938 }
+  - { title: 'Earnings, Book Values, and Dividends in Equity Valuation', author: 'James A. Ohlson', year: 1995, note: 'Contemporary Accounting Research.' }
+  - { title: 'Standar Penilaian Indonesia (SPI) dan Kode Etik Penilai Indonesia (KEPI)', author: 'Masyarakat Profesi Penilai Indonesia' }
+cards:
+  - q: Apa rumus arus kas bebas perusahaan (FCFF)?
+    a: 'FCFF = EBIT × (1 − t) + penyusutan dan amortisasi − belanja modal − kenaikan modal kerja operasi neto. Didiskonto dengan **WACC** untuk mendapat **nilai perusahaan** (EV).'
+  - q: Bagaimana nilai terminal yang konsisten dihitung?
+    a: 'TV = FCFF tahun berikutnya ÷ (WACC − g), dengan FCFF = NOPAT × (1 − g ÷ ROIC baru). Pertumbuhan membutuhkan **reinvestasi**; g tidak boleh melebihi pertumbuhan ekonomi nominal jangka panjang.'
+  - q: Apa yang dikurangkan dari EV untuk mendapat nilai ekuitas pemilik induk?
+    a: 'Utang berbunga dan **liabilitas sewa**, liabilitas **mirip utang** (imbalan kontinjensi, kekurangan dana pensiun setelah pajak, provisi besar), dan **KNP** pada nilai wajar; lalu **ditambah** kas dan investasi yang tidak tercermin dalam FCFF (misalnya asosiasi).'
+  - q: Kenapa perusahaan tertutup diberi diskon likuiditas?
+    a: 'Sahamnya **tidak dapat dijual cepat** di pasar publik, sehingga investor meminta harga lebih rendah dibanding saham emiten sebanding; diskon umumnya puluhan persen dan harus dijustifikasi.'
+  - q: Apa inti model laba residual?
+    a: 'Nilai ekuitas = **nilai buku** sekarang + nilai kini **laba residual** masa depan, dengan laba residual = laba − (biaya ekuitas × nilai buku awal). Perusahaan hanya bernilai di atas nilai bukunya jika menghasilkan laba di atas biaya ekuitas.'
+feynman: Jelaskan kepada pendiri kenapa 73% nilai DCF PT KSN berasal dari tahun-tahun setelah 2039, dan apa artinya bagi keyakinan atas angka valuasi.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membedakan **nilai** dan **harga**, serta dasar nilai yang berbeda.
+- Melakukan **DCF** dengan nilai terminal yang konsisten.
+- Menjembatani **nilai perusahaan** ke **nilai ekuitas**.
+- Memakai **kelipatan** pembanding, diskon likuiditas, dan premi pengendalian.
+- Menghubungkan valuasi dengan akuntansi melalui **laba residual**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Ekuitas buku PT KSN Rp34 miliar. Apakah itu nilai perusahaannya?
+2. Investor menawarkan Rp20 miliar untuk 20% saham baru. Berapa nilai PT KSN menurut tawaran itu?
+3. Jika emiten kopi di bursa diperdagangkan pada 18 kali laba, apakah PT KSN otomatis bernilai 18 kali labanya?
+</Callout>
+
+## 📜 Asal-usul: nilai adalah arus kas masa depan
+
+Pada 1938 **John Burr Williams**, dalam disertasinya *The Theory of Investment Value*, menyatakan bahwa nilai saham adalah **nilai kini dividen masa depannya**. Gagasan ini, bersama karya Irving Fisher, menjadi fondasi DCF. **Miller dan Modigliani** (1961) menunjukkan bahwa mendiskonto dividen, laba yang disesuaikan, atau arus kas bebas akan memberi nilai yang sama jika konsisten. Pada 1995 **James Ohlson** merumuskan **model laba residual** yang menghubungkan nilai langsung dengan angka akuntansi: nilai buku ditambah laba di atas biaya modal.
+
+Sejarah juga penuh contoh valuasi yang lepas dari arus kas. Pada akhir 1990-an banyak perusahaan internet dinilai dengan kelipatan "pengunjung" atau "klik" tanpa laba; ketika gelembung **dot-com** pecah pada 2000, nilainya runtuh. Pelajaran yang terus berulang: kelipatan dan cerita hanya bermakna jika akhirnya didukung arus kas. Profesi penilai kemudian memperkuat standar, termasuk *International Valuation Standards* dan, di Indonesia, **Standar Penilaian Indonesia** (SPI) dengan **Kode Etik Penilai Indonesia** (KEPI).
+
+## Nilai, harga, dan dasar nilai
+
+| Konsep | Arti |
+|---|---|
+| **Harga** | Jumlah yang benar-benar disepakati dalam transaksi |
+| **Nilai wajar / nilai pasar** | Harga yang akan diterima antara pelaku pasar dalam transaksi teratur ([[instrumen-keuangan-lanjutan]]) |
+| **Nilai investasi** | Nilai bagi investor tertentu, termasuk sinergi khususnya |
+| **Nilai buku** | Ekuitas di neraca, hasil akuntansi biaya historis dan pengukuran campuran |
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Ekuitas buku 34,2 miliar mencerminkan modal yang disetor dan laba ditahan dengan pengukuran akuntansi, tidak memasukkan merek PT KSN yang dibangun sendiri, hubungan dengan petani, atau prospek pertumbuhan. Nilai ekonomi bisa jauh di atas atau di bawah nilai buku.
+
+## Pendekatan pendapatan: DCF
+
+### FCFF dari model
+
+Dari model kasus dasar ([[perencanaan-dan-model-keuangan]]):
+
+| Rp juta | 2035 | 2036 | 2037 | 2038 | 2039 |
+|---|---|---|---|---|---|
+| EBIT | 10.483 | 11.416 | 14.388 | 16.891 | 18.181 |
+| NOPAT = EBIT × 78% | 8.177 | 8.905 | 11.222 | 13.175 | 14.181 |
+| + Penyusutan dan amortisasi | 2.419 | 3.335 | 3.633 | 3.933 | 4.231 |
+| − Belanja modal | (7.822) | (3.161) | (3.509) | (3.860) | (4.207) |
+| − Kenaikan modal kerja | (590) | (1.427) | (1.974) | (1.791) | (1.290) |
+| **FCFF** | **2.184** | **7.651** | **9.372** | **11.458** | **12.915** |
+
+FCFF berbeda dari "arus kas bebas" di model karena dihitung **sebelum** bunga dan **tanpa** bagian laba asosiasi (asosiasi dinilai terpisah).
+
+### Nilai terminal
+
+Setelah 2039 diasumsikan pertumbuhan konstan **g = 5%** per tahun (kira-kira inflasi rupiah jangka panjang ditambah pertumbuhan riil moderat). Pertumbuhan tidak gratis: perusahaan harus **menginvestasikan kembali** sebagian NOPAT. Jika investasi baru menghasilkan ROIC 15%, tingkat reinvestasi = g ÷ ROIC = 5% ÷ 15% = **33,3%**.
+
+- NOPAT 2040 = 14.181 × 1,05 = **14.890**.
+- FCFF 2040 = 14.890 × (1 − 33,3%) = **9.927**.
+- **Nilai terminal** (akhir 2039) = 9.927 ÷ (12% − 5%) = **141.814**.
+
+Kesalahan umum adalah memakai FCFF 2039 (12.915) dikali 1,05 sebagai FCFF terminal, padahal FCFF 2039 belum memuat reinvestasi yang cukup untuk tumbuh 5% selamanya; itu akan menggelembungkan nilai terminal hampir 37%.
+
+### Nilai perusahaan
+
+| Rp juta | |
+|---|---|
+| Nilai kini FCFF 2035–2039 pada 12% | 29.331 |
+| Nilai kini nilai terminal: 141.814 ÷ 1,12^5 | 80.469 |
+| **Nilai perusahaan operasional (EV)** | **109.800** |
+| Porsi nilai terminal | **73%** |
+
+**Pemeriksaan silang.** Nilai terminal setara **6,3×** EBITDA 2039. Jika memakai kelipatan keluar 8× (sekitar kelipatan pembanding saat ini), EV menjadi sekitar 131.000. Selisih ini menandakan bahwa kelipatan pasar saat ini mengandung ekspektasi pertumbuhan yang lebih tinggi daripada 5%, atau bahwa kelipatan akan turun ketika pertumbuhan PT KSN melambat. Valuator harus memilih dan menjelaskan.
+
+**Sensitivitas EV (Rp miliar)**
+
+| WACC \ g | 4% | 5% | 6% |
+|---|---|---|---|
+| 11% | 121,9 | 128,4 | 137,3 |
+| 12% | 106,0 | **109,8** | 114,6 |
+| 13% | 93,7 | 95,8 | 98,4 |
+
+Jawaban Feynman: sebagian besar nilai berada di nilai terminal karena PT KSN diharapkan terus beroperasi jauh setelah 2039, dan pada tahun-tahun awal arus kasnya masih tertekan investasi. Artinya valuasi sangat bergantung pada asumsi jangka panjang (pertumbuhan, margin berkelanjutan, ROIC atas investasi baru, WACC), yang paling sulit diketahui. Karena itu valuasi yang jujur menyajikan **rentang** dan sensitivitas, bukan satu angka presisi, dan mengujinya dengan pendekatan lain.
+
+## Dari nilai perusahaan ke nilai ekuitas
+
+| Rp juta (posisi 31 Desember 2034) | |
+|---|---|
+| Nilai perusahaan operasional | 109.800 |
+| + Kas dan setara kas | 4.300 |
+| + Investasi asosiasi dan ventura bersama (nilai wajar perkiraan, tercatat 6.095) | 6.500 |
+| − Utang bank | (11.200) |
+| − Liabilitas sewa | (4.000) |
+| − Imbalan kontinjensi akuisisi RBL (nilai wajar) | (600) |
+| − Liabilitas imbalan kerja setelah pajak: 1.500 × 78% | (1.170) |
+| − KNP 20% RBL pada nilai wajar (perkiraan) | (2.200) |
+| **Nilai ekuitas pemilik entitas induk** | **≈ 101.430** |
+
+Logika setiap baris:
+- **Sewa** dikurangkan karena EBITDA dan FCFF setelah PSAK 116 tidak lagi memuat pembayaran sewa ([[sewa]]); jika FCFF dihitung setelah pembayaran sewa, liabilitas sewa tidak dikurangkan. Yang penting **konsisten**.
+- **Imbalan kontinjensi** dan **kekurangan pendanaan imbalan kerja** adalah kewajiban kepada pihak lain yang belum tercermin dalam FCFF.
+- **KNP** dikurangkan karena FCFF memuat 100% arus kas RBL, padahal 20% milik pemegang saham lain.
+- **Asosiasi** ditambahkan karena labanya tidak masuk FCFF.
+
+Nilai ekuitas setara sekitar **14,7×** laba ke pemilik 2034 dan EV setara **9,5×** EBITDA disesuaikan 2034 (11.550).
+
+## Pendekatan pasar
+
+### Perusahaan sebanding
+
+| Pembanding (fiktif, tercatat) | EV/EBITDA | P/E |
+|---|---|---|
+| Emiten minuman kemasan | 11,8× | 20,5× |
+| Emiten makanan ringan | 9,4× | 16,0× |
+| Jaringan kedai kopi regional | 12,5× | 24,0× |
+| Produsen kopi kemasan | 9,6× | 15,5× |
+| **Median** | **10,7×** | **18,3×** |
+
+| Rp juta | EV/EBITDA | P/E |
+|---|---|---|
+| Kelipatan median × metrik PT KSN 2034 | 10,7 × 11.550 = 123.585 (EV) | 18,3 × 6.913 = 126.508 (ekuitas) |
+| Nilai ekuitas (EV − utang neto dan pos lain seperti di atas, 8.370) | 115.215 | 126.508 |
+| **Diskon likuiditas 20%** | **92.172** | **101.206** |
+
+Jawaban "Tebak dulu" nomor 3: **tidak otomatis**. Kelipatan harus disesuaikan untuk perbedaan **pertumbuhan, risiko, dan profitabilitas**: jaringan kedai dengan pertumbuhan 25% layak dihargai lebih tinggi daripada PT KSN; produsen kemasan besar lebih stabil. Selain itu, saham PT KSN **tidak likuid** sehingga diberi **diskon likuiditas** (DLOM). Sebaliknya, jika yang dibeli adalah **pengendalian** (misalnya akuisisi mayoritas), pembeli dapat membayar **premi pengendalian** karena dapat mengubah kebijakan dan meraih sinergi. Kelipatan dari perdagangan saham harian mencerminkan kepemilikan minoritas yang likuid.
+
+### Transaksi sebanding
+
+Akuisisi RBL (Januari 2034): imbalan 9.600 untuk 80%, atau 12.000 untuk 100%, termasuk premi pengendalian ([[kombinasi-bisnis]]). Kelipatan transaksi seperti ini berguna untuk menilai harga akuisisi berikutnya, tetapi mencerminkan sinergi pembeli tertentu dan kondisi pasar saat itu.
+
+## Model laba residual: valuasi dengan angka akuntansi
+
+**Nilai ekuitas = nilai buku + Σ nilai kini laba residual**, dengan laba residual = laba − biaya ekuitas × nilai buku awal.
+
+Untuk 2035: laba ke pemilik 7.462 − 13,28% × 34.152 = 7.462 − 4.535 = **2.927**. PT KSN menghasilkan laba di atas biaya ekuitas, sehingga nilainya di atas nilai buku. Jika laba residual masa depan dihitung dengan proyeksi yang sama, model ini secara teori memberi nilai yang sama dengan DCF (dengan biaya ekuitas dan arus kas ekuitas yang konsisten). Kelebihannya: porsi nilai yang bergantung pada nilai terminal biasanya lebih kecil, karena nilai buku sudah "diakui" di depan. Ini juga memperlihatkan kenapa kualitas akuntansi penting bagi valuasi ([[analisis-laporan-keuangan]]).
+
+## Penilaian per bagian dan pendekatan aset
+
+**Penilaian per bagian** (*sum of the parts*): menilai PT KSN tersendiri, RBL (80%), KSN Global, dan asosiasi masing-masing dengan metode dan pembanding yang paling sesuai, lalu menjumlahkannya. Berguna untuk grup dengan bisnis berbeda; selisih dengan nilai pasar grup sering disebut **diskon konglomerat**.
+
+**Pendekatan aset** (nilai aset neto disesuaikan): menilai setiap aset dan liabilitas pada nilai wajar. Cocok untuk perusahaan investasi, properti, atau perusahaan yang akan dilikuidasi; kurang cocok untuk PT KSN yang nilainya terutama dari arus kas dan aset takberwujud yang tidak tercatat.
+
+## Ringkasan rentang nilai
+
+```text
+Nilai ekuitas pemilik PT KSN (Rp miliar)        80     90    100    110    120    130
+                                                 |      |      |      |      |      |
+DCF (WACC 11–13%, g 4–6%)                           ████████████████████████████
+Kelipatan EV/EBITDA setelah DLOM 15–25%            ███████████
+Kelipatan P/E setelah DLOM 15–25%                       ███████████
+Tawaran investor (pre-money)                  ▲ 80
+Kesimpulan rentang                                    █████████  ≈ 95–105
+```
+
+Jawaban "Tebak dulu" nomor 2: tawaran Rp20 miliar untuk 20% saham **baru** berarti nilai **pasca-investasi** (*post-money*) 20 ÷ 20% = **Rp100 miliar**, dan nilai **pra-investasi** (*pre-money*) = 100 − 20 = **Rp80 miliar**. Dibanding rentang analisis sekitar Rp95–105 miliar, tawaran itu sekitar 20% di bawah. Pendiri dapat bernegosiasi dengan menunjukkan model dan sensitivitas, atau menerima harga lebih rendah dengan imbalan syarat lain (misalnya tanpa hak jual kembali yang membuat instrumen menjadi liabilitas, [[instrumen-keuangan-lanjutan]]).
+
+<Recall q="Kenapa pertumbuhan dalam nilai terminal harus disertai reinvestasi?">
+Karena pertumbuhan berasal dari investasi: kapasitas baru, kedai baru, modal kerja untuk penjualan lebih besar. Jika model mengasumsikan arus kas tumbuh 5% selamanya tanpa reinvestasi, berarti perusahaan tumbuh tanpa mengeluarkan uang, yang setara dengan ROIC tak terhingga. Mengaitkan reinvestasi dengan g ÷ ROIC memaksa asumsi pertumbuhan dan profitabilitas konsisten satu sama lain.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Penilai bisnis** di Kantor Jasa Penilai Publik menyusun laporan penilaian untuk transaksi, pelaporan keuangan (alokasi harga akuisisi, uji penurunan nilai goodwill), dan keperluan regulator; transaksi material emiten tertentu memerlukan pendapat penilai independen.
+- **Bankir investasi** menilai perusahaan untuk penawaran umum, akuisisi, dan penggalangan dana; **analis ekuitas** menerbitkan target harga.
+- Akuntan menggunakan valuasi saat **uji penurunan nilai goodwill** (nilai pakai dengan DCF, [[penurunan-nilai-aset]]) dan **alokasi harga akuisisi** (nilai wajar merek dan hubungan pelanggan).
+- Investor modal ventura sering memakai metode yang lebih sederhana (kelipatan pendapatan, metode modal ventura dengan target imbal hasil tinggi), lalu menegosiasikan syarat perlindungan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menyamakan nilai buku dengan nilai perusahaan.
+- Nilai terminal dengan pertumbuhan tinggi tanpa reinvestasi, atau g di atas pertumbuhan ekonomi jangka panjang.
+- Mencampur FCFF dengan biaya ekuitas, atau arus kas ekuitas dengan WACC.
+- Lupa liabilitas mirip utang, sewa, atau KNP dalam jembatan ke nilai ekuitas.
+- Menghitung asosiasi dua kali (labanya di FCFF dan nilainya ditambahkan).
+- Memakai kelipatan pembanding tanpa penyesuaian pertumbuhan, risiko, likuiditas, dan pengendalian.
+- Menyajikan satu angka presisi tanpa rentang dan sensitivitas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Sebuah kedai kopi menghasilkan FCFF Rp500 juta tahun depan, tumbuh 4% selamanya. WACC 13%; utang neto Rp800 juta. Hitung EV dan nilai ekuitas.
+
+<Toggle title="Pembahasan tingkat 1">
+EV = 500 ÷ (13% − 4%) = **5.556**; nilai ekuitas = 5.556 − 800 = **4.756** (Rp juta).
+</Toggle>
+
+**Tingkat 2.** Seorang analis menghitung nilai terminal PT KSN dengan FCFF 2039 × 1,05 ÷ (12% − 5%). Hitung hasilnya, bandingkan dengan nilai terminal yang konsisten, dan jelaskan selisihnya.
+
+<Toggle title="Pembahasan tingkat 2">
+- Versi analis: 12.915 × 1,05 ÷ 7% = **193.725**; nilai kini 109.925; EV ≈ 139.256.
+- Versi konsisten: **141.814**; EV 109.800.
+- Selisih sekitar 37% nilai terminal (sekitar Rp29 miliar EV) karena FCFF 2039 hanya memuat reinvestasi sekitar 9% dari NOPAT (belanja modal neto dan modal kerja), padahal untuk tumbuh 5% dengan ROIC 15% diperlukan reinvestasi 33%. Analis mengasumsikan pertumbuhan tanpa biaya.
+</Toggle>
+
+**Tingkat 3.** Investor modal ventura memakai **metode modal ventura**: ia memperkirakan PT KSN dapat dijual atau melantai di bursa pada 2039 dengan P/E 15× atas laba 2039 (14.353), menargetkan imbal hasil 30% per tahun, dan akan menyetor Rp20 miliar pada awal 2035. Berapa persen kepemilikan yang ia minta (abaikan dilusi selanjutnya)? Bandingkan dengan tawaran 20% dan jelaskan sumber perbedaan pandangan.
+
+<Toggle title="Pembahasan tingkat 3">
+- Nilai keluar 2039 = 15 × 14.353 = **215.295**.
+- Nilai kini pada 30% selama 5 tahun: 215.295 ÷ 1,30^5 = 215.295 ÷ 3,7129 ≈ **57.986** (nilai post-money menurut investor).
+- Kepemilikan yang diminta = 20.000 ÷ 57.986 ≈ **34,5%**.
+- Tawaran 20% (post-money 100 miliar) sebenarnya lebih murah bagi pendiri dibanding hitungan metode modal ventura; artinya investor sudah memasukkan probabilitas keberhasilan lebih tinggi atau target imbal hasil lebih rendah. Perbedaan dengan DCF (12%) terletak pada **tingkat diskonto**: 30% investor modal ventura memuat risiko kegagalan, likuiditas, dan kompensasi atas peran aktif, serta keraguan atas proyeksi manajemen. Negosiasi biasanya berfokus pada asumsi proyeksi dan syarat perlindungan investor.
+</Toggle>
+
+## Benang merah
+
+Analisis, proyeksi, dan valuasi semuanya bergantung pada laporan keuangan yang dapat dipercaya dan dibandingkan. Standar pelaporan sedang berubah besar: PSAK 118 merombak struktur laporan laba rugi mulai 2027, dan investor kini juga menuntut informasi keberlanjutan. Lanjutkan ke [[pelaporan-kinerja-psak-118]].
