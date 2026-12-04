@@ -77,8 +77,6 @@ export const subjects: Subject[] = [
           { id: 'd', title: 'D · Pendapatan, arus kas & pelaporan' },
         ],
         planned: [
-          'Imbalan kerja & pesangon (PSAK 219 / IAS 19)',
-          'Ekuitas: saham, agio, saham treasuri & dividen',
           'Pendapatan dari kontrak dengan pelanggan (PSAK 115 / IFRS 15)',
           'Laporan arus kas: metode langsung & tidak langsung (PSAK 207 / IAS 7)',
           'Kebijakan akuntansi, estimasi & kesalahan (PSAK 208 / IAS 8)',
