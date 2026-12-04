@@ -1,0 +1,215 @@
+---
+title: "Zakat, Wakaf, dan Sukuk"
+icon: 🌙
+subject: akuntansi
+module: akt-5
+order: 6
+part: b
+summary: "Tiga instrumen ini menunjukkan sisi keuangan syariah di luar perbankan: zakat sebagai kewajiban redistribusi, wakaf sebagai harta abadi untuk kemaslahatan, dan sukuk sebagai sekuritas yang dikaitkan dengan aset nyata. Catatan ini membahas sejarah dan kelembagaannya (BAZNAS, LAZ, BWI, SBSN), zakat perusahaan dan zakat penghasilan karyawan beserta perlakuan pajaknya, akuntansi amil menurut PSAK 409 (dana zakat, infak/sedekah, amil, nonhalal), akuntansi wakaf oleh nazhir menurut PSAK 412 termasuk wakaf uang dan CWLS, serta sukuk dari sisi penerbit dan investor menurut PSAK 410, kontroversi asset-based versus asset-backed, dan green sukuk Indonesia. Kasusnya: zakat PT KSN, BAZNAS Kabupaten Tanah Senja, wakaf untuk pusat pelatihan petani, dan rencana sukuk ijarah PT KSN."
+tags: [lanjutan, akuntansi syariah, zakat, zakat perusahaan, zakat penghasilan, amil, BAZNAS, LAZ, PSAK 409, infak, sedekah, wakaf, wakaf uang, nazhir, PSAK 412, BWI, CWLS, sukuk, SBSN, sukuk ijarah, PSAK 410, green sukuk]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1990, label: 'Shell MDS menerbitkan sukuk korporasi pertama di Malaysia' }
+  - { year: 2002, label: 'Indosat menerbitkan obligasi syariah mudharabah, salah satu yang pertama di Indonesia' }
+  - { year: 2004, label: 'UU 41/2004 tentang Wakaf; Badan Wakaf Indonesia dibentuk 2007' }
+  - { year: 2007, label: 'Kritik Taqi Usmani bahwa sebagian besar sukuk di pasar tidak memenuhi syariah memicu pernyataan AAOIFI 2008' }
+  - { year: 2008, label: 'UU 19/2008 tentang Surat Berharga Syariah Negara; SBSN pertama terbit' }
+  - { year: 2011, label: 'UU 23/2011 tentang Pengelolaan Zakat menguatkan peran BAZNAS' }
+  - { year: 2018, label: 'Indonesia menerbitkan green sukuk negara pertama di dunia' }
+  - { year: 2020, label: 'Cash Waqf Linked Sukuk (CWLS) diluncurkan' }
+  - { year: 2021, label: 'PSAK 112 tentang Akuntansi Wakaf berlaku (kini PSAK 412)' }
+sources:
+  - { title: 'PSAK 409 Akuntansi Zakat, Infak/Sedekah; PSAK 410 Akuntansi Sukuk; PSAK 412 Akuntansi Wakaf', author: 'DSAS IAI' }
+  - { title: 'Undang-Undang Nomor 23 Tahun 2011 tentang Pengelolaan Zakat', author: 'Republik Indonesia', year: 2011 }
+  - { title: 'Undang-Undang Nomor 41 Tahun 2004 tentang Wakaf', author: 'Republik Indonesia', year: 2004 }
+  - { title: 'Undang-Undang Nomor 19 Tahun 2008 tentang Surat Berharga Syariah Negara', author: 'Republik Indonesia', year: 2008 }
+  - { title: 'Sukuk and their Contemporary Applications', author: 'Muhammad Taqi Usmani', year: 2007 }
+cards:
+  - q: Bagaimana amil mencatat zakat yang diterima?
+    a: 'Sebagai **penambah dana zakat**, bukan pendapatan amil. Bagian amil (sesuai ketentuan) dipindahkan ke **dana amil** untuk membiayai operasional; penyaluran kepada mustahik mengurangi dana zakat.'
+  - q: Apa saja kelompok dana dalam laporan amil?
+    a: '**Dana zakat**, **dana infak/sedekah** (terikat dan tidak terikat), **dana amil**, dan **dana nonhalal**, masing-masing dengan penerimaan, penyaluran, dan saldo sendiri.'
+  - q: Bolehkah zakat mengurangi pajak penghasilan?
+    a: 'Zakat yang dibayarkan kepada **BAZNAS atau LAZ resmi** dapat dikurangkan dari **penghasilan bruto** (bukan dari pajak terutang), dengan bukti setoran yang sah.'
+  - q: Berapa bagian maksimum nazhir atas hasil pengelolaan wakaf?
+    a: 'Menurut UU Wakaf, nazhir dapat menerima imbalan dari hasil bersih pengelolaan dan pengembangan wakaf yang besarnya **tidak melebihi 10%**. Pokok wakaf tidak boleh berkurang.'
+  - q: Apa beda sukuk asset-based dan asset-backed?
+    a: '**Asset-based**: investor memegang hak manfaat atas aset, tetapi jika gagal bayar klaimnya kepada penerbit seperti obligasi tanpa jaminan. **Asset-backed**: kepemilikan aset benar-benar berpindah sehingga investor dapat menjual aset itu bila gagal bayar.'
+feynman: Jelaskan kenapa BAZNAS yang menerima zakat Rp4,8 miliar tidak boleh menyebut uang itu "pendapatan" seperti yayasan lain menyebut sumbangan.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **zakat perusahaan** dan mencatat **zakat penghasilan** karyawan.
+- Menyusun laporan **amil** menurut PSAK 409.
+- Mencatat **wakaf** oleh nazhir, termasuk wakaf uang dan hasil pengelolaannya.
+- Menjelaskan struktur **sukuk** dan mencatatnya dari sisi penerbit serta investor.
+- Mengenali isu kepatuhan syariah dalam sukuk.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Apakah zakat yang diterima BAZNAS adalah pendapatan BAZNAS?
+2. Apakah sukuk hanyalah "obligasi syariah" dengan nama lain?
+3. Bisakah zakat yang dibayar PT KSN mengurangi pajaknya? Kalau bisa, mengurangi apa?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Penomoran PSAK mengikuti seri 400 (PSAK 409, 410, 412; dulu 109, 110, 112). Ketentuan pengelolaan zakat, porsi amil, wakaf uang, pengurangan zakat dalam PPh, dan penerbitan sukuk diatur undang-undang, peraturan pemerintah, peraturan BAZNAS dan BWI, fatwa DSN-MUI, serta ketentuan OJK yang dapat berubah. Cara menghitung zakat perusahaan juga beragam pendapat; angka di sini ilustratif.
+</Callout>
+
+## 📜 Asal-usul
+
+**Zakat** adalah rukun Islam yang sejak masa Nabi dikelola secara kelembagaan: ada petugas (*amil*) yang memungut dan menyalurkan kepada delapan golongan penerima (*asnaf*). Di Indonesia, zakat lama dikelola masjid dan tokoh agama secara informal. **UU 38/1999** lalu **UU 23/2011** menetapkan **BAZNAS** sebagai lembaga pemerintah nonstruktural di pusat dan daerah, serta **Lembaga Amil Zakat** (LAZ) bentukan masyarakat yang harus berizin dan diaudit, baik audit keuangan maupun audit syariah.
+
+**Wakaf** adalah penahanan harta untuk kemaslahatan secara abadi; kampus seperti **Al-Azhar** di Kairo dan banyak rumah sakit, sumur, dan pasar di dunia Islam dibiayai wakaf selama berabad-abad. Di Indonesia wakaf didominasi tanah untuk masjid, madrasah, dan makam. **UU 41/2004** memperkenalkan **wakaf uang** dan wakaf produktif, dan **Badan Wakaf Indonesia** (BWI) berdiri 2007. Pada **2020**, pemerintah meluncurkan **Cash Waqf Linked Sukuk** (CWLS): wakaf uang yang diinvestasikan pada sukuk negara, dan imbal hasilnya disalurkan untuk program sosial.
+
+**Sukuk** (jamak dari *shakk*, dokumen atau sertifikat) muncul di pasar modern ketika **Shell MDS** menerbitkannya di Malaysia pada **1990**. Indonesia menerbitkan **obligasi syariah** korporasi pertama pada awal 2000-an, lalu **UU 19/2008** menjadi dasar **Surat Berharga Syariah Negara** (SBSN). Pada **2007**, ulama **Muhammad Taqi Usmani**, ketua dewan syariah AAOIFI, menyatakan bahwa sebagian besar sukuk di pasar meniru obligasi karena menjanjikan pengembalian pokok terlepas dari kinerja aset; AAOIFI menerbitkan panduan pada 2008 dan penerbitan sempat melambat. Indonesia kemudian menjadi pelopor **green sukuk** negara (2018).
+
+## Zakat perusahaan dan zakat karyawan
+
+Apakah perusahaan wajib zakat masih diperdebatkan (sebagian ulama berpendapat zakat melekat pada pemegang saham). Banyak perusahaan menunaikannya berdasarkan keputusan RUPS atau anggaran dasar. Salah satu metode yang lazim memakai **aset lancar neto** dengan tarif **2,5%**.
+
+**Zakat PT KSN tahun 2034 (Rp juta, ilustratif)**
+
+| | |
+|---|---|
+| Kas dan setara kas | 6.400 |
+| Piutang usaha yang diperkirakan tertagih | 5.200 |
+| Persediaan biji kopi dan barang jadi | 6.800 |
+| **Aset lancar yang dizakati** | **18.400** |
+| Dikurangi liabilitas jangka pendek | (6.800) |
+| **Basis zakat** | **11.600** |
+| Zakat 2,5% | **290** |
+
+<Jurnal date="Des 2034" title="PT KSN menyetor zakat perusahaan ke BAZNAS (Rp juta)" rows={[['Beban zakat', 290, 0], ['Kas', 0, 290]]} note="Disajikan sesuai kebijakan entitas; bagi entitas syariah zakat juga dilaporkan dalam laporan sumber dan penyaluran dana zakat jika entitas menyalurkan sendiri." />
+
+Jawaban "Tebak dulu" nomor 3: **bisa**, jika dibayarkan kepada **BAZNAS atau LAZ resmi** dengan bukti setoran. Zakat itu mengurangi **penghasilan bruto** dalam menghitung penghasilan kena pajak, **bukan** mengurangi pajak terutang. Dengan tarif PPh badan 22%, zakat 290 menghemat pajak sekitar 64 ([[pph-badan-dan-rekonsiliasi-fiskal]]).
+
+**Zakat penghasilan karyawan** dapat dipotong lewat penggajian atas persetujuan karyawan dan disetor ke BAZNAS. PT KSN hanya **perantara**: potongannya adalah **liabilitas** sampai disetor, bukan beban perusahaan. Bukti setor atas nama karyawan dapat dipakai sebagai pengurang penghasilan dalam penghitungan PPh 21 sesuai ketentuan ([[pph-21-dan-penggajian]]).
+
+<Jurnal date="Jan 2035" title="Potongan zakat penghasilan karyawan (Rp juta)" rows={[['Beban gaji', 180, 0], ['Utang zakat karyawan', 0, 4.5], ['Utang PPh 21', 0, 12], ['Kas', 0, 163.5]]} note="Utang zakat dilunasi saat disetor ke BAZNAS." />
+
+## Akuntansi amil: BAZNAS Kabupaten Tanah Senja
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Zakat adalah hak mustahik; amil hanya pengelola. Karena itu PSAK 409 menyajikan zakat sebagai **penambah dana zakat**. Amil berhak atas bagian tertentu untuk membiayai operasionalnya (dalam fikih maksimal sekitar seperdelapan; ketentuan Indonesia mengatur batasnya), yang dipindahkan ke **dana amil**.
+
+<Jurnal date="2034" title="Penerimaan zakat (Rp juta)" rows={[['Kas', 4800, 0], ['Dana zakat', 0, 4800]]} />
+
+<Jurnal date="2034" title="Bagian amil dan penyaluran (Rp juta)" rows={[['Dana zakat', 600, 0], ['Dana amil', 0, 600], ['Dana zakat', 3900, 0], ['Kas', 0, 3900]]} note="Penyaluran kepada mustahik diakui saat diserahkan. Zakat yang disalurkan dalam bentuk aset (misalnya mesin untuk usaha mustahik) dicatat saat aset diserahkan dan tidak lagi dikendalikan amil." />
+
+**Laporan Perubahan Dana BAZNAS Kabupaten Tanah Senja tahun 2034 (Rp juta)**
+
+| | Zakat | Infak/sedekah | Amil | Nonhalal |
+|---|---|---|---|---|
+| Saldo awal | 900 | 300 | 150 | 5 |
+| Penerimaan (termasuk zakat PT KSN 290) | 4.800 | 1.200 | | 3 |
+| Bagian amil | (600) | (120) | 720 | |
+| Penyaluran kepada mustahik | (3.900) | (1.050) | | (6) |
+| Beban operasional amil | | | (640) | |
+| **Saldo akhir** | **1.200** | **330** | **230** | **2** |
+
+Dana **nonhalal** (misalnya jasa giro dari bank konvensional) disalurkan untuk kepentingan umum, bukan untuk mustahik zakat atau operasional amil. Rasio yang dipantau publik: **tingkat penyaluran** (3.900 ÷ penerimaan zakat yang tersedia) dan **efisiensi amil** (beban operasional dibandingkan penerimaan).
+
+Jawaban Feynman: yayasan biasa bebas memakai sumbangan tanpa pembatasan untuk tujuannya, termasuk operasional. Zakat berbeda karena **penerimanya sudah ditentukan syariat**: delapan asnaf, dan amil hanya salah satu di antaranya dengan porsi terbatas. Jika BAZNAS menyebut zakat sebagai pendapatannya, laporan akan mengesankan BAZNAS berhak atas seluruh uang itu dan mengaburkan berapa yang sudah sampai kepada mustahik. Pemisahan dana zakat, infak, amil, dan nonhalal adalah bentuk akuntabilitas syariah.
+
+## Akuntansi wakaf oleh nazhir
+
+**Nazhir** adalah pengelola wakaf. PSAK 412 mengatur bagaimana nazhir mengakui aset wakaf, hasil pengelolaan, dan penyalurannya. Prinsip utamanya: **pokok wakaf harus dijaga**, hasilnya disalurkan kepada penerima manfaat (*mauquf alaih*), dan nazhir boleh menerima imbalan maksimal 10% dari hasil bersih.
+
+**Kasus.** Keluarga petani di Takengon mewakafkan tanah 1 hektare kepada Yayasan Senja Lestari (sebagai nazhir terdaftar) untuk pusat pelatihan petani, dinilai **Rp1.500 juta**. Karyawan PT KSN mengumpulkan **wakaf uang Rp1.000 juta** melalui bank syariah penerima wakaf uang, dan nazhir menginvestasikannya pada **CWLS** dengan imbal hasil 5,5% setahun.
+
+<Jurnal date="2034" title="Penerimaan aset wakaf (Rp juta)" rows={[['Aset wakaf: tanah', 1500, 0], ['Aset wakaf: investasi CWLS', 1000, 0], ['Aset neto wakaf', 0, 2500]]} note="Aset wakaf disajikan terpisah dari aset milik yayasan sendiri, karena yayasan sebagai nazhir tidak boleh menjual atau menjaminkannya." />
+
+| Hasil pengelolaan wakaf uang 2034 | Rp juta |
+|---|---|
+| Imbal hasil CWLS 5,5% × 1.000 | 55,0 |
+| Imbalan nazhir (10% × hasil bersih) | (5,5) |
+| **Disalurkan untuk beasiswa anak petani** | **49,5** |
+
+Wakaf **berjangka** (temporer), yang pokoknya harus dikembalikan kepada wakif setelah jangka waktu tertentu, diperlakukan berbeda karena nazhir punya kewajiban mengembalikan.
+
+## Sukuk
+
+Sukuk adalah sertifikat bernilai sama yang mewakili **bagian kepemilikan** atas aset berwujud, manfaat, jasa, atau proyek. Imbalan investor berasal dari **sewa** (ijarah), **bagi hasil** (mudharabah atau musyarakah), atau margin, bukan bunga atas pinjaman.
+
+```text
+Sukuk ijarah (sale and lease back), disederhanakan
+
+ Investor ──dana──▶ Wali amanat / SPV ──membeli manfaat aset──▶ Penerbit (PT KSN)
+    ▲                     │                                        │
+    │                     └──menyewakan kembali aset (ijarah)──────┘
+    └───── ujrah berkala ◀───── ujrah ◀────────────────────────────┘
+ Saat jatuh tempo: penerbit membeli kembali aset, dana dikembalikan ke investor
+```
+
+Jawaban "Tebak dulu" nomor 2: **mirip secara ekonomi, berbeda secara akad**. Obligasi adalah surat utang; sukuk mewakili kepemilikan atau manfaat aset, sehingga harus ada **aset dasar** (*underlying asset*) dan imbalannya terkait aset itu. Dalam praktik, kebanyakan sukuk bersifat **asset-based**: investor memegang hak manfaat tetapi jika gagal bayar klaimnya kepada penerbit, mirip obligasi tanpa jaminan. Sukuk **asset-backed** yang benar-benar memindahkan kepemilikan lebih jarang. Inilah inti kritik Taqi Usmani.
+
+### Rencana sukuk ijarah PT KSN
+
+Untuk membangun roastery ketiga, PT KSN merencanakan **Sukuk Ijarah Rp10.000 juta** tenor **5 tahun**, dengan aset dasar gedung dan mesin roastery Makassar. **Ujrah** 8% setahun (800) dibayar per kuartal. Biaya penerbitan 150.
+
+<Jurnal date="2036" title="Penerbitan sukuk ijarah (Rp juta)" rows={[['Kas', 9850, 0], ['Biaya transaksi sukuk ditangguhkan', 150, 0], ['Sukuk ijarah', 0, 10000]]} note="Diakui sebagai liabilitas sebesar nominal; biaya transaksi diamortisasi selama umur sukuk sesuai metode yang ditetapkan PSAK 410." />
+
+<Jurnal date="2036" title="Ujrah kuartal pertama dan amortisasi biaya (Rp juta)" rows={[['Beban ijarah sukuk', 200, 0], ['Kas', 0, 200], ['Beban amortisasi biaya transaksi sukuk', 7.5, 0], ['Biaya transaksi sukuk ditangguhkan', 0, 7.5]]} note="150 ÷ 20 kuartal = 7,5 per kuartal dengan garis lurus." />
+
+Jika PT KSN memilih **sukuk mudharabah**, dana dari investor disajikan sebagai **dana syirkah temporer** dan imbalannya mengikuti bagi hasil usaha roastery ([[mudharabah-musyarakah-dan-ijarah]]).
+
+**Dari sisi investor**, PSAK 410 mengklasifikasikan investasi sukuk menurut model usaha: **biaya perolehan** (dimiliki untuk memperoleh arus kas kontraktual), **nilai wajar melalui penghasilan komprehensif lain** (dimiliki untuk memperoleh arus kas dan dijual), atau **nilai wajar melalui laba rugi**. Kas lebih PT KSN yang ditempatkan pada sukuk negara ritel untuk dipegang sampai jatuh tempo dicatat pada biaya perolehan, mirip investasi obligasi ([[investasi-instrumen-keuangan]]).
+
+| Instrumen | Perlakuan penerbit | Imbalan investor |
+|---|---|---|
+| Sukuk ijarah | Liabilitas | Ujrah (sewa) tetap |
+| Sukuk mudharabah atau musyarakah | Dana syirkah temporer | Bagi hasil sesuai kinerja |
+| SBSN (negara) | Dicatat dalam laporan keuangan pemerintah | Imbalan sesuai akad (umumnya ijarah) dengan aset dasar barang milik negara atau proyek |
+| Green sukuk | Sama dengan jenis akadnya | Dana untuk proyek ramah lingkungan, ada laporan alokasi dan dampak |
+
+<Recall q="Kenapa aset wakaf dipisahkan dari aset milik yayasan nazhir?">
+Karena aset wakaf bukan milik nazhir: ia tidak boleh dijual, dihibahkan, diwariskan, atau dijaminkan, dan hasilnya terikat untuk penerima manfaat yang ditetapkan wakif. Memisahkannya mencegah aset wakaf terseret untuk membayar utang yayasan dan membuat publik bisa memantau apakah pokok wakaf terjaga.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- LAZ dan BAZNAS besar diaudit akuntan publik dan diaudit syariah; posisi akuntan dan auditor syariah di lembaga filantropi Islam terus tumbuh.
+- Perusahaan menyalurkan zakat dan CSR melalui lembaga amil, sehingga bagian keuangan perlu memastikan bukti setor sah untuk pengurang pajak.
+- Kementerian Keuangan menerbitkan SBSN ritel dan green sukuk secara rutin; manajer investasi dan bendahara perusahaan memakai sukuk sebagai penempatan kas.
+- Wakaf produktif (kebun, gedung, sukuk) memerlukan nazhir profesional dengan laporan keuangan yang dapat dipercaya wakif.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Amil mencatat zakat sebagai pendapatan, atau memakai dana zakat untuk operasional melebihi porsi amil.
+- Perusahaan mencatat potongan zakat karyawan sebagai beban perusahaan.
+- Mengurangkan zakat dari pajak terutang, bukan dari penghasilan bruto.
+- Mencampur aset wakaf dengan aset nazhir, atau memakai pokok wakaf uang untuk program.
+- Menganggap semua sukuk memberi investor kepemilikan aset yang dapat dieksekusi.
+- Menyalurkan dana nonhalal untuk mustahik zakat atau biaya amil.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** BAZNAS menerima zakat 2.000 dan infak 400. Bagian amil 12,5% dari zakat dan 10% dari infak. Disalurkan zakat 1.500 dan infak 300; beban operasional amil 260. Hitung saldo akhir setiap dana jika saldo awal semuanya nol.
+
+<Toggle title="Pembahasan tingkat 1">
+- Bagian amil: zakat 250, infak 40; dana amil 290 − 260 = **30**.
+- Dana zakat: 2.000 − 250 − 1.500 = **250**.
+- Dana infak: 400 − 40 − 300 = **60**.
+</Toggle>
+
+**Tingkat 2.** Basis zakat PT KSN 2035 naik menjadi 13.200 dan PPh badan 22%. Hitung zakat, penghematan pajaknya, dan biaya bersih zakat bagi perusahaan.
+
+<Toggle title="Pembahasan tingkat 2">
+- Zakat = 2,5% × 13.200 = **330**.
+- Penghematan pajak = 22% × 330 = **72,6** (jika disetor ke amil resmi).
+- Biaya bersih = 330 − 72,6 = **257,4**.
+</Toggle>
+
+**Tingkat 3.** Konsultan menawarkan struktur sukuk ijarah bagi PT KSN dengan aset dasar **merek dagang** Kopi Senja, dan PT KSN berjanji membeli kembali merek pada nilai nominal di akhir tenor apa pun nilai pasarnya. Analisis dari sisi syariah, akuntansi, dan investor.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Syariah**: aset dasar harus memenuhi syarat (aset berwujud atau manfaat yang jelas; aset takberwujud seperti merek masih diperdebatkan dan perlu fatwa serta opini dewan pengawas syariah). Janji membeli kembali pada nominal tanpa memperhatikan nilai aset adalah inti kritik AAOIFI 2008: risiko aset tidak benar-benar berpindah sehingga substansinya mirip utang. Panduan AAOIFI membatasi janji pembelian kembali pada nominal untuk sukuk bagi hasil; untuk sukuk ijarah lebih longgar, tetapi kesesuaiannya tetap perlu dinilai.
+- **Akuntansi**: secara substansi PT KSN tetap mengendalikan merek dan menanggung risikonya; sukuk dicatat sebagai liabilitas, dan merek tetap di neraca PT KSN (tidak ada penjualan yang memenuhi syarat penghentian pengakuan).
+- **Investor**: dalam gagal bayar, klaim investor adalah kepada PT KSN (asset-based), bukan kepemilikan efektif atas merek; peringkat dan harga sukuk mengikuti risiko kredit PT KSN.
+- **Rekomendasi**: pakai aset berwujud (gedung, mesin) dengan penilaian independen dan opini syariah yang jelas; ungkapkan struktur secara transparan di prospektus.
+</Toggle>
+
+## Benang merah
+
+Bagian syariah selesai. Bagian berikutnya kembali ke perusahaan, tetapi melihat bagaimana akuntansi berubah wajah di industri yang berbeda. Kita mulai dari yang paling dekat dengan PT KSN: ritel dan restoran, dengan poin loyalitas, kartu hadiah, dan waralaba. Lanjutkan ke [[akuntansi-ritel-dan-fnb]].

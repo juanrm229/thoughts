@@ -1,0 +1,214 @@
+---
+title: "Akuntansi Startup dan SaaS: ARR, Churn, dan Unit Economics"
+icon: 🚀
+subject: akuntansi
+module: akt-5
+order: 10
+part: c
+summary: "Perusahaan rintisan dinilai dari pertumbuhan dan prospek, bukan laba hari ini, sehingga metrik di luar SAK sering lebih keras terdengar daripada laporan keuangannya. Catatan ini membahas sejarah dari gelembung dot-com, Salesforce, dan peralihan lisensi ke langganan sampai musim dingin teknologi; pengakuan pendapatan langganan, biaya implementasi, dan perangkat yang dibundel; pendapatan diterima di muka dan billings; kapitalisasi biaya pengembangan perangkat lunak dan biaya komisi penjualan; kompensasi berbasis saham; instrumen pendanaan seperti convertible note dan saham preferen; going concern dan runway; serta MRR, ARR, NRR, churn, CAC, LTV, payback, Rule of 40, dan bahaya 'adjusted EBITDA'. Kasusnya: PT Senja Digital, anak usaha PT KSN yang menjual perangkat lunak kasir dan persediaan untuk kedai kopi independen."
+tags: [lanjutan, industri, startup, SaaS, langganan, PSAK 115, pendapatan diterima di muka, billings, biaya pengembangan, PSAK 238, biaya memperoleh kontrak, komisi, kompensasi berbasis saham, PSAK 102, convertible note, SAFE, going concern, runway, burn rate, MRR, ARR, NRR, churn, CAC, LTV, Rule of 40, adjusted EBITDA]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1999, label: 'Salesforce berdiri dengan slogan No Software, mempopulerkan perangkat lunak sebagai layanan' }
+  - { year: 2000, label: 'Gelembung dot-com pecah; banyak perusahaan dinilai dari jumlah pengunjung, bukan laba' }
+  - { year: 2013, label: 'Adobe beralih dari lisensi ke langganan Creative Cloud; pendapatan sempat turun sebelum melonjak' }
+  - { year: 2015, label: 'Konsep Rule of 40 populer di kalangan investor SaaS' }
+  - { year: 2019, label: 'Rencana IPO WeWork batal setelah metrik community-adjusted EBITDA dan tata kelolanya dikritik' }
+  - { year: 2022, label: 'Musim dingin teknologi: valuasi startup jatuh, fokus bergeser ke profitabilitas dan efisiensi modal' }
+sources:
+  - { title: 'PSAK 115 Pendapatan dari Kontrak dengan Pelanggan', author: 'DSAK IAI' }
+  - { title: 'PSAK 238 Aset Takberwujud; PSAK 102 Pembayaran Berbasis Saham', author: 'DSAK IAI' }
+  - { title: 'Behind the Cloud', author: 'Marc Benioff', year: 2009 }
+  - { title: 'SaaS Metrics 2.0', author: 'David Skok', year: 2013 }
+  - { title: 'Peraturan OJK tentang penggunaan ukuran keuangan non-GAAP dalam penawaran umum', author: 'Otoritas Jasa Keuangan' }
+cards:
+  - q: Bagaimana pendapatan langganan SaaS diakui?
+    a: 'Sebagai **hak akses** yang dinikmati sepanjang waktu, jadi diakui **secara merata selama masa langganan**. Pembayaran di muka menjadi **liabilitas kontrak** (pendapatan diterima di muka).'
+  - q: Apa itu ARR dan NRR?
+    a: '**ARR** (annual recurring revenue) = pendapatan berulang tahunan yang sedang berjalan pada suatu tanggal (MRR × 12). **NRR** (net revenue retention) = ARR dari pelanggan lama hari ini ÷ ARR mereka setahun lalu, termasuk upgrade dan dikurangi churn serta downgrade.'
+  - q: Bagaimana LTV dan CAC dihitung secara sederhana?
+    a: '**LTV** = pendapatan per pelanggan per bulan × margin kotor × rata-rata umur pelanggan (sekitar 1 ÷ churn bulanan). **CAC** = biaya penjualan dan pemasaran ÷ jumlah pelanggan baru.'
+  - q: Kapan biaya pengembangan perangkat lunak dikapitalisasi?
+    a: 'Hanya pada **tahap pengembangan** setelah kriteria PSAK 238 terpenuhi (kelayakan teknis, niat dan kemampuan menyelesaikan, kemungkinan manfaat ekonomi, ketersediaan sumber daya, pengukuran andal). Biaya **riset** selalu dibebankan.'
+  - q: Kenapa convertible note dengan diskon terhadap harga putaran berikutnya biasanya liabilitas?
+    a: 'Karena jumlah saham yang akan diterbitkan **bervariasi** untuk menyelesaikan jumlah uang tertentu, sehingga tidak memenuhi syarat **fixed-for-fixed** untuk ekuitas.'
+feynman: Jelaskan kepada calon investor kenapa PT Senja Digital yang pendapatannya naik 40% dan 'adjusted EBITDA'-nya positif sebenarnya masih rugi dan membakar kas.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mencatat pendapatan **langganan**, biaya implementasi, dan perangkat yang dibundel.
+- Membedakan **pendapatan**, **billings**, dan **ARR**.
+- Menentukan biaya yang boleh **dikapitalisasi**: pengembangan perangkat lunak dan komisi penjualan.
+- Mencatat **kompensasi berbasis saham** dan menilai instrumen pendanaan startup.
+- Menghitung dan mengkritisi **unit economics**: churn, NRR, CAC, LTV, payback, Rule of 40.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Pelanggan membayar langganan setahun penuh pada Oktober. Apakah itu pendapatan Oktober?
+2. Startup mengeluarkan Rp3,2 miliar untuk tim engineer. Bolehkah semuanya dikapitalisasi sebagai aset?
+3. "Adjusted EBITDA kami sudah positif." Apakah itu berarti perusahaan sudah untung?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Rujukan utamanya PSAK 115, PSAK 238, PSAK 102, dan PSAK instrumen keuangan. Struktur pendanaan startup (convertible note, SAFE, saham preferen) sangat beragam, dan klasifikasinya bergantung pada syarat kontraknya. Penyajian ukuran non-GAAP dalam prospektus diatur OJK. Angka dalam catatan ini ilustratif.
+</Callout>
+
+## 📜 Asal-usul: dari "eyeballs" ke efisiensi
+
+Pada akhir 1990-an, perusahaan internet dinilai dengan **jumlah pengunjung** dan pertumbuhan, bukan laba. Ketika gelembung dot-com pecah pada **2000**, indeks Nasdaq kehilangan sekitar tiga perempat nilainya dan banyak perusahaan lenyap. Pada masa yang sama, **Salesforce** (1999) memperkenalkan perangkat lunak yang disewa lewat internet dengan slogan *No Software*. Model langganan menyebar: ketika **Adobe** (2013) berhenti menjual lisensi dan beralih ke langganan, pendapatan dan laba sempat turun karena pendapatan yang dulu diakui sekaligus kini tersebar bulanan, tetapi beberapa tahun kemudian melonjak dan menjadi jauh lebih stabil.
+
+Investor kemudian mengembangkan bahasa baru: **ARR**, **churn**, **CAC**, **LTV**, dan **Rule of 40**. Bahasa ini berguna, tetapi juga membuka ruang ukuran "versi manajemen" yang makin kreatif. Prospektus IPO **WeWork** (2019) memakai *community-adjusted EBITDA* yang mengeluarkan banyak beban inti; IPO-nya batal. Di Indonesia, era 2015–2021 melahirkan banyak unicorn yang tumbuh dengan subsidi besar. Ketika suku bunga naik pada **2022**, terjadi **musim dingin teknologi**: valuasi jatuh, PHK besar-besaran, dan investor menuntut jalan menuju laba. Pada pertengahan 2020-an juga muncul kasus startup yang diberitakan menyajikan pendapatan jauh lebih besar dari kenyataan, pengingat bahwa metrik tanpa audit dan pengendalian yang kuat bisa menyesatkan ([[fraud-dan-akuntansi-forensik]]).
+
+## Kasus: PT Senja Digital
+
+Dari pengalaman mengelola 28 kedai, PT KSN membangun perangkat lunak kasir, persediaan, dan loyalitas, lalu memisahkannya menjadi anak usaha **PT Senja Digital** yang menjual **Kasir Senja** kepada kedai kopi independen.
+
+| Paket | Harga |
+|---|---|
+| Langganan bulanan per gerai | Rp450.000 per bulan |
+| Langganan tahunan dibayar di muka | Rp4.860.000 (diskon 10%) |
+| Biaya implementasi (pemasangan menu, migrasi data, pelatihan) | Rp1.500.000 |
+| Perangkat kasir (tablet, printer, laci kas), opsional | Rp3.000.000, juga dijual toko elektronik |
+
+## Pengakuan pendapatan
+
+Satu kedai di Bandung menandatangani kontrak tahunan pada **1 Oktober 2035**: langganan tahunan, implementasi, dan perangkat; membayar **Rp9.360.000** di muka.
+
+| Janji | Berbeda? | Pengakuan |
+|---|---|---|
+| Perangkat kasir | **Ya**: bisa dipakai dan dibeli terpisah | Saat diserahkan: Rp3.000.000 |
+| Implementasi | Umumnya **tidak**: tanpa langganan tidak ada manfaatnya, dan pelanggan tidak bisa memperolehnya dari pihak lain | Digabung dengan langganan |
+| Langganan perangkat lunak (hak akses ke cloud) | Ya | Merata selama 12 bulan |
+
+<Jurnal date="1 Okt 2035" title="Kontrak tahunan (Rp ribu)" rows={[['Kas', 9360, 0], ['Pendapatan penjualan perangkat', 0, 3000], ['Liabilitas kontrak: pendapatan diterima di muka', 0, 6360]]} note="Langganan 4.860 + implementasi 1.500 = 6.360, diakui 530 per bulan. Jika biaya implementasi memberi hak material atas perpanjangan, periode pengakuannya bisa lebih panjang dari kontrak." />
+
+<Jurnal date="Okt–Des 2035" title="Pengakuan pendapatan langganan tiga bulan (Rp ribu)" rows={[['Liabilitas kontrak: pendapatan diterima di muka', 1590, 0], ['Pendapatan langganan', 0, 1590]]} note="Sisa liabilitas kontrak akhir 2035: 4.770, diakui sepanjang 2036." />
+
+Jawaban "Tebak dulu" nomor 1: **bukan**. Uang diterima Oktober, tetapi layanan diberikan selama 12 bulan, jadi pendapatan langganan diakui merata. Karena itu startup SaaS sering melaporkan **billings** (pendapatan + perubahan liabilitas kontrak) sebagai indikator penjualan: jika banyak pelanggan beralih ke kontrak tahunan, billings dan kas melonjak lebih cepat dari pendapatan.
+
+### Biaya memperoleh kontrak
+
+Tenaga penjualan mendapat komisi 10% dari nilai langganan tahun pertama (Rp486.000). Komisi ini adalah **biaya inkremental memperoleh kontrak** (tidak akan terjadi tanpa kontrak), sehingga **dikapitalisasi** dan diamortisasi selama perkiraan umur hubungan pelanggan jika lebih dari satu tahun. Jika periode amortisasinya satu tahun atau kurang, entitas boleh langsung membebankannya (cara praktis).
+
+## Biaya pengembangan perangkat lunak
+
+Sepanjang 2035, tim produk dan engineering menghabiskan **Rp3.200 juta**.
+
+| Kegiatan | Rp juta | Perlakuan |
+|---|---|---|
+| Riset fitur prediksi permintaan dengan AI (belum terbukti layak) | 900 | **Beban** (riset) |
+| Pemeliharaan dan perbaikan bug versi berjalan | 1.700 | **Beban** |
+| Pengembangan modul multi-gerai setelah kelayakan teknis terbukti dan disetujui direksi | 600 | **Dikapitalisasi** sebagai aset takberwujud |
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Hanya biaya pada **tahap pengembangan** yang memenuhi seluruh kriteria PSAK 238 yang boleh menjadi aset ([[aset-takberwujud-dan-goodwill]]). Riset, pemeliharaan, dan perbaikan bug dibebankan. Kapitalisasi yang agresif adalah cara klasik "memperbaiki" laba startup, karena itu auditor meminta bukti: dokumen kelayakan teknis, rencana proyek, dan pencatatan waktu kerja engineer per proyek.
+
+Dari sisi **pelanggan** (kedai kopi), biaya langganan Kasir Senja adalah **beban jasa**, bukan aset takberwujud, karena pelanggan tidak mengendalikan perangkat lunaknya. Biaya konfigurasi dan kustomisasi umumnya juga dibebankan, kecuali menghasilkan aset terpisah yang dikendalikan pelanggan.
+
+## Kompensasi berbasis saham dan pendanaan
+
+Untuk menarik engineer, Senja Digital memberi **opsi saham** (ESOP). Nilai wajar opsi pada tanggal pemberian dibebankan selama periode vesting ([[ekuitas]]).
+
+<Jurnal date="2035" title="Beban opsi saham karyawan (Rp juta)" rows={[['Beban kompensasi berbasis saham', 500, 0], ['Tambahan modal disetor: opsi saham', 0, 500]]} note="Tidak ada kas keluar, tetapi ini biaya nyata: pemegang saham lama terdilusi ketika opsi dieksekusi." />
+
+Pada 2034, Senja Digital menerima **convertible note Rp5.000 juta** dari investor ventura: akan dikonversi menjadi saham pada putaran pendanaan berikutnya dengan **diskon 20%** dari harga putaran itu, dengan batas valuasi tertentu. Karena jumlah saham yang diterbitkan **bervariasi** agar nilainya setara jumlah uang tertentu, instrumen ini gagal uji **fixed-for-fixed** sehingga diklasifikasikan sebagai **liabilitas**, sering seluruhnya diukur pada nilai wajar melalui laba rugi ([[instrumen-keuangan-lanjutan]]). **Saham preferen** yang dapat ditebus atas pilihan investor juga dapat menjadi liabilitas walaupun bentuk hukumnya saham.
+
+## Laporan dan metrik Senja Digital 2035
+
+**Pergerakan pelanggan dan ARR**
+
+| | Pelanggan (gerai) | ARR (Rp juta) |
+|---|---|---|
+| Awal 2035 | 1.200 | 6.480 |
+| Churn | (300) | (1.620) |
+| Ekspansi (upgrade ke modul multi-gerai) | | 1.100 |
+| Pelanggan baru | 600 | 3.240 |
+| **Akhir 2035** | **1.500** | **9.200** |
+
+**Laba rugi ringkas 2035 (Rp juta)**
+
+| | |
+|---|---|
+| Pendapatan (terutama langganan; kira-kira rata-rata ARR) | 7.840 |
+| Beban pokok (cloud, dukungan pelanggan, implementasi) | (1.960) |
+| **Laba kotor (75%)** | **5.880** |
+| Penjualan dan pemasaran | (1.800) |
+| Riset dan pengembangan yang dibebankan | (2.600) |
+| Amortisasi perangkat lunak yang dikapitalisasi | (150) |
+| Umum dan administrasi | (1.400) |
+| Kompensasi berbasis saham | (500) |
+| **Rugi usaha** | **(570)** |
+| Rugi nilai wajar convertible note dan beban keuangan | (300) |
+| **Rugi sebelum pajak** | **(870)** |
+
+**Metrik unit economics**
+
+| Metrik | Perhitungan | Hasil |
+|---|---|---|
+| Pertumbuhan ARR | 9.200 ÷ 6.480 − 1 | **42%** |
+| Churn tahunan (pelanggan) | 300 ÷ rata-rata 1.350 | 22% (sekitar 2% per bulan) |
+| **NRR** | (6.480 − 1.620 + 1.100) ÷ 6.480 | **92%** |
+| CAC | 1.800 juta ÷ 600 pelanggan baru | Rp3,0 juta |
+| Laba kotor per pelanggan per bulan | Rp450.000 × 75% | Rp337.500 |
+| Rata-rata umur pelanggan | 1 ÷ 2% | 50 bulan |
+| **LTV** | 337.500 × 50 | Rp16,9 juta |
+| **LTV ÷ CAC** | 16,9 ÷ 3,0 | **5,6 kali** |
+| **CAC payback** | 3,0 juta ÷ 337.500 | **8,9 bulan** |
+| "Adjusted EBITDA" versi manajemen | −570 + 500 (saham) + 150 (amortisasi) | **+80** |
+| Rule of 40 | 42% + (80 ÷ 7.840 = 1%) | 43 |
+
+**Arus kas dan runway.** Arus kas operasi sekitar **−400**, dan arus kas investasi untuk pengembangan yang dikapitalisasi serta perangkat **−700**, sehingga kas terbakar sekitar **Rp1,1 miliar** setahun (sekitar 92 juta per bulan). Dengan kas Rp2.200 juta, **runway** sekitar 24 bulan.
+
+Jawaban "Tebak dulu" nomor 3 dan Feynman: **tidak**. "Adjusted EBITDA +80" lahir dari **mengeluarkan** kompensasi berbasis saham (biaya nyata yang dibayar dengan dilusi pemegang saham) dan amortisasi biaya pengembangan (yang kasnya sudah keluar dan dikapitalisasi). Menurut SAK, perusahaan **rugi 870**, dan kasnya berkurang sekitar Rp1,1 miliar. Pertumbuhan ARR 42% memang kuat dan LTV/CAC 5,6 kali terlihat sehat, tetapi **NRR 92%** menunjukkan pelanggan lama secara neto menyusut: churn 22% per tahun tinggi untuk SaaS B2B, dan LTV sangat sensitif terhadapnya (jika churn bulanan 3%, umur pelanggan turun ke 33 bulan dan LTV turun sepertiga). Investor yang cermat membaca laporan keuangan audit, rekonsiliasi non-GAAP ke laba SAK, dan kohort churn, bukan hanya angka yang disorot manajemen.
+
+<Recall q="Kenapa NRR di atas 100% dianggap sangat berharga dalam SaaS?">
+Karena berarti pelanggan lama, tanpa tambahan pelanggan baru, membayar lebih banyak tahun ini daripada tahun lalu: upgrade dan penambahan pengguna melebihi churn dan downgrade. Pertumbuhan menjadi tidak sepenuhnya bergantung pada biaya akuisisi pelanggan baru yang mahal, dan LTV sebenarnya lebih tinggi dari rumus sederhana yang mengasumsikan pendapatan per pelanggan tetap.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Akuntan startup sering merangkap FP&A: menyiapkan laporan investor bulanan berisi ARR, burn rate, dan runway selain laporan keuangan.
+- Due diligence keuangan sebelum putaran pendanaan menguji ulang ARR dari data penagihan, kohort pelanggan, dan pengakuan pendapatan; selisih antara ARR yang diklaim dan data penagihan adalah tanda bahaya.
+- Startup yang menuju IPO perlu laporan audit beberapa tahun, pengendalian internal yang memadai, dan ukuran non-GAAP yang direkonsiliasi sesuai ketentuan.
+- Kompensasi berbasis saham dan instrumen pendanaan kompleks membuat startup membutuhkan penilai dan akuntan yang paham instrumen keuangan.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengakui pembayaran langganan tahunan sebagai pendapatan saat diterima.
+- Menyebut ARR atau GMV sebagai "pendapatan".
+- Mengkapitalisasi biaya riset, pemeliharaan, atau seluruh gaji engineer.
+- Mengabaikan kompensasi berbasis saham karena tidak keluar kas.
+- Mencatat convertible note atau saham preferen yang dapat ditebus sebagai ekuitas tanpa menguji syaratnya.
+- Menghitung LTV dengan pendapatan alih-alih laba kotor, atau dengan churn yang terlalu optimis.
+- Menilai going concern tanpa menghitung runway.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Startup menjual langganan 2 tahun Rp24 juta dibayar di muka pada 1 Juli 2035, ditambah biaya pelatihan Rp2 juta yang tidak berbeda dari langganan. Hitung pendapatan 2035 dan liabilitas kontrak akhir 2035.
+
+<Toggle title="Pembahasan tingkat 1">
+- Total 26 juta diakui merata 24 bulan = 1,0833 juta per bulan.
+- Pendapatan 2035 (6 bulan) = **6,5 juta**; liabilitas kontrak akhir 2035 = **19,5 juta**, terdiri dari 13 juta jangka pendek (12 bulan 2036) dan 6,5 juta jangka panjang (Januari–Juni 2037).
+</Toggle>
+
+**Tingkat 2.** Hitung ulang LTV, LTV/CAC, dan CAC payback Senja Digital jika churn bulanan naik menjadi 3% dan CAC naik menjadi Rp3,6 juta.
+
+<Toggle title="Pembahasan tingkat 2">
+- Umur pelanggan = 1 ÷ 3% = 33,3 bulan; LTV = 337.500 × 33,3 = **Rp11,25 juta**.
+- LTV ÷ CAC = 11,25 ÷ 3,6 = **3,1 kali** (dari 5,6).
+- Payback = 3,6 juta ÷ 337.500 = **10,7 bulan**.
+- Pelajaran: dua perubahan yang tampak kecil memangkas rasio hampir separuh; asumsi churn adalah variabel terpenting.
+</Toggle>
+
+**Tingkat 3.** Dalam rapat direksi, CEO Senja Digital mengusulkan: (a) mengubah definisi ARR dengan memasukkan pendapatan perangkat dan implementasi; (b) mengkapitalisasi 50% gaji seluruh engineer "karena mereka semua membangun produk"; (c) menawarkan kontrak tiga tahun dibayar di muka dengan diskon 30% agar kas dan billings melonjak sebelum putaran pendanaan. Sebagai CFO, tanggapi satu per satu.
+
+<Toggle title="Pembahasan tingkat 3">
+- **(a)** Perangkat dan implementasi adalah pendapatan **sekali**, bukan berulang. Memasukkannya ke ARR menyesatkan investor dan dapat dianggap misrepresentasi dalam due diligence. Laporkan terpisah.
+- **(b)** Kapitalisasi harus berdasarkan kegiatan yang memenuhi kriteria PSAK 238 dengan bukti pencatatan waktu per proyek, bukan persentase tetap. Kapitalisasi tanpa dasar melanggar SAK, akan dikoreksi auditor, dan merusak kredibilitas.
+- **(c)** Sah secara akuntansi (pendapatan tetap diakui merata; kas dan liabilitas kontrak naik), tetapi diskon 30% menurunkan nilai ekonomis pelanggan dan dapat mengandung **komponen pendanaan signifikan** (pelanggan pada dasarnya meminjamkan uang kepada startup) yang memengaruhi harga transaksi. Investor akan melihat billings yang melonjak sekali. Ungkapkan perubahan struktur kontrak secara transparan.
+- **Prinsip**: dalam penggalangan dana, angka yang bertahan dari due diligence lebih berharga daripada angka yang paling tinggi.
+</Toggle>
+
+## Benang merah
+
+Startup menghabiskan uang sekarang demi pendapatan bertahun-tahun ke depan. Industri yang lebih ekstrem lagi adalah pertambangan dan migas: perusahaan mengeluarkan dana besar untuk eksplorasi yang mungkin tidak menemukan apa pun, lalu harus memulihkan lahan setelah tambang habis. Lanjutkan ke [[akuntansi-pertambangan-dan-migas]].

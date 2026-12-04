@@ -1,0 +1,218 @@
+---
+title: "Akuntansi Konstruksi: Pendapatan Sepanjang Waktu"
+icon: 🏗️
+subject: akuntansi
+module: akt-5
+order: 9
+part: c
+summary: "Satu proyek konstruksi bisa berlangsung beberapa tahun buku, dibayar per termin, dipotong uang muka dan retensi, berubah karena pekerjaan tambah kurang, dan bisa berakhir rugi. Catatan ini membahas sejarah metode persentase penyelesaian sampai PSAK 115, kriteria pengakuan pendapatan sepanjang waktu, pengukuran kemajuan (metode input biaya ke biaya dan metode output) termasuk material yang belum terpasang, aset dan liabilitas kontrak, uang muka dan retensi, imbalan variabel (denda, bonus, klaim), modifikasi kontrak, kontrak memberatkan, revisi estimasi, KSO, PPh final jasa konstruksi, metrik kontraktor, dan pelajaran runtuhnya Carillion. Kasusnya: PT Bangun Celebes Konstruksi membangun gedung roastery ketiga PT KSN."
+tags: [lanjutan, industri, konstruksi, kontraktor, PSAK 115, PSAK 34, pendapatan sepanjang waktu, persentase penyelesaian, metode input, cost-to-cost, aset kontrak, liabilitas kontrak, uang muka, retensi, termin, pekerjaan tambah kurang, klaim, kontrak memberatkan, KSO, PPh final jasa konstruksi, backlog, Carillion]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1955, label: 'ARB 45 di Amerika mengatur metode persentase penyelesaian dan kontrak selesai untuk kontrak jangka panjang' }
+  - { year: 1979, label: 'IAS 11 Construction Contracts terbit' }
+  - { year: 1994, label: 'PSAK 34 Akuntansi Kontrak Konstruksi diterbitkan IAI' }
+  - { year: 2018, label: 'Carillion, kontraktor besar Inggris, runtuh setelah bertahun-tahun mengakui laba kontrak secara agresif' }
+  - { year: 2020, label: 'PSAK 72 (kini PSAK 115) menggantikan PSAK 34 di Indonesia' }
+sources:
+  - { title: 'PSAK 115 Pendapatan dari Kontrak dengan Pelanggan', author: 'DSAK IAI' }
+  - { title: 'PSAK 237 Provisi, Liabilitas Kontinjensi, dan Aset Kontinjensi (kontrak memberatkan)', author: 'DSAK IAI' }
+  - { title: 'Carillion: Second Joint Report from the Business, Energy and Industrial Strategy and Work and Pensions Committees', author: 'House of Commons', year: 2018 }
+  - { title: 'Peraturan Pemerintah Nomor 9 Tahun 2022 tentang PPh atas Penghasilan dari Usaha Jasa Konstruksi', author: 'Republik Indonesia', year: 2022 }
+cards:
+  - q: Kapan pendapatan kontrak konstruksi diakui sepanjang waktu?
+    a: 'Jika salah satu terpenuhi: pelanggan menerima dan mengonsumsi manfaat bersamaan; pelanggan **mengendalikan aset selama dibangun** (misalnya gedung di atas tanah pelanggan); atau aset **tidak punya penggunaan alternatif** dan entitas punya **hak atas pembayaran** untuk kinerja sampai tanggal itu.'
+  - q: Bagaimana metode biaya ke biaya mengukur kemajuan?
+    a: 'Kemajuan = biaya kontrak yang sudah terjadi ÷ total estimasi biaya kontrak. Biaya yang tidak mencerminkan kinerja, misalnya material yang belum terpasang atau biaya pemborosan, dikeluarkan dari perhitungan.'
+  - q: Apa beda aset kontrak dan piutang?
+    a: '**Aset kontrak**: hak atas imbalan yang masih **bersyarat** selain berlalunya waktu (misalnya pekerjaan sudah dilakukan tetapi belum disertifikasi atau ditagih). **Piutang**: hak **tanpa syarat**, tinggal menunggu jatuh tempo.'
+  - q: Bagaimana kontrak yang diperkirakan rugi dicatat?
+    a: 'Seluruh kerugian yang diperkirakan diakui **segera** sebagai provisi kontrak memberatkan, tidak menunggu proyek berjalan.'
+feynman: Jelaskan kenapa kontraktor yang melaporkan laba bertahun-tahun bisa tiba-tiba kehabisan kas dan bangkrut.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan apakah kontrak konstruksi diakui **sepanjang waktu** atau pada **titik waktu**.
+- Mengukur **kemajuan** dengan metode biaya ke biaya dan menangani material belum terpasang.
+- Mencatat **uang muka, termin, retensi**, aset dan liabilitas kontrak.
+- Menangani **revisi estimasi**, pekerjaan tambah kurang, klaim, denda, dan **kontrak rugi**.
+- Membaca laporan kontraktor dengan kritis.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kontraktor membangun gedung selama dua tahun. Apakah pendapatannya baru diakui saat gedung diserahkan?
+2. Pekerjaan sudah 40% selesai, tetapi yang ditagih baru 35%. Pendapatan diakui berapa persen?
+3. Di tengah proyek, total biaya diperkirakan melebihi nilai kontrak. Kapan kerugian diakui?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Jasa konstruksi diatur UU Jasa Konstruksi dan peraturan turunannya (kualifikasi usaha, sertifikat badan usaha). Tarif PPh final jasa konstruksi bergantung pada jenis jasa dan kualifikasi sesuai peraturan pemerintah yang berlaku. Proyek pemerintah juga tunduk pada aturan pengadaan barang dan jasa. Angka di catatan ini ilustratif.
+</Callout>
+
+## 📜 Asal-usul: dari kontrak selesai ke PSAK 115
+
+Kontrak konstruksi jangka panjang selalu menyulitkan akuntan. Jika pendapatan baru diakui saat proyek selesai (**metode kontrak selesai**), kontraktor yang sibuk tiga tahun akan tampak rugi dua tahun lalu sangat untung di tahun ketiga. Di Amerika, **ARB 45** (1955) mengizinkan **metode persentase penyelesaian**, dan **IAS 11** (1979) menjadikannya standar internasional, diadopsi Indonesia sebagai **PSAK 34**. Masalahnya, metode ini bergantung pada **estimasi**: total biaya, tingkat kemajuan, dan nilai klaim. Estimasi yang optimis dapat menggelembungkan laba selama bertahun-tahun.
+
+Kasus paling terkenal adalah **Carillion** (Inggris, 2018): kontraktor raksasa yang mengerjakan rumah sakit dan jalan pemerintah itu terus melaporkan laba dengan mengasumsikan margin kontrak yang tinggi dan mengakui klaim yang belum disetujui, sementara kasnya ditopang dengan menunda pembayaran ke subkontraktor. Dalam beberapa bulan, ia mencatat penurunan nilai kontrak lebih dari £1 miliar dan dilikuidasi. Di Indonesia pun pernah ada BUMN konstruksi yang harus menyajikan ulang laporan keuangannya karena laba proyek diakui berlebihan.
+
+**IFRS 15** (Indonesia: PSAK 72 sejak 2020, kini **PSAK 115**) menggantikan IAS 11. Hasilnya untuk kebanyakan kontraktor mirip persentase penyelesaian, tetapi dasarnya kini **pengalihan kendali**, dan aturan imbalan variabel serta modifikasi kontrak lebih ketat ([[pendapatan-dari-kontrak]]).
+
+## Sepanjang waktu atau titik waktu?
+
+| Kriteria PSAK 115 (cukup satu) | Contoh |
+|---|---|
+| Pelanggan menerima dan mengonsumsi manfaat bersamaan | Jasa kebersihan, pemeliharaan rutin |
+| Pelanggan **mengendalikan aset** selama dibuat atau ditingkatkan | Gedung di atas **tanah milik PT KSN** |
+| Aset **tidak punya penggunaan alternatif** bagi entitas **dan** entitas punya **hak atas pembayaran** untuk kinerja sampai tanggal itu | Mesin pesanan khusus yang kontraknya menjamin pembayaran biaya plus margin jika dibatalkan |
+
+Jawaban "Tebak dulu" nomor 1: **tidak**, jika salah satu kriteria terpenuhi. Gedung roastery dibangun di atas tanah PT KSN, sehingga PT KSN mengendalikan pekerjaan dalam proses: pendapatan diakui **sepanjang waktu** sesuai kemajuan. Sebaliknya, pengembang yang menjual unit apartemen dapat mengakui pada **titik waktu** (saat serah terima) jika kontraknya tidak memberi hak atas pembayaran untuk kinerja sampai tanggal itu.
+
+## Kasus: gedung roastery ketiga PT KSN
+
+**PT Bangun Celebes Konstruksi** (PT BCK) memenangkan kontrak membangun gedung roastery ketiga PT KSN (yang dibiayai sukuk ijarah, lihat [[zakat-wakaf-dan-sukuk]]).
+
+| Ketentuan kontrak | |
+|---|---|
+| Nilai kontrak | Rp8.000 juta (sebelum PPN) |
+| Jangka waktu | Januari 2036 sampai Desember 2037 |
+| Uang muka | 20% (1.600), dikembalikan dengan memotong 20% setiap termin |
+| Termin | Berdasarkan kemajuan yang disertifikasi konsultan pengawas |
+| Retensi | 5% setiap termin, dibayar setelah masa pemeliharaan 6 bulan |
+| Denda keterlambatan | 0,1% per hari, maksimal 5% nilai kontrak |
+| Estimasi awal total biaya | Rp6.800 juta (laba kotor 1.200, 15%) |
+
+### Tahun 2036
+
+Biaya yang terjadi: **2.720**, semuanya untuk pekerjaan terpasang. Kemajuan = 2.720 ÷ 6.800 = **40%**. Pendapatan = 40% × 8.000 = **3.200**; laba kotor **480**. Konsultan pengawas baru menyertifikasi **35%** (2.800).
+
+Jawaban "Tebak dulu" nomor 2: pendapatan diakui **40%** (3.200), mengikuti **kemajuan kinerja**, bukan jumlah yang ditagih. Selisih 400 adalah **aset kontrak** (pekerjaan sudah dilakukan tetapi belum berhak ditagih).
+
+<Jurnal date="Jan 2036" title="Menerima uang muka (Rp juta)" rows={[['Kas', 1600, 0], ['Liabilitas kontrak: uang muka pemberi kerja', 0, 1600]]} note="Uang muka ini untuk mobilisasi, bukan pembiayaan; umumnya tidak dianggap komponen pendanaan signifikan." />
+
+<Jurnal date="2036" title="Biaya kontrak dan pengakuan pendapatan (Rp juta)" rows={[['Beban pokok kontrak', 2720, 0], ['Kas dan utang subkontraktor', 0, 2720], ['Aset kontrak', 3200, 0], ['Pendapatan kontrak', 0, 3200]]} />
+
+<Jurnal date="2036" title="Termin disertifikasi 35% (Rp juta)" rows={[['Piutang usaha', 2100, 0], ['Piutang retensi', 140, 0], ['Liabilitas kontrak: uang muka pemberi kerja', 560, 0], ['Aset kontrak', 0, 2800]]} note="Termin bruto 2.800 dipotong pengembalian uang muka 20% (560) dan retensi 5% (140); yang dapat ditagih 2.100. PPN dan PPh final atas termin dicatat terpisah." />
+
+**Posisi kontrak akhir 2036**
+
+| Rp juta | |
+|---|---|
+| Aset kontrak (pendapatan 3.200 − termin disertifikasi 2.800) | 400 |
+| Liabilitas kontrak: sisa uang muka (1.600 − 560) | (1.040) |
+| **Posisi neto untuk kontrak ini** | **liabilitas kontrak 640** |
+| Piutang retensi (bersyarat masa pemeliharaan) | 140 |
+
+PSAK 115 menyajikan aset dan liabilitas kontrak **neto per kontrak**, sehingga di neraca PT BCK kontrak ini tampil sebagai liabilitas kontrak 640. Retensi yang haknya masih bergantung pada masa pemeliharaan, menurut definisinya, lebih dekat ke aset kontrak daripada piutang; banyak kontraktor menyajikannya terpisah agar jelas.
+
+### Material yang belum terpasang
+
+Seandainya dari biaya 2.720 terdapat baja **400** yang sudah dibeli khusus untuk proyek dan dikirim ke lokasi tetapi belum dipasang, maka biaya itu **tidak** mencerminkan kemajuan. Kemajuan menjadi (2.720 − 400) ÷ (6.800 − 400) = 36,25%, dan untuk baja itu pendapatan diakui **sebesar biayanya** (tanpa margin) bila memenuhi syarat. Tujuannya: mencegah kontraktor "memajukan" persentase hanya dengan membeli material lebih cepat.
+
+### Tahun 2037: revisi estimasi dan pekerjaan tambah
+
+- PT KSN menyetujui **pekerjaan tambah** (ruang pencicipan kopi) senilai **400** melalui adendum. Karena tidak berbeda dari pekerjaan gedung yang sedang berjalan, modifikasi ini diperlakukan sebagai bagian kontrak yang sama: harga kontrak menjadi **8.400**.
+- Harga baja naik; estimasi total biaya direvisi menjadi **7.300**.
+- Proyek selesai dan diserahkan tepat waktu pada Desember 2037, dengan biaya kumulatif **7.300**.
+
+| Rp juta | Kumulatif akhir 2036 | Kumulatif akhir 2037 | Diakui 2037 |
+|---|---|---|---|
+| Harga kontrak | 8.000 | 8.400 | |
+| Estimasi total biaya | 6.800 | 7.300 | |
+| Kemajuan | 40% | 100% | |
+| Pendapatan | 3.200 | 8.400 | **5.200** |
+| Biaya | 2.720 | 7.300 | **4.580** |
+| Laba kotor | 480 | 1.100 | **620** |
+
+Revisi estimasi adalah **perubahan estimasi** yang diterapkan secara kumulatif pada periode revisi, bukan koreksi kesalahan ([[kebijakan-estimasi-dan-kesalahan]]). Margin proyek turun dari 15% menjadi 13,1%.
+
+## Imbalan variabel: denda, bonus, dan klaim
+
+- **Denda keterlambatan** adalah imbalan variabel yang **mengurangi** harga transaksi. Jika PT BCK memperkirakan terlambat 20 hari, ia mengurangi harga sebesar perkiraan denda (0,1% × 20 × 8.400 = 168) sejak estimasi itu dibuat.
+- **Bonus** penyelesaian lebih awal hanya dimasukkan sepanjang **sangat mungkin** tidak terjadi pembalikan signifikan (*constraint*).
+- **Klaim** kepada pemberi kerja (misalnya karena desain berubah) baru masuk harga transaksi ketika dapat dipaksakan secara hukum dan sangat mungkin disetujui. Inilah titik yang sering disalahgunakan: Carillion dan banyak kontraktor bermasalah memasukkan klaim yang belum disetujui ke pendapatan.
+
+## Kontrak rugi
+
+Jawaban "Tebak dulu" nomor 3: **segera dan seluruhnya**. Jika pada akhir 2036 estimasi total biaya ternyata 8.300 untuk kontrak 8.000, kontrak itu **memberatkan**. Kerugian total yang diperkirakan 300 harus diakui di 2036 sebagai provisi, bukan dicicil sesuai kemajuan ([[liabilitas-provisi-dan-kontinjensi]]).
+
+| Akhir 2036 jika estimasi biaya 8.300 | Rp juta |
+|---|---|
+| Kemajuan 2.720 ÷ 8.300 | 32,8% |
+| Pendapatan 32,8% × 8.000 | 2.622 |
+| Biaya terjadi | (2.720) |
+| Rugi atas kemajuan sampai tanggal ini | (98) |
+| Provisi kontrak memberatkan untuk sisa kerugian | (202) |
+| **Total rugi diakui 2036** | **(300)** |
+
+## Hal khas lain
+
+- **KSO** (kerja sama operasi): kontraktor yang bergabung untuk proyek besar biasanya membentuk **operasi bersama**; tiap anggota mencatat bagian aset, liabilitas, pendapatan, dan bebannya ([[entitas-asosiasi-dan-ventura-bersama]]).
+- **Pajak**: penghasilan jasa konstruksi dikenai **PPh final** dengan tarif menurut jenis jasa dan kualifikasi usaha, dipotong pemberi kerja (PT KSN) saat membayar. Akibatnya pajak kontraktor mengikuti **pembayaran**, sedangkan laba akuntansi mengikuti kemajuan; selisihnya bukan beda temporer biasa karena PPh final tidak menimbulkan pajak tangguhan.
+- **Jaminan**: jaminan uang muka, pelaksanaan, dan pemeliharaan dari bank adalah komitmen yang diungkapkan.
+- **Biaya memperoleh kontrak** (misalnya komisi pemenangan) dikapitalisasi bila memenuhi syarat; biaya tender yang terjadi apa pun hasilnya dibebankan.
+
+## Membaca laporan kontraktor
+
+| Metrik | Kenapa penting |
+|---|---|
+| **Backlog** (nilai kontrak belum dikerjakan) | Pendapatan masa depan yang sudah dikontrak; diungkapkan sebagai sisa kewajiban pelaksanaan |
+| Kontrak baru | Mengisi backlog |
+| Margin kotor per proyek | Deteksi revisi estimasi dan proyek rugi |
+| Aset kontrak dan piutang dibandingkan pendapatan | Jika tumbuh jauh lebih cepat dari pendapatan, laba mungkin belum menjadi kas |
+| Arus kas operasi dibandingkan laba | Kontraktor sehat mengubah laba menjadi kas dalam beberapa tahun |
+| Utang dan jatuh tempo | Kontraktor yang mendanai proyek dengan utang jangka pendek rentan |
+
+Jawaban Feynman: laba kontraktor diakui berdasarkan **estimasi kemajuan dan margin**, sedangkan kas datang dari **termin yang disertifikasi dan dibayar** pemberi kerja. Jika estimasi terlalu optimis, klaim yang belum disetujui dimasukkan ke pendapatan, atau pemberi kerja (sering pemerintah atau BUMN) membayar terlambat, laba terus tercatat sementara aset kontrak dan piutang menumpuk. Untuk membayar subkontraktor dan bunga, kontraktor berutang lagi. Ketika estimasi akhirnya direvisi, laba bertahun-tahun terhapus sekaligus, dan bank berhenti memberi pinjaman. Tanda bahayanya terlihat di laporan: aset kontrak dan piutang yang tumbuh lebih cepat dari pendapatan, serta arus kas operasi yang negatif bertahun-tahun meskipun laba positif.
+
+<Recall q="Kenapa pendapatan diakui menurut kemajuan, bukan menurut termin yang ditagih?">
+Karena termin ditentukan jadwal kontrak dan proses sertifikasi, yang bisa lebih cepat atau lebih lambat dari kinerja sebenarnya. Pendapatan mencerminkan pengalihan kendali atas pekerjaan kepada pelanggan, yang terjadi seiring pekerjaan dilakukan. Selisih antara kinerja dan tagihan muncul sebagai aset atau liabilitas kontrak.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Akuntan kontraktor bekerja erat dengan tim proyek dan quantity surveyor untuk memperbarui estimasi biaya penyelesaian setiap bulan; kualitas estimasi itu menentukan kualitas laba.
+- Auditor kontraktor hampir selalu menjadikan estimasi biaya dan pengakuan pendapatan sebagai key audit matter, dan mengunjungi lokasi proyek.
+- Kontraktor BUMN dan swasta di Indonesia pernah menghadapi tekanan utang dan restrukturisasi ketika proyek besar dibayar lambat; analis memantau arus kas dan jatuh tempo utang mereka.
+- Di sisi pemilik proyek seperti PT KSN, pembayaran termin dicatat sebagai aset dalam penyelesaian sampai gedung siap dipakai.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengakui pendapatan menurut termin yang ditagih, bukan kemajuan.
+- Memasukkan material yang belum terpasang ke perhitungan kemajuan.
+- Memasukkan klaim yang belum disetujui ke pendapatan.
+- Mencicil kerugian kontrak rugi alih-alih mengakuinya sekaligus.
+- Lupa mengurangi harga transaksi dengan perkiraan denda.
+- Menyajikan aset dan liabilitas kontrak bruto untuk kontrak yang sama.
+- Menganggap laba kontraktor sama dengan kas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kontrak 5.000, estimasi biaya 4.000. Biaya tahun pertama 1.200, tahun kedua 2.000 (estimasi total tetap), tahun ketiga 800. Hitung pendapatan dan laba kotor per tahun.
+
+<Toggle title="Pembahasan tingkat 1">
+- Tahun 1: kemajuan 30%, pendapatan **1.500**, laba **300**.
+- Tahun 2: kumulatif 80%, pendapatan kumulatif 4.000, diakui **2.500**, laba **500**.
+- Tahun 3: 100%, diakui **1.000**, laba **200**.
+</Toggle>
+
+**Tingkat 2.** Lanjutan kasus PT BCK akhir 2036: anggap 400 dari biaya 2.720 adalah baja yang belum dipasang dan memenuhi syarat untuk diakui pendapatan sebesar biayanya. Hitung pendapatan 2036 dan laba kotornya.
+
+<Toggle title="Pembahasan tingkat 2">
+- Kemajuan tanpa baja = 2.320 ÷ 6.400 = **36,25%**.
+- Pendapatan atas pekerjaan terpasang: 36,25% × (8.000 − 400) = **2.755**. Pendapatan untuk baja = **400** (tanpa margin). Total pendapatan **3.155**.
+- Biaya diakui 2.720; laba kotor **435** (lebih rendah dari 480, karena margin atas baja belum diakui sampai dipasang).
+</Toggle>
+
+**Tingkat 3.** Pada laporan PT BCK tahun 2037, pendapatan naik 25% dan laba naik 30%, tetapi aset kontrak dan piutang naik 70% dan arus kas operasi negatif dua tahun berturut-turut. Manajemen menyatakan ada klaim Rp1,5 miliar kepada pemberi kerja pemerintah yang "pasti cair". Kamu analis kredit bank. Apa analisis dan tindak lanjutmu?
+
+<Toggle title="Pembahasan tingkat 3">
+- **Tanda bahaya**: pertumbuhan aset kontrak dan piutang yang jauh melampaui pendapatan, ditambah arus kas operasi negatif, berarti laba belum menjadi kas. Klaim yang "pasti cair" harus diperiksa apakah sudah dimasukkan ke pendapatan.
+- **Uji**: minta rincian aset kontrak dan piutang per proyek dan umurnya; status klaim (dokumen persetujuan, proses hukum); riwayat revisi margin per proyek; pengungkapan pertimbangan kritis dan key audit matter dalam laporan auditor.
+- **Hitung ulang**: keluarkan klaim yang belum disetujui dari pendapatan dan aset kontrak, lalu nilai ulang laba dan ekuitas; uji kemampuan membayar utang dengan arus kas, bukan laba.
+- **Tindak lanjut**: perketat kovenan (misalnya batas aset kontrak terhadap pendapatan), minta jaminan tambahan atau pembayaran langsung termin ke rekening penampungan di bank, dan batasi plafon baru sampai arus kas membaik.
+</Toggle>
+
+## Benang merah
+
+Kontraktor menjual proyek yang dikerjakan bertahun-tahun; perusahaan perangkat lunak menjual langganan yang dinikmati bulan demi bulan. PT KSN sedang menyiapkan aplikasi langganan kopi, dan di dunia SaaS, metrik seperti ARR, churn, dan LTV/CAC sering lebih diperhatikan daripada laba. Lanjutkan ke [[akuntansi-startup-dan-saas]].

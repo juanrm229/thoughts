@@ -1,0 +1,224 @@
+---
+title: "Akuntansi Perbankan: ECL, NIM, NPL, dan Modal"
+icon: 🏦
+subject: akuntansi
+module: akt-5
+order: 8
+part: c
+summary: "Bank adalah perusahaan yang 'persediaannya' uang: ia meminjam dari jutaan penabung dan meminjamkan kepada ribuan debitur, dengan modal sendiri yang tipis. Catatan ini membahas sejarah perbankan dari Medici dan tukang emas sampai krisis 1998 dan regulasi Basel; struktur neraca dan laba rugi bank; kredit dengan suku bunga efektif; kerugian kredit ekspektasian tiga tahap menurut PSAK 109 (PD, LGD, EAD, skenario makro) dan kenapa model lama 'terlalu sedikit, terlambat'; restrukturisasi kredit; rasio NIM, LDR, CASA, BOPO, NPL, cakupan cadangan; kecukupan modal (KPMM, ATMR) dan likuiditas (LCR, NSFR); serta pelajaran runtuhnya Silicon Valley Bank. Kasusnya: Bank Daerah Tanah Senja, pemberi kredit investasi PT KSN."
+tags: [lanjutan, industri, perbankan, bank, kerugian kredit ekspektasian, ECL, PSAK 109, stage 1, stage 2, stage 3, PD, LGD, EAD, NIM, LDR, CASA, BOPO, NPL, coverage ratio, KPMM, CAR, ATMR, Basel, LCR, NSFR, LPS, restrukturisasi kredit]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1397, label: 'Bank Medici berdiri di Firenze dan memakai pembukuan berpasangan untuk jaringan cabangnya' }
+  - { year: 1694, label: 'Bank of England berdiri; praktik cadangan fraksional tukang emas menjadi perbankan modern' }
+  - { year: 1828, label: 'De Javasche Bank berdiri di Batavia; dinasionalisasi menjadi Bank Indonesia pada 1953' }
+  - { year: 1988, label: 'Basel I menetapkan rasio modal minimum 8% dari aset tertimbang menurut risiko; di Indonesia, Pakto 88 memicu ledakan jumlah bank' }
+  - { year: 1997, label: 'Krisis moneter: 16 bank ditutup November 1997, disusul rekapitalisasi dan BLBI' }
+  - { year: 2010, label: 'Basel III merespons krisis keuangan global dengan modal dan likuiditas yang lebih ketat' }
+  - { year: 2014, label: 'IFRS 9 terbit dengan model kerugian kredit ekspektasian; Indonesia menerapkan PSAK 71 mulai 2020 (kini PSAK 109)' }
+  - { year: 2023, label: 'Silicon Valley Bank runtuh dalam dua hari akibat rugi suku bunga dan penarikan dana massal' }
+sources:
+  - { title: 'PSAK 109 Instrumen Keuangan', author: 'DSAK IAI' }
+  - { title: 'Basel III: A global regulatory framework for more resilient banks and banking systems', author: 'Basel Committee on Banking Supervision', year: 2010 }
+  - { title: 'The Rise and Decline of the Medici Bank', author: 'Raymond de Roover', year: 1963 }
+  - { title: 'Peraturan OJK tentang kewajiban penyediaan modal minimum, kualitas aset, dan likuiditas bank umum', author: 'Otoritas Jasa Keuangan' }
+  - { title: 'Review of the Federal Reserve’s Supervision and Regulation of Silicon Valley Bank', author: 'Federal Reserve Board', year: 2023 }
+cards:
+  - q: Apa tiga tahap kerugian kredit ekspektasian (ECL)?
+    a: '**Stage 1**: belum ada kenaikan risiko kredit signifikan, cadangan ECL **12 bulan**. **Stage 2**: risiko kredit naik signifikan (misalnya tunggakan lebih dari 30 hari), cadangan ECL **sepanjang umur**. **Stage 3**: memburuk (impaired, misalnya lebih dari 90 hari), ECL sepanjang umur dan bunga dihitung atas nilai **neto**.'
+  - q: Bagaimana rumus dasar ECL?
+    a: '**ECL = PD × LGD × EAD**, didiskontokan, dan dibobot beberapa skenario ekonomi ke depan. PD: probabilitas gagal bayar; LGD: persentase kerugian bila gagal bayar; EAD: eksposur saat gagal bayar.'
+  - q: Apa itu NIM?
+    a: '**Net interest margin** = pendapatan bunga bersih ÷ rata-rata aset produktif. Mengukur selisih imbal hasil aset dan biaya dana bank.'
+  - q: Apa itu KPMM?
+    a: '**Kewajiban Penyediaan Modal Minimum** (CAR) = modal ÷ **aset tertimbang menurut risiko** (ATMR) untuk risiko kredit, pasar, dan operasional. Minimum 8% ditambah penyangga sesuai profil risiko dan ketentuan.'
+  - q: Kenapa CASA penting?
+    a: '**CASA** (giro dan tabungan) adalah dana murah dan relatif stabil. Rasio CASA tinggi menurunkan biaya dana dan menaikkan NIM.'
+feynman: Jelaskan kenapa bank yang labanya besar dan modalnya tampak cukup bisa runtuh dalam dua hari.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Membaca **neraca dan laba rugi bank** dan memahami bedanya dengan perusahaan dagang.
+- Menghitung **ECL** tiga tahap dan memahami perpindahan tahap.
+- Menghitung rasio **NIM, LDR, CASA, BOPO, NPL**, dan cakupan cadangan.
+- Menjelaskan **KPMM**, ATMR, dan rasio likuiditas.
+- Menilai kredit PT KSN dari sudut pandang bank.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Bagi bank, kenaikan simpanan nasabah adalah kenaikan aset atau liabilitas? Kabar baik atau buruk?
+2. Kenapa bank membentuk cadangan kerugian atas kredit yang lancar dan belum pernah menunggak?
+3. Mungkinkah bank yang labanya naik justru mengalami penurunan rasio kecukupan modal?
+</Callout>
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Bank di Indonesia diatur dan diawasi OJK (mikroprudensial), Bank Indonesia (makroprudensial dan sistem pembayaran), dan LPS (penjaminan simpanan). Batas rasio, bobot risiko, definisi kualitas kredit (kolektibilitas), dan penjaminan LPS diatur peraturan yang sering diperbarui. Angka dalam catatan ini ilustratif.
+</Callout>
+
+## 📜 Asal-usul: dari meja penukar uang ke Basel
+
+Kata *bank* berasal dari *banco*, bangku tempat para penukar uang Italia bekerja. **Bank Medici** (1397) mengelola cabang di London sampai Jenewa dengan pembukuan berpasangan, dan runtuh pada 1494 antara lain karena kredit macet kepada raja-raja Eropa ([[lahirnya-pembukuan-berpasangan]]). Di London abad ke-17, **tukang emas** menyadari bahwa tidak semua penitip mengambil emasnya bersamaan, sehingga mereka bisa meminjamkan sebagian: lahirlah **cadangan fraksional**, sumber laba sekaligus kerentanan bank.
+
+Di Indonesia, **De Javasche Bank** (1828) dinasionalisasi menjadi **Bank Indonesia** (1953). Deregulasi **Pakto 88** melonggarkan izin sehingga jumlah bank melonjak menjadi lebih dari 200, banyak dimiliki grup usaha yang menyalurkan kredit ke perusahaan sendiri. **Krisis 1997–1998** membongkar semuanya: 16 bank ditutup pada November 1997, terjadi penarikan dana massal, pemerintah menjamin simpanan, menyalurkan **BLBI**, dan merekapitalisasi bank dengan obligasi pemerintah. Pelajarannya melahirkan **LPS** (2004), pengawasan yang lebih ketat, dan kemudian **OJK** (2011).
+
+Secara global, **Basel I** (1988) menetapkan modal minimum 8% dari aset tertimbang menurut risiko; **Basel II** (2004) menambah model risiko internal; **Basel III** (2010) memperketat kualitas modal dan menambah aturan likuiditas setelah krisis 2008. Krisis 2008 juga mengubah akuntansi: model **incurred loss** IAS 39 hanya mencadangkan kerugian yang sudah terjadi, sehingga cadangan dinilai **"too little, too late"**. **IFRS 9** (2014) menggantinya dengan **expected credit loss**; Indonesia menerapkannya melalui PSAK 71 sejak 2020 (kini **PSAK 109**).
+
+## Neraca dan laba rugi bank
+
+**Bank Daerah Tanah Senja (BDTS)** adalah bank milik pemerintah kabupaten ([[akuntansi-pemerintahan-sap]]) yang memberi kredit investasi kepada PT KSN.
+
+**Laporan posisi keuangan 31 Desember 2034 (Rp miliar)**
+
+| Aset | | Liabilitas dan ekuitas | |
+|---|---|---|---|
+| Kas | 300 | Giro | 2.800 |
+| Penempatan pada Bank Indonesia | 1.200 | Tabungan | 3.600 |
+| Surat berharga (terutama SBN) | 2.500 | Deposito berjangka | 3.200 |
+| Kredit yang diberikan (bruto) | 8.000 | **Total dana pihak ketiga** | **9.600** |
+| Cadangan kerugian kredit (ECL) | (320) | Pinjaman diterima | 500 |
+| Aset tetap dan lain-lain | 500 | Liabilitas lain | 280 |
+| | | **Ekuitas** | **1.800** |
+| **Total aset** | **12.180** | **Total liabilitas dan ekuitas** | **12.180** |
+
+Jawaban "Tebak dulu" nomor 1: simpanan nasabah adalah **liabilitas**, karena bank wajib mengembalikannya. Namun bagi bank itu **bahan baku** utama: tanpa simpanan tidak ada kredit. Kenaikan simpanan adalah kabar baik selama biayanya murah dan dapat disalurkan ke aset yang menghasilkan. Perhatikan juga betapa tipis modal bank: ekuitas hanya sekitar 15% dari aset, sedangkan PT KSN memiliki ekuitas lebih dari separuh asetnya.
+
+**Laba rugi 2034 (Rp miliar)**
+
+| | |
+|---|---|
+| Pendapatan bunga: kredit | 847 |
+| Pendapatan bunga: surat berharga dan penempatan | 211 |
+| Beban bunga: giro, tabungan, deposito, pinjaman | (267) |
+| **Pendapatan bunga bersih** | **791** |
+| Pendapatan provisi, komisi, dan jasa lain | 140 |
+| Beban operasional (gaji, IT, cabang) | (430) |
+| Beban kerugian kredit (ECL) | (150) |
+| **Laba sebelum pajak** | **351** |
+| Pajak (22%) | (77) |
+| **Laba bersih** | **274** |
+
+Pendapatan bunga kredit diakui dengan **suku bunga efektif**: provisi kredit yang diterima di muka tidak langsung menjadi pendapatan, melainkan diamortisasi selama umur kredit ([[obligasi-dan-suku-bunga-efektif]]).
+
+## Kerugian kredit ekspektasian
+
+Jawaban "Tebak dulu" nomor 2: karena PSAK 109 memakai model **ekspektasian**. Kredit yang lancar pun punya peluang gagal bayar; sejak hari pertama bank sudah "tahu" bahwa sebagian kecil portofolionya akan macet. Model ini memaksa bank mencadangkan kerugian **sebelum** terjadi, dan menaikkan cadangan begitu risiko meningkat, bukan menunggu debitur menunggak 90 hari.
+
+| Tahap | Kriteria (umum) | Cadangan | Basis bunga |
+|---|---|---|---|
+| **Stage 1** | Lancar, tidak ada kenaikan risiko signifikan | ECL **12 bulan** | Nilai tercatat bruto |
+| **Stage 2** | Kenaikan risiko kredit signifikan (anggapan bantahan: tunggakan lebih dari 30 hari, penurunan peringkat, daftar pantauan) | ECL **sepanjang umur** | Nilai tercatat bruto |
+| **Stage 3** | Memburuk (anggapan bantahan: tunggakan lebih dari 90 hari, debitur pailit) | ECL sepanjang umur | Nilai tercatat **neto** |
+
+**Portofolio BDTS akhir 2034 (Rp miliar)**
+
+| | Kredit bruto | Rata-rata ECL | ECL |
+|---|---|---|---|
+| Stage 1 | 6.900 | 0,8% | 55,2 |
+| Stage 2 | 760 | 8,0% | 60,8 |
+| Stage 3 | 340 | 60,0% | 204,0 |
+| **Total** | **8.000** | | **320,0** |
+
+### Kredit PT KSN: perpindahan tahap
+
+BDTS memberi PT KSN kredit investasi **Rp6.000 juta** untuk roastery Makassar. Model bank: **PD 12 bulan 1,2%**, **PD sepanjang sisa umur 5,0%**, **LGD 45%** (ada agunan gedung dan mesin), **EAD 6.000**. Untuk penyederhanaan, diskonto diabaikan.
+
+| | Perhitungan | ECL (Rp juta) |
+|---|---|---|
+| Stage 1 (12 bulan) | 1,2% × 45% × 6.000 | **32,4** |
+| Stage 2 (sepanjang umur) | 5,0% × 45% × 6.000 | **135,0** |
+
+Pada 2035, harga kopi dunia anjlok dan margin PT KSN tertekan; bank memasukkan PT KSN ke daftar pantauan meskipun belum menunggak. Itu **kenaikan risiko kredit signifikan**, sehingga kredit pindah ke Stage 2.
+
+<Jurnal date="Jun 2035" title="Perpindahan kredit PT KSN ke Stage 2 (Rp juta)" rows={[['Beban kerugian kredit', 102.6, 0], ['Cadangan kerugian kredit', 0, 102.6]]} note="135,0 − 32,4 = 102,6. Lompatan cadangan saat pindah tahap disebut cliff effect; itulah alasan bank sangat memperhatikan kriteria Stage 2." />
+
+ECL yang sebenarnya dihitung untuk beberapa **skenario makro** (misalnya dasar, optimis, pesimis), masing-masing dengan PD berbeda, lalu dibobot probabilitasnya. Asumsi ini adalah area **pertimbangan utama** yang hampir selalu menjadi *key audit matter* di laporan auditor bank ([[penyelesaian-audit-dan-laporan-auditor]]).
+
+**Restrukturisasi.** Jika PT KSN meminta perpanjangan tenor, bank mengevaluasi apakah perubahan kontrak itu substansial (penghentian pengakuan dan kredit baru) atau tidak (modifikasi dengan keuntungan atau kerugian modifikasi), sama seperti di sisi debitur ([[instrumen-keuangan-lanjutan]]). Kredit yang direstrukturisasi karena kesulitan keuangan umumnya tetap di Stage 2 atau 3 sampai ada bukti pemulihan. Selama pandemi 2020, OJK memberi relaksasi restrukturisasi yang berakhir pada 2024; berakhirnya relaksasi menguji apakah cadangan bank memadai.
+
+## Rasio kinerja dan kesehatan
+
+| Rasio | Rumus | BDTS 2034 | Makna |
+|---|---|---|---|
+| **NIM** | Pendapatan bunga bersih ÷ rata-rata aset produktif (sekitar 11.100) | **7,1%** | Selisih imbal hasil dan biaya dana |
+| **LDR** | Kredit ÷ dana pihak ketiga | 8.000 ÷ 9.600 = **83,3%** | Seberapa banyak dana disalurkan |
+| **CASA** | (Giro + tabungan) ÷ DPK | 6.400 ÷ 9.600 = **66,7%** | Porsi dana murah |
+| **BOPO** | (Beban bunga + operasional + ECL) ÷ (pendapatan bunga + operasional lain) | 847 ÷ 1.198 = **70,7%** | Efisiensi; makin rendah makin baik |
+| **NPL bruto** | Kredit bermasalah ÷ total kredit | 340 ÷ 8.000 = **4,25%** | Kualitas aset |
+| **NPL neto** | (Kredit bermasalah − cadangannya) ÷ total kredit | (340 − 204) ÷ 8.000 = **1,7%** | Sisa risiko setelah cadangan |
+| **Cakupan cadangan** | Total ECL ÷ kredit bermasalah | 320 ÷ 340 = **94%** | Bantalan terhadap kredit bermasalah |
+| **ROE** | Laba bersih ÷ ekuitas rata-rata (sekitar 1.750) | **15,7%** | |
+
+NPL di sini dihitung dari Stage 3 sebagai pendekatan; regulasi Indonesia juga memakai **kolektibilitas** (lancar, dalam perhatian khusus, kurang lancar, diragukan, macet) yang tidak selalu identik dengan tahap PSAK 109.
+
+## Modal dan likuiditas
+
+**Kecukupan modal (KPMM).**
+
+| Rp miliar | |
+|---|---|
+| Modal inti utama (ekuitas dikurangi aset takberwujud dan faktor pengurang lain) | 1.750 |
+| Modal pelengkap (antara lain cadangan umum dalam batas tertentu) | 55 |
+| **Total modal** | **1.805** |
+| ATMR risiko kredit (kredit diberi bobot sesuai jenis debitur dan agunan; SBN berbobot 0%) | 6.900 |
+| ATMR risiko operasional | 1.100 |
+| ATMR risiko pasar | 100 |
+| **Total ATMR** | **8.100** |
+| **KPMM** | **22,3%** |
+
+Jawaban "Tebak dulu" nomor 3: **mungkin**. Jika kredit tumbuh 30% sementara laba ditahan hanya menambah modal 10% (karena dividen besar kepada pemerintah daerah pemiliknya), ATMR naik lebih cepat dari modal sehingga KPMM turun. Bank yang tumbuh cepat butuh tambahan modal, bukan hanya laba.
+
+**Likuiditas.** **LCR** (*liquidity coverage ratio*) membandingkan aset likuid berkualitas tinggi dengan perkiraan arus kas keluar neto selama 30 hari dalam kondisi tekanan; **NSFR** membandingkan pendanaan stabil yang tersedia dengan yang diperlukan dalam satu tahun. Keduanya minimal 100%. Simpanan nasabah ritel yang dijamin **LPS** dianggap lebih stabil daripada simpanan korporasi besar.
+
+Jawaban Feynman: bank bisa **untung dan solven di atas kertas** tetapi tetap runtuh karena **likuiditas dan kepercayaan**. **Silicon Valley Bank** (2023) menaruh sebagian besar simpanan perusahaan rintisan ke obligasi jangka panjang yang dicatat pada biaya perolehan diamortisasi. Ketika suku bunga naik tajam, nilai pasar obligasi itu turun jauh di bawah nilai tercatat, tetapi rugi itu tidak terlihat di laba. Begitu deposan, yang sebagian besar simpanannya melebihi batas penjaminan, mendengar bank perlu menjual obligasi dengan rugi, mereka menarik dana puluhan miliar dolar dalam sehari. Bank terpaksa menjual aset dengan rugi besar dan modalnya habis. Pelajarannya: angka laba dan modal tidak cukup; analis harus membaca **nilai wajar** surat berharga di catatan, **konsentrasi deposan**, dan **jatuh tempo** aset dibandingkan liabilitas.
+
+<Recall q="Kenapa bunga atas kredit Stage 3 dihitung dari nilai neto?">
+Karena kredit Stage 3 sudah memburuk dan sebagian besar arus kasnya diperkirakan tidak akan diterima. Menghitung bunga atas nilai bruto akan mengakui pendapatan bunga yang hampir pasti tidak tertagih, lalu mencadangkannya lagi. Dengan nilai neto, pendapatan bunga hanya mencerminkan arus kas yang realistis.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Akuntan dan analis risiko bank membangun model PD, LGD, dan skenario makro; tim keuangan, risiko, dan bisnis harus sepakat soal kriteria Stage 2.
+- Bank melaporkan ke OJK secara berkala dalam format yang sangat rinci, di luar laporan keuangan publik; sistem pelaporan terintegrasi menjadi investasi besar.
+- Analis saham perbankan memantau NIM, biaya kredit (*cost of credit*), CASA, dan pertumbuhan kredit setiap kuartal.
+- Bagi perusahaan seperti PT KSN, memahami cara bank menilai risiko membantu bernegosiasi soal agunan, kovenan, dan suku bunga.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengira simpanan nasabah adalah aset bank.
+- Menunggu tunggakan 90 hari sebelum menambah cadangan.
+- Mengakui seluruh provisi kredit sebagai pendapatan saat diterima.
+- Menyamakan tahap PSAK 109 dengan kolektibilitas regulator tanpa memeriksa definisinya.
+- Menilai bank hanya dari laba, tanpa melihat kualitas aset, likuiditas, dan nilai wajar surat berharga.
+- Mengabaikan efek pertumbuhan kredit terhadap KPMM.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Hitung ECL 12 bulan dan sepanjang umur untuk kredit EAD 2.000, PD 12 bulan 2%, PD sepanjang umur 7%, LGD 40%. Jika kredit pindah dari Stage 1 ke Stage 2, berapa tambahan beban?
+
+<Toggle title="Pembahasan tingkat 1">
+- ECL 12 bulan = 2% × 40% × 2.000 = **16**.
+- ECL sepanjang umur = 7% × 40% × 2.000 = **56**.
+- Tambahan beban saat pindah ke Stage 2 = **40**.
+</Toggle>
+
+**Tingkat 2.** Pada 2035 BDTS: kredit tumbuh menjadi 9.600, DPK 10.800 (giro 2.900, tabungan 3.800, deposito 4.100), kredit Stage 3 naik menjadi 520 dengan ECL 300, dan total ECL 430. Hitung LDR, CASA, NPL bruto, NPL neto, dan cakupan cadangan, lalu beri komentar.
+
+<Toggle title="Pembahasan tingkat 2">
+- LDR = 9.600 ÷ 10.800 = **88,9%**; CASA = 6.700 ÷ 10.800 = **62,0%**; NPL bruto = 520 ÷ 9.600 = **5,4%**; NPL neto = (520 − 300) ÷ 9.600 = **2,3%**; cakupan = 430 ÷ 520 = **83%**.
+- Komentar: kredit tumbuh cepat (20%) dibiayai deposito yang lebih mahal (CASA turun), sehingga NIM berisiko tertekan; NPL naik dan cakupan turun. Pertumbuhan kredit mungkin terlalu agresif; perlu dicek sektor penyebab NPL (misalnya kopi saat harga anjlok) dan kecukupan modal.
+</Toggle>
+
+**Tingkat 3.** Komite kredit BDTS menilai permohonan tambahan kredit modal kerja Rp4.000 juta dari PT KSN setelah harga kopi anjlok. Data PT KSN dari Level 4: utang neto akhir 2034 Rp10.900 juta, EBITDA Rp11.200 juta, kovenan utang neto ÷ EBITDA maksimal 2,5 kali. Susun analisis bank dan rekomendasinya.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Kapasitas**: utang neto setelah tambahan sekitar 14.900; jika EBITDA turun 20% menjadi sekitar 8.960 karena harga kopi, rasio menjadi sekitar 1,66 kali, masih di bawah kovenan 2,5 kali. Uji juga skenario lebih buruk (EBITDA turun 40% menjadi 6.720: rasio sekitar 2,2 kali).
+- **Arus kas**: modal kerja dipakai untuk persediaan biji kopi yang harganya sedang rendah, jadi pengembaliannya bergantung pada perputaran persediaan dan piutang ([[manajemen-modal-kerja]]).
+- **Agunan dan struktur**: kredit modal kerja berbasis persediaan dan piutang (*borrowing base*), tenor pendek, dan pembayaran dari hasil penjualan.
+- **Tahap ECL**: kredit lama sudah di Stage 2; kredit baru dinilai tersendiri, tetapi eksposur total yang naik meningkatkan konsentrasi risiko.
+- **Rekomendasi**: setujui dengan plafon berbasis persediaan dan piutang, kovenan tambahan (misalnya rasio lancar minimum), laporan bulanan, dan penetapan harga sesuai risiko. Pantau lindung nilai harga kopi PT KSN ([[derivatif-dan-akuntansi-lindung-nilai]]).
+</Toggle>
+
+## Benang merah
+
+Bank meminjamkan uang untuk proyek; salah satu proyek terbesar PT KSN adalah gudang dan roastery yang dibangun kontraktor bertahun-tahun. Bagi kontraktor, pendapatan dari satu proyek bisa tersebar di beberapa tahun buku, dengan retensi, klaim, dan risiko rugi. Lanjutkan ke [[akuntansi-konstruksi]].
