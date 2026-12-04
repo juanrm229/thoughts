@@ -1,0 +1,215 @@
+---
+title: "Penjabaran Laporan Keuangan Entitas Asing"
+icon: 🌏
+subject: akuntansi
+module: akt-4
+order: 5
+part: b
+summary: "KSN Global Pte. Ltd. di Singapura menyusun laporannya dalam dolar Singapura, padahal laporan konsolidasian PT KSN disajikan dalam rupiah. Catatan ini membahas penentuan mata uang fungsional entitas asing (termasuk apakah ia perpanjangan induk), metode kurs penutup untuk penjabaran ke mata uang penyajian, asal dan makna selisih kurs penjabaran di OCI, pembuktian analitisnya, goodwill dan penyesuaian nilai wajar entitas asing, investasi neto termasuk pinjaman antarperusahaan, selisih kurs antarperusahaan yang tidak tereliminasi, penjabaran arus kas, alokasi ke KNP, reklasifikasi saat pelepasan, serta perbedaan dengan pengukuran ulang (metode temporal)."
+tags: [mahir, valuta asing, akuntansi grup, PSAK 221, IAS 21, penjabaran, mata uang fungsional, metode kurs penutup, selisih kurs penjabaran, OCI, investasi neto, entitas asing, reklasifikasi, metode temporal, SFAS 8, SFAS 52]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1975, label: 'SFAS 8 (AS): metode temporal, semua selisih penjabaran ke laba rugi' }
+  - { year: 1981, label: 'SFAS 52 menggantinya: mata uang fungsional dan metode kurs penutup, selisih ke ekuitas' }
+  - { year: 1983, label: 'IAS 21 mengadopsi pendekatan serupa' }
+  - { year: 2003, label: 'IAS 21 direvisi: mata uang penyajian boleh berbeda dari mata uang fungsional' }
+  - { year: 2033, label: 'PT KSN merencanakan KSN Global Pte. Ltd. di Singapura (kasus simulasi)' }
+sources:
+  - { title: 'PSAK 221 / IAS 21: Pengaruh Perubahan Kurs Valuta Asing', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 110 / IFRS 10: Laporan Keuangan Konsolidasian', author: 'DSAK IAI / IASB' }
+  - { title: 'Advanced Accounting', author: 'Hoyle, Schaefer, Doupnik', note: 'Bab penjabaran laporan keuangan entitas asing.' }
+cards:
+  - q: Bagaimana metode kurs penutup menjabarkan laporan entitas asing?
+    a: '**Aset dan liabilitas**: kurs **penutup**. **Pendapatan dan beban**: kurs tanggal transaksi atau **rata-rata**. **Modal**: kurs historis. Selisih yang timbul diakui di **OCI** sebagai selisih kurs penjabaran.'
+  - q: Dari mana selisih kurs penjabaran berasal?
+    a: '(1) Aset neto awal dijabarkan dengan kurs penutup baru, bukan kurs penutup lama; (2) laba dijabarkan dengan kurs rata-rata, tetapi aset neto yang dihasilkannya dengan kurs penutup; (3) dividen dan transaksi modal lain pada kurs tanggal transaksi.'
+  - q: Kenapa selisih kurs penjabaran masuk OCI, bukan laba rugi?
+    a: 'Karena ia **belum memengaruhi arus kas** induk atau entitas asing: entitas asing beroperasi dengan mata uangnya sendiri, dan selisih itu hanya timbul dari menyajikan angkanya dalam mata uang lain. Ia **direklasifikasi** ke laba rugi saat entitas asing dilepas.'
+  - q: Bagaimana goodwill atas akuisisi entitas asing dijabarkan?
+    a: 'Sebagai **aset entitas asing** dalam mata uang fungsionalnya, dijabarkan dengan **kurs penutup** setiap tanggal pelaporan; selisihnya ikut ke OCI.'
+  - q: Apakah selisih kurs atas saldo antarperusahaan tereliminasi saat konsolidasi?
+    a: '**Tidak**. Saldo dieliminasi, tetapi selisih kurs yang timbul di salah satu entitas mencerminkan eksposur nyata grup terhadap kurs, sehingga tetap di laba rugi konsolidasian, kecuali saldo itu bagian dari **investasi neto** (selisihnya ke OCI di laporan konsolidasian).'
+feynman: Jelaskan kepada direktur kenapa neraca konsolidasian PT KSN tahun 2034 menunjukkan "keuntungan" Rp111 juta di ekuitas dari KSN Global padahal tidak ada satu pun transaksi yang menghasilkan keuntungan itu.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan **mata uang fungsional** entitas asing.
+- Menjabarkan laporan entitas asing dengan **metode kurs penutup**.
+- Menghitung dan **membuktikan** selisih kurs penjabaran.
+- Menangani goodwill entitas asing, investasi neto, KNP, dan **pelepasan**.
+- Membedakan **penjabaran** dari **pengukuran ulang**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. KSN Global memiliki kantor, staf, gudang, dan pinjaman bank di Singapura, dan sebagian besar penjualannya ke kafe-kafe Singapura dalam dolar Singapura. Apa mata uang fungsionalnya?
+2. Jika semua aset dan liabilitas dijabarkan dengan kurs akhir tahun tetapi modal dengan kurs saat setor, apakah neraca rupiahnya akan seimbang?
+3. Dolar Singapura menguat terhadap rupiah sepanjang 2034. Apakah PT KSN untung?
+</Callout>
+
+## 📜 Asal-usul: tahun-tahun laba yang berayun
+
+Pada 1975 FASB menerbitkan **SFAS 8**, yang mewajibkan perusahaan AS menjabarkan laporan anak perusahaan asing dengan **metode temporal** (pos moneter dengan kurs kini, pos nonmoneter dengan kurs historis) dan memasukkan **semua** selisih ke laba rugi. Begitu dolar bergejolak di akhir 1970-an, laba kuartalan perusahaan multinasional berayun liar karena hal yang tidak ada hubungannya dengan kinerja operasi. Banyak perusahaan mulai melakukan lindung nilai yang mahal hanya untuk melindungi **angka akuntansi**, bukan arus kas. Kritik ini memuncak dan menghasilkan **SFAS 52** (1981): setiap entitas menentukan **mata uang fungsional**; laporan entitas yang beroperasi relatif mandiri di mata uangnya sendiri dijabarkan dengan **metode kurs penutup**, dan selisihnya masuk ekuitas, bukan laba rugi. IAS 21 mengikuti pendekatan ini, dan PSAK 221 Indonesia mengadopsi IAS 21.
+
+## Langkah 1: mata uang fungsional KSN Global
+
+| Indikator | Fakta KSN Global | Mengarah ke |
+|---|---|---|
+| Mata uang yang memengaruhi harga jual | Penjualan ke kafe dan roastery Singapura dan Malaysia, harga dalam SGD; sebagian ekspor ke Jepang dalam USD | **SGD** (dominan) |
+| Mata uang yang memengaruhi biaya | Gaji staf, sewa gudang dan kantor dalam SGD; pembelian kopi dari PT KSN dalam rupiah | Campuran |
+| Mata uang pendanaan | Modal dari PT KSN, pinjaman bank lokal dalam SGD | SGD |
+| Penyimpanan penerimaan | Rekening SGD di bank Singapura | SGD |
+| Otonomi dari induk | Mengelola pelanggan, harga, dan stok sendiri; arus kas dengan induk hanya sebagian kecil dari aktivitasnya | Mandiri |
+
+Jawaban "Tebak dulu" nomor 1: **dolar Singapura**. Jika sebaliknya KSN Global hanyalah kantor penjualan yang mengirim pesanan ke PT KSN, menjual dengan harga yang ditetapkan PT KSN dalam rupiah, tidak punya pendanaan sendiri, dan menyetorkan semua kas ke induk, ia adalah **perpanjangan induk**, dan mata uang fungsionalnya **rupiah**. Pertimbangan ini menentukan seluruh metode berikutnya.
+
+Mata uang fungsional ditentukan berdasarkan fakta, **bukan dipilih**, dan hanya diubah jika fakta yang mendasarinya berubah (diterapkan prospektif).
+
+## Langkah 2: data KSN Global 2034
+
+KSN Global didirikan 1 Januari 2034 dengan modal **SGD 200 ribu** dari PT KSN. Kurs (Rp per SGD): 1 Januari **11.800**, rata-rata 2034 **12.000**, 31 Desember **12.300**. Angka dalam SGD ribu dan Rp juta (SGD ribu × kurs ÷ 1.000).
+
+**Laba rugi 2034**
+
+| | SGD ribu | Kurs | Rp juta |
+|---|---|---|---|
+| Pendapatan | 1.000 | 12.000 rata-rata | 12.000 |
+| Harga pokok penjualan | (810) | 12.000 | (9.720) |
+| Beban operasi termasuk penyusutan 10 | (145) | 12.000 | (1.740) |
+| Laba operasi (4,5% dari penjualan) | 45 | | 540 |
+| Pajak (setelah pembebasan sebagian untuk perusahaan baru) | (7) | 12.000 | (84) |
+| **Laba bersih** | **38** | | **456** |
+
+**Posisi keuangan 31 Desember 2034**
+
+| | SGD ribu | Kurs | Rp juta |
+|---|---|---|---|
+| Kas | 150 | 12.300 | 1.845,0 |
+| Piutang usaha | 180 | 12.300 | 2.214,0 |
+| Persediaan | 120 | 12.300 | 1.476,0 |
+| Peralatan neto (50 − 10) | 40 | 12.300 | 492,0 |
+| **Jumlah aset** | **490** | | **6.027,0** |
+| Utang usaha kepada PT KSN | 152 | 12.300 | 1.869,6 |
+| Utang bank | 100 | 12.300 | 1.230,0 |
+| **Jumlah liabilitas** | **252** | | **3.099,6** |
+| Modal | 200 | 11.800 historis | 2.360,0 |
+| Saldo laba | 38 | dari laba rugi | 456,0 |
+| **Selisih kurs penjabaran** | | penyeimbang | **111,4** |
+| **Jumlah ekuitas** | **238** | | **2.927,4** |
+
+Jawaban "Tebak dulu" nomor 2: **tidak**, kecuali ditambah satu pos penyeimbang. Aset neto dijabarkan dengan kurs 12.300 (238 × 12,3 = 2.927,4), tetapi modal dengan 11.800 dan laba dengan 12.000 (2.360 + 456 = 2.816). Selisih **111,4** adalah **selisih kurs penjabaran** (*cumulative translation adjustment*), disajikan di **OCI** dan diakumulasi di ekuitas.
+
+## Langkah 3: membuktikan selisih kurs penjabaran
+
+| Sumber | Perhitungan | Rp juta |
+|---|---|---|
+| Aset neto awal (modal) dijabarkan dengan kurs penutup, bukan kurs setor | 200 × (12.300 − 11.800) ÷ 1.000 | 100,0 |
+| Laba dijabarkan dengan kurs rata-rata, aset neto yang dihasilkannya dengan kurs penutup | 38 × (12.300 − 12.000) ÷ 1.000 | 11,4 |
+| **Selisih kurs penjabaran 2034** | | **111,4** |
+
+Pembuktian ini dipakai setiap tahun untuk memeriksa angka penyeimbang. Jika ada dividen atau tambahan modal, tambahkan unsur ketiga: jumlahnya × (kurs penutup − kurs tanggal transaksi).
+
+Jawaban "Tebak dulu" nomor 3 dan pertanyaan Feynman: dalam arti **akuntansi**, ya: aset neto KSN Global, jika dinyatakan dalam rupiah, bertambah Rp111,4 juta karena SGD menguat. Tetapi tidak ada transaksi yang menghasilkannya, dan tidak ada kas tambahan yang diterima PT KSN; keuntungan itu hanya terwujud jika aset neto KSN Global dikonversi ke rupiah (misalnya lewat dividen atau penjualan KSN Global) pada kurs yang lebih kuat. Karena itulah ia masuk **OCI**, bukan laba, dan baru dipindahkan ke laba rugi saat KSN Global dilepas. Selama KSN Global beroperasi, keuntungan dan kerugian penjabaran ini bisa berbalik setiap tahun mengikuti kurs.
+
+## Langkah 4: konsolidasi
+
+Setelah dijabarkan, laporan KSN Global dikonsolidasi seperti entitas anak domestik ([[konsolidasi-laporan-keuangan]]):
+
+- **Investasi** PT KSN 2.360 dieliminasi terhadap **modal** KSN Global 2.360 (keduanya pada kurs historis).
+- **Saldo antarperusahaan**: piutang PT KSN dari KSN Global dan utang KSN Global kepada PT KSN dieliminasi. Penjualan PT KSN ke KSN Global ditagih dalam **rupiah**, sehingga di buku KSN Global utang itu adalah pos moneter **valuta asing** (rupiah) yang menimbulkan selisih kurs dalam SGD. Selisih kurs itu **tidak tereliminasi**: grup memang terekspos, karena KSN Global harus mengubah SGD menjadi rupiah untuk membayar.
+- **Laba belum direalisasi** atas persediaan KSN Global yang dibeli dari PT KSN dieliminasi pada kurs tanggal transaksi (laba itu berasal dari PT KSN dalam rupiah).
+- **Selisih kurs penjabaran** 111,4 disajikan di OCI konsolidasian sebagai pos yang **dapat direklasifikasi** ke laba rugi.
+
+<Jurnal date="31 Des 2034" title="Eliminasi investasi KSN Global (kertas kerja, Rp juta)" rows={[['Modal saham (KSN Global)', 2360, 0], ['Investasi pada entitas anak (PT KSN)', 0, 2360]]} note="Seluruh selisih kurs penjabaran milik pemilik induk karena kepemilikan 100%. Jika ada KNP, bagiannya dialokasikan ke KNP." />
+
+## Goodwill, nilai wajar, dan KNP pada entitas asing
+
+Seandainya pada 2036 KSN Global mengakuisisi 70% jaringan kafe di Kuala Lumpur, goodwill dan penyesuaian nilai wajar diperlakukan sebagai **aset dan liabilitas entitas asing** dalam ringgit, dijabarkan dengan **kurs penutup** setiap tanggal pelaporan. Akibatnya goodwill dalam rupiah "bergerak" setiap tahun walaupun dalam ringgit tetap, dan selisihnya masuk OCI. Bagian selisih kurs penjabaran yang terkait entitas anak dengan KNP dialokasikan **30% ke KNP**.
+
+## Investasi neto dan pinjaman antarperusahaan
+
+Jika PT KSN memberi pinjaman **SGD 100 ribu** kepada KSN Global tanpa rencana dan tanpa kemungkinan pelunasan dalam waktu dekat, pinjaman itu secara substansi adalah bagian dari **investasi neto** PT KSN pada KSN Global.
+
+| Laporan | Perlakuan selisih kurs pinjaman |
+|---|---|
+| PT KSN tersendiri (piutang dalam SGD) | Laba rugi |
+| KSN Global tersendiri (utang dalam SGD, mata uang fungsionalnya) | Tidak ada selisih |
+| **Konsolidasian** | **OCI**, bersama selisih kurs penjabaran |
+
+Jika pinjaman dalam **rupiah**, selisih kurs timbul di buku KSN Global, dan di laporan konsolidasian juga dipindahkan ke OCI. Investasi neto ini dapat dilindungi nilainya dengan **lindung nilai investasi neto** ([[derivatif-dan-akuntansi-lindung-nilai]]).
+
+## Laporan arus kas
+
+Arus kas entitas asing dijabarkan dengan **kurs tanggal arus kas** atau rata-rata yang mendekati. Karena kas awal dan akhir dijabarkan dengan kurs penutup masing-masing, laporan arus kas konsolidasian memuat baris **"pengaruh perubahan kurs terhadap kas dan setara kas"** agar kas awal ditambah arus kas sama dengan kas akhir ([[laporan-arus-kas]]). Untuk KSN Global, kas akhir 150 SGD ribu dijabarkan 1.845; arus kas sepanjang tahun dijabarkan dengan rata-rata 12.000; selisihnya (sekitar 150 × 0,3 = 45, disesuaikan dengan pola arus kas) muncul di baris itu.
+
+## Pelepasan dan perubahan kepemilikan
+
+| Peristiwa | Perlakuan akumulasi selisih kurs penjabaran |
+|---|---|
+| Pelepasan seluruhnya atau kehilangan pengendalian | **Direklasifikasi** seluruhnya ke laba rugi sebagai bagian laba rugi pelepasan |
+| Penjualan sebagian tetapi pengendalian tetap | Bagian proporsional **diatribusikan ulang ke KNP**, tidak ke laba rugi |
+| Asosiasi atau ventura bersama: penjualan sebagian tetapi pengaruh signifikan tetap | Bagian proporsional direklasifikasi ke laba rugi |
+| Penurunan nilai entitas asing atau pembayaran dividen | **Bukan** pelepasan; tidak ada reklasifikasi |
+
+## Penjabaran versus pengukuran ulang
+
+Jika KSN Global ternyata perpanjangan induk (mata uang fungsional **rupiah**) tetapi pembukuannya dalam SGD, laporannya harus **diukur ulang** ke rupiah seolah setiap transaksi dicatat langsung dalam rupiah menurut aturan transaksi valuta asing ([[transaksi-valuta-asing]]):
+
+| | Penjabaran (fungsional SGD) | Pengukuran ulang (fungsional rupiah, buku SGD) |
+|---|---|---|
+| Pos moneter | Kurs penutup | Kurs penutup |
+| Pos nonmoneter (persediaan, aset tetap) | Kurs **penutup** | Kurs **historis** |
+| Penyusutan dan HPP | Kurs rata-rata | Kurs historis aset terkait |
+| Selisih | **OCI** | **Laba rugi** |
+
+Inilah "metode temporal" SFAS 8 yang masih hidup, tetapi hanya untuk entitas yang mata uang fungsionalnya sama dengan induk. Jika suatu entitas berganti mata uang fungsional, metode baru diterapkan **prospektif** sejak tanggal perubahan.
+
+<Recall q="Kenapa pos nonmoneter dijabarkan dengan kurs penutup dalam metode kurs penutup, padahal dalam transaksi valuta asing pos nonmoneter memakai kurs historis?">
+Karena perspektifnya berbeda. Dalam **transaksi valuta asing**, entitas yang bermata uang fungsional rupiah membeli aset dengan euro; biayanya dalam rupiah sudah tetap pada tanggal itu. Dalam **penjabaran**, aset itu milik entitas yang beroperasi dalam SGD; nilainya tetap dalam SGD, dan seluruh aset neto entitas asing itu adalah satu investasi yang terekspos kurs bagi induk. Menjabarkan semua aset dan liabilitas dengan kurs penutup mempertahankan **hubungan dan rasio** dalam laporan entitas asing (misalnya rasio lancar dan margin tetap sama dalam SGD dan rupiah).
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Grup Indonesia dengan anak perusahaan di Singapura, Malaysia, Vietnam, atau Australia menjalankan penjabaran ini setiap kuartal; tabel kurs penutup dan rata-rata disetujui tim konsolidasi pusat.
+- Banyak grup tambang dan energi Indonesia memakai **dolar AS** sebagai mata uang fungsional dan penyajian; anak usaha yang beroperasi dalam rupiah dijabarkan ke dolar.
+- Analis memeriksa OCI selisih kurs penjabaran untuk memahami eksposur kurs atas investasi luar negeri, dan memisahkan pertumbuhan pendapatan **organik** dari efek kurs (pertumbuhan dengan kurs konstan).
+- Auditor grup menguji mata uang fungsional entitas komponen, kurs yang dipakai, dan pembuktian selisih kurs penjabaran.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menjabarkan modal dengan kurs penutup (menghapus selisih penjabaran yang seharusnya ada).
+- Memasukkan selisih kurs penjabaran ke laba rugi, atau lupa mereklasifikasinya saat pelepasan.
+- Menjabarkan goodwill entitas asing dengan kurs historis.
+- Mengeliminasi selisih kurs atas saldo antarperusahaan.
+- Memilih mata uang fungsional karena alasan kenyamanan, bukan fakta.
+- Lupa baris pengaruh kurs di laporan arus kas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan mata uang fungsional: (a) anak perusahaan di Vietnam yang membeli kopi robusta lokal dalam dong, mengolah, dan menjual ke pembeli Eropa dengan harga dalam USD mengikuti bursa London, dengan pinjaman dalam USD; (b) gudang konsinyasi PT KSN di Jepang yang menyimpan stok milik PT KSN, tanpa staf penjualan sendiri, dengan seluruh kas langsung ditransfer ke Jakarta; (c) jaringan kafe di Kuala Lumpur yang membeli bahan lokal dan menjual dalam ringgit.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Kemungkinan **USD**: harga jual dan pendanaan dalam USD; biaya dong menjadi pertimbangan, tetapi harga jual biasanya indikator terkuat. (b) **Rupiah**: perpanjangan induk; laporan diukur ulang, bukan dijabarkan. (c) **Ringgit**.
+</Toggle>
+
+**Tingkat 2.** Tahun 2035 KSN Global (data di atas) melaporkan laba SGD 60 ribu dan membayar dividen SGD 20 ribu ke PT KSN pada Desember (kurs 12.500). Kurs rata-rata 2035 12.400; kurs penutup 31 Desember 2035 12.100. Hitung aset neto dalam rupiah, selisih kurs penjabaran 2035, dan buktikan secara analitis.
+
+<Toggle title="Pembahasan tingkat 2">
+- Aset neto akhir: 238 + 60 − 20 = 278 SGD ribu × 12,1 = **3.363,8**.
+- Ekuitas tanpa selisih baru: 2.927,4 (awal, termasuk CTA 111,4) + laba 60 × 12,4 = 744 − dividen 20 × 12,5 = 250 → 3.421,4.
+- **Selisih kurs penjabaran 2035: 3.363,8 − 3.421,4 = (57,6)** (rugi di OCI).
+- Pembuktian: aset neto awal 238 × (12,1 − 12,3) = (47,6); laba 60 × (12,1 − 12,4) = (18,0); dividen −20 × (12,1 − 12,5) = +8,0; jumlah **(57,6)**. Akumulasi selisih penjabaran akhir 2035: 111,4 − 57,6 = **53,8**.
+- Di buku PT KSN, dividen 250 adalah pendapatan dividen yang dieliminasi saat konsolidasi.
+</Toggle>
+
+**Tingkat 3.** Akhir 2037 akumulasi selisih kurs penjabaran KSN Global Rp300 juta. Pada 1 Januari 2038 PT KSN menjual 40% saham KSN Global ke investor Jepang tetapi tetap mengendalikan (60%). Pada 2040 PT KSN menjual seluruh sisa sahamnya. Jelaskan perlakuan selisih kurs penjabaran pada kedua peristiwa, dan kenapa berbeda.
+
+<Toggle title="Pembahasan tingkat 3">
+- **2038** (pengendalian tetap): transaksi ekuitas ([[konsolidasi-laporan-keuangan]]). Bagian 40% × 300 = **120 diatribusikan ulang ke KNP**, tidak ke laba rugi; 180 tetap pada pemilik induk.
+- **2040** (kehilangan pengendalian): akumulasi selisih penjabaran milik pemilik induk (180 ditambah perubahan 2038–2040) **direklasifikasi ke laba rugi** sebagai bagian laba atau rugi pelepasan; bagian KNP dihentikan pengakuannya bersama KNP.
+- Bedanya: selama pengendalian tetap, grup masih terekspos kurs atas seluruh aset neto entitas asing; hanya porsi pemilik yang berubah. Kehilangan pengendalian adalah realisasi investasi, sehingga keuntungan atau kerugian kurs yang selama ini "ditahan" di OCI menjadi nyata.
+</Toggle>
+
+## Benang merah
+
+PT KSN kini menghadapi tiga risiko pasar sekaligus: kurs dolar atas ekspor, kurs SGD atas investasi di Singapura, dan harga kopi arabika dunia yang berayun lebih liar daripada kurs mana pun. Alat untuk mengelolanya adalah derivatif, dan akuntansinya salah satu yang paling rumit dalam IFRS. Lanjutkan ke [[derivatif-dan-akuntansi-lindung-nilai]].

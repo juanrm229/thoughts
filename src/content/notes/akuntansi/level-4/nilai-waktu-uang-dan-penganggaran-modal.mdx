@@ -1,0 +1,246 @@
+---
+title: "Nilai Waktu Uang & Penganggaran Modal"
+icon: ⏳
+subject: akuntansi
+module: akt-4
+order: 9
+part: c
+summary: "Keputusan investasi terbesar perusahaan dinilai dengan satu gagasan: rupiah hari ini lebih berharga daripada rupiah besok. Catatan ini membahas nilai masa depan dan nilai kini, anuitas, perpetuitas dan perpetuitas tumbuh, suku bunga efektif, lalu penganggaran modal: menyusun arus kas inkremental (biaya hangus, biaya peluang, erosi, modal kerja, perisai pajak penyusutan, nilai sisa setelah pajak, pembiayaan yang tidak dimasukkan), kriteria NPV, IRR, MIRR, indeks profitabilitas, payback dan discounted payback beserta kelemahannya, konflik NPV dan IRR, analisis sensitivitas, skenario, dan titik impas NPV, inflasi nominal versus riil, penjatahan modal, serta opsi riil. Kasusnya: studi kelayakan roastery ketiga PT KSN di Makassar untuk kopi Toraja."
+tags: [mahir, manajemen keuangan, nilai waktu uang, nilai kini, anuitas, perpetuitas, penganggaran modal, capital budgeting, NPV, IRR, MIRR, payback, indeks profitabilitas, arus kas inkremental, modal kerja, perisai pajak, analisis sensitivitas, skenario, opsi riil, Excel]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1202, label: 'Fibonacci dalam Liber Abaci menghitung nilai kini serangkaian pembayaran' }
+  - { year: 1613, label: 'Richard Witt menerbitkan tabel bunga majemuk di Inggris' }
+  - { year: 1930, label: 'Irving Fisher, The Theory of Interest: nilai sebagai arus kas didiskonto' }
+  - { year: 1951, label: 'Joel Dean menerbitkan Capital Budgeting; NPV dan IRR mulai dipakai perusahaan' }
+  - { year: 1977, label: 'Stewart Myers memperkenalkan istilah opsi riil' }
+sources:
+  - { title: 'Principles of Corporate Finance', author: 'Brealey, Myers, Allen' }
+  - { title: 'Corporate Finance', author: 'Berk, DeMarzo' }
+  - { title: 'The Theory of Interest', author: 'Irving Fisher', year: 1930 }
+  - { title: 'Capital Budgeting', author: 'Joel Dean', year: 1951 }
+cards:
+  - q: Apa rumus nilai kini anuitas biasa?
+    a: 'PV = C × [1 − (1 + r)^−n] ÷ r, untuk pembayaran C di setiap akhir periode selama n periode pada suku bunga r.'
+  - q: Apa rumus perpetuitas tumbuh?
+    a: 'PV = C₁ ÷ (r − g), dengan C₁ arus kas tahun depan, r tingkat diskonto, g pertumbuhan konstan (g harus lebih kecil dari r).'
+  - q: Arus kas apa yang TIDAK dimasukkan ke analisis proyek?
+    a: '**Biaya hangus**, **biaya pembiayaan** (bunga dan pokok, karena sudah tercermin di tingkat diskonto), dan **alokasi overhead** yang tidak berubah karena proyek.'
+  - q: Kenapa NPV lebih unggul dari IRR?
+    a: 'NPV mengukur **tambahan kekayaan** dalam rupiah dan mengasumsikan reinvestasi pada biaya modal. IRR bisa menyesatkan untuk proyek **saling meniadakan** (beda skala atau pola waktu), bisa **ganda** jika arus kas berganti tanda lebih dari sekali, dan tidak menunjukkan besarnya nilai.'
+  - q: Apa itu opsi riil?
+    a: 'Hak, bukan kewajiban, manajemen untuk mengubah proyek di masa depan: **menunda**, **memperluas**, **mengurangi**, atau **meninggalkan**. NPV statis mengabaikan nilai fleksibilitas ini.'
+feynman: Jelaskan kepada komisaris kenapa proyek dengan payback 4 tahun bisa lebih buruk daripada proyek dengan payback 6 tahun.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **nilai kini dan nilai masa depan**, anuitas, dan perpetuitas.
+- Menyusun **arus kas inkremental** proyek dengan benar.
+- Menghitung dan menafsirkan **NPV, IRR, MIRR, PI, dan payback**.
+- Menguji proyek dengan **sensitivitas, skenario, dan titik impas**.
+- Mengenali nilai **opsi riil**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN sudah menghabiskan Rp150 juta untuk studi kelayakan Makassar. Apakah biaya itu dimasukkan dalam analisis kelayakan?
+2. Proyek dibiayai pinjaman bank berbunga 10%. Apakah beban bunga dikurangkan dari arus kas proyek?
+3. Proyek A: IRR 40%, NPV Rp250 juta. Proyek B: IRR 25%, NPV Rp580 juta. Hanya satu yang bisa dipilih. Mana?
+</Callout>
+
+## 📜 Asal-usul: dari Fibonacci ke ruang rapat
+
+Pedagang Italia abad ke-13 sudah menghadapi soal nilai waktu uang: berapa nilai hari ini dari serangkaian pembayaran di masa depan? **Fibonacci**, dalam *Liber Abaci* (1202), memberi contoh perhitungan semacam ini untuk pedagang. Gereja melarang riba, sehingga banyak teknik bunga dikemas dalam bentuk kontrak sewa, bagi hasil, atau pertukaran mata uang. Pada 1613 **Richard Witt** menerbitkan tabel bunga majemuk di Inggris untuk memudahkan perhitungan anuitas dan sewa tanah.
+
+Gagasan bahwa nilai sebuah aset adalah **arus kas masa depannya yang didiskonto** dirumuskan dengan rapi oleh ekonom **Irving Fisher** dalam *The Theory of Interest* (1930). Namun perusahaan baru memakainya secara luas setelah **Joel Dean** menerbitkan *Capital Budgeting* (1951); sebelumnya banyak keputusan investasi memakai payback atau tingkat pengembalian akuntansi. Survei-survei sejak 1970-an menunjukkan NPV dan IRR menjadi alat utama perusahaan besar, walaupun payback tetap populer karena mudah dipahami. Pada 1977 **Stewart Myers** memperkenalkan istilah **opsi riil**: proyek bukan hanya arus kas, tetapi juga pilihan-pilihan manajemen di masa depan.
+
+## Nilai waktu uang
+
+Rupiah hari ini lebih berharga karena dapat **diinvestasikan** (menghasilkan bunga), karena **inflasi** menggerus daya beli, dan karena masa depan **tidak pasti**.
+
+| Konsep | Rumus | Contoh PT KSN | Hasil |
+|---|---|---|---|
+| Nilai masa depan | FV = PV × (1 + r)^n | Deposito Rp1.000 juta, 6%, 3 tahun | 1.191,02 |
+| Nilai kini | PV = FV ÷ (1 + r)^n | Rp1.000 juta diterima 5 tahun lagi, 12% | 567,43 |
+| Anuitas biasa | PV = C × [1 − (1 + r)^−n] ÷ r | Sewa gudang Rp360 juta per tahun, 5 tahun, 9% | 1.400,27 |
+| Angsuran pinjaman | C = PV × r ÷ [1 − (1 + r)^−n] | Pinjaman Rp6.000 juta, 9%, 5 tahun | 1.542,55 per tahun |
+| Perpetuitas | PV = C ÷ r | Rp100 juta per tahun selamanya, 12% | 833,33 |
+| Perpetuitas tumbuh | PV = C₁ ÷ (r − g) | Rp100 juta tahun depan, tumbuh 4%, 12% | 1.250,00 |
+| Suku bunga efektif tahunan | (1 + r/m)^m − 1 | 12% per tahun dimajemukkan bulanan | 12,68% |
+
+Anuitas **di muka** (pembayaran di awal periode, misalnya sewa yang dibayar di depan) = anuitas biasa × (1 + r). Rumus-rumus ini adalah dasar banyak angka akuntansi: liabilitas sewa ([[sewa]]), obligasi dengan suku bunga efektif ([[obligasi-dan-suku-bunga-efektif]]), imbalan kerja ([[imbalan-kerja]]), dan nilai pakai dalam uji penurunan nilai ([[penurunan-nilai-aset]]). Di Excel: `FV`, `PV`, `PMT`, `NPV`, `XNPV`, `IRR`, `XIRR`, `RATE` ([[excel-untuk-akuntan]]).
+
+## Kasus: roastery Makassar
+
+Awal 2035, setelah roastery Medan berjalan baik ([[studi-kasus-roastery-kedua]]) dan unit pengolahan basah Toraja beroperasi ([[entitas-asosiasi-dan-ventura-bersama]]), direksi mengkaji **roastery ketiga di Makassar** untuk mengolah kopi Toraja dan Kalosi serta melayani pasar Sulawesi dan Indonesia timur.
+
+| Asumsi | Nilai |
+|---|---|
+| Investasi awal (mesin, renovasi bangunan sewa jangka panjang, instalasi) | Rp5.000 juta |
+| Penyusutan fiskal dan akuntansi | Garis lurus 8 tahun, tanpa nilai sisa buku |
+| Volume | Tahun 1: 50 ton; tahun 2: 85 ton; tahun 3–8: 110 ton |
+| Harga jual rata-rata | Rp150.000 per kg |
+| Biaya variabel (biji, roasting, kemasan, penjualan) | Rp102.000 per kg |
+| Biaya tetap tunai per tahun (gaji, sewa, pemasaran Sulawesi) | Rp2.100 juta |
+| Modal kerja | 15% dari pendapatan tahun berjalan, disediakan di awal tahun, dipulihkan di akhir tahun 8 |
+| Nilai jual mesin di akhir tahun 8 | Rp700 juta (nilai buku fiskal nol) |
+| Tarif pajak | 22% |
+| Tingkat diskonto (biaya modal PT KSN untuk proyek berisiko setara) | **12%** ([[biaya-modal-dan-struktur-modal]]) |
+
+### Arus kas inkremental
+
+Prinsipnya: masukkan **hanya** arus kas yang berubah karena keputusan menerima proyek.
+
+| Pos | Masuk? | Alasan |
+|---|---|---|
+| Studi kelayakan Rp150 juta yang sudah dibayar | **Tidak** | **Biaya hangus**: sudah terjadi apa pun keputusannya |
+| Bunga pinjaman bank untuk proyek | **Tidak** | Biaya pembiayaan sudah tercermin dalam **tingkat diskonto**; memasukkannya berarti menghitung dua kali |
+| Alokasi biaya kantor pusat yang tidak berubah | **Tidak** | Tidak inkremental |
+| Tanah milik PT KSN di Makassar yang bisa dijual Rp800 juta jika proyek tidak jadi | **Ya**, jika dipakai proyek | **Biaya peluang** |
+| Penjualan ke pelanggan Sulawesi yang selama ini dilayani dari Bekasi | **Ya**, sebagai pengurang | **Erosi** (kanibalisasi) |
+| Modal kerja | **Ya** | Kas terikat di persediaan dan piutang, dipulihkan di akhir |
+| Penyusutan | Tidak langsung | Bukan arus kas, tetapi **perisai pajak**-nya ya |
+| Nilai sisa | **Ya**, setelah pajak | Keuntungan di atas nilai buku fiskal dikenai pajak |
+
+Jawaban "Tebak dulu" nomor 1 dan 2: studi kelayakan **tidak** dimasukkan (hangus), dan bunga **tidak** dikurangkan dari arus kas proyek karena tingkat diskonto 12% sudah memasukkan biaya utang dan ekuitas. Dalam kasus dasar, tanah tidak dipakai (bangunan disewa) dan erosi diabaikan; keduanya diuji di bagian sensitivitas.
+
+**Arus kas operasi (Rp juta)**
+
+| Tahun | 1 | 2 | 3–7 (per tahun) | 8 |
+|---|---|---|---|---|
+| Pendapatan | 7.500 | 12.750 | 16.500 | 16.500 |
+| Margin kontribusi (Rp48.000/kg) | 2.400 | 4.080 | 5.280 | 5.280 |
+| Biaya tetap tunai | (2.100) | (2.100) | (2.100) | (2.100) |
+| **EBITDA** | **300** | **1.980** | **3.180** | **3.180** |
+| Penyusutan (5.000 ÷ 8) | (625) | (625) | (625) | (625) |
+| EBIT | (325) | 1.355 | 2.555 | 2.555 |
+| Pajak 22% | 71,5 | (298,1) | (562,1) | (562,1) |
+| NOPAT | (253,5) | 1.056,9 | 1.992,9 | 1.992,9 |
+| + Penyusutan | 625 | 625 | 625 | 625 |
+| **Arus kas operasi** | **371,5** | **1.681,9** | **2.617,9** | **2.617,9** |
+
+Pajak tahun 1 bernilai **positif** 71,5 karena rugi proyek mengurangi pajak PT KSN atas laba dari usaha lain. Jika proyek berdiri sendiri dalam badan hukum terpisah tanpa laba lain, manfaat ini tertunda melalui kompensasi kerugian.
+
+**Arus kas bebas proyek**
+
+| Tahun | 0 | 1 | 2 | 3–7 | 8 |
+|---|---|---|---|---|---|
+| Investasi | (5.000) | | | | |
+| Modal kerja (tambahan) / pemulihan | (1.125) | (787,5) | (562,5) | 0 | 2.475 |
+| Nilai sisa setelah pajak: 700 × (1 − 22%) | | | | | 546 |
+| Arus kas operasi | | 371,5 | 1.681,9 | 2.617,9 | 2.617,9 |
+| **Arus kas bebas** | **(6.125,0)** | **(416,0)** | **1.119,4** | **2.617,9** | **5.638,9** |
+| Faktor diskonto 12% | 1,000 | 0,893 | 0,797 | | 0,404 |
+| **Nilai kini** | (6.125,0) | (371,4) | 892,4 | 1.863,4; 1.663,7; 1.485,5; 1.326,3; 1.184,2 | 2.277,5 |
+
+## Kriteria keputusan
+
+| Kriteria | Hasil | Aturan | Catatan |
+|---|---|---|---|
+| **NPV** pada 12% | **Rp4.196 juta** | Terima jika positif | Tambahan kekayaan pemegang saham |
+| **IRR** | **23,8%** | Terima jika di atas biaya modal | Tingkat diskonto yang membuat NPV nol |
+| **MIRR** (reinvestasi pada 12%) | 19,6% | Terima jika di atas biaya modal | Memperbaiki asumsi reinvestasi IRR |
+| **Indeks profitabilitas** | 1,69 | Terima jika di atas 1 | Berguna saat modal terbatas |
+| **Payback** | 4,07 tahun | Di bawah batas yang ditetapkan | Mengabaikan nilai waktu dan arus kas setelah payback |
+| **Discounted payback** | 5,45 tahun | Di bawah umur proyek | Masih mengabaikan arus kas setelahnya |
+
+Payback dihitung dari akumulasi arus kas: akhir tahun 4 masih −185,8, tahun 5 menambah 2.617,9, sehingga payback = 4 + 185,8 ÷ 2.617,9 = 4,07 tahun.
+
+**Kenapa NPV yang utama.** NPV langsung menjawab pertanyaan pemegang saham: berapa kekayaan bertambah jika proyek diterima? NPV juga **aditif** (NPV dua proyek = jumlah NPV-nya) dan memakai biaya modal sebagai asumsi reinvestasi yang realistis.
+
+**Kelemahan IRR.**
+- **Skala**: jawaban "Tebak dulu" nomor 3: pilih **B**. Proyek A (investasi 1.000, menerima 1.400 setahun kemudian) punya IRR 40% dan NPV 250; proyek B (investasi 5.000, menerima 6.250) punya IRR 25% tetapi NPV **580**. IRR mengukur persentase, sedangkan pemegang saham menikmati **rupiah**. Jika modal tidak terbatas, B menambah kekayaan lebih banyak.
+- **Pola waktu**: proyek yang arus kasnya cepat bisa menang menurut IRR tetapi kalah menurut NPV pada biaya modal rendah. Contoh: A (−1.000; 600; 500; 300) dan B (−1.000; 100; 300; 1.100) berpotongan pada 8,1%: di atas itu A lebih baik, di bawahnya B.
+- **IRR ganda**: jika arus kas berganti tanda lebih dari sekali (misalnya ada biaya penutupan tambang di akhir), bisa ada dua IRR atau tidak ada sama sekali.
+
+Jawaban Feynman: payback hanya menghitung **berapa cepat** modal kembali, bukan **berapa banyak** nilai yang tercipta. Proyek dengan payback 4 tahun yang berhenti menghasilkan kas di tahun 5 bisa memiliki NPV negatif, sedangkan proyek dengan payback 6 tahun yang terus menghasilkan kas selama 15 tahun bisa bernilai jauh lebih besar. Payback berguna sebagai ukuran **risiko likuiditas** tambahan, bukan sebagai kriteria utama.
+
+## Sensitivitas, skenario, dan titik impas
+
+| Perubahan satu variabel (lainnya tetap) | NPV (Rp juta) | IRR |
+|---|---|---|
+| Kasus dasar | 4.196 | 23,8% |
+| Harga jual −5% | 1.494 | 16,4% |
+| Biaya variabel +5% | 2.315 | 18,7% |
+| Volume −10% | 2.554 | 19,6% |
+| Investasi +20% | 3.333 | 20,5% |
+| Biaya tetap +10% | 3.383 | 21,5% |
+| Erosi Rp480 juta per tahun dari penjualan Bekasi | 2.337 | 18,6% |
+| Tanpa nilai sisa | 3.976 | 23,4% |
+| Tingkat diskonto 14% / 10% | 3.264 / 5.254 | 23,8% |
+
+Harga jual adalah variabel paling sensitif: turun 5% memangkas NPV hampir dua pertiga, karena margin kontribusi hanya sekitar sepertiga dari harga. Ini selaras dengan analisis CVP di Medan ([[analisis-biaya-volume-laba]]).
+
+**Titik impas NPV**: NPV = 0 jika volume hanya **74,5%** dari rencana (sekitar 82 ton per tahun pada tahun stabil) atau harga jual turun ke sekitar **Rp138.500 per kg** (−7,7%).
+
+| Skenario | Asumsi | NPV | IRR |
+|---|---|---|---|
+| Pesimis | Volume 35/65/90 ton, harga Rp145.000 | (540) | 10,3% |
+| Dasar | | 4.196 | 23,8% |
+| Optimis | Volume 60/95/120 ton, harga Rp154.000 | 7.515 | 31,9% |
+
+Jika pesimis 25%, dasar 50%, optimis 25%, NPV ekspektasian ≈ 0,25 × (−540) + 0,5 × 4.196 + 0,25 × 7.515 ≈ **3.842**. Simulasi **Monte Carlo** memperluas ini dengan distribusi untuk setiap variabel dan ribuan iterasi.
+
+## Inflasi, penjatahan modal, dan opsi riil
+
+**Inflasi.** Konsisten: arus kas **nominal** (dengan kenaikan harga dan biaya) didiskonto dengan tingkat **nominal**; arus kas **riil** dengan tingkat riil. Hubungannya: (1 + nominal) = (1 + riil) × (1 + inflasi). Kesalahan umum adalah memakai arus kas dengan harga tetap tetapi mendiskonto dengan tingkat nominal, sehingga proyek tampak lebih buruk. Perisai pajak penyusutan **tidak** ikut naik dengan inflasi karena berbasis biaya historis.
+
+**Penjatahan modal.** Jika modal dibatasi (misalnya batas covenant utang), pilih kombinasi proyek dengan **NPV total tertinggi** dalam batas itu; indeks profitabilitas membantu mengurutkan proyek yang dapat dibagi.
+
+**Opsi riil.** NPV statis mengasumsikan manajemen pasif. Kenyataannya PT KSN dapat:
+- **Menunda**: menunggu setahun sambil menguji pasar Sulawesi dengan maklun, seperti strategi Medan.
+- **Memperluas**: menambah mesin kedua jika volume melampaui 110 ton.
+- **Meninggalkan**: menjual mesin (nilai sisa) jika pasar gagal, membatasi kerugian skenario pesimis.
+
+Fleksibilitas ini menambah nilai di atas NPV statis, terutama ketika ketidakpastian tinggi. Nilai opsi dapat diperkirakan dengan pohon keputusan atau model binomial.
+
+<Recall q="Kenapa modal kerja dimasukkan sebagai arus kas keluar di awal dan arus kas masuk di akhir proyek?">
+Karena untuk menjual 110 ton kopi, PT KSN harus menyimpan stok biji dan memberi termin kepada pelanggan. Kas itu "terikat" dan tidak dapat dipakai untuk hal lain selama proyek berjalan, sehingga merupakan investasi. Di akhir proyek, persediaan dijual habis dan piutang ditagih, sehingga kas kembali. Walaupun jumlahnya sama, nilai kini pemulihan di tahun 8 jauh lebih kecil daripada pengeluarannya, sehingga modal kerja **mengurangi** NPV. Dalam kasus ini, tanpa modal kerja NPV akan sekitar Rp5.473 juta.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Usulan belanja modal di perusahaan besar diajukan dengan **template investasi** standar (asumsi, arus kas, NPV, IRR, payback, sensitivitas) dan disetujui berjenjang sesuai nilai.
+- Bank menilai studi kelayakan saat memberi kredit investasi; analis kredit menguji asumsi volume dan harga dengan data pasar.
+- **Post-investment review** membandingkan realisasi dengan rencana setelah 2–3 tahun; ini mendisiplinkan asumsi yang terlalu optimistis di proposal berikutnya.
+- Proyek infrastruktur pemerintah dan KPBU di Indonesia juga dinilai dengan analisis arus kas didiskonto, ditambah analisis manfaat-biaya sosial.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memasukkan biaya hangus atau alokasi overhead tetap.
+- Mengurangkan bunga dari arus kas sekaligus mendiskonto dengan WACC.
+- Lupa modal kerja, erosi, biaya peluang, atau pajak atas nilai sisa.
+- Memakai laba akuntansi, bukan arus kas.
+- Mencampur arus kas riil dengan tingkat diskonto nominal.
+- Memilih proyek saling meniadakan berdasarkan IRR atau payback.
+- Menyajikan satu angka NPV tanpa sensitivitas.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** (a) Berapa nilai kini sewa ruko Rp400 juta per tahun selama 4 tahun, dibayar di **awal** tahun, pada 10%? (b) PT KSN menabung Rp500 juta setiap akhir tahun untuk mengganti mesin 5 tahun lagi pada 6%. Berapa dana terkumpul? (c) Berapa nilai kini merek yang menghasilkan royalti Rp300 juta tahun depan, tumbuh 3% selamanya, pada 13%?
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Anuitas biasa: 400 × [1 − 1,1^−4] ÷ 0,1 = 1.267,95; di muka × 1,1 = **1.394,74**. (b) FV anuitas = 500 × [(1,06^5 − 1) ÷ 0,06] = **2.818,55**. (c) 300 ÷ (0,13 − 0,03) = **3.000**.
+</Toggle>
+
+**Tingkat 2.** Seorang analis menyusun kelayakan Makassar dengan: (i) arus kas = laba bersih proyek setelah bunga pinjaman Rp450 juta per tahun; (ii) memasukkan studi kelayakan Rp150 juta di tahun 0; (iii) mengabaikan modal kerja; (iv) mendiskonto dengan 12%. Jelaskan dampak setiap kesalahan terhadap NPV dan perbaiki pendekatannya.
+
+<Toggle title="Pembahasan tingkat 2">
+- (i) Memakai laba bersih: penyusutan tidak ditambahkan kembali (NPV terlalu rendah), dan bunga dikurangkan padahal sudah di WACC (dihitung dua kali, terlalu rendah). Pakai **NOPAT + penyusutan − investasi − perubahan modal kerja**.
+- (ii) Biaya hangus: NPV terlalu rendah 150; hapus.
+- (iii) Mengabaikan modal kerja: NPV terlalu tinggi sekitar 1.277 (5.473 versus 4.196).
+- (iv) 12% benar hanya jika risiko proyek setara risiko rata-rata PT KSN; jika ekspansi ke wilayah baru lebih berisiko, pakai tingkat diskonto yang lebih tinggi atau uji sensitivitasnya.
+</Toggle>
+
+**Tingkat 3.** Sebagai alternatif, PT KSN dapat **menunda** satu tahun: memakai maklun di Makassar selama 2035 untuk menguji pasar (biaya tambahan maklun dibanding produksi sendiri sekitar Rp300 juta, tanpa investasi). Setelah setahun, PT KSN akan tahu apakah pasar mengikuti skenario optimis atau pesimis (masing-masing 50%, karena informasi menghapus skenario dasar sebagai rata-rata). Jika optimis, bangun dengan NPV (dinilai pada awal 2036) 7.515; jika pesimis, tidak membangun. Bandingkan dengan membangun sekarang (NPV ekspektasian 3.842) dan hitung nilai opsi menunda. Diskonto 12%.
+
+<Toggle title="Pembahasan tingkat 3">
+- Menunda: pada awal 2036, nilai ekspektasian = 0,5 × 7.515 + 0,5 × 0 = 3.757,5; nilai kini (dibagi 1,12) = **3.354,9**; dikurangi biaya tambahan maklun 300 (anggap di akhir 2035: 300 ÷ 1,12 = 267,9) → **3.087**.
+- Membangun sekarang: **3.842** (memakai bobot 25/50/25).
+- Dengan angka ini, membangun sekarang masih lebih baik sekitar 755, karena menunda menghilangkan setahun arus kas dan peluang skenario dasar. Tetapi jika risiko skenario pesimis lebih besar (misalnya kerugian pesimis −3.000) atau biaya maklun lebih kecil, menunda bisa unggul. **Nilai opsi menunda** = nilai dengan opsi − nilai tanpa opsi; di sini negatif, artinya opsi tidak layak dipakai pada asumsi ini.
+- Pelajaran: opsi riil bernilai paling tinggi ketika ketidakpastian besar, kerugian di skenario buruk dalam, dan biaya menunggu kecil.
+</Toggle>
+
+## Benang merah
+
+Seluruh analisis ini bergantung pada satu angka: tingkat diskonto 12%. Dari mana angka itu berasal, dan apakah PT KSN sebaiknya mendanai ekspansi dengan utang atau ekuitas? Lanjutkan ke [[biaya-modal-dan-struktur-modal]].

@@ -1,0 +1,236 @@
+---
+title: "Biaya Modal, Struktur Modal & Kebijakan Dividen"
+icon: ⚖️
+subject: akuntansi
+module: akt-4
+order: 10
+part: c
+summary: "Tingkat diskonto bukan angka sembarangan: ia adalah pengembalian yang diminta para penyandang dana PT KSN. Catatan ini membahas biaya ekuitas dengan CAPM (suku bunga bebas risiko, premi risiko ekuitas dan negara, beta dari perusahaan pembanding yang di-unlever dan di-relever), alternatif model pertumbuhan dividen dan build-up, biaya utang setelah pajak, bobot nilai pasar dan struktur target, WACC, tingkat diskonto khusus proyek, teori struktur modal (Modigliani-Miller, trade-off, pecking order, biaya kesulitan keuangan, keagenan), aturan rasio utang terhadap modal di Indonesia, kurva WACC, EVA sebagai jembatan ke analisis kinerja, serta kebijakan dividen dan pembelian kembali saham menurut teori dan UU Perseroan Terbatas."
+tags: [mahir, manajemen keuangan, biaya modal, WACC, CAPM, beta, unlevered beta, premi risiko ekuitas, premi risiko negara, biaya utang, struktur modal, Modigliani-Miller, trade-off, pecking order, EVA, kebijakan dividen, buyback, UU PT, cadangan wajib]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1958, label: 'Modigliani dan Miller: nilai perusahaan tidak bergantung struktur modal (tanpa pajak)' }
+  - { year: 1959, label: 'Myron Gordon merumuskan model pertumbuhan dividen' }
+  - { year: 1963, label: 'Modigliani dan Miller menambahkan pajak: utang menciptakan perisai pajak' }
+  - { year: 1964, label: 'William Sharpe menerbitkan Capital Asset Pricing Model' }
+  - { year: 1984, label: 'Myers dan Majluf: teori pecking order' }
+  - { year: 1991, label: 'Stern Stewart mempopulerkan Economic Value Added (EVA)' }
+sources:
+  - { title: 'Principles of Corporate Finance', author: 'Brealey, Myers, Allen' }
+  - { title: 'Investment Valuation', author: 'Aswath Damodaran', note: 'Premi risiko ekuitas, risiko negara, beta pembanding.' }
+  - { title: 'The Cost of Capital, Corporation Finance and the Theory of Investment', author: 'Franco Modigliani, Merton Miller', year: 1958, note: 'American Economic Review.' }
+  - { title: 'Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk', author: 'William F. Sharpe', year: 1964, note: 'Journal of Finance.' }
+  - { title: 'Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas', author: 'Republik Indonesia', note: 'Penggunaan laba, cadangan, dan dividen interim.' }
+cards:
+  - q: Apa rumus CAPM?
+    a: 'Biaya ekuitas = suku bunga bebas risiko + **beta** × premi risiko ekuitas (ditambah premi risiko negara atau ukuran jika relevan).'
+  - q: Bagaimana menghitung beta perusahaan tertutup?
+    a: 'Ambil beta **perusahaan pembanding** yang tercatat, **unlever** (βU = βL ÷ [1 + (1 − t) × D/E]), rata-ratakan, lalu **relever** dengan struktur modal target perusahaan.'
+  - q: Apa rumus WACC?
+    a: 'WACC = (E/V) × biaya ekuitas + (D/V) × biaya utang × (1 − t), dengan bobot **nilai pasar** atau struktur **target**.'
+  - q: Apa inti teori trade-off?
+    a: 'Utang menambah nilai melalui **perisai pajak bunga**, tetapi juga menaikkan **biaya kesulitan keuangan** dan biaya keagenan. Struktur optimal adalah titik ketika manfaat marjinal sama dengan biaya marjinal.'
+  - q: Apa inti teori pecking order?
+    a: 'Karena asimetri informasi, perusahaan lebih suka mendanai dengan **laba ditahan**, lalu **utang**, dan **ekuitas baru** paling akhir, karena menerbitkan saham memberi sinyal manajemen menganggap saham terlalu mahal.'
+  - q: Apa syarat pembagian dividen menurut UU PT?
+    a: 'Dividen dibagikan dari laba bersih jika perseroan memiliki **saldo laba positif**, setelah penyisihan **cadangan wajib** (sampai minimal 20% dari modal ditempatkan dan disetor). Dividen interim boleh jika diatur anggaran dasar dan tidak membuat kekayaan bersih di bawah modal ditempatkan dan disetor ditambah cadangan wajib.'
+feynman: Jelaskan kenapa utang lebih "murah" daripada ekuitas, tetapi menambah utang terus-menerus tidak membuat perusahaan makin bernilai.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **biaya ekuitas** dengan CAPM dan beta pembanding.
+- Menghitung **biaya utang setelah pajak** dan **WACC**.
+- Memilih **tingkat diskonto** yang sesuai risiko proyek.
+- Menjelaskan teori **struktur modal** dan menerapkannya di Indonesia.
+- Menganalisis **kebijakan dividen** dan pembelian kembali saham.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Bunga pinjaman bank PT KSN 9,5%, sedangkan pemegang saham meminta sekitar 13%. Kenapa pemegang saham meminta lebih tinggi?
+2. Jika utang lebih murah, kenapa PT KSN tidak dibiayai 90% utang?
+3. PT KSN tidak tercatat di bursa. Bagaimana mengetahui betanya?
+</Callout>
+
+## 📜 Asal-usul: dari irelevansi ke dunia nyata
+
+Pada 1958 dua ekonom di Carnegie Institute of Technology, **Franco Modigliani** dan **Merton Miller**, menerbitkan makalah yang mengejutkan dunia keuangan: dalam pasar sempurna tanpa pajak, **nilai perusahaan tidak bergantung pada struktur modalnya**. Mengganti ekuitas dengan utang yang lebih "murah" tidak membantu, karena utang membuat ekuitas lebih berisiko sehingga pemegang saham meminta pengembalian lebih tinggi, tepat cukup untuk menghapus manfaatnya. Pada 1963 mereka menambahkan **pajak**: karena bunga dapat dikurangkan, utang menciptakan **perisai pajak** yang menambah nilai. Teori-teori setelahnya menjelaskan kenapa perusahaan tidak berutang 100%: **biaya kesulitan keuangan**, **konflik keagenan**, dan **asimetri informasi** (teori *pecking order* Myers dan Majluf, 1984).
+
+Di sisi lain, **William Sharpe** (1964) dan beberapa peneliti lain merumuskan **CAPM**: investor yang terdiversifikasi hanya perlu dikompensasi untuk **risiko sistematis** (beta), bukan risiko spesifik perusahaan. Meski banyak dikritik secara empiris, CAPM tetap menjadi cara paling umum menghitung biaya ekuitas. Pada 1990-an konsultan Stern Stewart mempopulerkan **EVA**: laba hanya benar-benar "ekonomis" jika melebihi biaya seluruh modal, termasuk ekuitas.
+
+## Biaya ekuitas: CAPM
+
+Jawaban "Tebak dulu" nomor 1: pemegang saham menanggung **risiko lebih besar**: mereka dibayar paling akhir (setelah kreditor), dividen tidak dijamin, dan nilai sahamnya berfluktuasi. Kreditor punya klaim tetap, jaminan, dan covenant. Investor yang menanggung risiko lebih besar meminta imbal hasil lebih tinggi.
+
+**Biaya ekuitas = r_f + β × (premi risiko ekuitas)**
+
+| Input | Nilai ilustratif | Sumber dan pertimbangan |
+|---|---|---|
+| Suku bunga bebas risiko r_f | **6,8%** | Imbal hasil SBN rupiah 10 tahun; konsisten dengan arus kas rupiah |
+| Premi risiko ekuitas (termasuk risiko negara) | **7,0%** | Premi pasar matang sekitar 4,5–5,5% ditambah premi risiko negara Indonesia; atau premi historis pasar Indonesia |
+| Beta | **0,93** | Dari pembanding, lihat di bawah |
+
+Angka di atas adalah ilustrasi untuk belajar; nilai sebenarnya berubah mengikuti pasar dan harus diperbarui saat penilaian.
+
+### Beta dari pembanding
+
+Jawaban "Tebak dulu" nomor 3: PT KSN tidak punya harga saham, sehingga beta diambil dari **perusahaan pembanding** yang tercatat (produsen makanan-minuman dan jaringan kedai di BEI dan bursa regional). Beta yang terukur (**levered**) mencerminkan risiko bisnis **dan** leverage masing-masing, sehingga harus di-**unlever** dulu.
+
+| Pembanding (fiktif) | Beta levered | D/E pasar | Beta unlevered: βL ÷ [1 + (1 − 22%) × D/E] |
+|---|---|---|---|
+| Emiten minuman kemasan | 0,95 | 0,35 | 0,746 |
+| Emiten makanan ringan | 0,80 | 0,10 | 0,742 |
+| Jaringan kedai kopi regional | 1,10 | 0,60 | 0,749 |
+| **Rata-rata** | | | **0,75** |
+
+**Relever** dengan struktur modal **target** PT KSN, D/E = 0,30:
+βL = 0,75 × [1 + 0,78 × 0,30] = 0,75 × 1,234 = **0,9255**.
+
+**Biaya ekuitas** = 6,8% + 0,9255 × 7,0% = **13,28%**.
+
+Untuk perusahaan tertutup dan relatif kecil, sebagian praktisi menambahkan **premi ukuran** atau **premi spesifik** 1–3%. Ini kontroversial: CAPM menyatakan risiko spesifik dapat didiversifikasi, tetapi pemilik PT KSN yang hampir seluruh kekayaannya di perusahaan ini **tidak** terdiversifikasi. Premi semacam ini harus dijelaskan dan diuji sensitivitasnya.
+
+### Alternatif
+
+- **Model pertumbuhan dividen (Gordon)**: biaya ekuitas = D₁ ÷ P₀ + g. Untuk emiten dengan dividen stabil; tidak cocok untuk perusahaan yang dividennya tidak teratur.
+- **Build-up**: imbal hasil obligasi perusahaan + premi risiko ekuitas di atas utang (misalnya 3–5%). Praktis untuk perusahaan tertutup: 9,5% + 4% ≈ 13,5%, dekat dengan hasil CAPM.
+
+## Biaya utang
+
+Biaya utang adalah **suku bunga marjinal** yang harus dibayar PT KSN untuk utang **baru** jangka panjang, bukan kupon historis. Dari penawaran bank terakhir dan imbal hasil obligasi perusahaan dengan peringkat setara: **9,5%**. Karena bunga dapat dikurangkan secara fiskal, biaya utang setelah pajak = 9,5% × (1 − 22%) = **7,41%**.
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Pengurangan bunga secara fiskal di Indonesia dibatasi, antara lain oleh ketentuan **rasio utang terhadap modal** (umumnya 4:1, dengan pengecualian untuk sektor tertentu) dan aturan kewajaran bunga pinjaman dari pihak berelasi ([[transfer-pricing-dan-pajak-internasional]]). Bunga atas utang yang melampaui batas tidak dapat dikurangkan, sehingga perisai pajaknya hilang. Aturan dapat berubah; selalu cek peraturan terbaru.
+</Callout>
+
+## WACC PT KSN
+
+Bobot memakai **nilai pasar** atau **struktur target** jangka panjang, bukan nilai buku, karena penyandang dana menuntut pengembalian atas nilai investasinya hari ini.
+
+| | Bobot (D/E = 0,30) | Biaya | Kontribusi |
+|---|---|---|---|
+| Ekuitas | 1 ÷ 1,30 = 76,9% | 13,28% | 10,21% |
+| Utang | 0,30 ÷ 1,30 = 23,1% | 7,41% setelah pajak | 1,71% |
+| **WACC** | | | **11,92% ≈ 12%** |
+
+Inilah angka 12% yang dipakai untuk roastery Makassar ([[nilai-waktu-uang-dan-penganggaran-modal]]).
+
+**Tingkat diskonto proyek.** WACC hanya tepat untuk proyek yang risikonya setara **rata-rata** perusahaan. Ekspansi ke pasar baru di Sulawesi mungkin lebih berisiko daripada menambah kapasitas di Bekasi; mengakuisisi bisnis berbeda (misalnya pabrik kemasan) memerlukan beta pembanding industri itu. Memakai satu WACC untuk semua proyek membuat perusahaan cenderung menerima proyek berisiko tinggi dan menolak proyek berisiko rendah.
+
+**Konsistensi mata uang.** Arus kas rupiah didiskonto dengan WACC rupiah; arus kas KSN Global dalam SGD dengan WACC SGD (r_f SGD lebih rendah). Selisih keduanya kira-kira mencerminkan perbedaan inflasi yang diharapkan.
+
+## Struktur modal
+
+| Teori | Inti | Implikasi bagi PT KSN |
+|---|---|---|
+| **MM tanpa pajak** (1958) | Struktur modal tidak memengaruhi nilai; biaya ekuitas naik linear dengan leverage | Titik awal: utang "murah" bukan makan siang gratis |
+| **MM dengan pajak** (1963) | Nilai bertambah sebesar nilai kini perisai pajak bunga | Utang bermanfaat selama bunga dapat dikurangkan |
+| **Trade-off** | Perisai pajak vs biaya kesulitan keuangan (biaya kebangkrutan langsung, kehilangan pelanggan dan pemasok, manajemen sibuk mengurus kreditor) | Ada leverage optimal; industri dengan aset berwujud dan arus kas stabil dapat berutang lebih |
+| **Pecking order** | Laba ditahan → utang → ekuitas baru, karena asimetri informasi | Menjelaskan kenapa PT KSN membiayai Medan dengan kas dan utang, bukan saham baru |
+| **Keagenan** | Utang mendisiplinkan manajer (kas bebas berkurang), tetapi menciptakan konflik pemegang saham-kreditor | Covenant bank membatasi dividen dan akuisisi |
+
+Jawaban "Tebak dulu" nomor 2 dan pertanyaan Feynman: utang lebih murah karena kreditor menanggung risiko lebih kecil dan bunganya mengurangi pajak. Tetapi setiap tambahan utang membuat **ekuitas lebih berisiko** (laba pemegang saham lebih berayun karena bunga tetap harus dibayar), sehingga pemegang saham meminta pengembalian lebih tinggi, dan pada titik tertentu kreditor juga menaikkan bunga karena risiko gagal bayar. Di atas leverage tertentu, kenaikan biaya ini melebihi manfaat perisai pajak.
+
+### Kurva WACC
+
+| D/E | Beta levered | Biaya ekuitas | Biaya utang sebelum pajak | Bobot utang | **WACC** |
+|---|---|---|---|---|---|
+| 0,0 | 0,750 | 12,05% | 8,50% | 0,0% | 12,05% |
+| 0,2 | 0,867 | 12,87% | 9,00% | 16,7% | **11,89%** |
+| 0,3 | 0,926 | 13,28% | 9,50% | 23,1% | 11,92% |
+| 0,4 | 0,984 | 13,69% | 9,75% | 28,6% | 11,95% |
+| 0,6 | 1,101 | 14,51% | 10,50% | 37,5% | 12,14% |
+| 1,0 | 1,335 | 16,14% | 13,00% | 50,0% | 13,14% |
+
+Kurva cukup **datar** di sekitar D/E 0,2–0,4 lalu naik tajam ketika biaya utang melonjak. Ini pola umum: dalam rentang moderat, struktur modal tidak terlalu mengubah nilai; leverage berlebihan menghancurkannya. Dengan utang berbunga 15.200 dan ekuitas buku 35.780 pada akhir 2034 ([[analisis-laporan-keuangan]]), PT KSN berada di sekitar target, sehingga akuisisi berikutnya sebaiknya tidak dibiayai seluruhnya dengan utang.
+
+## EVA: menghubungkan kinerja dan biaya modal
+
+**EVA = (ROIC − WACC) × modal diinvestasikan**
+
+| | 2033 | 2034 |
+|---|---|---|
+| ROIC | 19,5% | 15,2% |
+| WACC | 11,9% | 11,9% |
+| Selisih | 7,6% | 3,3% |
+| Modal diinvestasikan | 29.100 | 46.680 |
+| **EVA** | **≈ 2.206** | **≈ 1.531** |
+
+Laba bersih naik dari 5.700 ke 7.100, tetapi **EVA turun**: modal yang jauh lebih besar (akuisisi RBL, Medan, ventura bersama) belum menghasilkan pengembalian sebanding. Jika sinergi RBL terwujud dan ROIC kembali ke 18%, EVA akan naik melampaui 2033. Banyak perusahaan memakai EVA atau ukuran serupa untuk **insentif** manajer agar tidak mengejar pertumbuhan laba dengan modal mahal.
+
+## Kebijakan dividen dan pembelian kembali saham
+
+| Pandangan | Inti |
+|---|---|
+| **MM irelevansi dividen** | Dalam pasar sempurna, dividen tidak memengaruhi nilai; investor dapat menciptakan "dividen sendiri" dengan menjual saham |
+| **Sinyal** | Kenaikan dividen menandakan keyakinan manajemen atas arus kas masa depan; pemotongan dividen dihukum pasar |
+| **Klien** | Investor berbeda menyukai kebijakan berbeda (pensiunan menyukai dividen, investor pertumbuhan tidak) |
+| **Keagenan** | Dividen mengurangi kas bebas yang bisa disalahgunakan manajer |
+| **Pajak** | Perlakuan pajak dividen versus keuntungan modal memengaruhi preferensi |
+
+**Kerangka hukum Indonesia (UU PT).**
+- Laba bersih dipakai untuk **cadangan wajib** sampai minimal **20%** dari modal ditempatkan dan disetor; sisanya dapat dibagikan sebagai dividen sesuai keputusan **RUPS**.
+- Dividen hanya boleh dibagikan jika saldo laba **positif**.
+- **Dividen interim** boleh jika diatur anggaran dasar, diputuskan direksi dengan persetujuan dewan komisaris, dan tidak menyebabkan kekayaan bersih menjadi lebih kecil dari modal ditempatkan dan disetor ditambah cadangan wajib; jika ternyata perseroan merugi di akhir tahun, dividen interim wajib dikembalikan pemegang saham.
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Perlakuan pajak dividen di Indonesia: dividen dari perseroan dalam negeri yang diterima wajib pajak badan dalam negeri umumnya bukan objek pajak, dan bagi wajib pajak orang pribadi dalam negeri dapat dikecualikan jika diinvestasikan kembali di Indonesia dalam jangka waktu dan bentuk tertentu (jika tidak, dikenai PPh final). Dividen ke pemegang saham luar negeri dikenai PPh Pasal 26 dengan tarif sesuai P3B. Aturan dapat berubah; selalu cek peraturan terbaru.
+</Callout>
+
+**Kebijakan PT KSN.** Pada 2034 PT KSN membagikan dividen 3.000 (sekitar 53% dari laba 2033) sementara berinvestasi besar dengan utang. Analis akan bertanya: apakah lebih baik menahan laba (sesuai pecking order) dan mengurangi pinjaman? Kebijakan yang umum untuk perusahaan yang sedang tumbuh: **rasio pembayaran 30–40%** yang stabil dan dapat diprediksi, dengan dividen khusus jika ada kas berlebih.
+
+**Pembelian kembali saham** (*buyback*) mengembalikan kas kepada pemegang saham secara fleksibel tanpa komitmen berulang; secara akuntansi dicatat sebagai **saham treasuri** yang mengurangi ekuitas ([[ekuitas]]). Untuk emiten, buyback diatur ketentuan OJK.
+
+<Recall q="Kenapa WACC memakai biaya utang setelah pajak, tetapi arus kas proyek tidak mengurangkan bunga?">
+Karena manfaat pajak dari bunga sudah dimasukkan **satu kali** melalui biaya utang setelah pajak di WACC. Arus kas proyek dihitung seolah proyek sepenuhnya dibiayai ekuitas (pajak atas EBIT, bukan atas laba setelah bunga). Jika bunga juga dikurangkan dari arus kas, perisai pajak dan biaya pembiayaan dihitung dua kali.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Tim **corporate finance** dan **M&A** memperbarui WACC secara berkala untuk penilaian investasi dan uji penurunan nilai goodwill (nilai pakai memakai tingkat diskonto sebelum pajak).
+- **Penilai** dan bankir investasi menjelaskan setiap input WACC dalam laporan penilaian; regulator dan auditor menguji kewajarannya.
+- Direktur keuangan menyusun **kebijakan pendanaan** (target rasio utang neto terhadap EBITDA, peringkat kredit yang ingin dijaga) dan **kebijakan dividen** yang disetujui direksi dan komisaris.
+- Emiten di Indonesia mengumumkan rencana pembagian dividen dan buyback melalui keterbukaan informasi di bursa.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memakai bobot nilai buku, atau struktur modal saat ini yang sementara, bukan target.
+- Memakai beta levered pembanding tanpa unlever dan relever.
+- Memakai kupon utang lama, bukan biaya utang marjinal.
+- Lupa efek pajak, atau mengasumsikan perisai pajak penuh padahal bunga melampaui batas fiskal.
+- Memakai satu WACC untuk semua proyek tanpa memperhatikan risiko.
+- Mencampur mata uang: arus kas rupiah dengan tingkat diskonto dolar.
+- Membagikan dividen tanpa memeriksa saldo laba dan cadangan wajib.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Hitung biaya ekuitas dan WACC jika r_f 6,5%, premi risiko 7,5%, beta unlevered 0,80, D/E target 0,25, biaya utang 10%, pajak 22%.
+
+<Toggle title="Pembahasan tingkat 1">
+- βL = 0,80 × (1 + 0,78 × 0,25) = 0,80 × 1,195 = **0,956**.
+- Biaya ekuitas = 6,5% + 0,956 × 7,5% = **13,67%**.
+- Bobot: E = 1 ÷ 1,25 = 80%, D = 20%. Biaya utang setelah pajak 7,8%.
+- **WACC** = 0,8 × 13,67% + 0,2 × 7,8% = 10,94% + 1,56% = **12,50%**.
+</Toggle>
+
+**Tingkat 2.** PT KSN mempertimbangkan membeli pabrik kemasan kompos. Pembanding industri kemasan memiliki beta unlevered 1,05. Direktur keuangan ingin memakai WACC PT KSN 12% karena "dananya dari PT KSN". Hitung tingkat diskonto yang tepat dengan D/E target 0,3 dan input lain seperti di atas, dan jelaskan kenapa.
+
+<Toggle title="Pembahasan tingkat 2">
+- βL = 1,05 × 1,234 = **1,296**; biaya ekuitas = 6,8% + 1,296 × 7% = **15,87%**.
+- WACC proyek = 0,769 × 15,87% + 0,231 × 7,41% = 12,21% + 1,71% = **13,92%**.
+- Sumber dana tidak menentukan tingkat diskonto; **risiko investasi** yang menentukan. Memakai 12% akan menilai pabrik kemasan terlalu tinggi dan bisa membuat PT KSN membayar terlalu mahal.
+</Toggle>
+
+**Tingkat 3.** Pemegang saham pendiri ingin PT KSN mengambil pinjaman Rp10 miliar untuk membagikan dividen khusus sebelum mencari investor baru (*leveraged recapitalisation*). Akibatnya D/E naik ke sekitar 0,7. Analisis dampaknya terhadap WACC, risiko, covenant, dan kepentingan pihak-pihak, termasuk aspek hukum.
+
+<Toggle title="Pembahasan tingkat 3">
+- **WACC**: di D/E 0,7 biaya utang kemungkinan naik ke sekitar 11% dan beta ke sekitar 1,16; WACC naik ke sekitar 12,3% (lihat kurva), sehingga nilai perusahaan turun walaupun perisai pajak bertambah.
+- **Risiko**: utang neto ÷ EBITDA naik dari sekitar 1× ke sekitar 1,9×; DSCR turun; ruang untuk akuisisi dan ketahanan terhadap kenaikan harga kopi berkurang.
+- **Covenant**: perjanjian kredit yang ada kemungkinan membatasi dividen dan utang tambahan; persetujuan bank diperlukan.
+- **Kepentingan**: pendiri mendapat kas sekarang; kreditor lama menanggung risiko lebih besar; investor baru akan menilai perusahaan lebih rendah karena utang lebih tinggi (nilai ekuitas = nilai perusahaan − utang neto).
+- **Hukum**: dividen hanya dari saldo laba positif setelah cadangan wajib; jika saldo laba tidak cukup, dividen khusus Rp10 miliar tidak dapat dibagikan. Direksi yang membagikan dividen melanggar ketentuan dapat bertanggung jawab.
+</Toggle>
+
+## Benang merah
+
+PT KSN kini tahu berapa pengembalian yang diminta penyandang dananya dan bagaimana menilai investasi jangka panjang. Tetapi banyak perusahaan yang menguntungkan bangkrut bukan karena proyeknya buruk, melainkan karena **kehabisan kas**: piutang menumpuk, stok kopi berlebih, dan utang usaha jatuh tempo. Lanjutkan ke [[manajemen-modal-kerja]].

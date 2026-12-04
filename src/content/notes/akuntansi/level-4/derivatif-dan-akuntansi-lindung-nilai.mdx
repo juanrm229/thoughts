@@ -1,0 +1,239 @@
+---
+title: "Derivatif & Akuntansi Lindung Nilai (PSAK 109)"
+icon: 🛡️
+subject: akuntansi
+module: akt-4
+order: 6
+part: b
+summary: "Harga kopi arabika dunia bisa naik 50% dalam setahun, dan kurs rupiah bisa melemah tiba-tiba. Derivatif memungkinkan PT KSN mengunci harga, tetapi tanpa akuntansi lindung nilai, laporan keuangannya justru terlihat lebih bergejolak. Catatan ini membahas definisi dan jenis derivatif (forward, futures, swap, opsi), pengecualian kontrak untuk penggunaan sendiri, derivatif melekat, pengukuran nilai wajar dan risiko kredit (CVA/DVA), masalah ketidakcocokan akuntansi, tiga jenis lindung nilai (nilai wajar, arus kas, investasi neto), syarat penetapan dan efektivitas menurut PSAK 109, perhitungan ketidakefektifan, penyesuaian dasar ke persediaan, biaya lindung nilai, penyeimbangan ulang dan penghentian, serta pengungkapan. Kasusnya: futures kopi arabika ICE, forward valas atas ekspor, swap suku bunga, dan lindung nilai investasi neto KSN Global."
+tags: [mahir, instrumen keuangan, derivatif, lindung nilai, PSAK 109, IFRS 9, PSAK 107, futures, forward, swap, opsi, kopi arabika, ICE, lindung nilai arus kas, lindung nilai nilai wajar, lindung nilai investasi neto, ketidakefektifan, penyesuaian dasar, own use, derivatif melekat, CVA]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1730, label: 'Pasar beras Dojima di Osaka diakui resmi; salah satu pasar berjangka terorganisasi pertama' }
+  - { year: 1848, label: 'Chicago Board of Trade berdiri' }
+  - { year: 1882, label: 'Bursa kopi New York didirikan setelah kejatuhan harga kopi 1880' }
+  - { year: 1973, label: 'Model Black-Scholes untuk harga opsi diterbitkan' }
+  - { year: 1995, label: 'Barings Bank runtuh karena posisi derivatif tersembunyi Nick Leeson' }
+  - { year: 1998, label: 'IAS 39: derivatif wajib di neraca pada nilai wajar' }
+  - { year: 2013, label: 'IFRS 9 bab akuntansi lindung nilai: lebih selaras dengan manajemen risiko' }
+  - { year: 2020, label: 'PSAK 71 (kini PSAK 109) berlaku di Indonesia' }
+sources:
+  - { title: 'PSAK 109 / IFRS 9: Instrumen Keuangan, bab Akuntansi Lindung Nilai', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 107 / IFRS 7: Instrumen Keuangan: Pengungkapan', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 113 / IFRS 13: Pengukuran Nilai Wajar', author: 'DSAK IAI / IASB' }
+  - { title: 'Options, Futures, and Other Derivatives', author: 'John C. Hull' }
+  - { title: 'Against the Gods: The Remarkable Story of Risk', author: 'Peter L. Bernstein', year: 1996 }
+cards:
+  - q: Apa tiga ciri derivatif?
+    a: '(1) Nilainya berubah mengikuti **variabel dasar** (harga, kurs, suku bunga, indeks); (2) **investasi awal neto kecil atau nol**; (3) **diselesaikan di masa depan**.'
+  - q: Apa itu pengecualian penggunaan sendiri (own use)?
+    a: 'Kontrak pembelian atau penjualan item nonkeuangan yang **diselesaikan dengan penyerahan fisik** untuk kebutuhan pembelian, penjualan, atau pemakaian entitas sendiri **tidak** diperlakukan sebagai derivatif, walaupun dapat diselesaikan neto.'
+  - q: Apa beda lindung nilai nilai wajar dan arus kas?
+    a: '**Nilai wajar**: melindungi aset, liabilitas, atau komitmen pasti yang **sudah diakui** dari perubahan nilai; perubahan item dan instrumen sama-sama ke laba rugi. **Arus kas**: melindungi **variabilitas arus kas** masa depan (misalnya prakiraan pembelian); bagian efektif instrumen ditampung di **OCI** sampai item memengaruhi laba rugi.'
+  - q: Bagaimana ketidakefektifan lindung nilai arus kas dihitung?
+    a: 'Cadangan lindung nilai arus kas = **yang lebih rendah** antara akumulasi keuntungan atau kerugian instrumen dan akumulasi perubahan nilai item yang dilindungi. Kelebihan instrumen (**over-hedge**) ke laba rugi; under-hedge tidak menimbulkan ketidakefektifan.'
+  - q: Apa itu penyesuaian dasar (basis adjustment)?
+    a: 'Jika prakiraan transaksi menghasilkan **aset atau liabilitas nonkeuangan** (misalnya persediaan), jumlah di cadangan lindung nilai **dikeluarkan dan dimasukkan ke biaya awal** aset itu, bukan direklasifikasi melalui OCI.'
+  - q: Bolehkah entitas menghentikan akuntansi lindung nilai sesukanya?
+    a: '**Tidak**. Menurut PSAK 109, lindung nilai dihentikan hanya jika hubungan lindung nilai tidak lagi memenuhi kriteria (misalnya tujuan manajemen risiko berubah, instrumen jatuh tempo atau dijual, prakiraan transaksi tidak lagi diperkirakan terjadi).'
+feynman: Jelaskan kepada pemilik kedai kopi kenapa membeli kontrak futures kopi bukan spekulasi, padahal kontrak itu bisa rugi besar jika harga turun.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengenali **derivatif**, kontrak **penggunaan sendiri**, dan **derivatif melekat**.
+- Menjelaskan kenapa akuntansi lindung nilai dibutuhkan.
+- Mencatat lindung nilai **arus kas**, **nilai wajar**, dan **investasi neto**.
+- Menghitung **ketidakefektifan** dan **penyesuaian dasar**.
+- Menilai syarat **penetapan**, **efektivitas**, dan **penghentian**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN menandatangani kontrak dengan koperasi Gayo untuk membeli 34 ton kopi pada Maret dengan harga tetap. Apakah kontrak itu derivatif yang harus diukur pada nilai wajar?
+2. PT KSN membeli futures kopi untuk melindungi pembelian Maret. Harga naik, futures untung Rp360 juta pada 31 Desember, tetapi kopinya baru dibeli Maret. Tanpa akuntansi khusus, apa yang terjadi di laba rugi?
+3. Bolehkah PT KSN berhenti memakai akuntansi lindung nilai kapan saja untuk memindahkan keuntungan ke laba tahun ini?
+</Callout>
+
+## 📜 Asal-usul: dari beras Osaka ke kopi New York
+
+Pada abad ke-18, para samurai Jepang dibayar dalam **beras**, dan pedagang di **Dojima**, Osaka, mulai memperdagangkan kupon beras untuk penyerahan di masa depan. Pada 1730 keshogunan mengakui pasar ini, salah satu **pasar berjangka** terorganisasi pertama. Di Chicago, **Board of Trade** (1848) membakukan kontrak gandum untuk penyerahan di masa depan sehingga petani dan penggilingan dapat mengunci harga sebelum panen.
+
+Kopi menyusul setelah bencana. Pada 1880 harga kopi dunia jatuh tajam akibat panen besar Brasil dan spekulasi, menghancurkan banyak pedagang di New York. Pada **1882** mereka mendirikan **Coffee Exchange of the City of New York** agar pedagang dapat melindungi diri dari risiko harga. Hari ini kontrak **arabika "C"** di bursa ICE (37.500 pon per lot, harga dalam sen dolar per pon) menjadi acuan harga kopi arabika dunia, termasuk kopi Indonesia yang sering dihargai "ICE C ditambah diferensial".
+
+Derivatif juga punya sisi gelap. **Barings**, bank tertua di Inggris, runtuh pada 1995 karena satu pedagang di Singapura, Nick Leeson, menyembunyikan kerugian futures indeks Nikkei. Pada 1990-an banyak derivatif tidak tercatat di neraca sama sekali karena biaya awalnya nol. **IAS 39** (1998) mewajibkan semua derivatif diakui pada **nilai wajar**, tetapi aturan lindung nilainya sangat kaku (uji efektivitas 80–125%) sehingga banyak perusahaan yang benar-benar melindungi risikonya tidak bisa memakainya. **IFRS 9** (2013) merombaknya agar akuntansi lindung nilai mencerminkan **manajemen risiko** yang sebenarnya.
+
+## Derivatif dan jenisnya
+
+| Jenis | Cara kerja | Contoh PT KSN |
+|---|---|---|
+| **Forward** | Kontrak bilateral membeli atau menjual pada harga tetap di tanggal tertentu, biasanya di luar bursa (OTC) | Menjual USD 300.000 ke bank pada kurs 16.050 untuk Februari |
+| **Futures** | Forward yang dibakukan dan diperdagangkan di bursa; **margin awal** dan penyelesaian harian (**variation margin**) | Membeli 2 lot arabika ICE bulan Maret |
+| **Swap** | Pertukaran serangkaian arus kas | Menerima bunga tetap 9%, membayar bunga mengambang |
+| **Opsi** | Hak, bukan kewajiban, membeli (*call*) atau menjual (*put*) dengan harga tertentu; pembeli membayar **premi** | Membeli *call* arabika untuk melindungi dari kenaikan, tetap menikmati jika harga turun |
+
+Tanpa penetapan lindung nilai, derivatif diukur pada **nilai wajar melalui laba rugi** (FVTPL) ([[investasi-instrumen-keuangan]]). Nilai wajarnya memperhitungkan **risiko kredit**: penyesuaian risiko kredit pihak lawan (CVA) untuk aset derivatif dan risiko kredit sendiri (DVA) untuk liabilitas derivatif; hierarki dan teknik nilai wajar dibahas di [[instrumen-keuangan-lanjutan]].
+
+### Kontrak penggunaan sendiri
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Kontrak pembelian kopi dengan koperasi Gayo memang nilainya berubah mengikuti harga kopi, tetapi kontrak itu dibuat untuk **menerima kopi secara fisik** demi kebutuhan produksi PT KSN sendiri. PSAK 109 mengecualikannya sebagai **kontrak eksekutori** biasa (tidak dicatat sampai kopi diterima, kecuali merugi sehingga menjadi kontrak memberatkan, [[liabilitas-provisi-dan-kontinjensi]]). Pengecualian ini hilang jika PT KSN punya **praktik** menyelesaikan kontrak serupa secara neto atau membeli lalu segera menjual untuk mengambil selisih harga. Entitas boleh memilih menetapkan kontrak semacam itu sebagai FVTPL jika itu menghilangkan ketidakcocokan akuntansi.
+
+### Derivatif melekat
+
+Derivatif dapat "menempel" dalam kontrak lain. Contoh: kontrak penjualan ke pembeli Jepang yang harganya dalam **euro** (bukan mata uang fungsional salah satu pihak, dan bukan mata uang yang lazim untuk transaksi semacam itu) mengandung forward euro melekat yang harus **dipisahkan**. Untuk kontrak induk berupa **aset keuangan**, PSAK 109 tidak memisahkan derivatif melekat: seluruh instrumen diklasifikasi berdasarkan uji SPPI. Pemisahan diperlukan untuk kontrak induk nonkeuangan atau liabilitas keuangan jika karakteristik ekonomi derivatif **tidak berkaitan erat** dengan kontrak induk.
+
+## Masalah: ketidakcocokan akuntansi
+
+Jawaban "Tebak dulu" nomor 2: tanpa akuntansi lindung nilai, keuntungan futures 360 diakui di **laba rugi 2034**, sedangkan kenaikan biaya kopi yang dilindunginya baru masuk HPP ketika kopi dibeli Maret 2035 dan dijual setelah disangrai. Laba 2034 terlihat naik dan laba 2035 turun, padahal secara ekonomi PT KSN hanya **mengunci** biayanya. Lindung nilai yang sempurna justru terlihat seperti spekulasi yang berhasil lalu gagal. Akuntansi lindung nilai mengatur **waktu** pengakuan agar keuntungan instrumen dan kerugian item yang dilindungi bertemu di periode yang sama.
+
+## Tiga jenis lindung nilai
+
+| Jenis | Item yang dilindungi | Perubahan instrumen | Perubahan item |
+|---|---|---|---|
+| **Nilai wajar** | Aset, liabilitas, atau **komitmen pasti** yang belum diakui | Laba rugi | Menyesuaikan nilai tercatat item, ke laba rugi |
+| **Arus kas** | Variabilitas arus kas dari item yang diakui atau **prakiraan transaksi yang sangat mungkin terjadi** | Bagian efektif ke **OCI** (cadangan lindung nilai); ketidakefektifan ke laba rugi | Tidak dicatat (belum ada transaksi) |
+| **Investasi neto** | Aset neto entitas asing | Bagian efektif ke **OCI** (bersama selisih kurs penjabaran) | Selisih kurs penjabaran di OCI |
+
+Lindung nilai risiko kurs atas komitmen pasti boleh dicatat sebagai lindung nilai nilai wajar atau arus kas.
+
+## Syarat akuntansi lindung nilai
+
+1. **Item dan instrumen yang memenuhi syarat.** Item: aset, liabilitas, komitmen pasti, prakiraan transaksi yang **sangat mungkin**, investasi neto, atau **komponen risiko** yang dapat diidentifikasi dan diukur andal (misalnya komponen harga ICE dalam harga kopi Gayo). Instrumen: derivatif (kecuali opsi tertulis tertentu) atau, untuk risiko kurs, instrumen nonderivatif seperti pinjaman valuta asing.
+2. **Penetapan dan dokumentasi formal sejak awal**: tujuan dan strategi manajemen risiko, item, instrumen, risiko yang dilindungi, rasio lindung nilai, cara menilai efektivitas, dan sumber ketidakefektifan.
+3. **Persyaratan efektivitas**:
+   - ada **hubungan ekonomi** antara item dan instrumen (nilainya cenderung bergerak berlawanan);
+   - **risiko kredit** tidak mendominasi perubahan nilai;
+   - **rasio lindung nilai** sama dengan yang benar-benar dipakai manajemen risiko (tidak sengaja dibuat tidak seimbang untuk menciptakan hasil akuntansi tertentu).
+
+Tidak ada lagi batas 80–125%; penilaian bisa kualitatif jika syarat kritisnya cocok (*critical terms match*), atau kuantitatif dengan regresi atau metode *dollar offset*.
+
+## Kasus 1: lindung nilai arus kas harga kopi
+
+**Latar.** Harga beli kopi Gayo dari koperasi ditetapkan saat penyerahan sebagai **harga ICE arabika ditambah diferensial tetap**. PT KSN memprakirakan pembelian **34 ton** (sekitar 75.000 pon) pada **Maret 2035** untuk produksi musim ramai; berdasarkan kontrak tahunan dan riwayat pembelian, prakiraan ini **sangat mungkin terjadi**. Risiko: harga ICE naik.
+
+**1 Oktober 2034.** PT KSN membeli **2 lot futures arabika ICE Maret 2035** (75.000 pon) pada **240 sen per pon**, dan menetapkannya sebagai lindung nilai arus kas atas **komponen harga ICE** dari prakiraan pembelian, rasio 1:1. Margin awal disetor ke pialang. Agar fokus pada risiko harga, angka berikut sudah dalam rupiah dan risiko kurs diabaikan.
+
+| Tanggal | Harga ICE (sen/pon) | Akumulasi perubahan nilai **futures** (Rp juta) | Akumulasi perubahan nilai **item** (derivatif hipotetis, Rp juta) |
+|---|---|---|---|
+| 1 Okt 2034 | 240 | 0 | 0 |
+| 31 Des 2034 | 270 | +360 | −350 |
+| 15 Mar 2035 | 255 | +180 | −190 |
+
+Perubahan item sedikit berbeda dari futures karena **perbedaan waktu** (futures Maret versus tanggal pembelian sebenarnya) dan basis lokasi. Inilah sumber ketidakefektifan.
+
+**Menghitung cadangan lindung nilai** (yang lebih rendah dari nilai absolut keduanya):
+
+| | 31 Des 2034 | 15 Mar 2035 |
+|---|---|---|
+| Akumulasi keuntungan futures | 360 | 180 |
+| Akumulasi perubahan item | 350 | 190 |
+| **Saldo cadangan lindung nilai (OCI)** | **350** | **180** |
+| Akumulasi ketidakefektifan (laba rugi) | 10 (over-hedge) | 0 |
+
+<Jurnal date="31 Des 2034" title="Penilaian futures (Rp juta)" rows={[['Aset derivatif / piutang margin', 360, 0], ['Cadangan lindung nilai arus kas (OCI)', 0, 350], ['Keuntungan ketidakefektifan lindung nilai', 0, 10]]} note="Pada futures, penyelesaian harian membuat keuntungan diterima sebagai variation margin; secara akuntansi tetap dibagi antara OCI dan laba rugi." />
+
+<Jurnal date="15 Mar 2035" title="Penilaian dan penutupan futures (Rp juta)" rows={[['Cadangan lindung nilai arus kas (OCI)', 170, 0], ['Kerugian ketidakefektifan lindung nilai', 10, 0], ['Aset derivatif / piutang margin', 0, 180], ['Kas', 180, 0], ['Aset derivatif / piutang margin', 0, 180]]} note="Ketidakefektifan 2034 berbalik karena pada akhirnya instrumen tidak melebihi item." />
+
+<Jurnal date="15 Mar 2035" title="Pembelian kopi dan penyesuaian dasar (Rp juta)" rows={[['Persediaan biji kopi', 3400, 0], ['Kas / utang usaha', 0, 3400], ['Cadangan lindung nilai arus kas (OCI)', 180, 0], ['Persediaan biji kopi', 0, 180]]} note="Penyesuaian dasar: cadangan dikeluarkan dari ekuitas langsung ke biaya persediaan, bukan melalui laba rugi. Biaya efektif kopi 3.220." />
+
+Hasilnya: PT KSN membayar koperasi lebih mahal karena harga ICE naik dari 240 ke 255, tetapi keuntungan futures **menurunkan** biaya persediaan sehingga biaya efektifnya mendekati harga yang dikunci pada Oktober. Keuntungan itu masuk laba rugi melalui **HPP** saat kopi sangrai dijual, periode yang sama dengan kenaikan biaya yang dilindunginya.
+
+Jawaban Feynman: membeli futures **bukan** spekulasi karena PT KSN memang akan membeli kopi. Tanpa futures, PT KSN sudah "bertaruh" bahwa harga tidak naik; posisi itu ada sejak ia berencana membeli. Futures **menetralkan** taruhan itu: jika harga naik, kopi lebih mahal tetapi futures untung; jika harga turun, futures rugi tetapi kopi lebih murah. Rugi futures saat harga turun bukan kerugian ekonomi, melainkan harga yang dibayar untuk kepastian. Spekulasi adalah membeli futures **tanpa** kebutuhan kopi, atau dalam jumlah jauh melebihi kebutuhan.
+
+## Kasus 2: forward valas atas prakiraan ekspor
+
+Pada 1 Oktober 2034 PT KSN memprakirakan pengiriman ke roaster di Hamburg senilai **USD 300.000** pada pertengahan Februari 2035 (pesanan berulang yang sangat mungkin). Untuk mengunci rupiah, PT KSN **menjual USD 300.000 forward** kepada bank pada kurs **16.050** untuk penyerahan 28 Februari 2035 (kurs spot saat itu 15.900; selisih 150 adalah **poin forward** yang mencerminkan beda suku bunga). Seluruh forward ditetapkan sebagai lindung nilai arus kas risiko kurs.
+
+| Tanggal | Kurs spot | Kurs forward ke 28 Feb | Nilai wajar forward (Rp juta, tanpa diskonto) |
+|---|---|---|---|
+| 1 Okt 2034 | 15.900 | 16.050 | 0 |
+| 31 Des 2034 | 16.100 | 16.250 | (60) |
+| 15 Feb 2035, kopi dikirim | 16.300 | 16.320 | (81) |
+| 28 Feb 2035, penyelesaian | 16.200 | 16.200 | (45) |
+
+- **31 Des 2034**: liabilitas derivatif 60; cadangan lindung nilai (OCI) debit 60 (item yang dilindungi naik nilainya sama besar).
+- **15 Feb 2035**: kerugian tambahan 21 ke OCI (saldo 81). Penjualan diakui pada kurs spot: 300.000 × 16.300 = **4.890**. Karena penjualan memengaruhi laba rugi, cadangan 81 **direklasifikasi** ke pendapatan: pendapatan menjadi **4.809**. Prakiraan transaksi menghasilkan piutang (aset **keuangan**), sehingga tidak ada penyesuaian dasar.
+- **15–28 Feb 2035**: piutang USD dan forward sama-sama diukur ke laba rugi dan saling mengimbangi tanpa akuntansi lindung nilai. Piutang turun 30 (kurs 16.300 → 16.200); forward naik 36 (dari −81 ke −45). Neto +6.
+- **28 Feb 2035**: PT KSN menerima USD 300.000 dari pembeli dan menyerahkannya ke bank pada 16.050: kas rupiah **4.815**.
+
+Pembuktian: pendapatan 4.809 + selisih kurs neto 6 = **4.815** = 300.000 × 16.050, kurs yang dikunci. PT KSN dapat memilih menetapkan hanya **unsur spot** forward; poin forward lalu diperlakukan sebagai **biaya lindung nilai** di OCI terpisah dan diamortisasi atau direklasifikasi.
+
+## Kasus 3: swap suku bunga sebagai lindung nilai nilai wajar
+
+Untuk roastery Medan, PT KSN menarik pinjaman investasi **Rp6.000 juta** berbunga **tetap 9%** selama 5 tahun. Manajemen memperkirakan suku bunga akan turun dan ingin bunga yang mengikuti pasar, sehingga masuk ke swap: **menerima tetap 9%, membayar JIBOR + 2%** atas pokok yang sama. Ini **lindung nilai nilai wajar** atas risiko suku bunga acuan pada pinjaman.
+
+Akhir tahun suku bunga pasar turun. Nilai wajar swap naik **+43**; perubahan nilai wajar pinjaman yang disebabkan risiko suku bunga acuan **+45** (liabilitas lebih berat).
+
+<Jurnal date="31 Des 2034" title="Lindung nilai nilai wajar (Rp juta)" rows={[['Aset derivatif (swap)', 43, 0], ['Keuntungan instrumen lindung nilai', 0, 43], ['Kerugian item yang dilindungi', 45, 0], ['Utang bank (penyesuaian lindung nilai)', 0, 45]]} note="Ketidakefektifan neto 2 langsung di laba rugi. Penyesuaian nilai tercatat pinjaman diamortisasi ke beban bunga sepanjang sisa umurnya." />
+
+Tanpa lindung nilai, pinjaman diukur pada biaya diamortisasi sedangkan swap pada FVTPL, sehingga laba rugi berayun mengikuti nilai swap saja.
+
+## Kasus 4: lindung nilai investasi neto KSN Global
+
+Untuk melindungi aset neto KSN Global (SGD) dari pelemahan SGD, PT KSN dapat meminjam **SGD 200 ribu** dan menetapkan pinjaman itu sebagai lindung nilai investasi neto. Pada 2034, ketika SGD menguat dari 11.800 ke 12.300, pinjaman menimbulkan **rugi kurs 100** (200 × 0,5). Bagian efektif dicatat di **OCI**, mengimbangi selisih kurs penjabaran KSN Global (111,4) ([[penjabaran-laporan-keuangan-entitas-asing]]). Akumulasinya baru direklasifikasi ke laba rugi saat KSN Global dilepas.
+
+## Opsi, biaya lindung nilai, penyeimbangan ulang, dan penghentian
+
+- **Opsi**: perubahan **nilai waktu** opsi yang dibeli boleh diperlakukan sebagai **biaya lindung nilai** di OCI, bukan ketidakefektifan, sehingga laba rugi tidak berayun karena premi opsi meluruh.
+- **Penyeimbangan ulang** (*rebalancing*): jika hubungan item-instrumen bergeser tetapi tujuan manajemen risiko sama, rasio lindung nilai disesuaikan (misalnya menambah lot) tanpa menghentikan hubungan.
+- **Penghentian**: hanya jika kriteria tidak lagi terpenuhi, misalnya instrumen jatuh tempo, dijual tanpa pengganti, tujuan manajemen risiko berubah, atau prakiraan transaksi tidak lagi diperkirakan terjadi. Jika prakiraan transaksi **masih mungkin** terjadi, cadangan tetap di OCI sampai transaksi terjadi; jika **tidak lagi diperkirakan** terjadi, cadangan langsung direklasifikasi ke laba rugi.
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. IAS 39 dulu mengizinkan pencabutan penetapan sukarela; PSAK 109 melarangnya. Akuntansi lindung nilai harus mengikuti manajemen risiko, bukan dipakai untuk mengatur waktu laba.
+
+<Recall q="Kenapa under-hedge tidak menimbulkan ketidakefektifan di laba rugi dalam lindung nilai arus kas, tetapi over-hedge menimbulkannya?">
+Karena item yang dilindungi (prakiraan transaksi) **belum dicatat**. Cadangan OCI hanya boleh menampung keuntungan atau kerugian instrumen sejauh ia mengimbangi perubahan item. Jika instrumen berubah **lebih** besar (over-hedge), kelebihannya tidak mengimbangi apa pun dan harus diakui segera. Jika instrumen berubah **lebih kecil** (under-hedge), tidak ada yang perlu diakui karena perubahan item sendiri belum dicatat; ketidakefektifan itu akan tercermin ketika transaksi terjadi.
+</Recall>
+
+## Pengungkapan dan pajak
+
+PSAK 107 mewajibkan pengungkapan **strategi manajemen risiko**, jumlah, waktu, dan ketidakpastian arus kas masa depan dari lindung nilai, serta dampaknya pada posisi keuangan dan kinerja (rekonsiliasi cadangan lindung nilai, ketidakefektifan, jumlah yang direklasifikasi).
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Aturan pajak atas transaksi derivatif dapat berubah. Gambaran umum: keuntungan transaksi **kontrak berjangka yang diperdagangkan di bursa** dapat dikenai PPh final dengan dasar tertentu, sedangkan derivatif lain umumnya mengikuti tarif umum PPh badan; perlakuan fiskal atas keuntungan yang belum direalisasi dan penyesuaian dasar perlu dicermati dalam rekonsiliasi fiskal. Selalu cek peraturan terbaru.
+</Callout>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Roaster dan pedagang kopi besar memiliki **desk risiko** yang memantau posisi fisik (kontrak pembelian dan penjualan) terhadap posisi futures setiap hari.
+- Di Indonesia, perdagangan berjangka komoditas diawasi otoritas perdagangan berjangka, dan bursa berjangka domestik menawarkan kontrak komoditas tertentu; namun lindung nilai kopi arabika umumnya memakai ICE.
+- Korporasi nonbank yang berutang valuta asing wajib memenuhi rasio **lindung nilai minimum** menurut ketentuan Bank Indonesia, umumnya dengan forward atau swap dari bank domestik.
+- Kontrak OTC memakai perjanjian induk **ISDA** dan *Credit Support Annex* untuk jaminan; akuntan dan treasury menghitung **CVA/DVA** dan memantau jaminan.
+- Dokumentasi lindung nilai sering menjadi temuan audit: penetapan yang dibuat setelah tanggal transaksi tidak berlaku surut.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Tidak mencatat derivatif karena biaya awalnya nol.
+- Memperlakukan kontrak fisik untuk penggunaan sendiri sebagai derivatif, atau sebaliknya mengabaikan praktik penyelesaian neto yang menghapus pengecualian.
+- Menetapkan lindung nilai tanpa dokumentasi formal sejak awal.
+- Memasukkan seluruh keuntungan instrumen ke OCI walaupun over-hedge.
+- Mereklasifikasi cadangan lindung nilai persediaan melalui laba rugi, bukan penyesuaian dasar.
+- Menghentikan lindung nilai secara sukarela untuk mengatur laba.
+- Menyebut posisi derivatif yang melebihi kebutuhan sebagai "lindung nilai".
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Mana yang derivatif yang harus diukur FVTPL (tanpa penetapan lindung nilai)? (a) kontrak membeli 10 ton gula aren dengan harga tetap untuk produksi minuman; (b) opsi *call* arabika ICE yang dibeli; (c) kontrak menjual kopi ke trader dengan harga tetap, padahal PT KSN biasa menutup kontrak serupa dengan membayar selisih harga tanpa menyerahkan kopi; (d) pinjaman USD.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Bukan: penggunaan sendiri. (b) **Ya**. (c) **Ya**: praktik penyelesaian neto menghapus pengecualian penggunaan sendiri. (d) Bukan derivatif; liabilitas keuangan pada biaya diamortisasi dengan penjabaran kurs, tetapi dapat menjadi instrumen lindung nilai risiko kurs.
+</Toggle>
+
+**Tingkat 2.** Lindung nilai arus kas atas prakiraan pembelian mesin dalam euro. Akumulasi perubahan nilai forward EUR: akhir tahun 1 +120, saat mesin diterima +95. Akumulasi perubahan nilai item: akhir tahun 1 −130, saat diterima −100. Hitung cadangan OCI, ketidakefektifan, dan perlakuan saat mesin diterima seharga Rp3.500 juta.
+
+<Toggle title="Pembahasan tingkat 2">
+- Tahun 1: lebih rendah (120; 130) = **120** ke OCI; under-hedge, ketidakefektifan 0.
+- Saat diterima: lebih rendah (95; 100) = **95**; OCI turun 25, ketidakefektifan 0.
+- Penyesuaian dasar: Cadangan 95 / Mesin 95 → mesin **3.405**; keuntungan lindung nilai masuk laba rugi melalui penyusutan yang lebih rendah.
+</Toggle>
+
+**Tingkat 3.** Pada Januari 2035 koperasi Gayo memberi tahu bahwa panen gagal karena cuaca dan hanya separuh volume Maret yang dapat dipasok; sisa kebutuhan tidak akan dibeli dari pemasok lain karena PT KSN mengurangi produksi. Futures 2 lot masih terbuka dengan cadangan OCI 350. Apa yang harus dilakukan secara akuntansi dan manajemen risiko?
+
+<Toggle title="Pembahasan tingkat 3">
+- Separuh prakiraan transaksi **tidak lagi diperkirakan terjadi**: hubungan lindung nilai untuk bagian itu dihentikan, dan **cadangan terkait (sekitar 175) direklasifikasi segera ke laba rugi**.
+- Separuh lainnya tetap memenuhi syarat; penyeimbangan ulang tidak tepat karena volume itu sendiri hilang.
+- Satu lot futures yang tidak lagi melindungi apa pun kini **posisi spekulatif** yang perubahan nilainya ke laba rugi; manajemen risiko sebaiknya **menutupnya** sesuai kebijakan.
+- Jika pola prakiraan yang meleset berulang, kemampuan PT KSN menyatakan prakiraan "sangat mungkin" di masa depan dipertanyakan; auditor akan menguji riwayat ketepatan prakiraan. Pengungkapan PSAK 107 menjelaskan penghentian dan dampaknya.
+</Toggle>
+
+## Benang merah
+
+Derivatif hanyalah satu jenis instrumen keuangan yang rumit. Obligasi konversi untuk investor, anjak piutang ke bank, restrukturisasi pinjaman, dan pengukuran nilai wajar instrumen tanpa harga pasar menimbulkan pertanyaan lain: apakah ini liabilitas atau ekuitas, dan kapan aset keuangan benar-benar keluar dari neraca? Lanjutkan ke [[instrumen-keuangan-lanjutan]].

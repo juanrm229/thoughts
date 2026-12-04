@@ -1,0 +1,207 @@
+---
+title: "Transaksi dalam Valuta Asing (PSAK 221)"
+icon: 💱
+subject: akuntansi
+module: akt-4
+order: 4
+part: b
+summary: "Ketika PT KSN mengekspor kopi dalam dolar, mengimpor mesin dalam euro, dan meminjam dalam dolar, setiap angka harus diterjemahkan ke rupiah, dan kurs terus bergerak. Catatan ini membahas mata uang fungsional dan penyajian, pengakuan awal pada kurs tanggal transaksi, pengukuran pos moneter dan nonmoneter pada tanggal pelaporan, selisih kurs di laba rugi atau OCI, uang muka dalam valuta asing (ISAK 122), pinjaman valuta asing dan pelajaran krisis 1997–1998, kapitalisasi selisih kurs sebagai biaya pinjaman, kurs yang dipakai untuk pajak, serta hiperinflasi secara singkat."
+tags: [mahir, valuta asing, PSAK 221, IAS 21, mata uang fungsional, mata uang penyajian, selisih kurs, pos moneter, pos nonmoneter, ISAK 122, IFRIC 22, uang muka, krisis 1997, kurs pajak, JISDOR, hiperinflasi, PSAK 229]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1944, label: 'Bretton Woods: kurs tetap terhadap dolar AS yang terkait emas' }
+  - { year: 1971, label: 'Nixon menghentikan konvertibilitas dolar ke emas; kurs mulai mengambang' }
+  - { year: 1981, label: 'SFAS 52 di AS memperkenalkan konsep mata uang fungsional' }
+  - { year: 1983, label: 'IAS 21 diterbitkan' }
+  - { year: 1997, label: 'Krisis moneter: rupiah jatuh dari sekitar 2.400 menjadi hampir 17.000 per dolar pada 1998' }
+  - { year: 2017, label: 'IFRIC 22 tentang kurs untuk uang muka (kini ISAK 122 di Indonesia)' }
+sources:
+  - { title: 'PSAK 221 / IAS 21: Pengaruh Perubahan Kurs Valuta Asing', author: 'DSAK IAI / IASB' }
+  - { title: 'ISAK 122 / IFRIC 22: Transaksi Valuta Asing dan Imbalan di Muka', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 229 / IAS 29: Pelaporan Keuangan dalam Ekonomi Hiperinflasi', author: 'DSAK IAI / IASB' }
+  - { title: 'The Asian Financial Crisis', author: 'berbagai laporan IMF dan Bank Indonesia', note: 'Latar dampak utang valuta asing korporasi.' }
+cards:
+  - q: Apa itu mata uang fungsional?
+    a: 'Mata uang dari **lingkungan ekonomi utama** tempat entitas beroperasi, terutama mata uang yang memengaruhi **harga jual** dan **biaya** (tenaga kerja, bahan), didukung indikator pendanaan dan penyimpanan kas.'
+  - q: Bagaimana pos moneter dan nonmoneter diukur pada tanggal pelaporan?
+    a: '**Moneter** (kas, piutang, utang, pinjaman): kurs **penutup**, selisih ke laba rugi. **Nonmoneter** pada biaya historis (aset tetap, persediaan, uang muka): kurs **tanggal transaksi**, tidak dijabarkan ulang. Nonmoneter pada nilai wajar: kurs tanggal nilai wajar ditentukan.'
+  - q: Apa aturan ISAK 122 untuk uang muka?
+    a: 'Tanggal transaksi untuk menentukan kurs adalah tanggal **uang muka** dibayar atau diterima (saat aset atau liabilitas nonmoneter diakui). Bagian aset, beban, atau pendapatan yang terkait uang muka itu tidak dijabarkan ulang.'
+  - q: Kenapa utang dolar menghancurkan banyak perusahaan Indonesia pada 1998?
+    a: 'Pendapatannya dalam rupiah tetapi utangnya dalam dolar tanpa lindung nilai. Ketika rupiah melemah sekitar enam kali lipat, nilai rupiah utang melonjak, menimbulkan **rugi selisih kurs** besar dan ekuitas negatif.'
+feynman: Jelaskan kenapa mesin impor yang dibeli dengan euro tidak ikut "naik nilainya" di neraca ketika euro menguat, tetapi utang euro untuk membelinya ikut naik.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan **mata uang fungsional** entitas.
+- Mencatat transaksi valuta asing pada pengakuan awal, tanggal pelaporan, dan penyelesaian.
+- Membedakan perlakuan **pos moneter** dan **nonmoneter**.
+- Menerapkan **ISAK 122** untuk uang muka.
+- Menjelaskan risiko utang valuta asing dan kurs yang dipakai untuk pajak.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN mengirim kopi ke Tokyo senilai USD 120.000 ketika kurs Rp15.800. Pada 31 Desember kurs Rp16.100 dan pembeli belum membayar. Apakah ada laba?
+2. Mesin dari Jerman dibeli seharga EUR 200.000. Euro kemudian menguat 5%. Apakah nilai mesin di neraca naik?
+3. Uang muka 30% dibayar ketika kurs 17.000, mesin tiba ketika kurs 17.400. Kurs mana yang dipakai untuk biaya mesin?
+</Callout>
+
+## 📜 Asal-usul: dari kurs tetap ke krisis
+
+Setelah Perang Dunia II, sistem **Bretton Woods** (1944) mengikat mata uang dunia ke dolar AS, dan dolar ke emas. Kurs hampir tidak bergerak, sehingga akuntansi valuta asing sederhana. Pada **1971** Presiden Nixon menghentikan konvertibilitas dolar ke emas; kurs mulai **mengambang**, dan perusahaan multinasional tiba-tiba melaporkan laba rugi kurs yang besar dan acak. Standar AS awal (SFAS 8, 1975) memasukkan semua selisih penjabaran ke laba rugi sehingga laba berayun liar; **SFAS 52** (1981) memperkenalkan konsep **mata uang fungsional** yang kemudian diadopsi **IAS 21**.
+
+Indonesia belajar dengan cara paling menyakitkan. Sebelum 1997 rupiah dikelola dengan pelemahan bertahap yang dapat diperkirakan, sehingga banyak konglomerat meminjam dalam dolar yang bunganya lebih murah, **tanpa lindung nilai**. Pada krisis moneter **1997–1998**, rupiah jatuh dari sekitar 2.400 menjadi hampir 17.000 per dolar. Utang dolar yang dicatat dalam rupiah melonjak berlipat, laporan keuangan dipenuhi rugi selisih kurs, dan banyak perusahaan menjadi insolven. Saat itu standar Indonesia sempat mengizinkan selisih kurs tertentu ditangguhkan atau dikapitalisasi, yang kemudian dihapus seiring konvergensi ke IFRS. Pelajaran 1998 adalah alasan bank dan regulator kini memperhatikan **posisi valuta asing** korporasi, termasuk kewajiban lindung nilai bagi korporasi nonbank yang berutang valuta asing.
+
+## Mata uang fungsional dan penyajian
+
+| Konsep | Arti | PT KSN |
+|---|---|---|
+| **Mata uang fungsional** | Mata uang lingkungan ekonomi utama entitas | **Rupiah**: sebagian besar penjualan dan hampir semua biaya dalam rupiah |
+| **Mata uang penyajian** | Mata uang laporan keuangan disajikan | Rupiah |
+| **Valuta asing** | Mata uang selain mata uang fungsional | USD, EUR, JPY, SGD |
+
+Indikator utama mata uang fungsional: mata uang yang paling memengaruhi **harga jual** (sering mata uang tempat harga ditetapkan dan diselesaikan) dan **biaya**. Indikator pendukung: mata uang pendanaan dan penyimpanan penerimaan kas. Untuk entitas asing, ditambah apakah entitas itu beroperasi dengan otonomi signifikan atau sekadar perpanjangan induk ([[penjabaran-laporan-keuangan-entitas-asing]]).
+
+Contoh berbeda: perusahaan batu bara Indonesia yang menjual dalam dolar ke pasar ekspor, harga mengikuti indeks global, pinjaman dalam dolar, dan banyak biaya alat berat dalam dolar, umumnya bermata uang fungsional **dolar AS**, walaupun berkantor di Jakarta. Laporannya bisa disajikan dalam dolar.
+
+## Tiga tanggal penting
+
+| Tanggal | Perlakuan |
+|---|---|
+| **Transaksi** | Catat pada **kurs spot** tanggal transaksi (boleh kurs rata-rata periode bila kurs tidak berfluktuasi signifikan) |
+| **Pelaporan** | Pos **moneter** dijabarkan dengan **kurs penutup**; pos nonmoneter biaya historis tetap pada kurs historis |
+| **Penyelesaian** | Selisih antara kurs tercatat terakhir dan kurs penyelesaian diakui di **laba rugi** |
+
+**Pos moneter** adalah hak menerima atau kewajiban membayar sejumlah unit mata uang yang **tetap atau dapat ditentukan**: kas, piutang, utang usaha, pinjaman, liabilitas imbalan kerja yang dibayar tunai. **Pos nonmoneter** tidak memiliki hak atau kewajiban semacam itu: aset tetap, persediaan, goodwill, aset takberwujud, **uang muka** pembelian (karena akan diselesaikan dengan barang, bukan uang), dan liabilitas kontrak.
+
+## Contoh 1: ekspor dengan piutang dolar
+
+PT KSN mengirim 6 kontainer biji sangrai ke importir di Tokyo senilai **USD 120.000** dengan syarat FOB Belawan, termin 60 hari. Pengendalian berpindah saat kopi dimuat ([[pendapatan-dari-kontrak]]).
+
+| Tanggal | Kurs (Rp per USD) | Rupiah (Rp juta) |
+|---|---|---|
+| 15 Nov 2034, pengiriman | 15.800 | 1.896 |
+| 31 Des 2034, tanggal pelaporan | 16.100 | 1.932 |
+| 20 Jan 2035, pembayaran | 15.950 | 1.914 |
+
+<Jurnal date="15 Nov 2034" title="Pengakuan penjualan (Rp juta)" rows={[['Piutang usaha (USD)', 1896, 0], ['Pendapatan', 0, 1896]]} />
+
+<Jurnal date="31 Des 2034" title="Penjabaran piutang moneter (Rp juta)" rows={[['Piutang usaha (USD)', 36, 0], ['Laba selisih kurs', 0, 36]]} note="Pendapatan tidak diubah: pendapatan adalah peristiwa 15 November." />
+
+<Jurnal date="20 Jan 2035" title="Penerimaan kas (Rp juta)" rows={[['Kas (USD)', 1914, 0], ['Rugi selisih kurs', 18, 0], ['Piutang usaha (USD)', 0, 1932]]} />
+
+Jawaban "Tebak dulu" nomor 1: **ya**, laba selisih kurs **belum direalisasi** 36 pada 2034, karena piutang adalah pos moneter yang kini bernilai lebih banyak rupiah. Pada 2035 sebagian laba itu "berbalik" 18. Total selisih kurs atas transaksi ini 18 (1.914 − 1.896), dibagi ke dua periode. Pendekatan "dua transaksi" ini (penjualan dan keputusan menahan piutang dolar) adalah inti PSAK 221: risiko kurs setelah tanggal transaksi adalah peristiwa terpisah dari penjualan.
+
+Kas dalam dolar yang diterima juga pos moneter; jika disimpan di rekening dolar, ia terus dijabarkan setiap tanggal pelaporan.
+
+## Contoh 2: impor mesin dengan uang muka (ISAK 122)
+
+PT KSN memesan **mesin pengemas otomatis** dari Jerman seharga **EUR 200.000** untuk roastery Medan.
+
+| Tanggal | Peristiwa | Kurs (Rp per EUR) |
+|---|---|---|
+| 1 Mar 2034 | Bayar uang muka 30% = EUR 60.000 | 17.000 |
+| 1 Jun 2034 | Mesin diterima (pengendalian berpindah) | 17.400 |
+| 1 Agu 2034 | Pelunasan EUR 140.000 | 17.600 |
+| 31 Des 2034 | Tanggal pelaporan | 17.900 |
+
+<Jurnal date="1 Mar 2034" title="Uang muka (Rp juta)" rows={[['Uang muka pembelian aset tetap', 1020, 0], ['Kas', 0, 1020]]} note="Uang muka adalah aset nonmoneter: tidak dijabarkan ulang." />
+
+<Jurnal date="1 Jun 2034" title="Penerimaan mesin (Rp juta)" rows={[['Mesin', 3456, 0], ['Uang muka pembelian aset tetap', 0, 1020], ['Utang usaha (EUR)', 0, 2436]]} note="Bagian 30% memakai kurs tanggal uang muka (17.000); bagian 70% memakai kurs tanggal pengakuan (17.400 × 140.000)." />
+
+<Jurnal date="1 Agu 2034" title="Pelunasan (Rp juta)" rows={[['Utang usaha (EUR)', 2436, 0], ['Rugi selisih kurs', 28, 0], ['Kas', 0, 2464]]} />
+
+Mesin tetap tercatat **3.456** (ditambah biaya pengiriman, bea masuk, pemasangan) dan disusutkan dari angka itu, walaupun pada 31 Desember euro sudah di 17.900.
+
+Jawaban "Tebak dulu" nomor 2 dan 3 serta Feynman: mesin adalah **pos nonmoneter**. Nilainya bagi PT KSN adalah manfaat ekonomi dari memakainya, yang tidak berubah hanya karena kurs euro naik; yang berubah hanyalah berapa yang harus dibayar **jika** membeli mesin baru hari ini. Sebaliknya, utang euro adalah janji membayar **EUR 140.000 tertentu**; ketika euro menguat, rupiah yang dibutuhkan untuk melunasinya bertambah, sehingga liabilitas dan rugi bertambah. Untuk uang muka, ISAK 122 menetapkan kurs **tanggal uang muka** (17.000) untuk bagian 30%, karena pada tanggal itu PT KSN sudah "mengunci" bagian harga tersebut dengan menyerahkan rupiah.
+
+## Contoh 3: pinjaman dolar dan pelajaran 1998
+
+Untuk membiayai ekspansi ekspor, pada 1 Januari 2034 PT KSN mempertimbangkan pinjaman **USD 500.000** dari bank pada kurs 15.500 (Rp7.750 juta), bunga 6% per tahun, dibanding pinjaman rupiah bunga 9%.
+
+| Skenario kurs akhir 2034 | Liabilitas (Rp juta) | Selisih kurs | Bunga (Rp juta, perkiraan) | Biaya total efektif |
+|---|---|---|---|---|
+| Stabil 15.500 | 7.750 | 0 | 465 | 6,0% |
+| Melemah ke 16.300 (5%) | 8.150 | rugi 400 | 480 | 11,4% |
+| Krisis ke 23.250 (50%) | 11.625 | rugi 3.875 | 600 | 57,7% |
+
+Bunga dalam rupiah diperkirakan dengan kurs rata-rata. Selisih bunga 3% (6% versus 9%) habis hanya dengan pelemahan sekitar 3% dalam setahun. Ini logika **paritas suku bunga**: perbedaan bunga antarmata uang cenderung mencerminkan ekspektasi pelemahan.
+
+Keputusan PT KSN: meminjam dolar **hanya sebesar** perkiraan penerimaan ekspor dolar (lindung nilai **alami**), dan sisanya dalam rupiah. Penerimaan dolar dari Tokyo akan melunasi utang dolar, sehingga selisih kurs piutang dan utang saling mengimbangi. Untuk sisa eksposur, ada lindung nilai dengan derivatif ([[derivatif-dan-akuntansi-lindung-nilai]]).
+
+**Kapitalisasi selisih kurs.** Jika pinjaman valuta asing dipakai untuk membangun aset kualifikasian, PSAK 223 memasukkan selisih kurs ke biaya pinjaman yang dikapitalisasi **sepanjang** dianggap sebagai penyesuaian beban bunga, yaitu sampai sebesar beban bunga yang akan terjadi jika meminjam dalam mata uang fungsional. Dalam contoh di atas, pada skenario 5%, yang dapat dikapitalisasi sebagai penyesuaian bunga paling banyak sekitar selisih antara bunga rupiah 9% dan bunga dolar 6%; sisanya rugi kurs biasa.
+
+<Recall q="Kenapa rugi selisih kurs atas pinjaman dolar dicatat di laba rugi walaupun belum dibayar?">
+Karena pinjaman adalah **pos moneter**: kewajiban membayar sejumlah dolar tertentu. Pada tanggal pelaporan, jumlah rupiah yang dibutuhkan untuk melunasinya sudah berubah, sehingga liabilitas diukur dengan kurs penutup agar mencerminkan kewajiban kini. Menunda pengakuannya, seperti praktik sebagian perusahaan sebelum 1998, menyembunyikan risiko yang sudah terjadi dari pembaca laporan keuangan.
+</Recall>
+
+## Pos nonmoneter pada nilai wajar dan selisih di OCI
+
+- Saham perusahaan Jepang yang dimiliki PT KSN dan diukur pada **FVOCI**: nilai wajar dalam yen dijabarkan dengan kurs tanggal nilai wajar; seluruh perubahan, termasuk unsur kurs, masuk **OCI**.
+- Tanah di luar negeri yang direvaluasi: kurs tanggal revaluasi; selisih revaluasi termasuk unsur kurs masuk **OCI**.
+- Persediaan impor yang diturunkan ke nilai realisasi neto: bandingkan biaya (kurs historis) dengan NRV (kurs tanggal NRV ditentukan); penurunan diakui di laba rugi.
+
+**Kelompok aturan umumnya**: unsur kurs mengikuti ke mana keuntungan atau kerugian pos tersebut diakui.
+
+## Pajak dan kurs yang dipakai
+
+<Callout icon="📌" color="gray" title="Catatan tentang aturan">
+Aturan pajak dan kurs dapat berubah. Ringkasan berikut adalah gambaran umum untuk belajar; selalu cek peraturan terbaru sebelum menerapkannya.
+</Callout>
+
+- **Kurs akuntansi**: umumnya kurs tengah Bank Indonesia atau JISDOR untuk USD, atau kurs transaksi bank yang dipakai.
+- **Kurs pajak** yang ditetapkan Menteri Keuangan secara mingguan dipakai untuk menghitung **PPN, PPnBM, bea masuk, PPh impor**, dan pemotongan PPh atas transaksi valuta asing. Jadi faktur pajak ekspor jasa atau PPN impor mesin dihitung dengan kurs pajak, yang dapat berbeda dari kurs pembukuan.
+- Untuk PPh badan, laba rugi selisih kurs pada umumnya mengikuti pembukuan sepanjang metode diterapkan **konsisten** sesuai standar akuntansi. Selisih kurs yang dikapitalisasi mengikuti aset dan disusutkan.
+- Wajib pajak tertentu (misalnya yang mata uang fungsionalnya dolar) dapat menyelenggarakan pembukuan dalam **bahasa Inggris dan dolar AS** dengan izin, sehingga perhitungan pajaknya juga dalam dolar.
+- Eksportir tertentu, terutama sumber daya alam, dapat terkena kewajiban memasukkan dan menempatkan **devisa hasil ekspor** di sistem keuangan Indonesia untuk jangka waktu tertentu; ini memengaruhi pengelolaan kas dolar, bukan pengakuan pendapatan.
+
+## Hiperinflasi secara singkat
+
+Jika mata uang fungsional berasal dari ekonomi **hiperinflasi** (indikator: inflasi kumulatif tiga tahun mendekati atau melebihi 100%, penduduk menyimpan kekayaan dalam mata uang asing, harga dikutip dalam mata uang stabil), PSAK 229 mewajibkan laporan **disajikan kembali** dengan indeks harga umum sehingga dinyatakan dalam unit daya beli pada tanggal pelaporan; laba rugi posisi moneter neto diakui di laba rugi. Contoh negara yang pernah atau sedang dinilai hiperinflasi antara lain Argentina, Venezuela, dan Turki. Indonesia pada 1960-an (inflasi ratusan persen) akan memenuhi kriteria ini.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Bagian **treasury** memantau posisi valuta asing neto (aset dikurangi liabilitas dalam setiap mata uang) dan memutuskan lindung nilai.
+- ERP menyimpan **tabel kurs** harian dan menjalankan *revaluation run* akhir bulan untuk semua pos moneter valuta asing secara otomatis; akuntan memeriksa daftar pos yang dijabarkan dan memastikan uang muka (nonmoneter) tidak ikut.
+- Korporasi nonbank di Indonesia yang memiliki utang luar negeri valuta asing umumnya wajib memenuhi ketentuan **prinsip kehati-hatian** Bank Indonesia (rasio lindung nilai, likuiditas valuta asing, peringkat kredit) dan melaporkannya secara berkala.
+- Auditor sering menemukan kesalahan penjabaran uang muka, kurs yang tidak sesuai tanggal, dan pos valuta asing yang terlupakan di subledger.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menjabarkan ulang pos nonmoneter (aset tetap, persediaan, uang muka) dengan kurs penutup.
+- Mengubah pendapatan atau biaya aset setelah tanggal transaksi karena kurs bergerak.
+- Lupa menjabarkan kas di rekening valuta asing.
+- Memakai kurs pajak untuk pembukuan atau sebaliknya tanpa rekonsiliasi.
+- Mengabaikan ISAK 122 untuk uang muka dan pendapatan diterima di muka.
+- Menganggap rupiah otomatis mata uang fungsional bagi setiap entitas di Indonesia.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kelompokkan sebagai moneter atau nonmoneter: (a) deposito USD; (b) uang muka sewa kantor di Singapura untuk 12 bulan; (c) utang obligasi dalam yen; (d) persediaan biji kopi impor dari Brasil; (e) provisi garansi yang akan diselesaikan dengan perbaikan; (f) liabilitas sewa dalam SGD.
+
+<Toggle title="Pembahasan tingkat 1">
+Moneter: (a), (c), (f). Nonmoneter: (b) uang muka diselesaikan dengan jasa, (d) persediaan, (e) diselesaikan dengan jasa perbaikan, bukan sejumlah uang tertentu. Jika garansi diselesaikan dengan pengembalian uang sejumlah tertentu, ia menjadi moneter.
+</Toggle>
+
+**Tingkat 2.** PT KSN menerima uang muka EUR 30.000 dari pembeli di Hamburg pada 10 Oktober 2034 (kurs 17.500) untuk kontrak kopi senilai EUR 100.000. Kopi dikirim 5 Desember 2034 (kurs 17.700); sisa EUR 70.000 belum dibayar pada 31 Desember (kurs 17.900) dan dilunasi 25 Januari 2035 (kurs 17.650). Buat jurnal dan hitung pendapatan serta selisih kurs.
+
+<Toggle title="Pembahasan tingkat 2">
+- 10 Okt: Kas 525 / Liabilitas kontrak 525 (nonmoneter, tidak dijabarkan).
+- 5 Des: Liabilitas kontrak 525, Piutang 1.239 (70.000 × 17.700) / Pendapatan **1.764**.
+- 31 Des: Piutang 14 / Laba selisih kurs 14 (70.000 × 17.900 = 1.253; 1.253 − 1.239).
+- 25 Jan: Kas 1.235,5, Rugi selisih kurs 17,5 / Piutang 1.253.
+- Pendapatan memakai kurs uang muka untuk 30% dan kurs pengiriman untuk 70%.
+</Toggle>
+
+**Tingkat 3.** Direktur keuangan mengusulkan seluruh pinjaman ekspansi Rp15 miliar diambil dalam dolar karena bunganya 3% lebih rendah, dengan alasan "selama tiga tahun terakhir rupiah stabil". Penjualan ekspor PT KSN hanya sekitar 10% dari pendapatan. Susun analisis untuk komite risiko: dampak akuntansi, risiko, dan rekomendasi.
+
+<Toggle title="Pembahasan tingkat 3">
+- **Akuntansi**: pinjaman dijabarkan setiap tanggal pelaporan; pelemahan rupiah 10% menimbulkan rugi kurs sekitar Rp1,5 miliar di laba rugi tahun itu, lebih besar dari penghematan bunga sekitar Rp450 juta per tahun, dan dapat memicu pelanggaran **covenant** (misalnya rasio utang atau DSCR) yang membuat pinjaman jatuh tempo ([[audit-kas-penggajian-aset-tetap-dan-pendanaan]]).
+- **Risiko**: eksposur tidak cocok dengan arus kas (90% pendapatan rupiah); paritas suku bunga berarti penghematan bunga adalah kompensasi atas risiko pelemahan; sejarah 1998, 2013, 2015, dan 2018 menunjukkan pelemahan tajam dapat datang tiba-tiba. Ketentuan kehati-hatian BI dapat mewajibkan lindung nilai yang biayanya menghapus penghematan.
+- **Rekomendasi**: pinjam dolar sebatas perkiraan arus kas ekspor bersih (lindung nilai alami, sekitar 10% dari kebutuhan), sisanya rupiah; atau jika memakai dolar, lindungi dengan *cross currency swap* dan hitung biaya totalnya; tetapkan kebijakan treasury tertulis tentang batas posisi valuta asing terbuka.
+</Toggle>
+
+## Benang merah
+
+Transaksi valuta asing menjabarkan pos per pos dalam laporan PT KSN. Tetapi KSN Global Pte. Ltd. di Singapura menyusun seluruh laporannya dalam dolar Singapura. Bagaimana memasukkan laporan itu ke konsolidasi rupiah? Lanjutkan ke [[penjabaran-laporan-keuangan-entitas-asing]].

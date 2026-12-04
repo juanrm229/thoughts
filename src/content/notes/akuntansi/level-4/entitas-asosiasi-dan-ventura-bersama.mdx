@@ -1,0 +1,234 @@
+---
+title: "Entitas Asosiasi, Ventura Bersama & Operasi Bersama (PSAK 228, 111)"
+icon: 🤝
+subject: akuntansi
+module: akt-4
+order: 3
+part: a
+summary: "Di antara investasi saham biasa dan entitas anak ada wilayah tengah: pengaruh signifikan dan pengendalian bersama. Catatan ini membahas indikator pengaruh signifikan, metode ekuitas secara lengkap (selisih nilai wajar dan goodwill implisit, penyusutannya, bagian OCI, kebijakan seragam), laba belum direalisasi hulu dan hilir yang dieliminasi sebesar porsi kepemilikan, rugi yang melampaui nilai investasi, penurunan nilai investasi sebagai satu aset, penghentian metode ekuitas, klasifikasi pengaturan bersama menjadi ventura bersama atau operasi bersama menurut PSAK 111, dan pencatatan operasi bersama baris per baris. Kasusnya: PT Gula Aren Nusantara (30%) sejak 2030, PT Kopi Gayo Bersama (50% dengan koperasi petani), dan kerja sama pengolahan basah di Toraja."
+tags: [mahir, akuntansi grup, metode ekuitas, PSAK 228, IAS 28, PSAK 111, IFRS 11, entitas asosiasi, ventura bersama, operasi bersama, pengaruh signifikan, pengendalian bersama, goodwill implisit, laba belum direalisasi, penurunan nilai investasi, PSAK 112]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1971, label: 'APB Opinion 18 di AS mewajibkan metode ekuitas untuk kepemilikan 20–50%' }
+  - { year: 1989, label: 'IAS 28 tentang investasi pada entitas asosiasi' }
+  - { year: 1990, label: 'IAS 31 tentang ventura bersama; konsolidasi proporsional masih diizinkan' }
+  - { year: 2011, label: 'IFRS 11 menghapus konsolidasi proporsional untuk ventura bersama' }
+  - { year: 2015, label: 'PSAK 15 dan PSAK 66 (kini PSAK 228 dan 111) berlaku di Indonesia' }
+sources:
+  - { title: 'PSAK 228 / IAS 28: Investasi pada Entitas Asosiasi dan Ventura Bersama', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 111 / IFRS 11: Pengaturan Bersama', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 112 / IFRS 12: Pengungkapan Kepentingan dalam Entitas Lain', author: 'DSAK IAI / IASB' }
+  - { title: 'Advanced Accounting', author: 'Hoyle, Schaefer, Doupnik', note: 'Bab metode ekuitas.' }
+cards:
+  - q: Apa indikator pengaruh signifikan?
+    a: 'Kepemilikan **20% atau lebih** (praduga yang dapat dibantah), perwakilan di direksi atau komisaris, partisipasi dalam kebijakan, **transaksi material**, pertukaran personel manajerial, atau penyediaan **informasi teknis penting**.'
+  - q: Bagaimana goodwill implisit dalam investasi metode ekuitas diperlakukan?
+    a: 'Termasuk dalam **nilai tercatat investasi**, tidak disajikan terpisah dan **tidak diamortisasi**; investasi diuji penurunan nilai sebagai **satu aset** ketika ada indikasi.'
+  - q: Berapa laba belum direalisasi yang dieliminasi pada transaksi dengan asosiasi?
+    a: 'Hanya sebesar **porsi kepemilikan** investor (misalnya 30%), baik hulu maupun hilir, karena 70% sisanya benar-benar transaksi dengan pihak lain.'
+  - q: Apa beda ventura bersama dan operasi bersama?
+    a: '**Ventura bersama**: para pihak berhak atas **aset neto** pengaturan (biasanya melalui badan hukum terpisah) → metode ekuitas. **Operasi bersama**: para pihak berhak atas **aset** dan berkewajiban atas **liabilitas** tertentu → catat bagian aset, liabilitas, pendapatan, dan beban sendiri.'
+  - q: Apa yang terjadi jika bagian rugi asosiasi melebihi nilai investasi?
+    a: 'Investor berhenti mengakui bagian rugi setelah investasi (termasuk kepentingan jangka panjang seperti pinjaman tanpa rencana pelunasan) menjadi **nol**, kecuali ia punya **kewajiban hukum atau konstruktif** untuk menanggungnya. Laba berikutnya diakui setelah menutup rugi yang belum diakui.'
+feynman: Jelaskan kenapa dividen dari entitas asosiasi mengurangi nilai investasi dan bukan menjadi pendapatan, memakai analogi rekening tabungan.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menilai **pengaruh signifikan** dan **pengendalian bersama**.
+- Menerapkan **metode ekuitas** lengkap: selisih nilai wajar, goodwill implisit, OCI, dan transaksi hulu-hilir.
+- Menangani **rugi** asosiasi, **penurunan nilai**, dan **penghentian** metode ekuitas.
+- Membedakan **ventura bersama** dari **operasi bersama** dan mencatat keduanya.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN memiliki 15% saham sebuah produsen kemasan, tetapi menjadi satu-satunya pemasok teknologi kemasan kompos mereka dan punya satu kursi direksi. Apakah PT KSN punya pengaruh signifikan?
+2. PT KSN menjual mesin sangrai bekas ke asosiasinya (30%) dengan laba Rp100 juta. Berapa yang dieliminasi?
+3. PT KSN dan koperasi petani masing-masing memiliki 50% sebuah PT. Apakah PT KSN mencatat 50% kas dan utang PT itu di neracanya?
+</Callout>
+
+## 📜 Asal-usul: di antara dua kutub
+
+Sampai 1960-an, investor yang memiliki 30% saham perusahaan lain hanya mencatat investasinya pada biaya dan mengakui pendapatan saat dividen dibagikan. Ini membuka manipulasi: investor yang berpengaruh dapat "mengatur" kapan asosiasinya membagi dividen untuk menghaluskan laba. Di AS, **APB Opinion 18** (1971) mewajibkan **metode ekuitas** untuk kepemilikan yang memberi pengaruh signifikan, dengan patokan praktis 20%. Metode ini sering disebut **konsolidasi satu baris** (*one-line consolidation*): laba investor sama dengan laba bila asosiasi dikonsolidasi sebesar porsinya, tetapi disajikan sebagai satu angka.
+
+Untuk ventura bersama, IAS 31 dahulu mengizinkan **konsolidasi proporsional** (memasukkan 50% setiap pos aset dan liabilitas ventura ke neraca investor). IASB menilai ini menyesatkan, karena investor tidak memiliki 50% kas ventura; ia hanya berhak atas aset netonya. **IFRS 11** (2011) menghapusnya: ventura bersama memakai metode ekuitas, sedangkan **operasi bersama**, tempat para pihak memang berhak atas aset tertentu, dicatat baris per baris.
+
+## Pengaruh signifikan
+
+Pengaruh signifikan adalah kemampuan untuk **berpartisipasi** dalam keputusan kebijakan keuangan dan operasional, tetapi **tidak** mengendalikan. Indikatornya:
+
+| Indikator | Contoh di PT KSN |
+|---|---|
+| Kepemilikan 20% atau lebih (praduga, dapat dibantah) | 30% PT Gula Aren Nusantara |
+| Perwakilan di direksi atau komisaris | Satu kursi komisaris |
+| Partisipasi dalam proses kebijakan, termasuk dividen | Ikut rapat anggaran tahunan |
+| Transaksi material | Pembelian gula aren Rp620 juta per tahun |
+| Pertukaran personel manajerial | Kepala mutu PT KSN diperbantukan |
+| Penyediaan informasi teknis penting | Resep dan standar rasa minuman gula aren |
+
+Jawaban "Tebak dulu" nomor 1: **kemungkinan ya**. Di bawah 20% ada praduga tidak ada pengaruh signifikan, tetapi praduga itu dibantah oleh kursi direksi dan ketergantungan teknologi. Sebaliknya, 25% tanpa kursi dan tanpa informasi, karena investee dikendalikan pihak lain yang mengabaikan investor, bisa berarti tidak ada pengaruh signifikan.
+
+## Metode ekuitas secara lengkap: PT Gula Aren Nusantara
+
+**1 Januari 2030**: PT KSN membeli 30% saham PT Gula Aren Nusantara (GAN) seharga **3.000**. Aset neto GAN pada nilai buku 8.000; nilai wajar aset neto 9.000. Selisihnya karena **mesin** produksi dinilai lebih tinggi **1.000** (sisa umur 10 tahun). Abaikan pajak tangguhan agar fokus.
+
+| Analisis harga beli (Rp juta) | |
+|---|---|
+| Harga beli | 3.000 |
+| Bagian nilai buku: 30% × 8.000 | (2.400) |
+| **Selisih** | **600** |
+| Dialokasikan ke mesin: 30% × 1.000 | 300 |
+| **Goodwill implisit** | **300** |
+
+Selisih 300 atas mesin disusutkan 10 tahun, yaitu **30 per tahun**. Goodwill 300 **tidak diamortisasi** dan tidak diuji terpisah; ia tertanam dalam nilai investasi. Selisih nilai wajar dan goodwill ini **tidak dicatat dalam akun terpisah**: hanya dilacak di kertas kerja, dan efeknya masuk lewat satu baris "bagian laba".
+
+**Tahun 2030**: laba GAN 800, dividen 200. Di Level 2 kita mencatat bagian laba sederhana 240. Versi lengkap:
+
+| Rp juta | 2030 |
+|---|---|
+| 30% × laba GAN 800 | 240 |
+| Penyusutan selisih nilai wajar mesin | (30) |
+| **Bagian laba entitas asosiasi** | **210** |
+| Dividen diterima: 30% × 200 | (60) |
+| Investasi akhir 2030: 3.000 + 210 − 60 | **3.150** |
+
+Angka di Level 2 (3.180) adalah penyederhanaan yang mengabaikan penyusutan selisih nilai wajar; angka yang benar menurut PSAK 228 adalah 3.150.
+
+<Jurnal date="31 Des 2030" title="Metode ekuitas (Rp juta)" rows={[['Investasi pada entitas asosiasi', 210, 0], ['Bagian laba entitas asosiasi', 0, 210], ['Kas', 60, 0], ['Investasi pada entitas asosiasi', 0, 60]]} />
+
+Jawaban Feynman: bayangkan investasi seperti **rekening tabungan**. Bunga yang dikreditkan bank menambah saldo dan sudah menjadi penghasilanmu, walaupun belum kamu tarik. Ketika kamu menarik uang, saldo berkurang dan kas bertambah, tetapi kamu tidak menjadi lebih kaya. Metode ekuitas sama: bagian laba asosiasi adalah "bunga" yang menambah investasi; dividen adalah "penarikan" yang mengubah investasi menjadi kas. Mengakui dividen sebagai pendapatan berarti menghitung laba yang sama dua kali.
+
+### Tahun-tahun berikutnya dan OCI
+
+| Rp juta | 2031 | 2032 | 2033 | 2034 |
+|---|---|---|---|---|
+| Laba GAN | 900 | 1.000 | 600 | 1.100 |
+| Dividen GAN | 300 | 300 | 0 | 400 |
+| OCI GAN (revaluasi tanah) | 0 | 500 | 0 | 0 |
+| 30% laba − 30 penyusutan | 240 | 270 | 150 | 300 |
+| Bagian OCI | 0 | 150 | 0 | 0 |
+| Dividen diterima | (90) | (90) | 0 | (120) |
+| **Investasi akhir** | 3.300 | 3.630 | 3.780 | **3.960** |
+
+Bagian **OCI** asosiasi disajikan di OCI investor pada baris tersendiri, dipisahkan antara pos yang akan dan tidak akan direklasifikasi ke laba rugi. Revaluasi tanah tidak direklasifikasi.
+
+**Kebijakan seragam.** Jika GAN memakai model biaya untuk tanah sementara PT KSN memakai revaluasi, laporan GAN harus **disesuaikan** ke kebijakan PT KSN sebelum metode ekuitas diterapkan. Tanggal pelaporan juga harus sama atau berbeda paling lama tiga bulan.
+
+## Transaksi hulu dan hilir
+
+Laba dari transaksi antara investor dan asosiasi hanya diakui sebesar **bagian investor pihak lain**. Laba belum direalisasi dieliminasi sebesar **porsi kepemilikan**, tidak seluruhnya.
+
+**Hilir** (PT KSN menjual ke GAN): pada Juli 2034 PT KSN menjual mesin sangrai bekas ke GAN dengan laba **100**; GAN memakainya dengan sisa umur 5 tahun. Eliminasi: 30% × 100 = **30** pada 2034, lalu terealisasi seiring penyusutan: 30 ÷ 5 = 6 per tahun (3 untuk setengah tahun 2034).
+
+**Hulu** (GAN menjual ke PT KSN): sirup gula aren yang dibeli PT KSN dari GAN mengandung laba GAN; akhir 2034 masih ada sirup senilai **150** dengan margin 40%, laba di persediaan **60**. Eliminasi: 30% × 60 = **18**.
+
+| Penyesuaian bagian laba 2034 (Rp juta) | |
+|---|---|
+| Bagian laba sebelum eliminasi | 300 |
+| Laba hilir mesin belum direalisasi: 30 − 3 | (27) |
+| Laba hulu persediaan belum direalisasi | (18) |
+| **Bagian laba disesuaikan** | **255** |
+
+Investasi akhir 2034 menjadi 3.960 − 45 = **3.915**. Jawaban "Tebak dulu" nomor 2: yang dieliminasi **30**, bukan 100, karena 70% laba itu memang berasal dari pihak lain (pemegang saham GAN lainnya), dan dikurangi bertahap seiring penyusutan mesin. Ini berbeda dengan entitas anak, yang laba belum direalisasinya dieliminasi **penuh** ([[konsolidasi-laporan-keuangan]]).
+
+Pengecualian: jika transaksi memberi bukti **penurunan nilai** aset (misalnya dijual rugi karena nilai pasarnya memang turun), rugi itu diakui penuh.
+
+## Rugi, penurunan nilai, dan penghentian
+
+**Rugi melebihi investasi.** Seandainya GAN merugi berat sehingga bagian rugi PT KSN melebihi nilai investasi, PT KSN mengurangi investasi sampai **nol**, lalu mengurangi **kepentingan jangka panjang** lain yang secara substansi bagian investasi (misalnya pinjaman pemegang saham tanpa rencana pelunasan). Setelah itu pengakuan rugi **berhenti**, kecuali PT KSN menjamin utang GAN atau punya kewajiban konstruktif. Rugi yang tidak diakui dicatat di kertas kerja; laba GAN berikutnya baru diakui setelah menutupnya.
+
+**Penurunan nilai.** Setelah metode ekuitas diterapkan, investor menilai apakah ada bukti objektif penurunan nilai (kesulitan keuangan signifikan, pelanggaran kontrak, penurunan nilai wajar yang signifikan atau berkepanjangan). Jika ada, **seluruh nilai tercatat** investasi diuji sebagai satu aset menurut PSAK 236 ([[penurunan-nilai-aset]]): dibandingkan dengan jumlah terpulihkan (nilai pakai atau nilai wajar dikurangi biaya pelepasan). Rugi penurunan nilai dapat dipulihkan, termasuk bagian yang "berasal" dari goodwill, karena goodwill tidak diakui terpisah.
+
+**Penghentian.**
+- Jika pengaruh signifikan hilang (misalnya sebagian dijual sehingga tersisa 10%): sisa investasi diukur pada **nilai wajar** dan diklasifikasi menurut PSAK 109; selisihnya ke laba rugi; bagian OCI asosiasi diperlakukan seperti jika asosiasi melepas aset terkait.
+- Jika investasi menjadi entitas anak: akuisisi bertahap ([[kombinasi-bisnis]]).
+- Jika asosiasi menjadi ventura bersama atau sebaliknya: metode ekuitas **berlanjut** tanpa pengukuran ulang.
+- Jika investasi memenuhi kriteria **dimiliki untuk dijual**: PSAK 105, metode ekuitas dihentikan untuk bagian tersebut.
+
+<Recall q="Kenapa perubahan asosiasi menjadi ventura bersama tidak diukur ulang, tetapi perubahan asosiasi menjadi entitas anak diukur ulang?">
+Karena asosiasi dan ventura bersama **sama-sama** dicatat dengan metode ekuitas; sifat investasi sebagai "satu baris" tidak berubah. Sebaliknya, memperoleh pengendalian mengubah investasi satu baris menjadi kumpulan aset dan liabilitas yang dikonsolidasi: batas ekonomi yang penting terlampaui, sehingga kepemilikan lama dianggap "dijual" dan "dibeli kembali" pada nilai wajar.
+</Recall>
+
+## Pengaturan bersama (PSAK 111)
+
+Pengaturan bersama ada jika dua pihak atau lebih memiliki **pengendalian bersama**: keputusan atas aktivitas relevan memerlukan **persetujuan dengan suara bulat** pihak-pihak yang berbagi pengendalian.
+
+```text
+Apakah ada pengendalian bersama (keputusan relevan perlu persetujuan bulat)?
+ ├─ Tidak → bukan pengaturan bersama (cek PSAK 110, 228, atau 109)
+ └─ Ya → Apakah dibentuk melalui kendaraan terpisah (badan hukum sendiri)?
+          ├─ Tidak → OPERASI BERSAMA
+          └─ Ya → Apakah bentuk hukum, perjanjian, atau fakta lain memberi para pihak
+                   hak atas aset dan kewajiban atas liabilitas?
+                   ├─ Ya → OPERASI BERSAMA
+                   └─ Tidak (hanya hak atas aset neto) → VENTURA BERSAMA
+```
+
+**Fakta lain** yang penting: jika output pengaturan hampir seluruhnya dibeli para pihak dan arus kasnya bergantung pada para pihak untuk melunasi liabilitasnya, secara substansi para pihak memiliki hak atas aset dan kewajiban atas liabilitas, sehingga pengaturan itu operasi bersama walaupun berbentuk PT.
+
+### Ventura bersama: PT Kopi Gayo Bersama
+
+Pada 1 Januari 2034 PT KSN dan Koperasi Petani Kopi Gayo masing-masing menyetor **2.000** untuk mendirikan PT Kopi Gayo Bersama (KGB), yang menjalankan kedai dan toko oleh-oleh di bandara Aceh dan Medan, menjual ke pelanggan umum. Keputusan anggaran, harga, dan pengangkatan manajer perlu persetujuan kedua pihak. PT adalah badan hukum terpisah; para pihak hanya berhak atas aset netonya. Ini **ventura bersama**: metode ekuitas.
+
+Laba KGB 2034: 360; tidak ada dividen. PT KSN mencatat bagian laba 50% × 360 = **180**; investasi akhir 2034 = **2.180**. Jawaban "Tebak dulu" nomor 3: **tidak**. PT KSN tidak memiliki kas atau utang KGB; ia memiliki **hak atas aset neto**, yang tercermin dalam satu baris investasi.
+
+### Operasi bersama: unit pengolahan basah Toraja
+
+PT KSN dan CV Toraja Sapan bersepakat membangun dan menjalankan **unit pengolahan basah** (*wet mill*) di Toraja tanpa badan hukum baru. Masing-masing memiliki **50%** mesin dan bangunan, menanggung 50% biaya operasi, dan mengambil 50% kopi yang diolah untuk dijual sendiri. Ini **operasi bersama**.
+
+| Total wet mill 2034 (Rp juta) | Total | Bagian PT KSN 50% |
+|---|---|---|
+| Biaya pembangunan dan mesin | 1.600 | 800 (aset tetap) |
+| Utang bank bersama untuk pembangunan | 600 | 300 (liabilitas) |
+| Biaya operasi tahun 2034 | 400 | 200 (biaya produksi persediaan) |
+| Penyusutan (10 tahun) | 160 | 80 |
+
+PT KSN mencatat **bagian** aset, liabilitas, dan biayanya di pos-pos yang bersangkutan (aset tetap 800, utang bank 300, biaya ke persediaan), dan pendapatan dari menjual kopinya sendiri. Tidak ada akun "investasi".
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Di **pertambangan dan migas** Indonesia, kontrak kerja sama (misalnya KKS migas) dengan beberapa kontraktor yang berbagi kepemilikan partisipasi umumnya dicatat sebagai **operasi bersama**; operator menagih *cash call* dan menyusun laporan biaya bersama.
+- Grup properti dan infrastruktur memakai **ventura bersama** untuk proyek besar dengan mitra; nilai investasi dan bagian labanya sering material.
+- Analis memperhatikan bahwa laba dari asosiasi dan ventura bersama adalah laba **non-kas** sampai dividen dibagikan; di laporan arus kas metode tidak langsung, bagian laba dikurangkan.
+- Laporan keuangan menyajikan bagian laba asosiasi dan ventura bersama sebagai baris tersendiri; menurut PSAK 118 / IFRS 18 baris ini masuk kategori **investasi**, bukan operasi ([[pelaporan-kinerja-psak-118]]).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Mengakui dividen asosiasi sebagai pendapatan.
+- Lupa menyusutkan selisih nilai wajar aset asosiasi dalam bagian laba.
+- Menyajikan atau mengamortisasi goodwill implisit secara terpisah.
+- Mengeliminasi laba belum direalisasi asosiasi secara penuh (seperti entitas anak).
+- Terus mengakui rugi setelah investasi nol tanpa ada kewajiban menanggung.
+- Menganggap semua PT patungan sebagai ventura bersama tanpa memeriksa "fakta lain".
+- Memakai konsolidasi proporsional untuk ventura bersama.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan perlakuannya: (a) 22% saham, investee dikendalikan pemegang saham 78% yang menolak memberi informasi dan menolak kursi komisaris bagi investor; (b) 50% di PT patungan yang seluruh outputnya wajib dibeli kedua pemegang saham dengan harga yang menutup seluruh biaya; (c) 40% di PT patungan yang keputusannya ditetapkan dengan suara mayoritas sederhana, dan tidak ada pihak memegang lebih dari 40%.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Praduga pengaruh signifikan **dibantah**: aset keuangan PSAK 109 (biasanya FVTPL atau FVOCI pilihan). (b) **Operasi bersama** karena "fakta lain": para pihak secara substansi berhak atas output (aset) dan mendanai liabilitasnya. (c) Bukan pengendalian bersama (tidak perlu persetujuan bulat pihak tertentu); dengan 40% kemungkinan **pengaruh signifikan**: asosiasi, metode ekuitas.
+</Toggle>
+
+**Tingkat 2.** Pada 1 Januari 2035 PT KSN membeli 25% PT Kemasan Hijau seharga Rp1.500 juta. Aset neto investee pada nilai buku 4.400; nilai wajar lebih tinggi 400 karena merek dagang dengan sisa umur 8 tahun. Laba 2035: 720; dividen 160. Pada Desember 2035 investee menjual kemasan ke PT KSN Rp200 juta dengan margin 30%; separuhnya masih di gudang PT KSN. Hitung bagian laba dan nilai investasi akhir 2035.
+
+<Toggle title="Pembahasan tingkat 2">
+- Bagian nilai buku: 25% × 4.400 = 1.100; selisih 400: merek 25% × 400 = 100, **goodwill implisit 300**.
+- 25% × 720 = 180; amortisasi merek 100 ÷ 8 = (12,5).
+- Laba hulu belum direalisasi: 30% × 100 = 30; bagian investor 25% × 30 = (7,5).
+- **Bagian laba 160**; dividen diterima 25% × 160 = 40.
+- **Investasi akhir: 1.500 + 160 − 40 = 1.620.**
+</Toggle>
+
+**Tingkat 3.** Pada 2036 GAN mengalami gagal panen nira dan kehilangan kontrak ekspor; harga sahamnya di transaksi terakhir antarpemegang saham menunjukkan nilai wajar 30% saham hanya Rp2.900 juta, biaya pelepasan Rp50 juta. Proyeksi arus kas dividen dan nilai akhir yang didiskonto memberi nilai pakai Rp3.100 juta. Nilai tercatat investasi setelah metode ekuitas 2036 Rp3.700 juta. Hitung rugi penurunan nilai, jelaskan apakah dapat dipulihkan, dan apa dampaknya pada laporan keuangan PT KSN.
+
+<Toggle title="Pembahasan tingkat 3">
+- Jumlah terpulihkan = nilai tertinggi antara nilai wajar dikurangi biaya pelepasan (2.850) dan nilai pakai (**3.100**) = 3.100.
+- **Rugi penurunan nilai: 3.700 − 3.100 = 600**, diakui di laba rugi (umumnya disajikan bersama atau di dekat bagian laba asosiasi) dan mengurangi investasi.
+- Rugi ini **dapat dipulihkan** di periode berikutnya jika jumlah terpulihkan meningkat, karena goodwill implisit tidak diakui terpisah sehingga larangan pemulihan goodwill tidak berlaku.
+- Pengungkapan PSAK 112: ringkasan keuangan GAN, asumsi utama penilaian, dan alasan penurunan nilai. Tidak ada dampak pajak kini (rugi belum direalisasi); dampak pajak tangguhan bergantung pada apakah investasi diharapkan dipulihkan melalui penjualan.
+</Toggle>
+
+## Benang merah
+
+Akuntansi grup PT KSN kini lengkap untuk entitas di Indonesia. Tetapi rencana 2033 mendirikan KSN Global Pte. Ltd. di Singapura dan kontrak ekspor dalam dolar menghadirkan masalah baru: angka dalam mata uang lain. Lanjutkan ke [[transaksi-valuta-asing]].

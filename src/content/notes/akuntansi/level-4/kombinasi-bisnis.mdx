@@ -1,0 +1,209 @@
+---
+title: "Kombinasi Bisnis (PSAK 103)"
+icon: 🤝
+subject: akuntansi
+module: akt-4
+order: 1
+part: a
+summary: "Ketika satu entitas memperoleh pengendalian atas bisnis lain, neraca grup berubah drastis: aset yang tidak pernah ada di buku target (merek, daftar pelanggan) muncul, aset lain dinilai ulang ke nilai wajar, dan selisihnya menjadi goodwill. Catatan ini membahas sejarah pooling of interests vs metode pembelian, definisi bisnis dan uji konsentrasi, empat langkah metode akuisisi, pengakuan dan pengukuran aset teridentifikasi beserta pengecualiannya, pajak tangguhan atas penyesuaian nilai wajar, imbalan yang dialihkan termasuk imbalan kontinjensi, biaya akuisisi, dua cara mengukur kepentingan nonpengendali, goodwill dan pembelian dengan diskon, periode pengukuran, akuisisi bertahap, kombinasi entitas sepengendali (PSAK 338), serta aspek pajak Indonesia. Kasusnya: PT Kopi Senja Nusantara mengakuisisi 80% PT Roastery Bali Lestari."
+tags: [mahir, akuntansi grup, kombinasi bisnis, PSAK 103, IFRS 3, metode akuisisi, alokasi harga beli, PPA, goodwill, pembelian dengan diskon, kepentingan nonpengendali, imbalan kontinjensi, akuisisi bertahap, entitas sepengendali, PSAK 338, due diligence]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1895, label: 'Gelombang merger besar pertama di AS: konsolidasi industri baja, minyak, dan rel' }
+  - { year: 1970, label: 'APB 16 di AS: pooling of interests dan purchase method hidup berdampingan' }
+  - { year: 2001, label: 'SFAS 141 di AS melarang pooling of interests' }
+  - { year: 2004, label: 'IFRS 3 menerapkan metode pembelian untuk semua kombinasi bisnis' }
+  - { year: 2008, label: 'IFRS 3 revisi: metode akuisisi, biaya akuisisi dibebankan, opsi goodwill penuh' }
+  - { year: 2011, label: 'PSAK 22 (revisi 2010) berlaku di Indonesia; kini bernomor PSAK 103' }
+  - { year: 2018, label: 'Amandemen definisi bisnis dan uji konsentrasi (berlaku 2020)' }
+sources:
+  - { title: 'PSAK 103 / IFRS 3: Kombinasi Bisnis', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 338: Kombinasi Bisnis Entitas Sepengendali', author: 'DSAK IAI' }
+  - { title: 'Business Combinations under IFRS 3 (Insights into IFRS)', author: 'KPMG', note: 'Panduan praktik alokasi harga beli.' }
+  - { title: 'Exposure Draft: Business Combinations, Disclosures, Goodwill and Impairment', author: 'IASB', year: 2024 }
+cards:
+  - q: Apa empat langkah metode akuisisi?
+    a: '(1) **Identifikasi pihak pengakuisisi**; (2) tentukan **tanggal akuisisi** (saat pengendalian diperoleh); (3) akui dan ukur **aset teridentifikasi, liabilitas**, dan **kepentingan nonpengendali** (KNP); (4) akui **goodwill** atau keuntungan **pembelian dengan diskon**.'
+  - q: Bagaimana rumus goodwill?
+    a: '**Imbalan yang dialihkan** + **KNP** + nilai wajar kepentingan yang sebelumnya dimiliki − **aset neto teridentifikasi** pada nilai wajar (setelah pajak tangguhan).'
+  - q: Apa dua cara mengukur KNP?
+    a: '**Proporsional** terhadap aset neto teridentifikasi (goodwill hanya bagian induk), atau **nilai wajar** (goodwill penuh, termasuk bagian KNP). Pilihan dibuat per transaksi.'
+  - q: Bagaimana perlakuan biaya due diligence dan konsultan hukum akuisisi?
+    a: '**Dibebankan** saat terjadi, bukan bagian imbalan atau goodwill. Biaya penerbitan saham atau utang untuk membiayai akuisisi diperlakukan menurut standar instrumen keuangan (mengurangi ekuitas atau masuk suku bunga efektif).'
+  - q: Bagaimana imbalan kontinjensi diukur setelah tanggal akuisisi?
+    a: 'Jika diklasifikasikan sebagai **liabilitas**, diukur ulang ke nilai wajar dengan perubahan ke **laba rugi**; jika **ekuitas**, tidak diukur ulang. Perubahan karena informasi baru tentang kondisi pada tanggal akuisisi dalam periode pengukuran menyesuaikan goodwill.'
+  - q: Bagaimana kombinasi bisnis entitas sepengendali dicatat di Indonesia?
+    a: 'Menurut **PSAK 338**: memakai **nilai tercatat** (seperti penyatuan kepemilikan), tanpa goodwill; selisih imbalan dengan nilai tercatat dicatat di **tambahan modal disetor**, karena tidak ada perubahan substansi ekonomi bagi pengendali akhir.'
+feynman: Jelaskan kepada pemilik PT KSN kenapa membayar Rp9,6 miliar untuk perusahaan dengan nilai buku Rp5,5 miliar tidak berarti seluruh selisih Rp4,1 miliar adalah goodwill.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menentukan apakah transaksi merupakan **kombinasi bisnis** dan siapa **pengakuisisi**.
+- Melakukan **alokasi harga beli** (PPA): aset dan liabilitas teridentifikasi pada nilai wajar, termasuk takberwujud dan pajak tangguhan.
+- Menghitung **goodwill** dengan dua cara mengukur **KNP**, dan mengenali pembelian dengan diskon.
+- Mencatat **imbalan kontinjensi**, **biaya akuisisi**, dan **akuisisi bertahap**.
+- Membedakan kombinasi bisnis biasa dengan **entitas sepengendali**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN membayar biaya due diligence dan konsultan hukum Rp250 juta untuk akuisisi. Apakah biaya itu menambah goodwill?
+2. Merek "Bali Lestari" tidak tercatat di neraca target karena dibangun sendiri. Apakah merek itu boleh muncul di neraca grup setelah akuisisi?
+3. PT KSN membayar Rp9,6 miliar untuk 80% perusahaan dengan nilai buku Rp5,5 miliar. Berapa goodwill-nya?
+</Callout>
+
+## 📜 Asal-usul: dari pooling ke metode akuisisi
+
+Gelombang merger pertama di Amerika (1895–1904) melahirkan raksasa seperti U.S. Steel dan Standard Oil, sekaligus pertanyaan akuntansi: bagaimana neraca gabungan disajikan? Selama puluhan tahun ada dua cara. **Pooling of interests** (penyatuan kepemilikan) menjumlahkan nilai buku kedua perusahaan seolah-olah mereka selalu satu, tanpa goodwill. **Purchase method** mencatat perusahaan yang dibeli pada harga yang dibayar, dengan goodwill atas selisihnya.
+
+Pooling menjadi favorit manajemen karena tidak menimbulkan goodwill yang harus diamortisasi dan aset tetap tercatat murah sehingga penyusutan kecil dan laba tampak tinggi. Pada 1960-an, konglomerat memakai pooling (dan trik terkait seperti menjual aset target yang tercatat murah untuk "menciptakan" laba) secara agresif; APB 16 (1970) membatasinya dengan 12 syarat yang justru mendorong rekayasa transaksi. Amerika akhirnya **melarang pooling** pada 2001, dan IASB mengikuti dengan **IFRS 3** (2004). Revisi 2008 mempertajamnya menjadi **metode akuisisi**: biaya akuisisi dibebankan, imbalan kontinjensi diukur pada nilai wajar, dan muncul opsi **goodwill penuh**. Indonesia mengadopsinya melalui PSAK 22 (revisi 2010), kini **PSAK 103**. Pooling masih bertahan di satu tempat: **kombinasi entitas sepengendali** (PSAK 338), yang memang tidak mengubah pengendali akhir.
+
+Saat ini IASB sedang memperbaiki **pengungkapan** akuisisi (Exposure Draft 2024): investor mengeluh tidak tahu apakah akuisisi yang mahal benar-benar menghasilkan sinergi yang dijanjikan.
+
+## Apakah ini kombinasi bisnis?
+
+Kombinasi bisnis terjadi jika pengakuisisi memperoleh **pengendalian** atas **bisnis**. Bisnis adalah kumpulan kegiatan dan aset yang terintegrasi yang setidaknya memiliki **input** dan **proses substantif** yang bersama-sama berkontribusi signifikan pada kemampuan menghasilkan **output**.
+
+| Transaksi | Bisnis? | Akibat |
+|---|---|---|
+| Membeli roastery lengkap dengan mesin, pegawai terampil, resep, dan pelanggan | **Ya** | Metode akuisisi, goodwill mungkin timbul |
+| Membeli satu gedung kosong beserta tanahnya | **Tidak** (uji konsentrasi: hampir seluruh nilai pada satu aset) | **Akuisisi aset**: biaya dialokasikan ke aset menurut nilai wajar relatif; tanpa goodwill, tanpa pajak tangguhan pada pengakuan awal |
+| Membeli merek kopi saja dari perusahaan yang bangkrut | Biasanya tidak | Akuisisi aset takberwujud ([[aset-takberwujud-dan-goodwill]]) |
+
+**Uji konsentrasi** (opsional): jika hampir seluruh nilai wajar aset bruto yang diperoleh terkonsentrasi pada satu aset atau kelompok aset serupa, transaksi itu bukan bisnis.
+
+## Kasus: akuisisi PT Roastery Bali Lestari
+
+Pada **1 Januari 2034**, PT KSN membeli **80%** saham **PT Roastery Bali Lestari (RBL)**, roastery dan pemasok kopi untuk hotel dan vila di Bali, dari keluarga pendirinya. Sisanya 20% tetap dimiliki keluarga. PT KSN memperoleh mayoritas kursi direksi: **pengendalian** ([[konsolidasi-laporan-keuangan]]).
+
+**Imbalan yang dialihkan** (Rp juta):
+
+| Unsur | Nilai wajar |
+|---|---|
+| Kas dibayar pada tanggal akuisisi | 9.000 |
+| *Earn-out*: tambahan Rp1.000 juta jika EBITDA RBL 2035 minimal Rp2.500 juta; nilai wajar berdasarkan probabilitas dan diskonto | 600 |
+| **Jumlah imbalan** | **9.600** |
+
+Biaya **due diligence**, penilai, dan konsultan hukum **Rp250 juta** **dibebankan**. Jawaban "Tebak dulu" nomor 1: **tidak** menambah goodwill. IFRS 3 revisi 2008 menetapkan bahwa biaya ini adalah jasa yang dikonsumsi pengakuisisi, bukan bagian dari nilai wajar yang dipertukarkan dengan penjual.
+
+<Jurnal date="1 Jan 2034" title="Di buku PT KSN (entitas induk tersendiri, Rp juta)" rows={[['Investasi pada entitas anak: RBL', 9600, 0], ['Kas', 0, 9000], ['Liabilitas imbalan kontinjensi', 0, 600], ['Beban akuisisi', 250, 0], ['Kas', 0, 250]]} note="Di laporan keuangan tersendiri, investasi pada entitas anak dicatat pada biaya (atau metode ekuitas, atau nilai wajar) sesuai PSAK 227. Laporan konsolidasian menggantinya dengan aset dan liabilitas RBL." />
+
+## Langkah 3: alokasi harga beli
+
+Tim keuangan PT KSN, dibantu **penilai independen**, mengidentifikasi aset dan liabilitas RBL pada nilai wajar tanggal akuisisi.
+
+| Pos (Rp juta) | Nilai tercatat RBL | Nilai wajar | Penyesuaian | Dasar |
+|---|---|---|---|---|
+| Kas dan piutang | 1.200 | 1.200 | 0 | |
+| Persediaan biji sangrai dan hijau | 900 | 1.000 | **+100** | Harga jual dikurangi biaya menjual dan margin wajar penjual |
+| Tanah di Gianyar | 1.500 | 2.300 | **+800** | Penilai, pendekatan pasar |
+| Bangunan dan mesin (sisa umur 20 tahun) | 2.400 | 2.800 | **+400** | Pendekatan biaya pengganti terdepresiasi |
+| **Merek "Bali Lestari"** (umur 10 tahun) | 0 | 1.000 | **+1.000** | Metode *relief from royalty* |
+| **Hubungan pelanggan hotel** (umur 5 tahun) | 0 | 600 | **+600** | Metode *multi-period excess earnings* |
+| Utang usaha dan pinjaman | (500) | (500) | 0 | |
+| **Liabilitas kontinjensi**: gugatan mantan pegawai, kewajiban kini dapat diukur andal | 0 | (200) | **−200** | Nilai wajar berdasarkan probabilitas |
+| **Aset neto sebelum pajak tangguhan** | **5.500** | **8.200** | **2.700** | |
+| Liabilitas pajak tangguhan: 22% × 2.700 | | (594) | **−594** | Basis pajak tidak berubah karena akuisisi saham |
+| **Aset neto teridentifikasi** | | **7.606** | | |
+
+Jawaban "Tebak dulu" nomor 2: **ya**. Merek dan hubungan pelanggan yang dibangun sendiri oleh RBL tidak boleh diakui di **buku RBL** ([[aset-takberwujud-dan-goodwill]]), tetapi dari sudut pandang **grup**, PT KSN **membelinya**. Aset takberwujud diakui terpisah dari goodwill jika **dapat dipisahkan** (bisa dijual atau dilisensikan) atau timbul dari **hak kontraktual atau hukum**. Tenaga kerja terampil (*assembled workforce*) tidak memenuhi kriteria itu, sehingga nilainya masuk goodwill.
+
+**Pengecualian prinsip nilai wajar** yang penting: **pajak tangguhan** diukur dengan PSAK 212 (bukan nilai wajar), **imbalan kerja** dengan PSAK 219, **liabilitas kontinjensi** diakui jika merupakan kewajiban kini walaupun arus keluarnya tidak kemungkinan besar (berbeda dengan PSAK 237), dan **sewa** di mana target sebagai penyewa diukur dengan PSAK 116.
+
+**Pajak tangguhan.** Akuisisi **saham** tidak mengubah basis pajak aset RBL (pajak tetap memakai nilai buku fiskal RBL), sehingga setiap penyesuaian nilai wajar menimbulkan **beda temporer** dan **liabilitas pajak tangguhan** ([[pajak-penghasilan-dan-pajak-tangguhan]]). Goodwill sendiri tidak menimbulkan pajak tangguhan pada pengakuan awal. Jika PT KSN membeli **aset** RBL (bukan saham), basis pajak mengikuti harga beli, tetapi penjual menanggung pajak atas keuntungannya dan ada PPN serta BPHTB ([[pbb-bphtb-bea-meterai-dan-pajak-daerah]]).
+
+## Langkah 4: KNP dan goodwill
+
+| Rp juta | KNP proporsional | KNP nilai wajar |
+|---|---|---|
+| Imbalan yang dialihkan | 9.600 | 9.600 |
+| KNP: 20% × 7.606 / nilai wajar 20% saham (penilai, dengan diskon kurangnya pengendalian) | 1.521,2 | 2.300 |
+| Dikurangi aset neto teridentifikasi | (7.606) | (7.606) |
+| **Goodwill** | **3.515,2** | **4.294** |
+
+PT KSN memilih **KNP proporsional**. Jawaban "Tebak dulu" nomor 3 dan pertanyaan Feynman: selisih antara harga dan nilai buku bagian 80% (9.600 − 80% × 5.500 = 5.200) tidak seluruhnya goodwill. Sebagian dibayar untuk **nilai wajar** tanah, bangunan, dan persediaan yang lebih tinggi dari nilai bukunya, dan untuk **aset takberwujud** yang tidak tercatat (merek, pelanggan), dikurangi liabilitas kontinjensi dan pajak tangguhan. Hanya sisa yang tidak dapat diidentifikasi, yaitu sinergi, tenaga kerja, dan potensi pertumbuhan, yang menjadi goodwill: **Rp3.515,2 juta**.
+
+Rekonsiliasi kedua cara melihat:
+
+| Selisih imbalan dengan 80% nilai buku | 5.200,0 |
+|---|---|
+| Bagian 80% atas penyesuaian nilai wajar neto: 80% × (2.700 − 594) | (1.684,8) |
+| **Goodwill** | **3.515,2** |
+
+**Eliminasi pada tanggal akuisisi** (di kertas kerja konsolidasi, bukan di buku mana pun):
+
+<Jurnal date="1 Jan 2034" title="Eliminasi investasi dan alokasi harga beli (Rp juta)" rows={[['Modal saham RBL', 3000, 0], ['Saldo laba RBL', 2500, 0], ['Persediaan', 100, 0], ['Tanah', 800, 0], ['Bangunan dan mesin', 400, 0], ['Merek', 1000, 0], ['Hubungan pelanggan', 600, 0], ['Goodwill', 3515.2, 0], ['Liabilitas kontinjensi', 0, 200], ['Liabilitas pajak tangguhan', 0, 594], ['Investasi pada entitas anak: RBL', 0, 9600], ['Kepentingan nonpengendali', 0, 1521.2]]} note="Ekuitas RBL pada tanggal akuisisi (praakuisisi) dieliminasi seluruhnya; laba RBL setelah tanggal ini baru masuk laba grup. Kelanjutannya di catatan konsolidasi." />
+
+**Goodwill tidak diamortisasi** menurut PSAK 103/238; ia dialokasikan ke unit penghasil kas (UPK "Bali") dan **diuji penurunan nilai setiap tahun** ([[penurunan-nilai-aset]]). Entitas yang memakai SAK Entitas Privat mengamortisasi goodwill.
+
+## Setelah tanggal akuisisi
+
+**Periode pengukuran.** Jika penilaian belum selesai saat laporan keuangan disusun, angka sementara dipakai, lalu disesuaikan **retrospektif** terhadap goodwill dalam **12 bulan** sejak akuisisi, asalkan informasi baru itu tentang **kondisi pada tanggal akuisisi**. Misalnya pada Juni 2034 penilai merevisi nilai tanah menjadi Rp2.250 juta: goodwill naik 80% × (50 − 22% × 50) = 31,2 (dengan KNP proporsional).
+
+**Imbalan kontinjensi.** EBITDA RBL 2035 ternyata **Rp2.700 juta**: *earn-out* Rp1.000 juta dibayar pada 2036. Liabilitas yang semula Rp600 juta diukur ulang setiap akhir periode: kenaikan nilai wajar karena **kinerja setelah akuisisi** diakui di **laba rugi** (bukan goodwill).
+
+<Jurnal date="31 Des 2035" title="Pengukuran ulang earn-out (Rp juta, ilustrasi)" rows={[['Kerugian perubahan nilai wajar imbalan kontinjensi', 330, 0], ['Liabilitas imbalan kontinjensi', 0, 330]]} note="Nilai wajar 31 Desember 2034 Rp620 juta (penambahan diskonto); 31 Desember 2035 Rp950 juta (target tercapai, dibayar awal 2036, didiskontokan). Kenaikan 330 di laba rugi 2035." />
+
+Ironinya: akuisisi yang **berhasil** memicu **kerugian** akuntansi, karena kewajiban membayar *earn-out* naik.
+
+## Akuisisi bertahap dan pembelian dengan diskon
+
+**Akuisisi bertahap.** Seandainya PT KSN sudah memiliki **25%** RBL sejak 2032 (metode ekuitas, nilai tercatat Rp1.600 juta), lalu membeli **55%** lagi pada 2034 sehingga menjadi 80%: kepemilikan 25% lama **diukur ulang ke nilai wajar** pada tanggal akuisisi (misalnya Rp2.900 juta), selisih **Rp1.300 juta** diakui sebagai **keuntungan di laba rugi**, dan nilai wajar itu ikut dalam rumus goodwill. Logikanya: memperoleh pengendalian adalah peristiwa ekonomi besar yang "menukar" investasi asosiasi dengan entitas anak.
+
+**Pembelian dengan diskon** (*bargain purchase*). Jika aset neto teridentifikasi melebihi imbalan + KNP, pengakuisisi pertama **menelaah ulang** apakah semua aset dan liabilitas sudah teridentifikasi dan diukur dengan benar, lalu mengakui selisihnya sebagai **keuntungan di laba rugi**. Ini jarang dan biasanya terjadi pada penjualan terpaksa (penjual bangkrut atau diwajibkan regulator).
+
+## Kombinasi entitas sepengendali
+
+Misalkan pemegang saham pengendali PT KSN juga memiliki 100% sebuah kedai kopi di Malang, lalu kedai itu dijual ke PT KSN seharga Rp1.500 juta, padahal nilai tercatat aset netonya Rp900 juta. Karena **pengendali akhir tidak berubah**, tidak ada transaksi ekonomi dengan pihak luar; **PSAK 338** mensyaratkan **metode penyatuan kepemilikan**: aset dan liabilitas dicatat pada **nilai tercatat**, tanpa goodwill, dan selisih **Rp600 juta** dicatat di **tambahan modal disetor** (mengurangi ekuitas). Laporan keuangan disajikan seolah-olah penggabungan sudah terjadi sejak awal periode penyajian. Aturan ini khas Indonesia (IFRS belum memiliki standar khusus untuk ini; IASB masih memproyeksikannya).
+
+## Aspek pajak di Indonesia
+
+- Pembelian **saham**: penjual (orang pribadi) membayar PPh atas keuntungan penjualan saham tidak di bursa dengan tarif umum; pembeli tidak mendapat kenaikan basis pajak aset (timbul pajak tangguhan seperti di atas). Perhatikan juga kewajiban melapor ke KPPU jika nilai aset atau penjualan melewati ambang (pemberitahuan merger dan akuisisi).
+- Pembelian **aset**: harga dialokasikan ke aset untuk penyusutan fiskal; penjual menanggung PPh atas keuntungan, PPN atas aset kena pajak, dan BPHTB atas tanah.
+- **Penggabungan usaha** (merger) dapat memakai **nilai buku** untuk tujuan pajak jika memenuhi syarat dan memperoleh persetujuan DJP; kerugian fiskal entitas yang digabung umumnya tidak dapat dibawa ([[pph-badan-dan-rekonsiliasi-fiskal]]).
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Tim **transaction services** atau **M&A advisory** di KAP besar melakukan **due diligence** keuangan dan pajak; tim **valuasi** melakukan PPA dan menilai aset takberwujud.
+- Akuntan perusahaan menyusun kertas kerja konsolidasi akuisisi, mengikuti periode pengukuran, dan menguji penurunan nilai goodwill setiap tahun.
+- Goodwill adalah salah satu **hal audit utama** paling sering di laporan auditor emiten, karena bergantung pada proyeksi manajemen.
+- Akuisisi di Indonesia sering melibatkan entitas sepengendali dalam grup konglomerasi, sehingga PSAK 338 sering dipakai dalam restrukturisasi menjelang IPO.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Memasukkan biaya due diligence dan konsultan ke goodwill.
+- Langsung menganggap selisih harga dengan nilai buku sebagai goodwill tanpa PPA.
+- Lupa liabilitas pajak tangguhan atas penyesuaian nilai wajar pada akuisisi saham.
+- Mengakui tenaga kerja terampil sebagai aset takberwujud terpisah.
+- Mengukur ulang imbalan kontinjensi ke goodwill di luar periode pengukuran, atau karena kinerja setelah akuisisi.
+- Memakai metode akuisisi untuk transaksi entitas sepengendali, atau sebaliknya.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Kombinasi bisnis atau akuisisi aset? (a) Membeli 100% saham perusahaan yang hanya memiliki satu gudang tanpa pegawai dan kontrak; (b) membeli lini usaha kopi kemasan dari perusahaan F&B, termasuk mesin, pegawai produksi, resep, dan kontrak distribusi; (c) membeli 60% saham kafe berjaringan 12 gerai.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Akuisisi aset** (uji konsentrasi: nilai terkonsentrasi pada satu gudang; tidak ada proses substantif). (b) **Kombinasi bisnis** (input, proses, output; walaupun bukan badan hukum). (c) **Kombinasi bisnis** jika 60% memberi pengendalian.
+</Toggle>
+
+**Tingkat 2.** Sebuah perusahaan membeli 70% saham target dengan kas Rp14.000 juta. Nilai tercatat aset neto target Rp10.000 juta; penyesuaian nilai wajar: aset tetap +Rp2.000 juta, daftar pelanggan +Rp1.000 juta; tarif pajak 22%. Nilai wajar 30% KNP Rp5.500 juta. Hitung aset neto teridentifikasi dan goodwill dengan kedua cara mengukur KNP.
+
+<Toggle title="Pembahasan tingkat 2">
+- Penyesuaian 3.000; pajak tangguhan 22% × 3.000 = 660.
+- Aset neto teridentifikasi = 10.000 + 3.000 − 660 = **12.340**.
+- KNP proporsional = 30% × 12.340 = 3.702 → goodwill = 14.000 + 3.702 − 12.340 = **5.362**.
+- KNP nilai wajar = 5.500 → goodwill = 14.000 + 5.500 − 12.340 = **7.160**.
+- Selisih 1.798 adalah goodwill yang diatribusikan ke KNP.
+</Toggle>
+
+**Tingkat 3.** Lanjutan kasus RBL: penilai menemukan bahwa daftar pelanggan hotel bergantung pada satu kontrak jaringan hotel yang akan berakhir 2035 tanpa kepastian perpanjangan, sehingga nilai wajarnya diturunkan dari 600 menjadi 350 pada Mei 2034 (masih periode pengukuran). Pada Desember 2034, jaringan hotel itu benar-benar memutus kontrak karena merger hotel. (a) Sesuaikan goodwill untuk revisi Mei. (b) Bagaimana perlakuan pemutusan kontrak Desember? (c) Apa dampaknya terhadap uji penurunan nilai goodwill akhir 2034?
+
+<Toggle title="Pembahasan tingkat 3">
+(a) Revisi Mei adalah informasi baru tentang **kondisi pada tanggal akuisisi** (risiko kontrak sudah ada) dalam 12 bulan → **retrospektif**: hubungan pelanggan −250, pajak tangguhan −55 (22% × 250), aset neto −195; KNP proporsional −39 (20%); goodwill **+156** (80% × 195). Amortisasi hubungan pelanggan disesuaikan sejak tanggal akuisisi.
+(b) Pemutusan Desember adalah **peristiwa setelah akuisisi** → bukan penyesuaian goodwill. Sisa nilai tercatat hubungan pelanggan terkait kontrak itu diuji penurunan nilai dan kemungkinan dihapus ke laba rugi 2034.
+(c) Hilangnya pelanggan besar adalah **indikator** penurunan nilai UPK Bali. Proyeksi arus kas harus diperbarui tanpa kontrak itu; jika jumlah terpulihkan UPK lebih kecil dari nilai tercatat (termasuk goodwill), rugi penurunan nilai dialokasikan pertama ke goodwill. Penurunan nilai goodwill **tidak dapat dibalik**.
+</Toggle>
+
+## Benang merah
+
+Alokasi harga beli hanya terjadi sekali, pada tanggal akuisisi. Setelah itu, setiap akhir periode PT KSN harus menyusun **laporan keuangan konsolidasian**: menggabungkan laporan dua entitas, menyusutkan penyesuaian nilai wajar, mengalokasikan laba ke KNP, dan menghapus transaksi di antara keduanya. Lanjutkan ke [[konsolidasi-laporan-keuangan]].

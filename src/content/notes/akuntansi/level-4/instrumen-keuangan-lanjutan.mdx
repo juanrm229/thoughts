@@ -1,0 +1,213 @@
+---
+title: "Instrumen Keuangan Lanjutan: Liabilitas vs Ekuitas, Penghentian Pengakuan & Nilai Wajar"
+icon: 🧮
+subject: akuntansi
+module: akt-4
+order: 7
+part: b
+summary: "Instrumen keuangan modern sering dirancang di perbatasan antara utang dan modal, antara dijual dan dijaminkan. Catatan ini membahas klasifikasi liabilitas versus ekuitas menurut PSAK 232 (kewajiban kontraktual, uji tetap-untuk-tetap, saham preferen yang dapat ditebus, obligasi perpetual, instrumen yang dapat dijual kembali), penghentian pengakuan aset keuangan menurut PSAK 109 (risiko dan manfaat, pengendalian, keterlibatan berkelanjutan) dengan kasus anjak piutang dengan dan tanpa regres, pembiayaan pemasok, modifikasi dan penghentian liabilitas keuangan (uji 10%), penyelesaian utang dengan saham (ISAK 119), kontrak jaminan keuangan, serta pengukuran nilai wajar dan hierarkinya menurut PSAK 113."
+tags: [mahir, instrumen keuangan, PSAK 232, IAS 32, PSAK 109, IFRS 9, PSAK 113, IFRS 13, liabilitas atau ekuitas, saham preferen, obligasi perpetual, penghentian pengakuan, anjak piutang, regres, pembiayaan pemasok, modifikasi pinjaman, uji 10 persen, ISAK 119, jaminan keuangan, nilai wajar, hierarki nilai wajar]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1995, label: 'IAS 32 menetapkan klasifikasi liabilitas dan ekuitas berdasarkan substansi kontraktual' }
+  - { year: 2001, label: 'Enron dan transaksi "penjualan" aset yang sebenarnya pinjaman' }
+  - { year: 2008, label: 'Repo 105 Lehman Brothers: pinjaman dicatat sebagai penjualan menjelang tanggal neraca' }
+  - { year: 2009, label: 'IFRIC 19 tentang penyelesaian liabilitas keuangan dengan instrumen ekuitas' }
+  - { year: 2011, label: 'IFRS 13 menyatukan definisi dan hierarki nilai wajar' }
+  - { year: 2023, label: 'IASB mewajibkan pengungkapan pengaturan pembiayaan pemasok (berlaku 2024)' }
+sources:
+  - { title: 'PSAK 232 / IAS 32: Instrumen Keuangan: Penyajian', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 109 / IFRS 9: Instrumen Keuangan', author: 'DSAK IAI / IASB', note: 'Penghentian pengakuan dan modifikasi.' }
+  - { title: 'PSAK 113 / IFRS 13: Pengukuran Nilai Wajar', author: 'DSAK IAI / IASB' }
+  - { title: 'ISAK 119 / IFRIC 19: Pengakhiran Liabilitas Keuangan dengan Instrumen Ekuitas', author: 'DSAK IAI / IASB' }
+  - { title: 'Report of Anton R. Valukas, Examiner, Lehman Brothers Holdings Inc.', author: 'Anton R. Valukas', year: 2010 }
+cards:
+  - q: Apa inti pembeda liabilitas dan ekuitas menurut PSAK 232?
+    a: 'Liabilitas ada jika penerbit memiliki **kewajiban kontraktual** yang **tidak dapat dihindari** untuk menyerahkan kas atau aset keuangan lain (atau menukar dengan syarat yang merugikan). Ekuitas adalah **kepentingan residual** tanpa kewajiban semacam itu.'
+  - q: Apa uji tetap-untuk-tetap (fixed-for-fixed)?
+    a: 'Kontrak yang diselesaikan dengan saham sendiri adalah **ekuitas** hanya jika menukar **jumlah kas tetap** dengan **jumlah saham tetap**. Jika jumlah saham bervariasi agar bernilai sejumlah uang tertentu, kontrak itu **liabilitas**.'
+  - q: Kapan aset keuangan yang dialihkan dihentikan pengakuannya?
+    a: 'Jika hak atas arus kas berakhir, atau dialihkan dan entitas **mengalihkan secara substansial seluruh risiko dan manfaat**. Jika tidak mengalihkan maupun menahan secara substansial, lihat **pengendalian**: jika pengendalian hilang, hentikan; jika tidak, akui sebesar **keterlibatan berkelanjutan**.'
+  - q: Apa uji 10% dalam modifikasi pinjaman?
+    a: 'Jika nilai kini arus kas baru (termasuk biaya), didiskonto dengan **suku bunga efektif awal**, berbeda **minimal 10%** dari nilai kini arus kas sisa pinjaman lama, perubahan itu **penghentian** (pinjaman lama dihapus, yang baru diakui pada nilai wajar). Jika kurang, **modifikasi**: selisihnya laba atau rugi modifikasi.'
+  - q: Apa tiga level hierarki nilai wajar?
+    a: '**Level 1**: harga kuotasian di pasar aktif untuk aset identik. **Level 2**: input yang dapat diobservasi selain Level 1 (harga aset serupa, kurva suku bunga). **Level 3**: input yang tidak dapat diobservasi (proyeksi internal).'
+feynman: Jelaskan kenapa saham preferen yang wajib ditebus perusahaan pada 2040 sebenarnya utang, walaupun namanya "saham" dan tercatat di akta sebagai modal.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengklasifikasikan instrumen sebagai **liabilitas, ekuitas, atau majemuk**.
+- Menerapkan pohon keputusan **penghentian pengakuan** aset keuangan.
+- Membedakan **modifikasi** dari **penghentian** liabilitas keuangan.
+- Mencatat penyelesaian utang dengan saham dan jaminan keuangan.
+- Menempatkan pengukuran ke **hierarki nilai wajar**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN menerbitkan saham preferen yang **wajib** ditebus pada 2040 dengan dividen tetap 8% per tahun. Ekuitas atau liabilitas?
+2. PT KSN menjual piutang ke bank, tetapi jika pelanggan gagal bayar PT KSN wajib menggantinya. Apakah piutang hilang dari neraca?
+3. Bank setuju menurunkan bunga pinjaman PT KSN dari 9% ke 6%. Apakah ada laba?
+</Callout>
+
+## 📜 Asal-usul: ketika label menyesatkan
+
+Akuntansi selalu menghadapi godaan **label**: menyebut utang sebagai modal agar rasio utang tampak sehat, atau menyebut pinjaman sebagai penjualan agar aset dan liabilitas hilang dari neraca. **Enron** (2001) "menjual" aset ke entitas yang dikendalikannya dengan jaminan harga kembali. **Lehman Brothers** menjelang kebangkrutan 2008 memakai transaksi yang disebut **Repo 105**: menjelang akhir kuartal, Lehman menyerahkan surat berharga senilai sekitar USD 50 miliar kepada bank lain dengan janji membelinya kembali beberapa hari kemudian, tetapi mencatatnya sebagai **penjualan** sehingga utang dan aset di neraca turun tepat pada tanggal laporan. Laporan pemeriksa kebangkrutan (2010) menyebut transaksi ini tidak punya tujuan bisnis selain memperbaiki tampilan leverage.
+
+Standar instrumen keuangan menjawabnya dengan prinsip **substansi kontraktual**: yang menentukan bukan nama instrumen, tetapi hak dan kewajiban yang benar-benar timbul dari kontrak. IAS 32 (1995) menerapkannya untuk liabilitas dan ekuitas; IAS 39 lalu IFRS 9 untuk penghentian pengakuan; dan IFRS 13 (2011) menyatukan cara mengukur nilai wajar yang sebelumnya tersebar di banyak standar.
+
+## Liabilitas atau ekuitas (PSAK 232)
+
+Pertanyaan kunci: **apakah penerbit dapat menghindari** penyerahan kas atau aset keuangan lain?
+
+| Instrumen | Ada kewajiban yang tidak dapat dihindari? | Klasifikasi |
+|---|---|---|
+| Saham biasa | Tidak; dividen atas kebijakan RUPS | **Ekuitas** |
+| Saham preferen, dividen diskresioner, tidak dapat ditebus | Tidak | **Ekuitas** |
+| Saham preferen **wajib ditebus** pada tanggal tertentu | Ya, pokok | **Liabilitas** |
+| Saham preferen yang dapat ditebus **atas permintaan pemegang** | Ya, pemegang yang memutuskan | **Liabilitas** |
+| Saham preferen tidak dapat ditebus, dividen kumulatif **wajib** | Ya, dividen | **Liabilitas** (atau majemuk bila pokok tidak wajib dibayar tetapi dividen wajib) |
+| Obligasi **perpetual**, tanpa jatuh tempo, bunga dapat ditunda tanpa batas sesuai kebijakan penerbit | Tidak | Umumnya **ekuitas** |
+| Obligasi konversi dengan rasio tetap | Ya, untuk pokok dan kupon; opsi konversi tetap-untuk-tetap | **Majemuk** ([[efek-dilutif-dan-laba-per-saham]]) |
+| Kontrak menyerahkan saham sendiri senilai Rp1 miliar (jumlah saham bervariasi) | Saham dipakai seperti "mata uang" | **Liabilitas** |
+| Waran membeli 1 juta saham dengan harga Rp500 per saham | Tetap-untuk-tetap | **Ekuitas** |
+
+Jawaban "Tebak dulu" nomor 1 dan pertanyaan Feynman: **liabilitas**. Pemegangnya pasti menerima kembali uangnya pada 2040 dan dividen 8% setiap tahun; PT KSN tidak dapat menolak. Dari sudut pandang ekonomi, itu sama persis dengan pinjaman berbunga 8% yang jatuh tempo 2040. Nama "saham" dan pencatatan di akta tidak mengubah kewajiban itu. Akibatnya instrumen diukur pada **biaya diamortisasi**, dan "dividen"-nya disajikan sebagai **beban bunga** di laba rugi, bukan distribusi saldo laba.
+
+**Contoh.** Pada 1 Juli 2035 PT KSN menerbitkan saham preferen wajib tebus Rp5.000 juta, dividen kumulatif 8% dibayar setiap tahun, ditebus 30 Juni 2040, tanpa biaya transaksi.
+
+<Jurnal date="1 Jul 2035" title="Penerbitan saham preferen wajib tebus (Rp juta)" rows={[['Kas', 5000, 0], ['Liabilitas saham preferen', 0, 5000]]} />
+
+<Jurnal date="31 Des 2035" title="Akrual dividen sebagai bunga (Rp juta)" rows={[['Beban bunga', 200, 0], ['Utang bunga (dividen saham preferen)', 0, 200]]} note="8% × 5.000 × 6/12. Secara pajak, perlakuan imbalan atas instrumen semacam ini perlu dicermati (dividen atau bunga), termasuk aturan rasio utang terhadap modal." />
+
+Bank dan kreditor sering menghitung rasio dengan definisi kontrak sendiri; klasifikasi akuntansi sebagai liabilitas dapat memicu pelanggaran **covenant** rasio utang, sehingga perancangan instrumen di tahap negosiasi penting.
+
+**Obligasi perpetual.** Beberapa perusahaan dan bank di Indonesia menerbitkan obligasi atau pinjaman perpetual yang bunganya dapat ditunda tanpa batas atas pilihan penerbit dan tidak pernah wajib dilunasi kecuali saat likuidasi. Menurut PSAK 232 instrumen semacam ini umumnya **ekuitas**, walaupun disebut obligasi. Namun klausul seperti kenaikan bunga tajam (*step-up*) yang secara ekonomi "memaksa" pelunasan, atau kewajiban membayar bila dividen saham biasa dibagikan, harus dicermati.
+
+## Penghentian pengakuan aset keuangan
+
+```text
+Apakah hak kontraktual atas arus kas berakhir?
+ ├─ Ya → HENTIKAN pengakuan
+ └─ Tidak → Apakah hak atas arus kas dialihkan (atau ada pengaturan pass-through)?
+             ├─ Tidak → TETAP diakui
+             └─ Ya → Apakah secara substansial SELURUH risiko dan manfaat dialihkan?
+                      ├─ Ya → HENTIKAN pengakuan
+                      └─ Tidak → Apakah secara substansial seluruhnya DITAHAN?
+                               ├─ Ya → TETAP diakui (penerimaan kas = pinjaman)
+                               └─ Tidak → Apakah PENGENDALIAN atas aset masih ada?
+                                        ├─ Tidak → HENTIKAN pengakuan
+                                        └─ Ya → Akui sebesar KETERLIBATAN BERKELANJUTAN
+```
+
+### Kasus: anjak piutang PT KSN
+
+Desember 2034, PT KSN menjual piutang B2B hotel dan kafe senilai **Rp3.000 juta** ke bank seharga **Rp2.850 juta**. Perkiraan kerugian kredit portofolio ini sekitar **2%**.
+
+| Skenario | Analisis | Perlakuan |
+|---|---|---|
+| **A. Tanpa regres**: bank menanggung seluruh risiko gagal bayar dan keterlambatan | Risiko dan manfaat utama (risiko kredit dan keterlambatan) dialihkan | **Hentikan** pengakuan; rugi pelepasan 150 |
+| **B. Regres penuh**: PT KSN wajib mengganti setiap piutang yang tidak tertagih | Risiko kredit **ditahan** seluruhnya | **Tetap** mengakui piutang 3.000; kas 2.850 dicatat sebagai **pinjaman**; 150 diakui sebagai beban bunga selama masa tagih |
+| **C. Jaminan kerugian pertama 10%** (PT KSN mengganti kerugian sampai 300) | Kerugian yang diperkirakan (2% = 60) jauh di bawah 300: hampir seluruh variabilitas tetap pada PT KSN | Secara substansial risiko **ditahan**: **tetap** diakui, seperti B |
+
+<Jurnal date="Des 2034" title="Skenario A: tanpa regres (Rp juta)" rows={[['Kas', 2850, 0], ['Rugi penjualan piutang', 150, 0], ['Piutang usaha', 0, 3000]]} />
+
+<Jurnal date="Des 2034" title="Skenario B: regres penuh (Rp juta)" rows={[['Kas', 2850, 0], ['Utang bank: anjak piutang dengan regres', 0, 2850]]} note="Piutang tetap di neraca dan tetap dikenai kerugian kredit ekspektasian. Saat pelanggan membayar ke bank, piutang dan utang dihapus bersama, dan selisih 150 diakui sebagai beban bunga." />
+
+Jawaban "Tebak dulu" nomor 2: **tidak**. Dengan regres, PT KSN masih menanggung risiko utama piutang, yaitu gagal bayar. Bank sebenarnya memberi **pinjaman berjaminan piutang**, sehingga piutang tetap di neraca dan penerimaan kas dicatat sebagai utang. Di laporan arus kas, penerimaan itu arus kas **pendanaan**, bukan operasi.
+
+**Pembiayaan pemasok** (*supplier finance* atau *reverse factoring*): bank membayar pemasok PT KSN lebih awal, dan PT KSN membayar bank pada tanggal jatuh tempo semula atau lebih lambat. Pertanyaannya adalah apakah utang usaha tetap **utang usaha** atau berubah menjadi **pinjaman bank**: jika syaratnya berubah secara substansial (jangka waktu jauh lebih panjang, bunga, jaminan), utang usaha dihentikan dan pinjaman diakui. Sejak 2024, IFRS (dan PSAK yang mengadopsinya) mewajibkan **pengungkapan** syarat, jumlah, dan rentang tanggal jatuh tempo pengaturan semacam ini, karena dapat menyembunyikan utang dan menggelembungkan arus kas operasi ([[laporan-arus-kas]]).
+
+## Modifikasi dan penghentian liabilitas keuangan
+
+Pada 1 Januari 2034, sisa pinjaman bank lama PT KSN **Rp1.800 juta** (bunga tetap 9%, sisa 3 angsuran pokok 600 per tahun, [[audit-kas-penggajian-aset-tetap-dan-pendanaan]]). Karena ekspansi Medan dan akuisisi RBL menyedot kas, bank setuju **merestrukturisasi**: bunga turun menjadi **6%**, pokok dicicil **5 tahun** masing-masing 360. Tidak ada biaya restrukturisasi.
+
+| Tahun | Bunga 6% | Pokok | Arus kas baru | Diskonto 9% (suku bunga efektif awal) |
+|---|---|---|---|---|
+| 2034 | 108,0 | 360 | 468,0 | 429,36 |
+| 2035 | 86,4 | 360 | 446,4 | 375,73 |
+| 2036 | 64,8 | 360 | 424,8 | 328,02 |
+| 2037 | 43,2 | 360 | 403,2 | 285,64 |
+| 2038 | 21,6 | 360 | 381,6 | 248,01 |
+| **Nilai kini** | | | | **1.666,76** |
+
+Nilai kini arus kas lama pada 9% = nilai tercatat **1.800**. Selisih **133,24** atau **7,4%**, di bawah 10%. Tanpa faktor kualitatif yang mengubah sifat pinjaman (misalnya ganti mata uang atau berubah menjadi instrumen yang dapat dikonversi), ini **modifikasi**, bukan penghentian.
+
+<Jurnal date="1 Jan 2034" title="Laba modifikasi liabilitas (Rp juta)" rows={[['Utang bank', 133.24, 0], ['Laba modifikasi liabilitas keuangan', 0, 133.24]]} note="Nilai tercatat baru 1.666,76; beban bunga 2034 = 9% × 1.666,76 = 150,01, lebih tinggi dari bunga kas 108, sehingga laba modifikasi berbalik sepanjang sisa umur pinjaman." />
+
+Jawaban "Tebak dulu" nomor 3: **ya**. Penurunan bunga membuat kewajiban PT KSN secara ekonomi lebih ringan, dan PSAK 109 mengakui manfaat itu **segera** sebagai laba modifikasi, lalu membebankan bunga dengan suku bunga efektif awal. Jika selisihnya 10% atau lebih, pinjaman lama dihapus, pinjaman baru diakui pada **nilai wajar** (didiskonto dengan suku bunga pasar saat itu), dan biaya restrukturisasi langsung dibebankan.
+
+**Penyelesaian utang dengan saham (ISAK 119).** Jika kreditor setuju mengonversi pinjaman menjadi saham PT KSN, liabilitas dihentikan, saham diukur pada **nilai wajarnya** (atau nilai wajar liabilitas bila lebih andal), dan selisihnya diakui di **laba rugi**. ISAK 119 tidak berlaku jika kreditor juga pemegang saham yang bertindak dalam kapasitasnya sebagai pemegang saham, atau jika konversi sesuai syarat awal instrumen.
+
+**Kontrak jaminan keuangan.** Seandainya PT KSN menjamin pinjaman bank RBL Rp4.000 juta tanpa imbalan, di laporan **tersendiri** PT KSN jaminan itu diakui awalnya pada **nilai wajar** (misalnya Rp60 juta, setara imbalan yang akan diminta penjamin independen) sebagai tambahan investasi pada entitas anak, lalu diukur pada yang lebih tinggi antara **kerugian kredit ekspektasian** dan jumlah awal dikurangi amortisasi. Di laporan **konsolidasian** jaminan itu tereliminasi, karena utang RBL sudah ada di neraca grup.
+
+## Pengukuran nilai wajar (PSAK 113)
+
+**Nilai wajar** adalah harga yang akan **diterima untuk menjual aset** atau **dibayar untuk mengalihkan liabilitas** dalam transaksi teratur antara pelaku pasar pada tanggal pengukuran. Prinsipnya:
+
+- Harga **keluar** (*exit price*), dari sudut pandang **pelaku pasar**, bukan nilai khusus bagi entitas.
+- Di **pasar utama** (volume terbesar) atau, jika tidak ada, pasar yang paling menguntungkan.
+- Untuk aset nonkeuangan: berdasarkan **penggunaan tertinggi dan terbaik** (misalnya tanah gudang di kawasan yang kini komersial dinilai sebagai lahan komersial).
+- Tiga pendekatan penilaian: **pasar**, **pendapatan** (arus kas diskonto), dan **biaya** (biaya penggantian).
+
+| Pos PT KSN | Teknik | Level |
+|---|---|---|
+| Futures arabika ICE | Harga penyelesaian bursa | **1** |
+| Saham emiten yang diperdagangkan aktif di BEI | Harga penutupan | **1** |
+| Forward USD dan swap suku bunga | Model dengan kurs spot, poin forward, kurva suku bunga | **2** |
+| Obligasi korporasi yang jarang diperdagangkan | Harga obligasi serupa yang disesuaikan | **2** |
+| Imbalan kontinjensi (*earn-out*) akuisisi RBL | Skenario EBITDA berbobot probabilitas, didiskonto | **3** ([[kombinasi-bisnis]]) |
+| Saham startup kemasan yang tidak tercatat | Pendekatan pasar dengan kelipatan perusahaan sebanding dan diskon likuiditas | **3** |
+| Properti investasi ruko | Perbandingan pasar yang disesuaikan secara signifikan | 2 atau **3** |
+
+Level ditentukan oleh **input terendah yang signifikan** bagi keseluruhan pengukuran. Untuk Level 3, PSAK 113 mewajibkan rekonsiliasi saldo awal-akhir, input tidak dapat diobservasi yang dipakai, dan **analisis sensitivitas** naratif. Inilah area yang paling banyak membutuhkan pertimbangan dan paling sering diuji auditor dengan bantuan spesialis penilai ([[valuasi-perusahaan]]).
+
+<Recall q="Kenapa nilai wajar disebut harga keluar dari sudut pandang pelaku pasar, bukan nilai bagi entitas?">
+Agar pengukurannya **netral dan dapat dibandingkan**. Nilai bagi entitas (nilai pakai) bergantung pada rencana dan sinergi khusus entitas itu, yang tidak dapat diverifikasi. Harga yang akan dibayar pelaku pasar pada umumnya mencerminkan informasi pasar dan asumsi yang akan dipakai pembeli mana pun, sehingga dua entitas yang memiliki aset yang sama akan melaporkan nilai yang sama.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Tim *technical accounting* dan *treasury* menilai klasifikasi setiap penerbitan baru: obligasi perpetual, saham preferen untuk investor modal ventura, dan pendanaan mezzanine sering dinegosiasikan dengan mempertimbangkan dampaknya pada neraca dan covenant.
+- Perusahaan ritel dan manufaktur memakai **anjak piutang** dan **pembiayaan pemasok** untuk modal kerja; auditor memeriksa kontrak secara detail untuk menilai regres dan klasifikasi arus kas.
+- Restrukturisasi pinjaman marak saat krisis (misalnya pandemi 2020): bank dan debitur sama-sama harus menerapkan uji 10% dan akuntansi modifikasi.
+- **Penilai** (termasuk Kantor Jasa Penilai Publik) dan tim penilaian KAP terlibat dalam pengukuran Level 3.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menganggap semua yang disebut "saham" sebagai ekuitas.
+- Menghentikan pengakuan piutang yang dianjakkan dengan regres.
+- Menyajikan penerimaan anjak piutang dengan regres sebagai arus kas operasi.
+- Mencatat restrukturisasi pinjaman hanya dengan mengubah jadwal bunga ke depan, tanpa laba atau rugi modifikasi.
+- Memakai suku bunga pasar baru, bukan suku bunga efektif awal, dalam uji 10%.
+- Menganggap nilai wajar sebagai nilai bagi entitas, atau salah menempatkan level karena input signifikan yang tidak dapat diobservasi.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan: (a) obligasi yang dapat dikonversi menjadi saham senilai Rp1 miliar pada harga pasar saat konversi; (b) saham preferen tidak dapat ditebus dengan dividen yang hanya dibayar jika RUPS membagikan dividen saham biasa; (c) pinjaman pemegang saham tanpa bunga yang wajib dilunasi dalam 5 tahun; (d) saham biasa yang dapat dijual kembali ke perusahaan atas pilihan pemegang pada nilai wajar.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Liabilitas**: jumlah saham bervariasi (bukan tetap-untuk-tetap). (b) **Ekuitas**: PT KSN dapat menghindari pembayaran dengan tidak membagikan dividen saham biasa. (c) **Liabilitas**, diukur awalnya pada nilai wajar (didiskonto); selisih dengan kas yang diterima umumnya kontribusi modal pemegang saham ke ekuitas. (d) Pada prinsipnya **liabilitas** (instrumen yang dapat dijual kembali), kecuali memenuhi pengecualian sempit PSAK 232 untuk kelas paling subordinat.
+</Toggle>
+
+**Tingkat 2.** Ulangi kasus restrukturisasi, tetapi bunga turun menjadi **4%** dan bank memungut biaya restrukturisasi Rp20 juta. Lakukan uji 10% dan tentukan perlakuannya. (Petunjuk: arus kas bunga baru 72,0; 57,6; 43,2; 28,8; 14,4.)
+
+<Toggle title="Pembahasan tingkat 2">
+- Arus kas baru: 432,0; 417,6; 403,2; 388,8; 374,4, ditambah biaya 20 di awal.
+- Nilai kini pada 9%: 396,33 + 351,49 + 311,34 + 275,44 + 243,33 = **1.577,93**; ditambah biaya 20 = **1.597,93**.
+- Selisih dengan 1.800 = 202,07 = **11,2%**: di atas 10%, sehingga **penghentian**.
+- Pinjaman lama 1.800 dihapus; pinjaman baru diakui pada **nilai wajar**, yaitu arus kas baru didiskonto dengan suku bunga pasar untuk pinjaman serupa saat itu; selisihnya, ditambah biaya 20, diakui di laba rugi sebagai laba atau rugi penghentian.
+</Toggle>
+
+**Tingkat 3.** Pada 2036 sebuah dana modal ventura menawarkan investasi Rp20 miliar dalam bentuk saham preferen Seri A PT KSN dengan hak: (1) dividen kumulatif 6% yang wajib dibayar jika ada laba; (2) hak menjual kembali saham ke PT KSN pada harga investasi plus 8% per tahun jika PT KSN belum IPO pada 2041; (3) hak konversi ke saham biasa dengan rasio tetap. Direktur keuangan ingin instrumen ini dicatat sebagai ekuitas agar rasio utang tetap rendah sebelum pengajuan kredit. Analisis klasifikasinya dan usulkan perubahan syarat jika tujuan itu sah.
+
+<Toggle title="Pembahasan tingkat 3">
+- Hak (2) adalah **kewajiban kontraktual** yang bergantung pada peristiwa di luar kendali PT KSN (IPO bergantung pada pasar dan regulator): pengaturan penyelesaian kontinjen membuat instrumen **liabilitas** untuk pokok dan imbal hasil itu. Hak (1) juga kewajiban karena laba di luar kendali penuh penerbit.
+- Hak (3) tetap-untuk-tetap: komponen **ekuitas** (instrumen majemuk), tetapi komponen liabilitas kemungkinan dominan.
+- Agar ekuitas secara sah: hapus hak jual kembali (atau ubah menjadi hak yang hanya dapat dipicu oleh keputusan PT KSN), jadikan dividen diskresioner, pertahankan konversi tetap-untuk-tetap. Investor mungkin meminta kompensasi (harga lebih rendah atau hak tata kelola).
+- Etika: klasifikasi harus mengikuti substansi; mengatur syarat agar laporan menyesatkan bank adalah masalah ([[etika-profesi-akuntan]]). Pengungkapan lengkap syarat instrumen tetap wajib.
+</Toggle>
+
+## Benang merah
+
+Akuntansi grup, valuta asing, dan instrumen keuangan menyelesaikan sisi **penyusunan** laporan keuangan PT KSN di level mahir. Sekarang kita berpindah ke sisi **pemakai**: bagaimana investor dan bank membaca laporan itu, menilai kinerja dan risikonya, dan memutuskan berapa nilai perusahaan. Lanjutkan ke [[analisis-laporan-keuangan]].

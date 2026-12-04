@@ -1,0 +1,232 @@
+---
+title: "Laporan Keuangan Konsolidasian (PSAK 110)"
+icon: 🧩
+subject: akuntansi
+module: akt-4
+order: 2
+part: a
+summary: "Grup bukan badan hukum, tetapi investor ingin melihatnya sebagai satu entitas ekonomi. Catatan ini membahas definisi pengendalian menurut PSAK 110 (kekuasaan, eksposur imbal hasil variabel, kemampuan memakai kekuasaan), pengendalian de facto, hak suara potensial, entitas terstruktur, pengecualian entitas investasi, prosedur konsolidasi dengan kertas kerja, penyusutan penyesuaian nilai wajar setelah akuisisi beserta pajak tangguhannya, alokasi laba dan ekuitas ke kepentingan nonpengendali, eliminasi dividen, saldo, dan penjualan antarperusahaan termasuk laba yang belum direalisasi (hilir dan hulu), penyajian, perubahan kepemilikan tanpa kehilangan pengendalian sebagai transaksi ekuitas, serta kehilangan pengendalian. Kasusnya: konsolidasi PT Kopi Senja Nusantara dan PT Roastery Bali Lestari untuk tahun 2034."
+tags: [mahir, akuntansi grup, konsolidasi, PSAK 110, IFRS 10, pengendalian, kertas kerja konsolidasi, eliminasi, kepentingan nonpengendali, laba belum direalisasi, transaksi antarperusahaan, hilir, hulu, dividen antarperusahaan, perubahan kepemilikan, kehilangan pengendalian, entitas terstruktur, PSAK 227]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1901, label: 'U.S. Steel menerbitkan salah satu laporan konsolidasian pertama' }
+  - { year: 1927, label: 'Konsolidasi mulai lazim di Inggris; diwajibkan Companies Act 1948' }
+  - { year: 1989, label: 'IAS 27 tentang laporan konsolidasian dan tersendiri' }
+  - { year: 2001, label: 'Enron: entitas tujuan khusus di luar konsolidasi menyembunyikan utang' }
+  - { year: 2011, label: 'IFRS 10 memperkenalkan satu model pengendalian (berlaku 2013)' }
+  - { year: 2015, label: 'PSAK 65 (kini PSAK 110) berlaku di Indonesia' }
+sources:
+  - { title: 'PSAK 110 / IFRS 10: Laporan Keuangan Konsolidasian', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 112 / IFRS 12: Pengungkapan Kepentingan dalam Entitas Lain', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 227 / IAS 27: Laporan Keuangan Tersendiri', author: 'DSAK IAI / IASB' }
+  - { title: 'Advanced Accounting', author: 'Hoyle, Schaefer, Doupnik', note: 'Bab konsolidasi dan transaksi antarperusahaan.' }
+cards:
+  - q: Apa tiga unsur pengendalian menurut PSAK 110?
+    a: '(1) **Kekuasaan** atas investee (hak yang memberi kemampuan mengarahkan aktivitas relevan); (2) **eksposur atau hak atas imbal hasil variabel**; (3) **kemampuan memakai kekuasaan** untuk memengaruhi imbal hasil itu.'
+  - q: Apa itu pengendalian de facto?
+    a: 'Pengendalian tanpa mayoritas hak suara, misalnya memiliki 45% ketika sisanya tersebar di ribuan pemegang saham yang tidak terorganisasi, sehingga secara praktis investor dapat menentukan hasil RUPS.'
+  - q: Kenapa laba atas penjualan antarperusahaan yang barangnya masih di persediaan pembeli dieliminasi?
+    a: 'Karena dari sudut pandang **grup** sebagai satu entitas, barang hanya **berpindah gudang**; laba baru terealisasi saat barang dijual ke pihak **luar** grup.'
+  - q: Apa beda eliminasi laba belum direalisasi hilir dan hulu terhadap KNP?
+    a: '**Hilir** (induk menjual ke anak): seluruh eliminasi dibebankan ke **pemilik induk**. **Hulu** (anak menjual ke induk): laba itu milik anak, sehingga eliminasi dialokasikan **proporsional** ke induk dan KNP.'
+  - q: Bagaimana mencatat pembelian tambahan saham entitas anak dari KNP?
+    a: 'Sebagai **transaksi ekuitas**: KNP berkurang sebesar bagian yang dibeli, selisih dengan harga yang dibayar langsung ke **ekuitas** pemilik induk. Tidak ada goodwill baru dan tidak ada laba rugi.'
+  - q: Apa yang terjadi saat induk kehilangan pengendalian?
+    a: 'Aset, liabilitas, goodwill, dan KNP entitas anak **dihentikan pengakuannya**; sisa kepemilikan **diukur pada nilai wajar**; selisihnya menjadi **laba atau rugi**; pos OCI terkait direklasifikasi atau dipindah sesuai standarnya.'
+feynman: Jelaskan kepada investor kenapa pendapatan konsolidasian PT KSN lebih kecil daripada pendapatan PT KSN ditambah pendapatan RBL, padahal keduanya memang menjual sebanyak itu.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menilai **pengendalian** dalam situasi sulit (de facto, hak potensial, entitas terstruktur).
+- Menyusun **kertas kerja konsolidasi** setelah tanggal akuisisi.
+- Menghitung **laba dan ekuitas KNP**, termasuk dampak penyusutan nilai wajar.
+- Mengeliminasi **transaksi, saldo, dividen, dan laba belum direalisasi** antarperusahaan.
+- Mencatat **perubahan kepemilikan** dan **kehilangan pengendalian**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT KSN memiliki 45% saham sebuah perusahaan, dan sisa sahamnya dimiliki 3.000 investor ritel yang jarang hadir di RUPS. Apakah PT KSN mengendalikannya?
+2. PT KSN menjual biji kopi ke RBL dengan laba Rp400 juta; seperempatnya masih di gudang RBL pada akhir tahun. Berapa laba yang boleh diakui grup?
+3. RBL membagikan dividen Rp400 juta, 80% ke PT KSN. Apakah Rp320 juta itu pendapatan grup?
+</Callout>
+
+## 📜 Asal-usul: grup yang terlihat dan yang tersembunyi
+
+Ketika **U.S. Steel** dibentuk pada 1901 dari gabungan banyak perusahaan, laporan tahunannya menyajikan angka gabungan seluruh grup, salah satu laporan **konsolidasian** pertama. Inggris lebih lambat: perusahaan induk boleh hanya melaporkan investasinya pada biaya, sehingga kerugian anak perusahaan tersembunyi. Skandal **Royal Mail** (1931) mendorong perubahan, dan **Companies Act 1948** mewajibkan laporan grup.
+
+Masalah berikutnya: entitas mana yang dikonsolidasi? Selama puluhan tahun ukurannya adalah **mayoritas hak suara**. Ini membuka celah: **Enron** (2001) menyembunyikan miliaran dolar utang di ratusan **entitas tujuan khusus** yang secara formal tidak dimilikinya mayoritas, tetapi risikonya sepenuhnya ditanggung Enron. Setelah krisis 2008, masalah serupa muncul di bank-bank dengan kendaraan investasi di luar neraca. **IFRS 10** (2011) menjawabnya dengan satu model pengendalian berbasis **substansi**: siapa yang punya **kekuasaan** atas aktivitas yang paling memengaruhi imbal hasil, dan siapa yang **menanggung** imbal hasil itu. Indonesia mengadopsinya melalui PSAK 65, kini **PSAK 110**.
+
+## Pengendalian
+
+| Situasi | Analisis |
+|---|---|
+| PT KSN memiliki 80% RBL dan menunjuk mayoritas direksi | Pengendalian jelas |
+| PT KSN memiliki 100% KSN Global Pte. Ltd. di Singapura | Pengendalian; dikonsolidasi setelah dijabarkan ke rupiah ([[penjabaran-laporan-keuangan-entitas-asing]]) |
+| PT KSN memiliki 30% PT Gula Aren Nusantara dengan satu kursi komisaris | **Pengaruh signifikan**, bukan pengendalian: metode ekuitas ([[entitas-asosiasi-dan-ventura-bersama]]) |
+| PT KSN dan koperasi petani masing-masing 50% di PT Kopi Gayo Bersama, keputusan penting perlu persetujuan keduanya | **Pengendalian bersama**: ventura bersama atau operasi bersama |
+| PT KSN memiliki 45%, sisanya tersebar di 3.000 investor ritel | Mungkin **pengendalian de facto** |
+| PT KSN memiliki 40% dan opsi beli 20% lagi yang dapat dilaksanakan sekarang dengan harga wajar | **Hak suara potensial** substantif diperhitungkan: kemungkinan pengendalian |
+| Koperasi pembiayaan petani yang didirikan dengan dana PT KSN, aktivitasnya ditentukan perjanjian, dan PT KSN menanggung kerugian kreditnya | **Entitas terstruktur**: hak suara tidak relevan; lihat siapa yang merancang dan menanggung risiko |
+
+Jawaban "Tebak dulu" nomor 1: **mungkin ya**. PSAK 110 menilai apakah hak suara 45% secara **praktis** cukup untuk mengarahkan aktivitas relevan, dengan melihat sebaran dan pola kehadiran pemegang saham lain. Jika selama bertahun-tahun PT KSN selalu menentukan hasil RUPS karena pemegang saham lain tidak terorganisasi, ada pengendalian de facto. Ini wilayah pertimbangan yang harus diungkapkan (PSAK 112).
+
+**Entitas investasi** (misalnya dana modal ventura) tidak mengonsolidasi entitas anaknya, melainkan mengukurnya pada nilai wajar melalui laba rugi.
+
+## Prosedur konsolidasi
+
+1. **Kebijakan seragam** dan **tanggal pelaporan** yang sama (atau selisih paling lama tiga bulan dengan penyesuaian transaksi signifikan).
+2. **Jumlahkan** pos demi pos laporan induk dan anak.
+3. **Eliminasi** investasi induk terhadap ekuitas anak pada tanggal akuisisi, dan akui penyesuaian nilai wajar serta goodwill ([[kombinasi-bisnis]]).
+4. **Susutkan atau realisasikan** penyesuaian nilai wajar, dengan pajak tangguhannya.
+5. **Eliminasi** transaksi, saldo, dividen, dan laba belum direalisasi antarperusahaan.
+6. **Alokasikan** laba dan ekuitas ke KNP.
+
+Eliminasi dibuat di **kertas kerja**, tidak di buku induk maupun anak, sehingga setiap tahun eliminasi tahun-tahun sebelumnya harus diulang (atau dibawa sebagai saldo awal kertas kerja).
+
+## Data 2034
+
+**Dari akuisisi** (1 Januari 2034): imbalan 9.600, ekuitas RBL 5.500 (modal 3.000, saldo laba 2.500), penyesuaian nilai wajar persediaan +100, tanah +800, bangunan +400 (20 tahun), merek +1.000 (10 tahun), hubungan pelanggan +600 (5 tahun), liabilitas kontinjensi −200 (masih berjalan akhir 2034), pajak tangguhan −594, KNP proporsional 1.521,2, goodwill 3.515,2.
+
+**Tahun 2034** (Rp juta):
+- Laba bersih **PT KSN tersendiri** 5.800, termasuk **pendapatan dividen** dari RBL 320 dan beban akuisisi 250.
+- Laba bersih **RBL** 1.200; dividen dibagikan Desember **400**.
+- PT KSN menjual biji kopi hijau Gayo ke RBL senilai **2.000** (biaya bagi PT KSN 1.600, laba kotor 400 atau 20% dari penjualan). Akhir tahun, biji senilai **500** (harga transfer) masih di gudang RBL.
+- Saldo utang RBL ke PT KSN akhir tahun **300**.
+
+## Langkah demi langkah
+
+**(E1) Eliminasi investasi pada tanggal akuisisi**: sama dengan jurnal di [[kombinasi-bisnis]] (modal dan saldo laba awal RBL, penyesuaian nilai wajar, goodwill, pajak tangguhan, investasi, KNP).
+
+**(E2) Realisasi penyesuaian nilai wajar tahun 2034**
+
+| Pos | Penyesuaian awal | 2034 | Ke akun |
+|---|---|---|---|
+| Persediaan (terjual pada 2034) | 100 | 100 | Harga pokok penjualan |
+| Bangunan: 400 ÷ 20 | 400 | 20 | Beban penyusutan |
+| Merek: 1.000 ÷ 10 | 1.000 | 100 | Beban amortisasi |
+| Hubungan pelanggan: 600 ÷ 5 | 600 | 120 | Beban amortisasi |
+| **Jumlah sebelum pajak** | | **340** | |
+| Pembalikan pajak tangguhan: 22% × 340 | | (74,8) | Manfaat pajak tangguhan |
+| **Dampak bersih ke laba** | | **265,2** | |
+
+<Jurnal date="31 Des 2034" title="E2: penyesuaian nilai wajar (Rp juta)" rows={[['Harga pokok penjualan', 100, 0], ['Beban penyusutan', 20, 0], ['Beban amortisasi', 220, 0], ['Persediaan', 0, 100], ['Akumulasi penyusutan', 0, 20], ['Akumulasi amortisasi: merek', 0, 100], ['Akumulasi amortisasi: hubungan pelanggan', 0, 120], ['Liabilitas pajak tangguhan', 74.8, 0], ['Beban pajak tangguhan', 0, 74.8]]} note="Tanah tidak disusutkan; penyesuaian 800 dan pajak tangguhannya 176 tetap sampai tanah dijual." />
+
+**(E3) Penjualan dan laba belum direalisasi antarperusahaan (hilir)**
+
+Grup sebagai satu entitas tidak "menjual" kepada dirinya sendiri. Penjualan PT KSN 2.000 dan harga pokok RBL atas barang yang sama harus dihapus, dan laba yang masih tertanam di persediaan akhir RBL harus dieliminasi: 20% × 500 = **100**.
+
+<Jurnal date="31 Des 2034" title="E3: transaksi antarperusahaan (Rp juta)" rows={[['Penjualan', 2000, 0], ['Harga pokok penjualan', 0, 2000], ['Harga pokok penjualan', 100, 0], ['Persediaan', 0, 100], ['Aset pajak tangguhan', 22, 0], ['Beban pajak tangguhan', 0, 22]]} note="Persediaan di neraca konsolidasian kembali ke biaya grup (500 − 100 = 400). Pajak atas laba itu sudah dibayar PT KSN, sehingga timbul aset pajak tangguhan 22% × 100 (basis pajak di tangan RBL 500, nilai tercatat grup 400)." />
+
+Jawaban "Tebak dulu" nomor 2: laba **400 − 100 = 300** yang boleh diakui grup, yaitu laba atas tiga perempat barang yang sudah dijual RBL ke pihak luar. Seperempat sisanya baru menjadi laba grup ketika RBL menjualnya pada 2035; saat itu eliminasi dibalik di kertas kerja 2035.
+
+**(E4) Dividen antarperusahaan**
+
+<Jurnal date="31 Des 2034" title="E4: dividen RBL (Rp juta)" rows={[['Pendapatan dividen', 320, 0], ['Kepentingan nonpengendali', 80, 0], ['Dividen (saldo laba RBL)', 0, 400]]} note="Dividen hanya memindahkan kas di dalam grup (bagian induk) atau kepada KNP (mengurangi ekuitas KNP)." />
+
+Jawaban "Tebak dulu" nomor 3: **tidak**. Dari sudut pandang grup, laba RBL sudah masuk laba grup baris per baris; jika dividen 320 juga diakui sebagai pendapatan, laba itu dihitung **dua kali**. Dividen kepada KNP (80) adalah distribusi kepada pemilik ekuitas grup, sehingga mengurangi KNP.
+
+**(E5) Saldo antarperusahaan**
+
+<Jurnal date="31 Des 2034" title="E5: piutang-utang antarperusahaan (Rp juta)" rows={[['Utang usaha (RBL ke PT KSN)', 300, 0], ['Piutang usaha (PT KSN dari RBL)', 0, 300]]} />
+
+**(E6) Laba KNP**
+
+| Laba yang dapat diatribusikan ke KNP | Rp juta |
+|---|---|
+| Laba RBL tersendiri | 1.200,0 |
+| Realisasi penyesuaian nilai wajar setelah pajak | (265,2) |
+| Laba RBL yang disesuaikan | 934,8 |
+| **KNP 20%** | **186,96** |
+
+Laba belum direalisasi **hilir** (PT KSN menjual ke RBL) dibebankan seluruhnya ke pemilik induk, karena laba itu dicatat di buku PT KSN. Jika **hulu** (RBL menjual ke PT KSN), eliminasi dibagi 80:20 karena laba itu milik RBL, yang 20%-nya milik KNP.
+
+## Hasil: laba konsolidasian 2034
+
+| Rp juta | |
+|---|---|
+| Laba PT KSN tersendiri | 5.800,0 |
+| Laba RBL | 1.200,0 |
+| Eliminasi pendapatan dividen | (320,0) |
+| Realisasi penyesuaian nilai wajar setelah pajak | (265,2) |
+| Laba belum direalisasi setelah pajak: 100 − 22 | (78,0) |
+| **Laba bersih konsolidasian** | **6.336,8** |
+| Diatribusikan ke **KNP** | 186,96 |
+| Diatribusikan ke **pemilik entitas induk** | **6.149,84** |
+
+**KNP di neraca 31 Desember 2034**: 1.521,2 + 186,96 − 80 (dividen) = **1.628,16**. Pembuktian: 20% × (ekuitas RBL akhir 6.300 + sisa penyesuaian nilai wajar neto 1.840,8) = 20% × 8.140,8 = **1.628,16**. Sisa penyesuaian neto = (2.700 − 340) − (594 − 74,8) = 2.360 − 519,2 = 1.840,8.
+
+Jawaban pertanyaan Feynman: pendapatan konsolidasian = pendapatan PT KSN + pendapatan RBL − **2.000** penjualan antarperusahaan. Penjualan PT KSN ke RBL memang terjadi secara hukum, tetapi bagi grup itu hanya perpindahan barang dari gudang Medan ke gudang Bali; pendapatan grup adalah penjualan kepada **pelanggan luar**. Tanpa eliminasi, grup bisa menggelembungkan pendapatan dengan saling menjual di antara anggota grup.
+
+## Penyajian
+
+- **KNP** disajikan di **ekuitas**, terpisah dari ekuitas pemilik induk (bukan liabilitas, bukan di antara liabilitas dan ekuitas seperti praktik lama).
+- **Laba** dan **total penghasilan komprehensif** disajikan penuh, lalu diatribusikan ke pemilik induk dan KNP.
+- **Laba per saham** dihitung dari laba yang diatribusikan ke **pemilik induk** ([[efek-dilutif-dan-laba-per-saham]]).
+- Rugi entitas anak tetap dialokasikan ke KNP walaupun saldo KNP menjadi negatif.
+- **PSAK 112** mewajibkan pengungkapan pertimbangan pengendalian, entitas anak dengan KNP material (ringkasan keuangan), dan pembatasan atas aset grup.
+
+## Perubahan kepemilikan
+
+**Tanpa kehilangan pengendalian.** Pada 1 Januari 2035 PT KSN membeli 10% lagi saham RBL dari keluarga pendiri seharga **1.000**, sehingga kepemilikan menjadi 90%. Nilai tercatat KNP 20% pada tanggal itu 1.628,16; bagian yang dibeli = 10/20 × 1.628,16 = **814,08**.
+
+<Jurnal date="1 Jan 2035" title="Pembelian 10% dari KNP (kertas kerja konsolidasi, Rp juta)" rows={[['Kepentingan nonpengendali', 814.08, 0], ['Saldo laba / tambahan modal (pemilik induk)', 185.92, 0], ['Kas', 0, 1000]]} note="Transaksi antar pemilik ekuitas grup: tidak ada goodwill tambahan dan tidak ada laba rugi. Di buku PT KSN tersendiri, investasi bertambah 1.000." />
+
+Logikanya: setelah pengendalian diperoleh, goodwill dan nilai wajar sudah diakui; transaksi dengan KNP hanya memindahkan bagian ekuitas di antara dua kelompok pemilik grup.
+
+**Kehilangan pengendalian.** Seandainya pada 2037 PT KSN menjual 60% dari 90% sahamnya sehingga tinggal 30% (pengaruh signifikan): grup menghentikan pengakuan seluruh aset, liabilitas, goodwill, dan KNP RBL; mengakui kas yang diterima; mengukur sisa 30% pada **nilai wajar** sebagai biaya awal investasi asosiasi; dan selisihnya diakui sebagai **laba atau rugi** pelepasan. Selisih kurs dalam OCI (untuk entitas asing) direklasifikasi ke laba rugi.
+
+<Recall q="Kenapa kehilangan pengendalian menghasilkan laba rugi, tetapi pembelian atau penjualan saham tanpa kehilangan pengendalian tidak?">
+Karena PSAK 110 memandang **pengendalian** sebagai batas ekonomi yang penting. Melewati batas itu (memperoleh atau kehilangan pengendalian) mengubah sifat investasi secara mendasar: dari kumpulan aset dan liabilitas yang dikonsolidasi menjadi satu investasi (atau sebaliknya), sehingga diukur ulang dan selisihnya masuk laba rugi. Selama pengendalian tetap, perubahan porsi kepemilikan hanyalah transaksi di antara pemilik ekuitas grup, seperti pembelian kembali saham, sehingga dicatat di ekuitas.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Tim konsolidasi** grup besar memakai perangkat lunak konsolidasi (misalnya modul ERP atau aplikasi khusus) untuk mengumpulkan paket pelaporan dari puluhan entitas, mencocokkan saldo antarperusahaan, dan menjalankan eliminasi.
+- **Rekonsiliasi antarperusahaan** sering menjadi hambatan tutup buku: selisih karena perbedaan waktu, kurs, dan sengketa harga transfer harus diselesaikan sebelum eliminasi.
+- Grup usaha di Indonesia sering memiliki struktur berlapis; pertimbangan pengendalian (termasuk de facto dan perjanjian pemegang saham) dan pengungkapan PSAK 112 adalah area audit yang penting.
+- Analis keuangan selalu memisahkan laba yang diatribusikan ke **pemilik induk** dari laba bersih total, terutama di grup dengan KNP besar.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Lupa mengulang eliminasi tahun lalu di kertas kerja tahun berjalan.
+- Tidak menyusutkan penyesuaian nilai wajar, atau lupa pajak tangguhannya.
+- Mengakui dividen antarperusahaan sebagai pendapatan grup.
+- Mengalokasikan laba belum direalisasi hilir ke KNP, atau tidak mengalokasikan yang hulu.
+- Mencatat pembelian saham dari KNP dengan menambah goodwill atau laba rugi.
+- Menilai pengendalian hanya dari persentase hak suara.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Apakah ada pengendalian? (a) 51% saham, tetapi perjanjian pemegang saham memberi pemegang 49% hak veto atas anggaran, pengangkatan direksi, dan rencana usaha; (b) 35% saham, investor lain memegang 40% dan 25% masing-masing satu pihak; (c) 0% saham, tetapi seluruh kerugian kredit dan keuntungan entitas pembiayaan petani ditanggung PT KSN dan kebijakannya ditetapkan PT KSN dalam perjanjian pendirian.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) Kemungkinan **pengendalian bersama**, bukan pengendalian: veto atas aktivitas relevan (bukan sekadar hak protektif) menghilangkan kekuasaan tunggal. (b) **Tidak**: dua pihak lain yang terkonsentrasi dapat dengan mudah mengalahkan 35%. (c) **Ya**, kemungkinan entitas terstruktur yang dikendalikan: kekuasaan melalui perjanjian dan eksposur imbal hasil variabel.
+</Toggle>
+
+**Tingkat 2.** Pada 2035, RBL (anak 90%) menjual biji sangrai ke kedai-kedai PT KSN senilai Rp1.200 juta dengan margin laba kotor 25%; akhir 2035 masih ada Rp240 juta di persediaan kedai. Persediaan hilir dari 2034 (laba belum direalisasi 100) seluruhnya terjual pada 2035. Hitung eliminasi dan dampaknya terhadap laba KNP 2035 (tarif pajak 22%).
+
+<Toggle title="Pembahasan tingkat 2">
+- Eliminasi penjualan dan HPP: 1.200.
+- Laba belum direalisasi **hulu** akhir 2035: 25% × 240 = **60**; setelah pajak 46,8. Dialokasikan 90% induk (42,12) dan **10% KNP (4,68)**.
+- Pembalikan laba belum direalisasi **hilir** 2034: +100 (setelah pajak +78) menambah laba grup 2035, seluruhnya ke **induk**.
+- Dampak bersih ke laba konsolidasian 2035: +78 − 46,8 = **+31,2**; laba KNP berkurang 4,68 dari bagiannya atas laba RBL yang disesuaikan.
+</Toggle>
+
+**Tingkat 3.** Pada 1 Juli 2036, PT KSN menjual 60% saham RBL (dari 90%) seharga Rp9.000 juta dan kehilangan pengendalian. Pada tanggal itu, di laporan konsolidasian: aset neto RBL termasuk sisa penyesuaian nilai wajar Rp9.200 juta, goodwill Rp3.515,2 juta, KNP 10% Rp920 juta. Nilai wajar sisa 30% Rp4.400 juta. Hitung laba atau rugi pelepasan dan nilai awal investasi asosiasi.
+
+<Toggle title="Pembahasan tingkat 3">
+| Rp juta | |
+|---|---|
+| Kas diterima | 9.000,0 |
+| Nilai wajar sisa 30% | 4.400,0 |
+| KNP yang dihentikan | 920,0 |
+| Dikurangi aset neto dan goodwill yang dihentikan: 9.200 + 3.515,2 | (12.715,2) |
+| **Laba pelepasan** | **1.604,8** |
+
+Investasi asosiasi diakui pada **4.400** (nilai wajar sebagai biaya awal untuk metode ekuitas). Laba itu mencakup keuntungan atas bagian yang dijual dan pengukuran ulang bagian yang ditahan. Pajak atas penjualan saham di tingkat PT KSN dihitung dari basis pajak investasi, bukan dari angka konsolidasian, sehingga perlu rekonsiliasi pajak tersendiri.
+</Toggle>
+
+## Benang merah
+
+Tidak semua investasi strategis memberi pengendalian. PT KSN memiliki 30% di produsen gula aren dan 50% di usaha patungan dengan koperasi petani Gayo; keduanya tidak dikonsolidasi, tetapi juga bukan sekadar investasi saham biasa. Lanjutkan ke [[entitas-asosiasi-dan-ventura-bersama]].

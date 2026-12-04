@@ -1,0 +1,282 @@
+---
+title: "Analisis Laporan Keuangan"
+icon: 🔍
+subject: akuntansi
+module: akt-4
+order: 8
+part: c
+summary: "Laporan keuangan adalah bahan mentah; analisis mengubahnya menjadi keputusan. Catatan ini membahas kerangka analisis empat tahap (strategi bisnis, analisis akuntansi, analisis keuangan, analisis prospektif), analisis vertikal dan horizontal, rasio profitabilitas, efisiensi, likuiditas, solvabilitas, dan arus kas beserta cara membacanya, dekomposisi DuPont dan ROIC, pertumbuhan organik versus akuisisi, normalisasi laba dan EBITDA, dampak PSAK 116 dan akuntansi akuisisi terhadap rasio, analisis kualitas laba (akrual, CFO terhadap laba), analisis kredit dari sudut pandang bank, serta model peringatan dini (Altman Z, Beneish M) dan keterbatasannya. Kasusnya: laporan konsolidasian PT KSN 2033–2034, tahun akuisisi RBL dan pendirian KSN Global."
+tags: [mahir, analisis laporan keuangan, rasio keuangan, DuPont, ROE, ROIC, likuiditas, solvabilitas, siklus konversi kas, kualitas laba, akrual, EBITDA, normalisasi, pertumbuhan organik, analisis kredit, DSCR, Altman Z-score, Beneish M-score, analisis vertikal, analisis horizontal]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1914, label: 'F. Donaldson Brown di DuPont mengembangkan dekomposisi pengembalian atas investasi' }
+  - { year: 1919, label: 'Alexander Wall mempopulerkan analisis rasio untuk analisis kredit' }
+  - { year: 1934, label: 'Graham dan Dodd menerbitkan Security Analysis' }
+  - { year: 1968, label: 'Edward Altman menerbitkan model Z-score untuk memprediksi kebangkrutan' }
+  - { year: 1999, label: 'Messod Beneish menerbitkan model M-score untuk mendeteksi manipulasi laba' }
+sources:
+  - { title: 'Business Analysis and Valuation: IFRS Edition', author: 'Palepu, Healy, Peek' }
+  - { title: 'Financial Statement Analysis and Security Valuation', author: 'Stephen Penman' }
+  - { title: 'Security Analysis', author: 'Benjamin Graham, David Dodd', year: 1934 }
+  - { title: 'Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy', author: 'Edward I. Altman', year: 1968, note: 'Journal of Finance.' }
+  - { title: 'The Detection of Earnings Manipulation', author: 'Messod D. Beneish', year: 1999, note: 'Financial Analysts Journal.' }
+cards:
+  - q: Apa tiga komponen DuPont?
+    a: 'ROE = **margin laba bersih** (laba ÷ pendapatan) × **perputaran aset** (pendapatan ÷ aset) × **pengali ekuitas** (aset ÷ ekuitas). Memisahkan profitabilitas, efisiensi, dan leverage.'
+  - q: Apa itu siklus konversi kas?
+    a: 'DSO + DIO − DPO: berapa hari kas terikat sejak membayar pemasok sampai menerima kas dari pelanggan. Makin pendek, makin sedikit modal kerja yang dibutuhkan.'
+  - q: Kenapa ROIC sering lebih berguna daripada ROE?
+    a: 'ROIC mengukur pengembalian atas **seluruh modal yang diinvestasikan** (utang neto + ekuitas) dari laba operasi setelah pajak, sehingga **tidak terdistorsi leverage** dan dapat dibandingkan dengan biaya modal (WACC).'
+  - q: Apa tanda laba berkualitas rendah?
+    a: 'Arus kas operasi **jauh di bawah** laba secara berulang, **akrual** besar dan naik, piutang tumbuh lebih cepat dari pendapatan, persediaan menumpuk, perubahan kebijakan atau estimasi yang menaikkan laba, dan pos "nonrutin" yang muncul setiap tahun.'
+  - q: Bagaimana PSAK 116 memengaruhi EBITDA?
+    a: 'Beban sewa operasi lama diganti **penyusutan aset hak guna** dan **bunga liabilitas sewa**, keduanya di bawah EBITDA, sehingga EBITDA **naik** dan utang juga naik; bandingkan rasio sebelum dan sesudah sewa dengan konsisten.'
+feynman: Jelaskan kenapa ROE PT KSN hampir sama pada 2033 dan 2034, padahal kualitas dan risiko di balik angka itu sangat berbeda.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menerapkan kerangka analisis **empat tahap**.
+- Menghitung dan **menafsirkan** rasio utama, bukan sekadar menghitungnya.
+- Menguraikan ROE dengan **DuPont** dan membandingkan **ROIC** dengan biaya modal.
+- Memisahkan pertumbuhan **organik** dari akuisisi dan **menormalkan** laba.
+- Menilai **kualitas laba** dan risiko kredit.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Pendapatan PT KSN naik 38% pada 2034. Apakah bisnisnya tumbuh 38%?
+2. ROE 2033 18,9% dan 2034 19,8%. Apakah kinerja membaik?
+3. Rasio lancar turun dari 2,86 ke 1,95. Apakah PT KSN dalam bahaya likuiditas?
+</Callout>
+
+## 📜 Asal-usul: dari kredit bank ke pasar modal
+
+Analisis rasio lahir di meja **bank**. Pada awal abad ke-20, bankir AS mulai meminta laporan keuangan calon peminjam, dan **Alexander Wall** (1919) mempopulerkan pemakaian banyak rasio sekaligus, bukan hanya rasio lancar. Di dalam perusahaan, **F. Donaldson Brown**, insinyur di DuPont, pada 1914 menguraikan pengembalian atas investasi menjadi margin dan perputaran untuk menilai divisi-divisi DuPont; metode ini kemudian dibawa ke General Motors dan menjadi **analisis DuPont**.
+
+Setelah kejatuhan pasar 1929, **Benjamin Graham** dan **David Dodd** menerbitkan *Security Analysis* (1934), yang mengajarkan investor membaca laporan keuangan dengan skeptis dan menilai "nilai intrinsik". Pada 1968 **Edward Altman** memakai statistik untuk menggabungkan lima rasio menjadi **Z-score** yang memprediksi kebangkrutan, dan pada 1999 **Messod Beneish** membangun **M-score** untuk mendeteksi manipulasi laba; model Beneish konon sudah menandai Enron sebelum skandalnya terungkap.
+
+## Kerangka empat tahap
+
+1. **Analisis strategi bisnis**: industri, posisi bersaing, pendorong nilai. PT KSN: roaster dan distributor kopi specialty B2B dengan merek kedai, rantai pasok dari petani Gayo dan Toraja, kini berekspansi ke Bali (RBL) dan ekspor (KSN Global). Risiko utama: harga arabika, kurs, persaingan kedai.
+2. **Analisis akuntansi**: seberapa baik laporan mencerminkan realitas ekonomi? Kebijakan dan estimasi utama (pengakuan pendapatan B2B, NRV persediaan, alokasi harga akuisisi, umur takberwujud), dan penyesuaian yang diperlukan.
+3. **Analisis keuangan**: rasio, tren, arus kas.
+4. **Analisis prospektif**: proyeksi dan valuasi ([[perencanaan-dan-model-keuangan]], [[valuasi-perusahaan]]).
+
+Rasio tanpa tahap 1 dan 2 adalah angka tanpa makna.
+
+## Data: laporan konsolidasian ringkas PT KSN
+
+Tahun 2034 mencakup RBL (80% sejak 1 Januari 2034) dan KSN Global (100%, didirikan 2034). Laba 2034 = laba konsolidasian PT KSN dan RBL 6.337 ([[konsolidasi-laporan-keuangan]]) + laba KSN Global 456 + bagian laba asosiasi dan ventura bersama 435 − dividen GAN yang sudah termasuk di laba PT KSN tersendiri 120 − penyesuaian lain 8, dibulatkan **7.100**.
+
+**Laba rugi (Rp juta)**
+
+| | 2033 | 2034 | % pendapatan 2033 | % pendapatan 2034 |
+|---|---|---|---|---|
+| Pendapatan | 52.000 | 72.000 | 100,0 | 100,0 |
+| Harga pokok penjualan | (30.680) | (43.200) | 59,0 | 60,0 |
+| **Laba kotor** | **21.320** | **28.800** | **41,0** | **40,0** |
+| Beban penjualan dan distribusi | (8.320) | (11.520) | 16,0 | 16,0 |
+| Beban umum dan administrasi | (5.720) | (8.180) | 11,0 | 11,4 |
+| **Laba usaha** | **7.280** | **9.100** | **14,0** | **12,6** |
+| Bagian laba asosiasi dan ventura bersama | 150 | 435 | | |
+| Penghasilan keuangan | 120 | 150 | | |
+| Beban keuangan | (230) | (760) | | |
+| Laba sebelum pajak | 7.320 | 8.925 | | |
+| Beban pajak | (1.620) | (1.825) | | |
+| **Laba bersih** | **5.700** | **7.100** | **11,0** | **9,9** |
+| Diatribusikan ke KNP | – | 187 | | |
+| Diatribusikan ke pemilik entitas induk | 5.700 | 6.913 | | |
+| Penyusutan dan amortisasi (dari arus kas) | 1.400 | 2.100 | | |
+
+**Posisi keuangan 31 Desember (Rp juta)**
+
+| | 2033 | 2034 | | 2033 | 2034 |
+|---|---|---|---|---|---|
+| Kas dan setara kas | 6.200 | 4.300 | Utang usaha | 3.400 | 5.300 |
+| Piutang usaha | 6.000 | 8.600 | Utang lain dan akrual | 1.600 | 2.300 |
+| Persediaan | 5.000 | 7.400 | Utang bank jangka pendek | 600 | 2.600 |
+| Aset lancar lain | 800 | 1.100 | Liabilitas sewa lancar | 700 | 800 |
+| **Aset lancar** | **18.000** | **21.400** | **Liabilitas jangka pendek** | **6.300** | **11.000** |
+| Aset tetap neto | 16.500 | 24.800 | Utang bank jangka panjang | 1.200 | 8.600 |
+| Aset hak guna | 3.200 | 3.900 | Liabilitas sewa jangka panjang | 2.600 | 3.200 |
+| Goodwill | 0 | 3.515 | Liabilitas imbalan kerja | 1.300 | 1.500 |
+| Aset takberwujud lain | 300 | 1.680 | Liabilitas pajak tangguhan | 400 | 1.120 |
+| Investasi asosiasi dan ventura bersama | 3.780 | 6.095 | Imbalan kontinjensi akuisisi | 0 | 600 |
+| Aset lain | 220 | 410 | **Jumlah liabilitas** | **11.800** | **26.020** |
+| | | | Ekuitas pemilik entitas induk | 30.200 | 34.152 |
+| | | | Kepentingan nonpengendali | 0 | 1.628 |
+| **Jumlah aset** | **42.000** | **61.800** | **Jumlah liabilitas dan ekuitas** | **42.000** | **61.800** |
+
+**Arus kas 2034 (ringkas)**: arus kas operasi **7.560** (2033: 6.800); belanja modal (4.600); akuisisi RBL setelah dikurangi kas yang diperoleh (8.400); setoran ke PT Kopi Gayo Bersama (2.000); pinjaman baru neto 9.400; pembayaran pokok sewa (800); dividen (3.000) dan dividen ke KNP (80); pengaruh kurs 20; kas turun 1.900.
+
+## Analisis vertikal dan horizontal
+
+**Vertikal** (persentase dari pendapatan atau aset) sudah terlihat di tabel laba rugi: margin kotor turun 1 poin dan beban umum naik sebagai persentase. **Horizontal** (pertumbuhan):
+
+| | Pertumbuhan 2034 |
+|---|---|
+| Pendapatan | +38,5% |
+| Laba usaha | +25,0% |
+| Laba bersih | +24,6% |
+| Laba ke pemilik induk | +21,3% |
+| Jumlah aset | +47,1% |
+| Utang berbunga (bank + sewa) | dari 5.100 ke 15.200, hampir 3 kali |
+
+Laba tumbuh lebih lambat dari pendapatan, dan aset tumbuh lebih cepat dari keduanya. Pertanyaan analis: kenapa?
+
+### Pertumbuhan organik versus akuisisi
+
+| Pendapatan (Rp juta) | 2034 |
+|---|---|
+| PT KSN tersendiri (2033: 52.000) | 58.000 |
+| RBL (diakuisisi) | 12.000 |
+| KSN Global (baru) | 12.000 |
+| Eliminasi antarperusahaan | (10.000) |
+| **Konsolidasian** | **72.000** |
+
+Jawaban "Tebak dulu" nomor 1: **tidak**. Pertumbuhan **organik** PT KSN (58.000 dibanding 52.000) sekitar **11,5%**; sisanya berasal dari akuisisi dan entitas baru (dengan eliminasi penjualan PT KSN ke keduanya). Investor membayar berbeda untuk pertumbuhan organik (berkelanjutan, dari daya saing) dan pertumbuhan yang **dibeli** (dibayar dengan modal). Analis juga memisahkan efek **kurs** dengan menghitung pertumbuhan pada kurs konstan.
+
+## Rasio utama
+
+| Kelompok | Rasio | Rumus | 2033 | 2034 | Bacaan |
+|---|---|---|---|---|---|
+| **Profitabilitas** | Margin kotor | Laba kotor ÷ pendapatan | 41,0% | 40,0% | Turun karena HPP RBL dan realisasi nilai wajar persediaan 100 |
+| | Margin usaha | Laba usaha ÷ pendapatan | 14,0% | 12,6% | Biaya akuisisi dan amortisasi takberwujud |
+| | Margin EBITDA | (Laba usaha + penyusutan dan amortisasi) ÷ pendapatan | 16,7% | 15,6% | |
+| | Margin bersih | Laba bersih ÷ pendapatan | 11,0% | 9,9% | Ditambah beban bunga baru |
+| **Efisiensi** | Perputaran aset | Pendapatan ÷ aset | 1,24× | 1,17× | Goodwill dan takberwujud menambah aset tanpa pendapatan sebanding |
+| | Hari piutang (DSO) | Piutang ÷ pendapatan × 365 | 42,1 | 43,6 | Stabil; bandingkan termin B2B 30–45 hari |
+| | Hari persediaan (DIO) | Persediaan ÷ HPP × 365 | 59,5 | 62,5 | Stok biji hijau untuk Medan dan ekspor |
+| | Hari utang (DPO) | Utang usaha ÷ HPP × 365 | 40,4 | 44,8 | |
+| | **Siklus konversi kas** | DSO + DIO − DPO | 61,2 | 61,3 | Stabil |
+| **Likuiditas** | Rasio lancar | Aset lancar ÷ liabilitas jangka pendek | 2,86 | 1,95 | Kas dipakai untuk akuisisi; utang bank jangka pendek naik |
+| | Rasio cepat | (Aset lancar − persediaan) ÷ liabilitas jangka pendek | 2,06 | 1,27 | |
+| | Rasio kas | Kas ÷ liabilitas jangka pendek | 0,98 | 0,39 | |
+| **Solvabilitas** | Utang berbunga ÷ ekuitas | (Bank + sewa) ÷ ekuitas | 0,17 | 0,42 | |
+| | Utang neto ÷ EBITDA | (Utang berbunga − kas) ÷ EBITDA | kas neto | 0,97× | Masih rendah untuk ukuran bank (umumnya batas 2,5–3,5×) |
+| | Cakupan bunga | Laba usaha ÷ beban keuangan | 31,7× | 12,0× | Turun tajam, tetapi masih kuat |
+| **Arus kas** | CFO ÷ laba bersih | | 1,19 | 1,06 | Laba didukung kas |
+| | Arus kas bebas | CFO − belanja modal | 3.800 | 2.960 | Sebelum akuisisi |
+
+Rasio memakai saldo **akhir** agar sederhana; analisis yang lebih tepat memakai **rata-rata** saldo awal dan akhir, terutama di tahun akuisisi karena RBL hanya ada di neraca akhir 2034 tetapi pendapatannya setahun penuh.
+
+Jawaban "Tebak dulu" nomor 3: **belum tentu**. Rasio lancar 1,95 masih sehat untuk usaha distribusi dan manufaktur ringan; penurunannya disebabkan keputusan sadar memakai kas untuk akuisisi dan bagian lancar pinjaman baru. Yang perlu dipantau: kemampuan arus kas operasi menutup angsuran (DSCR) dan ketersediaan fasilitas kredit yang belum ditarik.
+
+## DuPont dan ROIC
+
+| | 2033 | 2034 |
+|---|---|---|
+| Margin laba bersih | 10,96% | 9,86% |
+| × Perputaran aset | 1,238 | 1,165 |
+| × Pengali ekuitas (aset ÷ ekuitas) | 1,391 | 1,727 |
+| **= ROE** (laba bersih ÷ ekuitas total akhir) | **18,9%** | **19,8%** |
+
+| ROIC | 2033 | 2034 |
+|---|---|---|
+| NOPAT = laba usaha × (1 − 22%) | 5.678 | 7.098 |
+| Modal diinvestasikan = utang neto + ekuitas | 29.100 | 46.680 |
+| **ROIC** | **19,5%** | **15,2%** |
+
+Jawaban "Tebak dulu" nomor 2 dan pertanyaan Feynman: ROE hampir sama, tetapi **sumbernya berubah**. Pada 2033 ROE berasal dari margin dan efisiensi tinggi dengan leverage rendah. Pada 2034 margin dan perputaran **turun**; ROE dipertahankan oleh **leverage** yang naik (pengali ekuitas 1,39 → 1,73). ROIC, yang tidak terpengaruh struktur pendanaan, turun dari 19,5% ke 15,2%. Artinya setiap rupiah modal kini menghasilkan laba operasi lebih sedikit, terutama karena PT KSN membayar **goodwill dan premi** untuk RBL yang belum menghasilkan sinergi penuh. ROE yang sama dengan risiko keuangan lebih tinggi bukan kinerja yang sama. Pertanyaan berikutnya: apakah ROIC 15,2% masih di atas **biaya modal**? Jika ya, akuisisi tetap menciptakan nilai ([[biaya-modal-dan-struktur-modal]]).
+
+## Normalisasi laba dan EBITDA
+
+Analis menormalkan laba agar mencerminkan kinerja berulang:
+
+| EBITDA 2034 (Rp juta) | |
+|---|---|
+| EBITDA dilaporkan (laba usaha 9.100 + penyusutan dan amortisasi 2.100) | 11.200 |
+| Biaya akuisisi RBL (tidak berulang) | +250 |
+| Realisasi nilai wajar persediaan RBL di HPP (efek akuntansi akuisisi) | +100 |
+| **EBITDA disesuaikan** | **11.550** |
+
+Margin EBITDA disesuaikan 16,0%, lebih dekat ke 2033. Hati-hati: "tidak berulang" sering disalahgunakan. Jika PT KSN berencana akuisisi setiap tahun, biaya akuisisi adalah biaya **berulang** dari strategi itu. PSAK 118 mewajibkan **ukuran kinerja yang ditetapkan manajemen** (MPM) seperti EBITDA disesuaikan direkonsiliasi ke subtotal PSAK dan diungkapkan dalam catatan ([[pelaporan-kinerja-psak-118]]).
+
+**Efek PSAK 116**: sewa kedai dan gudang kini menghasilkan penyusutan aset hak guna dan bunga, bukan beban sewa, sehingga EBITDA lebih tinggi dan utang lebih besar dibanding standar lama. Bank sering menghitung covenant dengan definisi "sebelum PSAK 116" atau dengan EBITDA setelah sewa (EBITDAaL); baca definisi di perjanjian kredit.
+
+## Kualitas laba
+
+| Indikator | 2033 | 2034 | Bacaan |
+|---|---|---|---|
+| CFO ÷ laba bersih | 1,19 | 1,06 | Di atas 1: laba berbasis kas |
+| Akrual neto = laba bersih − CFO | (1.100) | (460) | Negatif (baik), tetapi menyempit |
+| Pertumbuhan piutang organik vs pendapatan organik | | Perlu dipisahkan dari piutang RBL yang diakuisisi | |
+| Bagian laba asosiasi (non-kas) | 150 | 435 | Hanya 120 diterima sebagai dividen |
+| Perubahan estimasi yang menaikkan laba | | Tidak ada yang diungkapkan | |
+
+Kualitas laba PT KSN baik, tetapi analis akan bertanya: berapa dari laba 7.100 yang **bukan** dari operasi inti (bagian laba asosiasi 435), dan apakah perubahan modal kerja RBL setelah akuisisi dicatat di arus kas investasi dengan benar? Manipulasi klasik justru muncul di sini: menggeser pengeluaran operasi ke investasi, atau menjual piutang dengan regres dan mencatat penerimaannya sebagai arus kas operasi ([[instrumen-keuangan-lanjutan]]).
+
+## Analisis kredit: sudut pandang bank
+
+| Ukuran | 2034 | Batas covenant umum |
+|---|---|---|
+| Utang neto ÷ EBITDA | 0,97× | ≤ 3,0× |
+| Cakupan bunga | 12,0× | ≥ 3,0× |
+| DSCR = (EBITDA − pajak dibayar) ÷ (bunga + pokok jatuh tempo) | (11.200 − 1.700) ÷ (760 + 2.600 + 800 sewa) ≈ 2,3× | ≥ 1,25× |
+| Rasio lancar | 1,95 | ≥ 1,2 |
+
+Bank juga melihat **5C** kredit: *character* (riwayat dan integritas pengurus), *capacity* (arus kas), *capital* (ekuitas), *collateral* (jaminan), dan *conditions* (industri dan ekonomi). DSCR turun dari 9,6 di tahun-tahun awal ([[audit-kas-penggajian-aset-tetap-dan-pendanaan]]) menjadi sekitar 2,3 karena pokok jatuh tempo dan sewa; masih aman, tetapi ruang untuk akuisisi berikutnya dengan utang mulai sempit.
+
+## Model peringatan dini
+
+**Altman Z-score** (versi untuk perusahaan swasta nonmanufaktur, Z''): 6,56 × (modal kerja ÷ aset) + 3,26 × (saldo laba ÷ aset) + 6,72 × (EBIT ÷ aset) + 1,05 × (ekuitas buku ÷ liabilitas). Dengan perkiraan saldo laba PT KSN 2034 sekitar 22.000:
+
+| Komponen | Rasio | Kontribusi (rasio × koefisien) |
+|---|---|---|
+| Modal kerja ÷ aset = 10.400 ÷ 61.800 | 0,168 | 1,10 |
+| Saldo laba ÷ aset = 22.000 ÷ 61.800 | 0,356 | 1,16 |
+| EBIT ÷ aset = 9.100 ÷ 61.800 | 0,147 | 0,99 |
+| Ekuitas ÷ liabilitas = 35.780 ÷ 26.020 | 1,375 | 1,44 |
+| **Z''** | | **4,69** |
+
+Z'' di atas 2,6 berada di "zona aman". **Beneish M-score** memakai delapan indeks (antara lain indeks hari piutang, margin kotor, kualitas aset, pertumbuhan penjualan, akrual) untuk menandai kemungkinan manipulasi; indeks pertumbuhan penjualan dan kualitas aset PT KSN akan naik karena akuisisi, contoh bagaimana model mekanis menghasilkan **sinyal palsu** tanpa pemahaman konteks. Model ini alat penyaring, bukan vonis ([[fraud-dan-akuntansi-forensik]]).
+
+<Recall q="Kenapa analis perlu menyesuaikan rasio di tahun akuisisi?">
+Karena neraca akhir memuat seluruh aset dan liabilitas entitas yang diakuisisi, sedangkan laba rugi hanya memuat hasilnya sejak tanggal akuisisi (dalam kasus RBL kebetulan setahun penuh). Selain itu, akuntansi akuisisi menambah goodwill, takberwujud, dan nilai wajar persediaan yang menekan margin dan perputaran untuk sementara, serta biaya akuisisi yang tidak berulang. Tanpa penyesuaian, rasio membandingkan hal yang tidak sebanding. Analis memakai angka **pro forma** (seolah akuisisi terjadi di awal periode pembanding) atau memisahkan kontribusi entitas yang diakuisisi.
+</Recall>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Analis kredit bank** menyusun memo kredit dengan spreading laporan keuangan ke template bank, menghitung covenant, dan menilai 5C.
+- **Analis ekuitas** di sekuritas menerbitkan riset emiten BEI dengan proyeksi dan rekomendasi; laporan keuangan dan materi paparan publik adalah sumber utama.
+- Di perusahaan, tim **FP&A** dan investor relations menyiapkan analisis yang sama dari dalam: menjelaskan varians, pertumbuhan organik, dan EBITDA disesuaikan kepada direksi dan investor.
+- Data laporan keuangan emiten Indonesia tersedia dalam format XBRL di situs bursa, memudahkan analisis lintas perusahaan dengan Excel, Python, atau SQL ([[excel-untuk-akuntan]]).
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- Menghitung rasio tanpa memahami bisnis dan kebijakan akuntansinya.
+- Membandingkan rasio lintas industri (kedai kopi versus bank) atau lintas standar tanpa penyesuaian.
+- Mengabaikan efek akuisisi, kurs, dan PSAK 116 pada tren.
+- Menerima "EBITDA disesuaikan" manajemen tanpa memeriksa apa yang dikeluarkan.
+- Menilai ROE tanpa melihat leverage di baliknya.
+- Memakai satu rasio atau satu model sebagai kesimpulan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Hitung untuk 2034: (a) ROA; (b) rasio liabilitas terhadap aset; (c) margin kotor dan laba usaha seandainya HPP tidak memuat realisasi nilai wajar persediaan 100 dan beban umum tidak memuat biaya akuisisi 250.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) 7.100 ÷ 61.800 = **11,5%** (2033: 13,6%). (b) 26.020 ÷ 61.800 = **42,1%** (2033: 28,1%). (c) Laba kotor 28.900 ÷ 72.000 = **40,1%**; laba usaha 9.450 ÷ 72.000 = **13,1%**.
+</Toggle>
+
+**Tingkat 2.** Kompetitor, PT Roastery Priangan, melaporkan: pendapatan 40.000, laba bersih 5.200, aset 26.000, ekuitas 10.400, CFO 3.100, DSO 75 hari. Bandingkan dengan PT KSN 2034 memakai DuPont dan kualitas laba. Mana yang lebih berkualitas?
+
+<Toggle title="Pembahasan tingkat 2">
+- Priangan: margin 13,0%, perputaran 1,54×, pengali 2,50 → **ROE 50,0%**, jauh di atas PT KSN 19,8%.
+- Tetapi CFO ÷ laba hanya **0,60** (PT KSN 1,06) dan DSO 75 hari (PT KSN 43,6): laba banyak tertahan di piutang; akrual besar.
+- Leverage jauh lebih tinggi (pengali 2,5 versus 1,73).
+- Kesimpulan: ROE Priangan tinggi tetapi kualitas laba rendah dan risiko lebih besar; perlu diselidiki kebijakan pengakuan pendapatan dan umur piutang sebelum menyebutnya lebih baik.
+</Toggle>
+
+**Tingkat 3.** Bank yang akan membiayai akuisisi kedua PT KSN (jaringan kafe di Surabaya, harga Rp15 miliar, seluruhnya utang) meminta proyeksi utang neto ÷ EBITDA dan DSCR setelah akuisisi. Target menyumbang EBITDA Rp1,8 miliar per tahun; pinjaman baru 5 tahun angsuran sama, bunga 10%. Hitung rasio pro forma memakai data 2034 dan beri rekomendasi.
+
+<Toggle title="Pembahasan tingkat 3">
+- Utang neto: 10.900 + 15.000 = 25.900; EBITDA: 11.200 + 1.800 = 13.000 → **1,99×** (masih di bawah 3×).
+- Debt service tambahan: pokok 3.000 + bunga tahun pertama 1.500 = 4.500. Total debt service: 760 + 2.600 + 800 + 4.500 = 8.660. Pajak dibayar sekitar 1.700 + 22% × (1.800 − 1.500) ≈ 1.770.
+- DSCR ≈ (13.000 − 1.770) ÷ 8.660 ≈ **1,30×**, tipis di atas batas umum 1,25×.
+- Rekomendasi: kombinasi utang dan ekuitas (misalnya 60:40), atau tenor lebih panjang, atau earn-out untuk mengurangi kas di muka; uji sensitivitas jika EBITDA target 20% di bawah rencana (DSCR turun di bawah 1,25×).
+</Toggle>
+
+## Benang merah
+
+Analisis rasio melihat ke belakang. Keputusan terpenting direksi menghadap ke depan: apakah roastery baru, mesin baru, atau akuisisi berikutnya layak dibiayai? Jawabannya dimulai dari satu gagasan sederhana: rupiah hari ini lebih berharga daripada rupiah tahun depan. Lanjutkan ke [[nilai-waktu-uang-dan-penganggaran-modal]].
