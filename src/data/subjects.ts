@@ -77,9 +77,6 @@ export const subjects: Subject[] = [
           { id: 'd', title: 'D · Pendapatan, arus kas & pelaporan' },
         ],
         planned: [
-          'Liabilitas jangka pendek, provisi & kontinjensi (PSAK 237 / IAS 37)',
-          'Liabilitas jangka panjang: obligasi & metode suku bunga efektif',
-          'Sewa (PSAK 116 / IFRS 16)',
           'Imbalan kerja & pesangon (PSAK 219 / IAS 19)',
           'Ekuitas: saham, agio, saham treasuri & dividen',
           'Pendapatan dari kontrak dengan pelanggan (PSAK 115 / IFRS 15)',

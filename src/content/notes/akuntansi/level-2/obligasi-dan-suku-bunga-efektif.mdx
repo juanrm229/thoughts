@@ -1,0 +1,301 @@
+---
+title: "Liabilitas Jangka Panjang: Obligasi & Metode Suku Bunga Efektif"
+icon: 📜
+subject: akuntansi
+module: akt-2
+order: 11
+part: c
+summary: "Kenapa obligasi berkupon 8% bisa terjual di bawah nilai nominal, dan bagaimana mencatatnya sampai jatuh tempo. Catatan ini membahas penentuan harga obligasi dari nilai kini kupon dan pokok, diskonto dan premium, tabel amortisasi dengan metode suku bunga efektif (lengkap 10 semester), biaya transaksi yang mengubah suku bunga efektif, bunga akrual di antara tanggal kupon, pelunasan sebelum jatuh tempo, modifikasi utang, obligasi tanpa kupon dan konversi, serta pinjaman bank, sukuk, dan aspek pajak."
+tags: [menengah, liabilitas jangka panjang, obligasi, suku bunga efektif, biaya diamortisasi, PSAK 109, IFRS 9, diskonto, premium, biaya transaksi, pelunasan dini, sukuk, obligasi konversi]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1648, label: 'Badan pengelola tanggul di Belanda menerbitkan obligasi abadi yang masih membayar bunga sampai abad ke-21' }
+  - { year: 1983, label: 'PT Jasa Marga menerbitkan salah satu obligasi korporasi pertama di pasar modal Indonesia' }
+  - { year: 1998, label: 'IAS 39 mewajibkan metode suku bunga efektif untuk liabilitas keuangan pada biaya diamortisasi' }
+  - { year: 2002, label: 'Pemerintah Indonesia menerbitkan UU Surat Utang Negara' }
+  - { year: 2014, label: 'IFRS 9 diterbitkan; perlakuan liabilitas keuangan pada biaya diamortisasi dipertahankan' }
+  - { year: 2020, label: 'PSAK 71 (setara IFRS 9) berlaku di Indonesia; sejak 2024 menjadi PSAK 109' }
+sources:
+  - { title: 'PSAK 109 / IFRS 9: Instrumen Keuangan', author: 'DSAK IAI / IASB', note: 'Klasifikasi dan pengukuran liabilitas keuangan; metode suku bunga efektif; penghentian pengakuan dan modifikasi.' }
+  - { title: 'PSAK 232 / IAS 32: Instrumen Keuangan: Penyajian', author: 'DSAK IAI / IASB', note: 'Instrumen majemuk seperti obligasi konversi.' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab non-current liabilities.' }
+  - { title: 'The Ascent of Money', author: 'Niall Ferguson', year: 2008, note: 'Sejarah pasar obligasi.' }
+  - { title: 'UU No. 24 Tahun 2002 tentang Surat Utang Negara', author: 'Republik Indonesia' }
+  - { title: 'PMK 169/PMK.010/2015 tentang Penentuan Besarnya Perbandingan antara Utang dan Modal', author: 'Kementerian Keuangan RI', note: 'Batas DER 4:1 untuk pembebanan biaya pinjaman secara fiskal.' }
+cards:
+  - q: Bagaimana menentukan harga obligasi?
+    a: '**Nilai kini** seluruh pembayaran kupon (anuitas) ditambah nilai kini **pokok** pada jatuh tempo, didiskontokan dengan **suku bunga pasar** (*yield*) untuk obligasi dengan risiko serupa pada tanggal penerbitan.'
+  - q: Kapan obligasi diterbitkan dengan diskonto dan kapan dengan premium?
+    a: '**Diskonto** jika suku bunga kupon **lebih rendah** dari suku bunga pasar: investor hanya mau membeli di bawah nominal. **Premium** jika kupon **lebih tinggi** dari pasar. Jika sama, obligasi terjual pada nilai nominal.'
+  - q: Bagaimana menghitung beban bunga dengan metode suku bunga efektif?
+    a: 'Beban bunga = **nilai tercatat awal periode × suku bunga efektif**. Selisih antara beban bunga dan kupon kas adalah **amortisasi** diskonto (menambah nilai tercatat) atau premium (mengurangi nilai tercatat). Nilai tercatat mencapai nominal pada jatuh tempo.'
+  - q: Bagaimana perlakuan biaya transaksi penerbitan obligasi yang diukur pada biaya diamortisasi?
+    a: '**Dikurangkan** dari nilai tercatat awal liabilitas, sehingga suku bunga efektif menjadi **lebih tinggi** dari yield pasar, dan biaya itu diamortisasi sebagai bagian dari beban bunga sepanjang umur obligasi. Tidak dibebankan sekaligus dan tidak dicatat sebagai aset terpisah.'
+  - q: Bagaimana menghitung laba atau rugi pelunasan obligasi sebelum jatuh tempo?
+    a: '**Nilai tercatat** (setelah amortisasi sampai tanggal pelunasan) − **jumlah yang dibayar**. Positif = laba, negatif = rugi. Diakui di laba rugi.'
+  - q: Kapan modifikasi syarat utang menyebabkan penghentian pengakuan?
+    a: 'Jika modifikasinya **substansial**, antara lain jika nilai kini arus kas menurut syarat baru (didiskontokan dengan suku bunga efektif awal, termasuk biaya yang dibayar) berbeda **paling sedikit 10%** dari nilai kini sisa arus kas utang lama. Utang lama dihentikan, utang baru diakui pada nilai wajar, dan selisihnya diakui di laba rugi.'
+  - q: Bagaimana obligasi konversi disajikan oleh penerbit?
+    a: 'Sebagai **instrumen majemuk**: komponen **liabilitas** diukur pada nilai wajar obligasi serupa tanpa hak konversi; **sisanya** dari hasil penerbitan adalah komponen **ekuitas**. Pemisahan ini membuat beban bunga mencerminkan suku bunga pasar tanpa konversi.'
+feynman: Jelaskan kepada pemilik usaha kenapa obligasi Rp10 miliar berkupon 8% yang ia terbitkan hanya laku Rp9,23 miliar, dan kenapa beban bunganya di laporan laba rugi lebih besar dari kupon yang benar-benar ia bayar.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menghitung **harga obligasi** dari nilai kini kupon dan pokok, dan menjelaskan **diskonto** dan **premium**.
+- Menyusun **tabel amortisasi** dengan **metode suku bunga efektif** dan mencatat jurnal setiap periode.
+- Memperhitungkan **biaya transaksi**, **bunga akrual** di antara tanggal kupon, dan **akhir tahun buku** yang tidak sama dengan tanggal kupon.
+- Mencatat **pelunasan sebelum jatuh tempo** dan memahami **modifikasi** utang.
+- Mengenali perlakuan **obligasi tanpa kupon, obligasi konversi, pinjaman bank, dan sukuk**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT Kopi Senja Nusantara menerbitkan obligasi Rp10 miliar dengan kupon 8%, sedangkan obligasi perusahaan serupa memberi imbal hasil 10%. Berapa kira-kira yang mau dibayar investor?
+2. Biaya penjamin emisi dan pemeringkat Rp150 juta: langsung beban, aset, atau yang lain?
+3. Suku bunga pasar naik, harga obligasi PT KSN di pasar turun, lalu perusahaan membeli kembali sebagian obligasinya dengan harga murah dan mencatat laba. Apakah itu benar-benar laba?
+</Callout>
+
+## 📜 Asal-usul: dari tanggul Belanda ke Bursa Efek Indonesia
+
+Obligasi adalah salah satu instrumen keuangan tertua yang masih dipakai. Kota-kota Italia abad pertengahan, seperti Venesia dan Genoa, membiayai perang dengan utang publik yang bisa diperjualbelikan. Republik Belanda menyempurnakannya. Pada **1648**, badan pengelola tanggul di Utrecht menerbitkan obligasi **abadi** untuk membiayai perbaikan tanggul Sungai Lek. Obligasi itu tidak punya tanggal jatuh tempo dan, menurut catatan Universitas Yale yang memegang salah satunya, **masih membayar bunga** sampai abad ke-21. Pasar obligasi Belanda dan Inggris kemudian membiayai perdagangan, perang, dan pembangunan negara modern.
+
+Di Indonesia, pasar obligasi korporasi mulai bergerak setelah pasar modal diaktifkan kembali pada 1977. **PT Jasa Marga** menerbitkan salah satu obligasi korporasi pertama pada **1983** untuk membiayai jalan tol. Setelah krisis 1998, pemerintah menerbitkan obligasi rekapitalisasi perbankan dan **UU Surat Utang Negara** (**2002**), yang menjadi fondasi pasar SUN dan SBSN (sukuk negara) hari ini.
+
+Di sisi akuntansi, metode lama yang mengamortisasi diskonto obligasi secara **garis lurus** digantikan oleh **metode suku bunga efektif**, diwajibkan IAS 39 (**1998**) dan dipertahankan IFRS 9. Alasannya: garis lurus menghasilkan beban bunga yang sama setiap periode, padahal utang yang sesungguhnya (nilai tercatat) terus berubah. Hanya metode suku bunga efektif yang menghasilkan **tingkat bunga konstan** atas utang yang beredar.
+
+## Anatomi obligasi
+
+| Istilah | Arti | Contoh obligasi PT KSN |
+|---|---|---|
+| **Nilai nominal** (*par*, *face value*) | Pokok yang dibayar pada jatuh tempo | Rp10.000 juta |
+| **Suku bunga kupon** (*stated rate*) | Bunga yang dibayar, dihitung dari nominal | 8% per tahun, dibayar setiap semester (4%) |
+| **Tanggal jatuh tempo** | Pelunasan pokok | 31 Desember 2032 (5 tahun) |
+| **Suku bunga pasar** (*yield*, suku bunga efektif) | Imbal hasil yang diminta investor untuk risiko serupa | 10% per tahun (5% per semester) |
+| **Harga** | Dinyatakan dalam persentase nominal | 92,28% |
+| **Wali amanat** | Bank yang mewakili kepentingan pemegang obligasi | Diatur dalam perjanjian perwaliamanatan |
+| **Peringkat** | Penilaian risiko kredit oleh lembaga pemeringkat | Misalnya idA |
+
+Obligasi korporasi di Indonesia umumnya ditawarkan melalui penawaran umum dengan **penjamin emisi**, dicatatkan di **Bursa Efek Indonesia**, dan disimpan secara elektronik di KSEI. Perjanjian perwaliamanatan biasanya memuat **persyaratan keuangan** (*covenant*) seperti batas rasio utang, yang pelanggarannya memengaruhi klasifikasi lancar (lihat [[liabilitas-provisi-dan-kontinjensi]]).
+
+## Menentukan harga obligasi
+
+> **Harga** = nilai kini kupon (anuitas) + nilai kini pokok, didiskontokan dengan **suku bunga pasar**.
+
+Obligasi PT Kopi Senja Nusantara diterbitkan **1 Januari 2028**: nominal 10.000, kupon 4% per semester (400), 10 semester, yield pasar 5% per semester.
+
+- Nilai kini kupon = 400 × faktor anuitas (5%, 10) 7,72173 = **3.088,69**
+- Nilai kini pokok = 10.000 × faktor nilai kini (5%, 10) 0,61391 = **6.139,13**
+- **Harga = 9.227,83** (92,28% dari nominal)
+- **Diskonto = 772,17**
+
+Jawaban "Tebak dulu" nomor 1: sekitar **Rp9,23 miliar**. Investor yang bisa mendapatkan 10% di tempat lain hanya mau membeli obligasi berkupon 8% jika harganya cukup murah sehingga imbal hasil totalnya juga 10%. Diskonto bukan "kerugian" penerbit; diskonto adalah **bunga tambahan** yang dibayar saat jatuh tempo (penerbit menerima 9.227,83 tetapi melunasi 10.000).
+
+| Kupon vs pasar | Harga | Istilah |
+|---|---|---|
+| Kupon **sama** dengan pasar | 100% | Pada nominal |
+| Kupon **di bawah** pasar | Di bawah 100% | **Diskonto** |
+| Kupon **di atas** pasar | Di atas 100% | **Premium** |
+
+Jika yield pasar hanya 6% (3% per semester), harga = 400 × 8,53020 + 10.000 × 0,74409 = **10.853,02**, premium **853,02**.
+
+## Metode suku bunga efektif
+
+Obligasi yang tidak diukur pada nilai wajar melalui laba rugi dicatat pada **biaya diamortisasi** dengan metode suku bunga efektif:
+
+- **Beban bunga** = nilai tercatat awal periode × **suku bunga efektif**
+- **Kupon kas** = nominal × suku bunga kupon
+- **Amortisasi** = beban bunga − kupon kas
+- Nilai tercatat akhir = nilai tercatat awal + amortisasi diskonto (atau − amortisasi premium)
+
+### Tabel amortisasi obligasi PT KSN (Rp juta)
+
+| Semester | Tanggal | Nilai tercatat awal | Beban bunga 5% | Kupon 4% | Amortisasi diskonto | Nilai tercatat akhir |
+|---|---|---|---|---|---|---|
+| 1 | 30 Jun 2028 | 9.227,83 | 461,39 | 400 | 61,39 | 9.289,22 |
+| 2 | 31 Des 2028 | 9.289,22 | 464,46 | 400 | 64,46 | 9.353,68 |
+| 3 | 30 Jun 2029 | 9.353,68 | 467,68 | 400 | 67,68 | 9.421,36 |
+| 4 | 31 Des 2029 | 9.421,36 | 471,07 | 400 | 71,07 | 9.492,43 |
+| 5 | 30 Jun 2030 | 9.492,43 | 474,62 | 400 | 74,62 | 9.567,05 |
+| 6 | 31 Des 2030 | 9.567,05 | 478,35 | 400 | 78,35 | 9.645,40 |
+| 7 | 30 Jun 2031 | 9.645,40 | 482,27 | 400 | 82,27 | 9.727,68 |
+| 8 | 31 Des 2031 | 9.727,68 | 486,38 | 400 | 86,38 | 9.814,06 |
+| 9 | 30 Jun 2032 | 9.814,06 | 490,70 | 400 | 90,70 | 9.904,76 |
+| 10 | 31 Des 2032 | 9.904,76 | 495,24 | 400 | 95,24 | 10.000,00 |
+| | **Total** | | **4.772,17** | **4.000** | **772,17** | |
+
+Perhatikan polanya: beban bunga **naik** setiap semester karena nilai tercatat (utang yang sesungguhnya) naik. Total beban bunga 4.772,17 = kupon 4.000 + diskonto 772,17. Jawaban pertanyaan Feynman: beban bunga lebih besar dari kupon karena diskonto adalah bunga yang "dibayar" di akhir, dan metode suku bunga efektif mengalokasikannya ke setiap periode.
+
+Dengan **garis lurus**, amortisasi akan 77,22 setiap semester dan beban bunga selalu 477,22. Tingkat bunga atas utang beredar akan turun dari 5,17% di semester 1 menjadi 4,82% di semester 10, padahal biaya pinjaman sesungguhnya konstan 5%. Garis lurus hanya boleh jika hasilnya tidak berbeda material.
+
+### Jurnal
+
+<Jurnal
+  date="1 Jan 2028"
+  title="Penerbitan obligasi (Rp juta)"
+  rows={[
+    ['Kas', 9227.83, 0],
+    ['Utang obligasi', 0, 9227.83],
+  ]}
+  note="Metode neto: utang dicatat pada nilai tercatatnya. Sebagian entitas memakai metode bruto: utang obligasi 10.000 dan diskonto obligasi 772,17 sebagai akun kontra. Di neraca, keduanya menghasilkan nilai yang sama."
+/>
+
+<Jurnal
+  date="30 Jun 2028"
+  title="Pembayaran kupon semester 1 (Rp juta)"
+  rows={[
+    ['Beban bunga', 461.39, 0],
+    ['Utang obligasi (amortisasi diskonto)', 0, 61.39],
+    ['Kas', 0, 400],
+  ]}
+/>
+
+<Jurnal
+  date="31 Des 2032"
+  title="Pelunasan pada jatuh tempo (Rp juta)"
+  rows={[
+    ['Utang obligasi', 10000, 0],
+    ['Kas', 0, 10000],
+  ]}
+/>
+
+Untuk obligasi **premium**, polanya terbalik: kupon lebih besar dari beban bunga, amortisasi premium **mengurangi** nilai tercatat, dan beban bunga **turun** setiap periode.
+
+<Recall q="Di neraca 31 Desember 2028, berapa utang obligasi PT KSN, dan bagian mana yang lancar?">
+Nilai tercatat **9.353,68**, seluruhnya **tidak lancar** karena pokok baru jatuh tempo 2032. Kupon yang terutang pada tanggal kupon dibayar saat itu juga, jadi tidak ada bunga akrual. Pada 31 Desember 2031, nilai tercatat 9.814,06 menjadi **lancar** karena jatuh tempo dalam 12 bulan, kecuali ada hak refinancing yang sudah ada pada tanggal pelaporan.
+</Recall>
+
+## Biaya transaksi
+
+Biaya yang **langsung** terkait penerbitan (komisi penjamin emisi, biaya pemeringkat, konsultan hukum, notaris, biaya pencatatan di bursa) **dikurangkan dari nilai tercatat awal** liabilitas yang diukur pada biaya diamortisasi. Biaya itu menjadi bagian dari beban bunga lewat suku bunga efektif yang lebih tinggi.
+
+Jika PT Kopi Senja Nusantara membayar biaya transaksi **150**, nilai tercatat awal = 9.227,83 − 150 = **9.077,83**. Suku bunga efektif dihitung ulang: tingkat yang membuat nilai kini kupon dan pokok sama dengan 9.077,83, yaitu sekitar **5,206% per semester** (sekitar 10,68% per tahun efektif).
+
+| Semester | Nilai tercatat awal | Beban bunga 5,206% | Kupon | Nilai tercatat akhir |
+|---|---|---|---|---|
+| 1 | 9.077,83 | 472,61 | 400 | 9.150,44 |
+| 2 | 9.150,44 | 476,39 | 400 | 9.226,84 |
+
+Jawaban "Tebak dulu" nomor 2: **bukan beban sekaligus dan bukan aset**; mengurangi utang dan diamortisasi lewat bunga efektif. Dalam praktik, suku bunga efektif dihitung dengan fungsi **RATE** atau **IRR** di spreadsheet.
+
+Jika liabilitas diukur pada **nilai wajar melalui laba rugi**, biaya transaksi langsung dibebankan.
+
+## Di antara tanggal kupon dan akhir tahun buku
+
+**Penerbitan di antara tanggal kupon.** Jika obligasi diterbitkan setelah tanggal kupon dimulai, investor membayar harga obligasi **ditambah bunga berjalan** sejak tanggal kupon terakhir, karena pada kupon pertama ia menerima kupon penuh. Penerbit mencatat bunga berjalan yang diterima sebagai **utang bunga**, yang kemudian tertutup oleh pembayaran kupon pertama.
+
+**Akhir tahun buku tidak sama dengan tanggal kupon.** Bunga dan amortisasi sejak tanggal kupon terakhir sampai akhir tahun **diakrualkan**. Latihan Tingkat 2 memberikan contohnya.
+
+## Pelunasan sebelum jatuh tempo
+
+Penerbit bisa melunasi obligasi lebih cepat dengan **membeli kembali** di pasar atau memakai **hak opsi beli** (*call option*) dalam perjanjian.
+
+> **Laba (rugi) pelunasan** = nilai tercatat pada tanggal pelunasan − jumlah yang dibayar
+
+Contoh lengkap dengan suku bunga pasar yang berubah ada di Latihan Tingkat 3.
+
+## Modifikasi dan pertukaran utang
+
+Jika syarat utang diubah (misalnya restrukturisasi utang saat kesulitan keuangan, atau negosiasi ulang suku bunga dengan bank):
+
+| Modifikasi | Perlakuan |
+|---|---|
+| **Substansial**: nilai kini arus kas baru (didiskontokan dengan suku bunga efektif **awal**, termasuk biaya yang dibayar) berbeda **≥ 10%** dari nilai kini arus kas lama, atau perubahan kualitatif signifikan (misalnya mata uang berbeda) | Utang lama **dihentikan**, utang baru diakui pada **nilai wajar**, selisihnya ke laba rugi. Biaya yang dibayar ikut dalam laba atau rugi |
+| **Tidak substansial** | Nilai tercatat **disesuaikan** ke nilai kini arus kas baru yang didiskontokan dengan suku bunga efektif **awal**; selisihnya laba atau rugi modifikasi. Biaya yang dibayar menyesuaikan nilai tercatat dan diamortisasi |
+
+Restrukturisasi utang di Indonesia sering melibatkan **PKPU** (Penundaan Kewajiban Pembayaran Utang) di Pengadilan Niaga; akuntansinya mengikuti aturan modifikasi di atas.
+
+## Varian lain
+
+**Obligasi tanpa kupon** (*zero-coupon*). Tidak membayar kupon; dijual dengan diskonto besar. Seluruh bunga berasal dari amortisasi diskonto dengan metode suku bunga efektif.
+
+**Obligasi konversi.** Pemegang berhak menukar obligasi dengan saham penerbit. Menurut PSAK 232, penerbit memisahkan **komponen liabilitas** (nilai kini arus kas obligasi pada suku bunga pasar obligasi serupa **tanpa** hak konversi) dan **komponen ekuitas** (sisanya). Misalnya obligasi konversi 10.000 berkupon 8% terjual pada nominal, sedangkan obligasi serupa tanpa konversi menuntut 10%: komponen liabilitas 9.227,83 (seperti obligasi PT KSN di atas), komponen ekuitas 772,17. Akuntansi lengkapnya di Level 4.
+
+**Pinjaman bank jangka panjang.** Mekanismenya sama: provisi bank dan biaya administrasi dikurangkan dari nilai tercatat awal dan diamortisasi dengan suku bunga efektif. Pinjaman dengan bunga **mengambang** (misalnya suku bunga acuan INDONIA ditambah marjin 2%) menghitung ulang suku bunga efektif setiap kali suku bunga acuan berubah.
+
+**Sukuk.** Instrumen syariah yang tidak memakai bunga, melainkan akad seperti **ijarah** (sewa) atau **mudharabah** (bagi hasil). Penerbit yang menerapkan SAK Syariah mengikuti PSAK syariah tentang akuntansi sukuk (dahulu **PSAK 110**); imbalan sukuk ijarah, misalnya, diakui sebagai beban ijarah, bukan beban bunga.
+
+## Aspek pajak
+
+- **Bunga** obligasi adalah biaya yang dapat dikurangkan secara fiskal, dibatasi aturan **perbandingan utang dan modal** maksimal **4 : 1** (PMK 169/2015) untuk wajib pajak tertentu.
+- Penerbit memotong **PPh** atas bunga obligasi yang dibayarkan kepada pemegang, dengan tarif final sesuai ketentuan.
+- Amortisasi diskonto obligasi juga merupakan biaya bunga secara ekonomi; perlakuan fiskalnya mengikuti ketentuan pajak tentang diskonto obligasi.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Treasury** merencanakan penerbitan obligasi bersama penjamin emisi, konsultan hukum, notaris, wali amanat, dan pemeringkat, lalu memantau persyaratan keuangan setiap kuartal.
+- **Akuntan** menyusun **tabel amortisasi** di spreadsheet atau modul treasury ERP sejak hari penerbitan, mencatat bunga dan amortisasi setiap bulan atau kuartal, dan menyiapkan pengungkapan jatuh tempo dan nilai wajar.
+- **Auditor** mengonfirmasi saldo ke wali amanat dan KSEI, menghitung ulang suku bunga efektif, dan memeriksa kepatuhan covenant.
+- **Analis kredit** membaca beban bunga, rasio cakupan bunga (EBIT ÷ beban bunga), dan profil jatuh tempo utang untuk menilai risiko refinancing.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menghitung beban bunga dari nominal × kupon**, sehingga diskonto atau premium tidak teramortisasi.
+- **Memakai garis lurus** untuk amortisasi yang berbeda material dari metode suku bunga efektif.
+- **Membebankan biaya transaksi sekaligus** untuk utang pada biaya diamortisasi.
+- **Lupa mengakrualkan bunga dan amortisasi** saat akhir tahun buku tidak jatuh pada tanggal kupon.
+- **Menghitung laba pelunasan dini dari nominal**, bukan dari nilai tercatat setelah amortisasi.
+- **Lupa mereklasifikasi** obligasi yang jatuh tempo dalam 12 bulan ke liabilitas lancar.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Pada 1 Januari 2028, CV Lereng Hijau menerbitkan obligasi nominal Rp5.000 juta, kupon 10% dibayar tahunan setiap 31 Desember, jatuh tempo 3 tahun. Suku bunga pasar 12%. Hitung harga obligasi dan susun tabel amortisasi.
+
+<Toggle title="Pembahasan tingkat 1">
+Harga = 500 × faktor anuitas (12%, 3) 2,40183 + 5.000 × 0,71178 = 1.200,92 + 3.558,90 = **4.759,82** (diskonto 240,18).
+
+| Tahun | Nilai tercatat awal | Beban bunga 12% | Kupon | Amortisasi | Nilai tercatat akhir |
+|---|---|---|---|---|---|
+| 2028 | 4.759,82 | 571,18 | 500 | 71,18 | 4.830,99 |
+| 2029 | 4.830,99 | 579,72 | 500 | 79,72 | 4.910,71 |
+| 2030 | 4.910,71 | 589,29 | 500 | 89,29 | 5.000,00 |
+
+Total beban bunga 1.740,18 = kupon 1.500 + diskonto 240,18.
+</Toggle>
+
+**Tingkat 2.** Pada 1 April 2028, PT Kopi Senja Nusantara menerbitkan obligasi nominal Rp4.000 juta, kupon 12% per tahun dibayar setiap 1 April dan 1 Oktober (6% per semester), jatuh tempo 4 tahun. Yield pasar 10% (5% per semester). Tahun buku berakhir 31 Desember.
+a. Hitung harga obligasi.
+b. Buat jurnal 1 April, 1 Oktober, dan 31 Desember 2028.
+
+<Toggle title="Pembahasan tingkat 2">
+**a.** Harga = 240 × faktor anuitas (5%, 8) 6,46321 + 4.000 × 0,67684 = 1.551,17 + 2.707,36 = **4.258,53** (premium 258,53).
+
+**b.** Tabel dua semester pertama:
+
+| Semester | Nilai tercatat awal | Beban bunga 5% | Kupon 6% | Amortisasi premium | Nilai tercatat akhir |
+|---|---|---|---|---|---|
+| 1 (1 Okt 2028) | 4.258,53 | 212,93 | 240 | 27,07 | 4.231,45 |
+| 2 (1 Apr 2029) | 4.231,45 | 211,57 | 240 | 28,43 | 4.203,03 |
+
+- **1 April 2028**: debit kas 4.258,53; kredit utang obligasi 4.258,53.
+- **1 Oktober 2028**: debit beban bunga 212,93; debit utang obligasi 27,07; kredit kas 240.
+- **31 Desember 2028** (akrual 3 dari 6 bulan semester 2): beban bunga = 211,57 × 3/6 = **105,79**; kupon terutang = 240 × 3/6 = **120**; amortisasi premium = **14,21**. Jurnal: debit beban bunga 105,79; debit utang obligasi 14,21; kredit utang bunga 120.
+
+Pada 1 April 2029, sisa beban bunga 105,78 dan amortisasi 14,22 dicatat, utang bunga 120 dilunasi, dan kas keluar 240.
+</Toggle>
+
+**Tingkat 3.** Kembali ke obligasi PT Kopi Senja Nusantara di teks (nominal 10.000, kupon 4% per semester, yield awal 5% per semester). Pada 31 Desember 2030, setelah kupon semester 6 dibayar, suku bunga pasar untuk obligasi serupa naik menjadi **6% per semester**. PT KSN membeli kembali **40%** obligasinya di pasar pada harga wajar.
+a. Berapa harga pasar obligasi saat itu, dan berapa laba atau rugi pelunasan?
+b. Direktur keuangan ingin membeli kembali seluruh obligasi "karena kita bisa untung". Apakah laba itu benar-benar keuntungan ekonomi?
+
+<Toggle title="Pembahasan tingkat 3">
+**a.** Sisa 4 semester. Harga pasar seluruh obligasi = 400 × faktor anuitas (6%, 4) 3,46511 + 10.000 × 0,79209 = 1.386,04 + 7.920,94 = **9.306,98**. Untuk 40% = **3.722,79**.
+
+Nilai tercatat 40% = 40% × 9.645,40 = **3.858,16**. **Laba pelunasan = 3.858,16 − 3.722,79 = 135,37**.
+
+<Jurnal
+  date="31 Des 2030"
+  title="Pembelian kembali 40% obligasi (Rp juta)"
+  rows={[
+    ['Utang obligasi', 3858.16, 0],
+    ['Kas', 0, 3722.79],
+    ['Laba pelunasan obligasi', 0, 135.37],
+  ]}
+  note="Sisa 60% obligasi (nilai tercatat 5.787,24) tetap diamortisasi dengan suku bunga efektif awal 5%. Kenaikan suku bunga pasar tidak mengubah nilai tercatat utang pada biaya diamortisasi."
+/>
+
+**b.** Laba itu nyata secara akuntansi, tetapi **bukan keuntungan ekonomi bersih**. Harga obligasi turun karena suku bunga pasar naik; dengan membeli kembali, PT KSN melepaskan pendanaan murah (kupon 8%) dan, jika masih membutuhkan dana, harus meminjam lagi pada suku bunga pasar yang lebih tinggi (sekitar 12% per tahun). Nilai kini tambahan bunga yang harus dibayar atas pinjaman pengganti kira-kira sama dengan laba pelunasan. Laba itu hanya mencerminkan bahwa nilai ekonomi utang sudah turun sebelumnya, sedangkan biaya diamortisasi tidak mencatat penurunan itu. Membeli kembali masuk akal jika PT KSN punya kas berlebih tanpa alternatif investasi yang lebih baik, bukan semata-mata untuk "mencetak laba".
+</Toggle>
+
+## Benang merah
+
+Obligasi adalah utang yang terang-terangan. Namun ada kewajiban jangka panjang yang selama puluhan tahun bersembunyi di luar neraca: komitmen sewa ruko, gudang, dan kendaraan. Sejak 2019, hampir semua sewa harus masuk neraca. Lanjutkan ke [[sewa]].
