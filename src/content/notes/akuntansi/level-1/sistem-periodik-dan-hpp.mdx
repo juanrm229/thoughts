@@ -1,0 +1,332 @@
+---
+title: Sistem Periodik & Perhitungan HPP
+icon: 🧮
+subject: akuntansi
+module: akt-1
+order: 23
+part: c
+summary: "Sistem periodik mencatat pembelian di akun Pembelian dan baru menghitung harga pokok penjualan di akhir periode dari hasil hitung fisik. Catatan ini membandingkan jurnal periodik dan perpetual untuk transaksi yang sama, menyusun HPP, membahas dua cara memasukkan persediaan akhir (pendekatan penutupan dan pendekatan HPP), kertas kerja perusahaan dagang, kesalahan persediaan yang saling menghapus, dan metode laba kotor untuk menaksir persediaan yang hilang."
+tags: [fondasi, perusahaan dagang, sistem periodik, harga pokok penjualan, stock opname, kesalahan persediaan, metode laba kotor, kertas kerja]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1494, label: 'Pacioli membuka pembukuan dengan inventario: daftar seluruh harta pedagang yang dihitung satu per satu' }
+  - { year: 1673, label: 'Ordonnance de Commerce Prancis mewajibkan pedagang membuat inventaris seluruh harta setiap dua tahun' }
+  - { year: 1848, label: 'Wetboek van Koophandel (KUHD) berlaku di Hindia Belanda; pedagang wajib menyelenggarakan pembukuan, dan istilah-istilah Belanda seperti stock opname masuk ke praktik' }
+  - { year: 1938, label: 'Kasus McKesson & Robbins: persediaan fiktif senilai jutaan dolar; sejak itu auditor wajib menghadiri hitung fisik' }
+  - { year: 2018, label: 'SAK EMKM berlaku: standar sederhana bagi usaha mikro dan kecil, yang banyak di antaranya masih menghitung HPP secara periodik' }
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Lampiran sistem persediaan periodik.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 5 lampiran: periodic inventory system; bab 6: inventory errors.' }
+  - { title: 'Intermediate Accounting', author: 'Kieso, Weygandt & Warfield', note: 'Bab persediaan: metode laba kotor dan analisis kesalahan.' }
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB' }
+  - { title: 'Report on Investigation in the Matter of McKesson & Robbins, Inc.', author: 'U.S. Securities and Exchange Commission', year: 1940 }
+cards:
+  - q: Tuliskan rumus HPP dalam sistem periodik.
+    a: '**HPP = Persediaan awal + Pembelian bersih − Persediaan akhir**, dengan **Pembelian bersih = Pembelian + Beban angkut pembelian − Retur & pengurangan harga pembelian − Potongan pembelian**. Persediaan awal + pembelian bersih disebut **barang tersedia untuk dijual**.'
+  - q: Apa akun-akun khas sistem periodik dan saldo normalnya?
+    a: '**Pembelian** (debit), **Beban Angkut Pembelian** (debit), **Retur dan Pengurangan Harga Pembelian** (kredit, kontra pembelian), **Potongan Pembelian** (kredit, kontra pembelian). Semuanya akun sementara yang ditutup di akhir periode. Akun Persediaan tidak bergerak selama periode.'
+  - q: Bagaimana jurnal penjualan dalam sistem periodik dibanding perpetual?
+    a: 'Periodik: **satu jurnal**, D Piutang/Kas, K Penjualan. **Tidak ada** jurnal HPP. Perpetual: dua jurnal, ditambah D HPP, K Persediaan. Retur penjualan pada periodik juga hanya satu jurnal: D Retur Penjualan, K Piutang.'
+  - q: Persediaan akhir 2026 dicatat terlalu tinggi Rp10 juta. Apa dampaknya pada laba 2026 dan 2027?
+    a: '2026: HPP terlalu **rendah** 10 juta → laba **terlalu tinggi** 10 juta. 2027: persediaan awal terlalu tinggi → HPP terlalu **tinggi** → laba **terlalu rendah** 10 juta. Kesalahan **saling menghapus** (*counterbalancing*) dalam dua tahun; modal akhir 2027 kembali benar, tetapi laba kedua tahun salah.'
+  - q: Apa itu metode laba kotor dan kapan dipakai?
+    a: 'Cara **menaksir persediaan akhir** tanpa hitung fisik: Persediaan akhir ≈ Barang tersedia untuk dijual − Penjualan bersih × (1 − margin laba kotor). Dipakai untuk **laporan interim**, **klaim asuransi** saat persediaan terbakar atau dicuri, dan sebagai **uji kewajaran** hasil hitung fisik. Tidak boleh untuk laporan tahunan.'
+  - q: Apa kelemahan utama sistem periodik dari sisi pengendalian?
+    a: 'Karena HPP dihitung sebagai sisa (barang tersedia − hitung fisik), **barang yang hilang, dicuri, atau rusak otomatis ikut masuk HPP** dan tidak terlihat. Sistem perpetual memungkinkan membandingkan saldo buku dengan hitung fisik sehingga **susut terdeteksi**.'
+  - q: Bagaimana persediaan diperlakukan di kertas kerja perusahaan dagang sistem periodik (pendekatan penutupan)?
+    a: '**Persediaan awal** (dari neraca saldo) dibawa ke kolom **Laba Rugi debit**. **Persediaan akhir** ditulis di kolom **Laba Rugi kredit** dan **Neraca debit**. Pembelian dan beban angkut pembelian ke L/R debit; retur dan potongan pembelian ke L/R kredit.'
+feynman: Jelaskan kepada pemilik warung kelontong yang tidak pernah mencatat setiap barang yang laku, bagaimana ia tetap bisa mengetahui berapa harga pokok barang yang terjual tahun ini, dan apa yang tidak bisa ia ketahui dengan cara itu.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjurnal transaksi dagang dengan **sistem periodik** dan membandingkannya dengan perpetual.
+- Menghitung **pembelian bersih, barang tersedia untuk dijual, dan HPP**.
+- Memasukkan **persediaan akhir** ke pembukuan dengan dua pendekatan: **penutupan** dan **HPP**.
+- Menyusun bagian persediaan pada **kertas kerja** perusahaan dagang.
+- Menganalisis dampak **kesalahan persediaan** pada laba dua tahun.
+- Menaksir persediaan dengan **metode laba kotor**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Warung tidak mencatat HPP setiap transaksi. Di akhir tahun, pemiliknya menghitung barang tersisa. Apakah itu cukup untuk menghitung laba?
+2. Jika pegawai mencuri barang Rp2 juta, di mana pencurian itu "bersembunyi" dalam sistem periodik?
+3. Persediaan akhir tahun ini dihitung terlalu tinggi. Apakah laba tahun depan ikut salah?
+</Callout>
+
+## 📜 Asal-usul: menghitung harta untuk mengetahui untung
+
+Kata *inventory* berasal dari bahasa Latin *inventarium*, "daftar barang yang ditemukan". Pacioli pun membuka ajarannya dengan perintah yang sama: sebelum mulai mencatat, buat *inventario*, daftar seluruh harta yang dihitung satu per satu. Sebelum ada pembukuan berpasangan, cara paling tua untuk mengetahui apakah seorang pedagang untung adalah **menghitung semua hartanya** pada dua titik waktu. Selisihnya, setelah memperhitungkan setoran dan pengambilan pemilik, adalah laba.
+
+Negara-negara Eropa kemudian mewajibkannya. *Ordonnance de Commerce* Prancis tahun 1673, yang disusun di bawah menteri Colbert, mewajibkan pedagang membuat **inventaris** seluruh hartanya secara berkala, agar ada dasar yang jelas jika ia bangkrut. Kewajiban serupa masuk ke kitab undang-undang dagang Belanda dan, melalui Hindia Belanda, ke Indonesia. Itulah sebabnya kita masih menyebut hitung fisik dengan istilah Belanda ***stock opname***: "pencatatan stok".
+
+Sistem periodik adalah warisan langsung tradisi ini. Pembelian dicatat, penjualan dicatat, tetapi barang yang keluar tidak dilacak satu per satu. Di akhir periode, gudang dihitung, dan harga pokok barang terjual **disimpulkan** dari selisihnya.
+
+Kelemahannya terungkap dramatis pada **1938**. Perusahaan farmasi **McKesson & Robbins** ternyata melaporkan persediaan dan piutang fiktif senilai sekitar USD19 juta, dari gudang-gudang yang tidak pernah ada. Auditornya hanya memeriksa dokumen, tidak pernah melihat barangnya. Sejak kasus itu, **kehadiran auditor pada hitung fisik** menjadi prosedur wajib yang berlaku sampai hari ini.
+
+## Akun-akun sistem periodik
+
+Dalam sistem periodik, akun **Persediaan Barang Dagang tidak disentuh selama periode berjalan**. Saldonya tetap sebesar persediaan awal sampai akhir periode. Transaksi pembelian dicatat di akun-akun sementara:
+
+| Akun | Saldo normal | Fungsi |
+|---|---|---|
+| **Pembelian** | Debit | Harga beli barang dagang |
+| **Beban Angkut Pembelian** (*freight-in*) | Debit | Ongkos angkut yang ditanggung pembeli; meski bernama "beban", ia **bagian dari HPP**, bukan beban usaha |
+| **Retur dan Pengurangan Harga Pembelian** | Kredit | Kontra pembelian |
+| **Potongan Pembelian** | Kredit | Kontra pembelian |
+
+## Transaksi yang sama, dua sistem
+
+Kita pakai transaksi Senja Supply bulan Maret dari [[pembelian-dan-penjualan-barang]]. Persediaan awal Rp20.000.000.
+
+| Transaksi | **Perpetual** | **Periodik** |
+|---|---|---|
+| 3 Mar: beli kredit Rp30.000.000 | D Persediaan / K Utang Usaha 30.000.000 | D **Pembelian** / K Utang Usaha 30.000.000 |
+| 3 Mar: ongkos angkut Rp950.000 | D Persediaan / K Kas 950.000 | D **Beban Angkut Pembelian** / K Kas 950.000 |
+| 5 Mar: retur pembelian Rp1.500.000 | D Utang Usaha / K Persediaan 1.500.000 | D Utang Usaha / K **Retur dan PH Pembelian** 1.500.000 |
+| 12 Mar: bayar, potongan Rp570.000 | D Utang Usaha 28.500.000 / K Kas 27.930.000, K Persediaan 570.000 | D Utang Usaha 28.500.000 / K Kas 27.930.000, K **Potongan Pembelian** 570.000 |
+| 15 Mar: jual kredit Rp28.800.000 (HPP 18.240.000) | D Piutang / K Penjualan 28.800.000 **dan** D HPP / K Persediaan 18.240.000 | D Piutang / K Penjualan 28.800.000 (**tanpa jurnal HPP**) |
+| 15 Mar: ongkos kirim ke pelanggan Rp400.000 | D Beban Angkut Penjualan / K Kas 400.000 | **Sama** |
+| 18 Mar: retur penjualan Rp1.200.000 (harga pokok 760.000) | D Retur Penjualan / K Piutang 1.200.000 **dan** D Persediaan / K HPP 760.000 | D Retur Penjualan / K Piutang 1.200.000 (**tanpa jurnal persediaan**) |
+| 25 Mar: terima pelunasan, potongan Rp552.000 | D Kas 27.048.000, D Potongan Penjualan 552.000 / K Piutang 27.600.000 | **Sama** |
+| 28 Mar: jual tunai Rp9.600.000 (HPP 6.080.000) | D Kas / K Penjualan 9.600.000 **dan** D HPP / K Persediaan 6.080.000 | D Kas / K Penjualan 9.600.000 |
+| 31 Mar: hitung fisik Rp25.016.000 | D HPP / K Persediaan 304.000 (susut) | Dipakai untuk menghitung HPP (lihat di bawah) |
+
+Perhatikan polanya: **sisi penjualan dan pembayaran sama**, yang berbeda hanya akun yang menampung biaya barang.
+
+## Menghitung HPP
+
+| **Senja Supply · Harga Pokok Penjualan · Maret 2026** | Rp | Rp |
+|---|---|---|
+| Persediaan awal, 1 Maret | | 20.000.000 |
+| Pembelian | 30.000.000 | |
+| Dikurangi: Retur dan pengurangan harga pembelian | (1.500.000) | |
+| Potongan pembelian | (570.000) | |
+| **Pembelian neto** | 27.930.000 | |
+| Ditambah: Beban angkut pembelian | 950.000 | |
+| **Pembelian bersih** (biaya barang yang dibeli) | | 28.880.000 |
+| **Barang tersedia untuk dijual** | | **48.880.000** |
+| Dikurangi: Persediaan akhir, 31 Maret (hitung fisik) | | (25.016.000) |
+| **Harga pokok penjualan** | | **23.864.000** |
+
+Hasilnya **sama persis** dengan HPP sistem perpetual (18.240.000 − 760.000 + 6.080.000 + 304.000 = 23.864.000). Bedanya ada pada **informasi**: perpetual memberi tahu bahwa Rp304.000 dari HPP itu adalah barang yang **hilang**, sedangkan periodik tidak bisa membedakan barang yang terjual dari barang yang hilang. Inilah jawaban soal "Tebak dulu" nomor 2: pencurian bersembunyi di dalam HPP.
+
+Untuk laporan laba rugi, perhitungan HPP di atas bisa disajikan lengkap di badan laporan (umum di buku teks dan UMKM), atau cukup angka HPP-nya dengan rincian di catatan.
+
+<Recall q="Persediaan awal 45 jt, pembelian 210 jt, beban angkut pembelian 5 jt, retur pembelian 8 jt, potongan pembelian 2 jt, persediaan akhir 52 jt. Hitung pembelian bersih, barang tersedia untuk dijual, dan HPP.">
+Pembelian bersih = 210 − 8 − 2 + 5 = **205 jt**. Barang tersedia = 45 + 205 = **250 jt**. HPP = 250 − 52 = **198 jt**.
+</Recall>
+
+## Memasukkan persediaan akhir ke buku
+
+Di akhir periode, akun Persediaan masih menunjukkan saldo **awal** (Rp20.000.000). Ia harus diganti dengan saldo **akhir** (Rp25.016.000), dan akun-akun pembelian harus dinolkan. Ada dua cara yang sama-sama dipakai.
+
+### Cara 1 · Pendekatan penutupan (*closing entry method*)
+
+Persediaan awal dan akhir diproses lewat **Ikhtisar Laba Rugi**, bersamaan dengan jurnal penutup.
+
+<Jurnal date="31 Mar" title="(1) Menutup akun bersaldo kredit dan mencatat persediaan akhir" rows={[["Persediaan Barang Dagang (akhir)", 25016000, 0], ["Penjualan", 38400000, 0], ["Retur dan Pengurangan Harga Pembelian", 1500000, 0], ["Potongan Pembelian", 570000, 0], ["Ikhtisar Laba Rugi", 0, 65486000]]} total />
+
+<Jurnal date="31 Mar" title="(2) Menutup akun bersaldo debit dan menghapus persediaan awal" rows={[["Ikhtisar Laba Rugi", 53102000, 0], ["Persediaan Barang Dagang (awal)", 0, 20000000], ["Retur dan Pengurangan Harga Penjualan", 0, 1200000], ["Potongan Penjualan", 0, 552000], ["Pembelian", 0, 30000000], ["Beban Angkut Pembelian", 0, 950000], ["Beban Angkut Penjualan", 0, 400000]]} total note="Dalam praktik, beban usaha lain (gaji, sewa, dll.) ikut ditutup di jurnal ini." />
+
+Saldo Ikhtisar Laba Rugi = 65.486.000 − 53.102.000 = **12.384.000**, yaitu laba kotor 12.784.000 dikurangi beban angkut penjualan 400.000. Lalu ditutup ke Modal seperti biasa.
+
+### Cara 2 · Pendekatan penyesuaian melalui akun HPP
+
+Akun **Harga Pokok Penjualan** dibentuk lewat jurnal penyesuaian, sehingga neraca saldo setelah penyesuaian sudah menunjukkan HPP seperti sistem perpetual.
+
+<Jurnal date="31 Mar" title="(a) Memindahkan persediaan awal dan akun-akun pembelian ke HPP" rows={[["Harga Pokok Penjualan", 48880000, 0], ["Retur dan Pengurangan Harga Pembelian", 1500000, 0], ["Potongan Pembelian", 570000, 0], ["Persediaan Barang Dagang (awal)", 0, 20000000], ["Pembelian", 0, 30000000], ["Beban Angkut Pembelian", 0, 950000]]} total />
+
+<Jurnal date="31 Mar" title="(b) Mencatat persediaan akhir" rows={[["Persediaan Barang Dagang (akhir)", 25016000, 0], ["Harga Pokok Penjualan", 0, 25016000]]} note="Saldo HPP = 48.880.000 − 25.016.000 = 23.864.000. Di jurnal penutup, HPP ditutup seperti beban lainnya." />
+
+| | Pendekatan penutupan | Pendekatan HPP |
+|---|---|---|
+| Kapan persediaan diperbarui | Saat jurnal penutup | Saat jurnal penyesuaian |
+| Akun HPP | Tidak ada; HPP hanya muncul di laporan | Ada di buku besar |
+| Kelebihan | Sedikit jurnal | Neraca saldo setelah penyesuaian langsung menunjukkan HPP; lebih mudah dibaca |
+| Lazim di | Banyak buku teks Indonesia, soal ujian | Software akuntansi, banyak buku teks internasional |
+
+Hasil akhirnya identik: persediaan Rp25.016.000, laba sama, akun sementara nol.
+
+## Kertas kerja perusahaan dagang (periodik, pendekatan penutupan)
+
+Bagian persediaan pada kertas kerja (dalam Rp ribu; kolom penyesuaian dan NSD dilewati karena akun-akun ini tidak disesuaikan):
+
+| Akun | NS Debit | NS Kredit | L/R Debit | L/R Kredit | Neraca Debit | Neraca Kredit |
+|---|---|---|---|---|---|---|
+| Persediaan Barang Dagang | 20.000 | | **20.000** | **25.016** | **25.016** | |
+| Penjualan | | 38.400 | | 38.400 | | |
+| Retur dan PH Penjualan | 1.200 | | 1.200 | | | |
+| Potongan Penjualan | 552 | | 552 | | | |
+| Pembelian | 30.000 | | 30.000 | | | |
+| Beban Angkut Pembelian | 950 | | 950 | | | |
+| Retur dan PH Pembelian | | 1.500 | | 1.500 | | |
+| Potongan Pembelian | | 570 | | 570 | | |
+
+Logikanya: di kolom Laba Rugi, persediaan awal (debit) **menambah** HPP dan persediaan akhir (kredit) **mengurangi** HPP, persis seperti rumusnya. Persediaan akhir juga masuk kolom Neraca sebagai aset. Selisih kolom L/R = 65.486 − 52.702 = **12.784** (laba kotor), sesuai hitungan sebelumnya. Kertas kerja lengkap dibahas di [[kertas-kerja]].
+
+## Kesalahan persediaan: salah tahun ini, salah lagi tahun depan
+
+Karena HPP disimpulkan dari persediaan akhir, **setiap kesalahan hitung fisik langsung menjadi kesalahan laba**. Dan karena persediaan akhir tahun ini adalah persediaan awal tahun depan, kesalahannya **berlanjut**.
+
+Contoh (dalam juta rupiah): persediaan akhir 2026 seharusnya 80, tetapi tercatat **88** karena barang titipan ikut dihitung.
+
+| | 2026 benar | 2026 salah | 2027 benar | 2027 salah |
+|---|---|---|---|---|
+| Penjualan | 500 | 500 | 550 | 550 |
+| Persediaan awal | 60 | 60 | 80 | **88** |
+| Pembelian bersih | 320 | 320 | 350 | 350 |
+| Barang tersedia | 380 | 380 | 430 | 438 |
+| Persediaan akhir | 80 | **88** | 90 | 90 |
+| **HPP** | 300 | **292** | 340 | **348** |
+| **Laba kotor** | 200 | **208** (+8) | 210 | **202** (−8) |
+
+- **2026**: persediaan akhir terlalu tinggi → HPP terlalu rendah → laba **terlalu tinggi 8**. Neraca: persediaan dan modal terlalu tinggi 8.
+- **2027**: persediaan awal terlalu tinggi → HPP terlalu tinggi → laba **terlalu rendah 8**. Modal akhir 2027 kembali **benar**.
+- Total laba dua tahun sama (410), tetapi **tren** salah: laba tampak turun dari 208 ke 202, padahal sebenarnya naik dari 200 ke 210.
+
+Inilah kesalahan yang **saling menghapus** (*counterbalancing errors*) dari [[koreksi-kesalahan]]. Jawaban "Tebak dulu" nomor 3: ya, laba tahun depan ikut salah dengan arah berlawanan.
+
+**Tabel ringkas dampak kesalahan persediaan akhir:**
+
+| Kesalahan persediaan akhir | HPP tahun ini | Laba tahun ini | Modal akhir tahun ini | Laba tahun depan |
+|---|---|---|---|---|
+| **Terlalu tinggi** (*overstated*) | Terlalu rendah | Terlalu tinggi | Terlalu tinggi | Terlalu rendah |
+| **Terlalu rendah** (*understated*) | Terlalu tinggi | Terlalu rendah | Terlalu rendah | Terlalu tinggi |
+
+Kalimat bantu: **persediaan akhir dan laba bergerak searah**; **persediaan awal dan laba bergerak berlawanan**.
+
+Kesalahan **pembelian** juga perlu dianalisis. Pembelian kredit yang tidak dicatat (tetapi barangnya ikut dihitung) membuat HPP terlalu rendah dan laba terlalu tinggi, serta utang terlalu rendah. Jika pembeliannya tidak dicatat **dan** barangnya juga tidak dihitung, dua kesalahan itu saling meniadakan di HPP, tetapi neraca tetap salah: persediaan dan utang sama-sama terlalu rendah.
+
+<Recall q="Persediaan awal 2026 terlalu rendah Rp5 juta (kesalahan hitung akhir 2025). Persediaan akhir 2026 benar. Apa dampaknya pada laba 2026 dan modal akhir 2026?">
+Persediaan awal terlalu rendah → HPP 2026 terlalu **rendah** → laba 2026 **terlalu tinggi Rp5 juta**. Modal akhir 2026 **benar**, karena laba 2025 terlalu rendah Rp5 juta dan laba 2026 terlalu tinggi Rp5 juta saling menghapus.
+</Recall>
+
+## Metode laba kotor: menaksir persediaan tanpa menghitung
+
+Kadang persediaan tidak bisa dihitung: gudang terbakar, barang dicuri, atau perusahaan perlu laporan bulanan tanpa menghentikan operasi untuk hitung fisik. **Metode laba kotor** menaksir persediaan dengan asumsi margin laba kotor relatif stabil.
+
+**Contoh.** Gudang Toko Alat Pancing Bahari terbakar pada 20 Agustus 2026. Catatan pembukuan yang terselamatkan (di *cloud*):
+
+| | Rp juta |
+|---|---|
+| Persediaan awal, 1 Januari | 50 |
+| Pembelian bersih, 1 Januari–20 Agustus | 230 |
+| **Barang tersedia untuk dijual** | **280** |
+| Penjualan bersih, 1 Januari–20 Agustus | 300 |
+| Margin laba kotor historis (rata-rata 3 tahun) | 30% |
+| Taksiran HPP = 300 × (1 − 30%) | (210) |
+| **Taksiran persediaan saat kebakaran** | **70** |
+| Barang yang terselamatkan (dinilai) | (12) |
+| **Taksiran kerugian persediaan akibat kebakaran** | **58** |
+
+Angka Rp58 juta menjadi dasar klaim asuransi dan jurnal kerugian. Perhatikan: margin dikalikan dengan **penjualan**, karena margin laba kotor dihitung dari harga jual. Jika yang diketahui adalah markup atas harga pokok, ubah dulu ke margin (lihat [[perusahaan-dagang]]).
+
+Metode ini juga dipakai auditor sebagai **uji kewajaran**: jika margin tahun ini tiba-tiba jauh lebih tinggi dari biasanya, mungkin persediaan akhir dihitung terlalu tinggi. PSAK 202 tidak mengizinkan metode laba kotor untuk laporan keuangan tahunan, karena hanya taksiran.
+
+## Perpetual atau periodik?
+
+| Pertimbangan | Perpetual | Periodik |
+|---|---|---|
+| Informasi persediaan dan HPP setiap saat | ✅ | ❌ |
+| Mendeteksi susut dan pencurian | ✅ selisih buku vs fisik | ❌ tersembunyi di HPP |
+| Biaya pencatatan | Lebih tinggi tanpa software; rendah dengan POS | Rendah |
+| Laporan bulanan | Mudah | Perlu hitung fisik atau metode laba kotor |
+| Keputusan pembelian ulang (*reorder*) | Otomatis dari saldo | Mengandalkan pengamatan rak |
+
+Saat ini hampir semua software akuntansi, bahkan aplikasi kasir gratis untuk UMKM, memakai sistem perpetual. Sistem periodik tetap penting dipahami karena: (1) masih dipakai banyak usaha kecil dengan pencatatan manual; (2) muncul di ujian sertifikasi dan soal kuliah; (3) logikanya, yaitu **HPP sebagai sisa**, menjelaskan cara kerja kesalahan persediaan dan metode taksiran.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Stock opname akhir tahun** adalah acara besar di perusahaan dagang: operasional dihentikan, tim dibagi per lokasi, kartu hitung bernomor urut dibagikan, dan auditor eksternal hadir mengamati dan melakukan *test count*. Prinsip pengendaliannya: penghitung bukan orang yang bertanggung jawab atas barang.
+- **Akuntan biaya dan auditor** memakai analisis margin per bulan untuk mendeteksi anomali persediaan. Margin yang melonjak satu bulan lalu turun bulan berikutnya adalah tanda klasik kesalahan *cut-off* atau hitung fisik.
+- **Penilai kerugian asuransi** (*loss adjuster*) memakai metode laba kotor setelah kebakaran atau banjir gudang.
+- **UMKM** dengan buku kas sederhana sering memakai sistem periodik secara tidak sadar: mencatat belanja dan penjualan, lalu menghitung sisa stok sebulan sekali. SAK EMKM tidak mewajibkan sistem pencatatan tertentu, sehingga pendekatan sederhana ini lazim.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Membuat jurnal HPP saat penjualan dalam sistem periodik.** Tidak ada; HPP dihitung di akhir.
+- **Mendebit Persediaan saat membeli dalam sistem periodik.** Gunakan akun Pembelian.
+- **Memperlakukan Beban Angkut Pembelian sebagai beban usaha.** Ia bagian dari HPP.
+- **Lupa menghapus persediaan awal** saat mencatat persediaan akhir, sehingga persediaan tercatat dua kali.
+- **Mengalikan margin dengan HPP** dalam metode laba kotor. Margin dikalikan dengan penjualan.
+- **Mengira kesalahan persediaan selesai di tahun yang sama.** Dampaknya berpindah ke tahun berikutnya.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Toko Kain Cahaya (sistem periodik) mencatat data tahun 2026 (dalam Rp ribu): Persediaan awal 64.000; Pembelian 380.000; Beban angkut pembelian 7.000; Retur pembelian 12.000; Potongan pembelian 5.000; Penjualan 620.000; Retur penjualan 15.000; Potongan penjualan 5.000; Persediaan akhir (hitung fisik) 72.000. Hitung penjualan bersih, pembelian bersih, barang tersedia untuk dijual, HPP, laba kotor, dan margin laba kotor.
+
+<Toggle title="Pembahasan tingkat 1">
+- Penjualan bersih = 620.000 − 15.000 − 5.000 = **600.000**
+- Pembelian bersih = 380.000 − 12.000 − 5.000 + 7.000 = **370.000**
+- Barang tersedia = 64.000 + 370.000 = **434.000**
+- HPP = 434.000 − 72.000 = **362.000**
+- Laba kotor = 600.000 − 362.000 = **238.000**
+- Margin laba kotor = 238.000 ÷ 600.000 ≈ **39,7%**
+</Toggle>
+
+**Tingkat 2.** Dengan data Tingkat 1, buat (a) jurnal penutup dengan **pendekatan penutupan** (hanya akun-akun dagang; abaikan beban usaha), dan (b) jurnal penyesuaian dengan **pendekatan HPP**.
+
+<Toggle title="Pembahasan tingkat 2">
+**(a) Pendekatan penutupan**
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Persediaan (akhir) | 72.000 | |
+| Penjualan | 620.000 | |
+| Retur Pembelian | 12.000 | |
+| Potongan Pembelian | 5.000 | |
+| Ikhtisar Laba Rugi | | 709.000 |
+| Ikhtisar Laba Rugi | 471.000 | |
+| Persediaan (awal) | | 64.000 |
+| Retur Penjualan | | 15.000 |
+| Potongan Penjualan | | 5.000 |
+| Pembelian | | 380.000 |
+| Beban Angkut Pembelian | | 7.000 |
+
+Saldo Ikhtisar Laba Rugi = 709.000 − 471.000 = 238.000 = laba kotor ✓.
+
+**(b) Pendekatan HPP**
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| HPP | 434.000 | |
+| Retur Pembelian | 12.000 | |
+| Potongan Pembelian | 5.000 | |
+| Persediaan (awal) | | 64.000 |
+| Pembelian | | 380.000 |
+| Beban Angkut Pembelian | | 7.000 |
+| Persediaan (akhir) | 72.000 | |
+| HPP | | 72.000 |
+
+Saldo HPP = 434.000 − 72.000 = 362.000 ✓.
+</Toggle>
+
+**Tingkat 3.** Toko Buku Aksara melaporkan laba bersih **2025 Rp45 juta** dan **2026 Rp52 juta**. Saat audit 2026 ditemukan:
+- (a) Persediaan akhir 2025 **terlalu rendah Rp6 juta** (barang di gudang belakang tidak dihitung).
+- (b) Pembelian kredit Rp4 juta, **FOB shipping point**, dikirim 28 Desember 2026, **tidak dicatat** dan barangnya **tidak ikut dihitung** dalam persediaan akhir 2026.
+- (c) Persediaan akhir 2026 memasukkan **barang konsinyasi** Rp3 juta milik penerbit.
+
+Hitung laba bersih yang benar untuk 2025 dan 2026, serta dampak bersih pada persediaan, utang usaha, dan modal di neraca 31 Desember 2026.
+
+<Toggle title="Pembahasan tingkat 3">
+| | 2025 | 2026 |
+|---|---|---|
+| Laba dilaporkan | 45 | 52 |
+| (a) Persediaan akhir 2025 terlalu rendah → HPP 2025 terlalu tinggi; persediaan awal 2026 terlalu rendah → HPP 2026 terlalu rendah | **+6** | **−6** |
+| (b) Pembelian 2026 kurang dicatat 4 (HPP terlalu rendah 4) dan persediaan akhir kurang 4 (HPP terlalu tinggi 4) | — | **0** |
+| (c) Persediaan akhir 2026 terlalu tinggi 3 → HPP terlalu rendah | — | **−3** |
+| **Laba yang benar** | **51** | **43** |
+
+Neraca 31 Desember 2026:
+- **Persediaan**: −3 (konsinyasi) + 4 (barang dalam perjalanan) = **naik Rp1 juta**.
+- **Utang usaha**: **naik Rp4 juta** (pembelian yang belum dicatat).
+- **Modal**: laba dua tahun yang dilaporkan 97, yang benar 94 → **turun Rp3 juta**. Kesalahan (a) sudah saling menghapus; yang tersisa hanya (c).
+- Cek persamaan: aset +1 = liabilitas +4 + modal −3 ✓.
+
+Pelajaran: tren laba yang dilaporkan (naik 45 → 52) ternyata terbalik (turun 51 → 43). Kesalahan persediaan bisa mengubah cerita tentang kinerja perusahaan.
+</Toggle>
+
+## Benang merah
+
+Perusahaan dagang mencatat ratusan transaksi pembelian dan penjualan setiap bulan. Menulis semuanya di jurnal umum dan memposting satu per satu sangat melelahkan. Akuntan sejak lama punya solusinya: jurnal khusus dan buku pembantu. Lanjutkan ke [[jurnal-khusus-dan-buku-pembantu]].

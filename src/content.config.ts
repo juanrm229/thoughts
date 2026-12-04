@@ -15,6 +15,7 @@ const notes = defineCollection({
     subject: z.string(),
     module: z.string(),
     order: z.number().default(0),
+    part: z.string().optional(),
     summary: z.string(),
     tags: z.array(z.string()).default([]),
     status: z.enum(['draft', 'growing', 'evergreen']).default('growing'),

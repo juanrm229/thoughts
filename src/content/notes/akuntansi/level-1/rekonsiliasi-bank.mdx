@@ -1,0 +1,263 @@
+---
+title: Rekonsiliasi Bank
+icon: 🏦
+subject: akuntansi
+module: akt-1
+order: 20
+part: c
+summary: Saldo kas menurut buku perusahaan hampir tidak pernah sama dengan saldo menurut rekening koran. Catatan ini menjelaskan kenapa, cara menyusun rekonsiliasi bank dua sisi sampai saldo yang disesuaikan sama, jurnal yang harus dibuat (dan yang tidak), serta bagaimana rekonsiliasi menjadi salah satu alat pendeteksi kecurangan paling efektif.
+tags: [fondasi, kas, rekonsiliasi bank, rekening koran, setoran dalam perjalanan, cek beredar, pengendalian internal]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1659, label: 'Salah satu cek tertulis tertua yang masih tersimpan di Inggris, ditarik pada seorang bankir London' }
+  - { year: 2000, label: 'Bank Indonesia mengoperasikan sistem BI-RTGS untuk transfer dana bernilai besar secara seketika' }
+  - { year: 2021, label: 'Bank Indonesia meluncurkan BI-FAST: transfer antarbank ritel seketika, 24 jam, dengan biaya rendah' }
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Bab kas: rekening bank dan rekonsiliasi bank.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 8: reconciling the bank account.' }
+  - { title: 'Auditing and Assurance Services', author: 'Arens, Elder & Beasley', note: 'Pengujian kas: proof of cash dan deteksi kiting.' }
+  - { title: 'Sistem pembayaran di Indonesia (BI-RTGS, SKNBI, BI-FAST)', author: 'Bank Indonesia (bi.go.id)' }
+cards:
+  - q: Sebutkan pos-pos yang menyesuaikan saldo menurut bank dalam rekonsiliasi.
+    a: '**Ditambah:** setoran dalam perjalanan (sudah dicatat perusahaan, belum diterima bank). **Dikurangi:** cek/giro/transfer yang masih beredar (sudah dicatat perusahaan sebagai pengeluaran, belum dicairkan di bank). **Ditambah atau dikurangi:** kesalahan bank.'
+  - q: Sebutkan pos-pos yang menyesuaikan saldo menurut buku dalam rekonsiliasi.
+    a: '**Ditambah:** penerimaan yang dicatat bank tetapi belum oleh perusahaan (transfer langsung dari pelanggan, jasa giro/bunga). **Dikurangi:** pengeluaran yang dicatat bank tetapi belum oleh perusahaan (biaya administrasi, pajak atas jasa giro, giro/cek pelanggan yang ditolak, debit otomatis). **Ditambah atau dikurangi:** kesalahan pencatatan perusahaan.'
+  - q: Pos rekonsiliasi mana yang perlu dijurnal?
+    a: '**Hanya pos di sisi buku** (perusahaan). Pos di sisi bank (setoran dalam perjalanan, cek beredar, kesalahan bank) **tidak dijurnal**: setoran dan cek akan muncul sendiri di rekening koran bulan berikutnya, dan kesalahan bank dilaporkan ke bank untuk dikoreksi.'
+  - q: Pelanggan membayar giro Rp1,2 juta yang kemudian ditolak bank karena dana tidak cukup. Apa jurnalnya?
+    a: '**D Piutang Usaha 1.200.000 / K Kas 1.200.000.** Uang tidak pernah benar-benar masuk, sehingga pelanggan kembali berutang. Jika bank membebankan biaya tolakan, biaya itu bisa ditagihkan ke pelanggan (ditambahkan ke piutang) atau dibebankan.'
+  - q: Kenapa istilah "rekening koran" dipakai di Indonesia?
+    a: 'Dari bahasa Belanda ***rekening-courant***, yang berarti rekening berjalan (*current account*). "Courant" artinya berjalan atau beredar, bukan surat kabar. Rekening koran adalah laporan mutasi rekening giro yang dikirim bank secara berkala.'
+  - q: Kenapa rekonsiliasi bank harus dibuat oleh orang yang tidak memegang kas?
+    a: 'Karena rekonsiliasi adalah **verifikasi independen**. Jika pemegang kas atau orang yang bisa melakukan transfer juga membuat rekonsiliasi, ia bisa menyembunyikan pengambilan tidak sah, misalnya dengan mengarang "cek beredar" fiktif atau menggelembungkan setoran dalam perjalanan.'
+  - q: Rekening koran mencatat kredit Rp62.500 jasa giro dan debit Rp12.500 pajak. Apa jurnal perusahaan?
+    a: '**D Kas 50.000, D Beban Pajak Final (PPh atas jasa giro) 12.500 / K Pendapatan Jasa Giro 62.500.** Pendapatan dicatat bruto, pajak 20% final yang dipotong bank dicatat sebagai beban.'
+feynman: Jelaskan kepada pemilik usaha kenapa saldo di aplikasi mobile banking-nya berbeda dengan saldo kas di laporan akuntan, padahal keduanya "rekening yang sama", dan kenapa perbedaan itu justru berguna.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan kenapa saldo buku dan saldo bank berbeda.
+- Mengklasifikasikan setiap perbedaan ke **sisi bank** atau **sisi buku**.
+- Menyusun **rekonsiliasi bank dua sisi** sampai saldo disesuaikan sama.
+- Membuat **jurnal** yang tepat dari rekonsiliasi.
+- Memakai rekonsiliasi untuk **mendeteksi kesalahan dan kecurangan**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kamu mentransfer Rp5 juta ke pemasok pada 31 Desember pukul 23.00, dan bank memprosesnya 2 Januari. Saldo bank per 31 Desember lebih besar atau lebih kecil dari saldo bukumu?
+2. Bank memotong biaya administrasi Rp25.000 yang belum kamu catat. Saldo mana yang perlu diubah: bukumu atau bank?
+3. Haruskah kamu membuat jurnal untuk setoran yang belum tercatat di bank?
+</Callout>
+
+## 📜 Asal-usul: dari kertas perintah bayar ke BI-FAST
+
+Pada abad ke-16 dan ke-17, pedagang Amsterdam dan London menitipkan uangnya kepada **kassier** dan **bankir tukang emas** (*goldsmith-bankers*). Untuk membayar orang lain, mereka cukup menulis **perintah tertulis** kepada bankirnya: "bayarlah kepada si pembawa sekian". Perintah inilah yang kelak disebut **cek**. Salah satu cek tertulis tertua yang masih tersimpan di Inggris berasal dari tahun **1659**.
+
+Begitu uang tidak lagi disimpan sendiri, pedagang menghadapi masalah baru: **catatan siapa yang benar?** Pedagang mencatat cek yang ia tulis hari ini. Bankir baru mencatatnya saat cek itu diuangkan, mungkin seminggu kemudian. Pedagang mencatat setoran sore hari, bankir mencatatnya besok pagi. Maka sejak awal, pedagang dan bankir secara berkala **mencocokkan** catatan masing-masing. Rekening berjalan itu dalam bahasa Belanda disebut ***rekening-courant***, yang kita warisi sebagai **rekening koran**.
+
+Teknologi pembayaran Indonesia berubah drastis dalam dua dekade terakhir: **BI-RTGS** (2000) untuk transfer bernilai besar, **SKNBI** untuk kliring, **QRIS** (2019), dan **BI-FAST** (2021) untuk transfer ritel seketika 24 jam. Cek dan bilyet giro kini jauh lebih jarang dipakai. Tetapi rekonsiliasi bank **tidak hilang**: perbedaan waktu, biaya bank yang terpotong otomatis, transfer tanpa keterangan, dan kesalahan pencatatan tetap terjadi setiap bulan. Perusahaan dengan ratusan transaksi harian kini memakai **rekonsiliasi otomatis** di software akuntansi, tetapi logikanya persis sama dengan yang dipelajari di sini.
+
+## Kenapa saldonya berbeda?
+
+Ada dua sumber perbedaan:
+
+1. **Perbedaan waktu**: transaksi sudah dicatat salah satu pihak, tetapi belum oleh pihak lain.
+2. **Kesalahan**: salah satu pihak salah mencatat.
+
+Kunci memahami rekonsiliasi adalah bertanya untuk setiap perbedaan: ***siapa yang belum tahu?***
+
+| Perbedaan | Siapa yang belum mencatat? | Disesuaikan di sisi |
+|---|---|---|
+| **Setoran dalam perjalanan**: perusahaan menyetor uang di sore hari terakhir bulan, bank membukukannya besok | **Bank** | Bank (+) |
+| **Cek, giro, atau transfer beredar**: perusahaan sudah mencatat pembayaran, tetapi penerima belum mencairkannya atau bank belum memprosesnya | **Bank** | Bank (−) |
+| **Transfer masuk langsung**: pelanggan membayar ke rekening perusahaan, perusahaan belum tahu | **Perusahaan** | Buku (+) |
+| **Jasa giro / bunga** dikreditkan bank | **Perusahaan** | Buku (+) |
+| **Biaya administrasi, biaya transfer, pajak** dipotong bank | **Perusahaan** | Buku (−) |
+| **Giro atau cek pelanggan ditolak** (dana tidak cukup) | **Perusahaan** | Buku (−) |
+| **Debit otomatis**: angsuran pinjaman, autodebet tagihan | **Perusahaan** | Buku (−) |
+| **Kesalahan bank** | — | Bank (±), lapor ke bank |
+| **Kesalahan perusahaan** | — | Buku (±), dikoreksi |
+
+<Recall q="Tanpa melihat tabel: untuk masing-masing berikut, tentukan sisi (bank atau buku) dan tandanya (+ atau −): (1) biaya kirim rekening koran Rp10.000, (2) transfer ke pemasok yang belum diproses bank, (3) pelanggan transfer pelunasan piutang langsung, (4) setoran tunai 31 Maret pukul 16.00.">
+(1) **Buku −** (bank sudah memotong, perusahaan belum mencatat). (2) **Bank −** (perusahaan sudah mencatat pengeluaran, bank belum). (3) **Buku +** (bank sudah menerima, perusahaan belum mencatat). (4) **Bank +** (setoran dalam perjalanan).
+</Recall>
+
+## Format rekonsiliasi dua sisi
+
+Rekonsiliasi yang paling umum dan paling informatif menyesuaikan **kedua sisi** sampai sama-sama mencapai **saldo kas yang sebenarnya** (*saldo disesuaikan*):
+
+| Saldo menurut rekening koran | xxx | Saldo menurut buku | xxx |
+|---|---|---|---|
+| + Setoran dalam perjalanan | xxx | + Penerimaan yang dicatat bank (transfer masuk, jasa giro) | xxx |
+| − Cek/giro/transfer beredar | (xxx) | − Pengeluaran yang dicatat bank (biaya, pajak, giro ditolak, autodebet) | (xxx) |
+| ± Kesalahan bank | xxx | ± Kesalahan buku | xxx |
+| **Saldo disesuaikan** | **A** | **Saldo disesuaikan** | **A** |
+
+Kedua saldo disesuaikan **harus sama**. Angka itulah yang disajikan sebagai kas di bank dalam neraca.
+
+## Contoh lengkap: Kedai Kopi Senja, September 2026
+
+**Saldo menurut buku** (akun Kas di Bank) per 30 September: **Rp49.990.000**.
+**Saldo menurut rekening koran** per 30 September: **Rp52.310.000**.
+
+Akuntan mencocokkan setiap baris rekening koran dengan buku besar Kas di Bank (memberi tanda centang pada yang cocok) dan menemukan perbedaan berikut:
+
+1. Penjualan tunai 30 September **Rp4.200.000** disetor pukul 16.30 dan baru dibukukan bank 1 Oktober.
+2. Dua bilyet giro kepada pemasok belum dicairkan: BG-0451 **Rp3.600.000** dan BG-0453 **Rp1.150.000**.
+3. Rekening koran mencatat transfer masuk **Rp3.000.000** dari PT Karya (pelunasan piutang katering) pada 29 September. Belum dicatat di buku.
+4. Jasa giro September **Rp62.500**, dipotong pajak final 20% **Rp12.500**.
+5. Biaya administrasi bulanan dan biaya transfer **Rp30.000**.
+6. Bilyet giro dari pelanggan CV Sejuk **Rp1.200.000**, yang disetor 25 September, **ditolak** karena dana tidak cukup.
+7. Pembayaran tagihan listrik September Rp1.380.000 tercatat di buku sebagai **Rp1.830.000** (digit tertukar).
+8. Bank keliru mendebit rekening Kopi Senja sebesar **Rp500.000** untuk transaksi milik nasabah lain.
+
+### Rekonsiliasi bank per 30 September 2026
+
+| **Sisi bank** | Rp | **Sisi buku** | Rp |
+|---|---|---|---|
+| Saldo menurut rekening koran | 52.310.000 | Saldo menurut buku | 49.990.000 |
+| + (1) Setoran dalam perjalanan | 4.200.000 | + (3) Transfer pelunasan PT Karya | 3.000.000 |
+| − (2) Giro beredar: BG-0451 | (3.600.000) | + (4) Jasa giro neto (62.500 − 12.500) | 50.000 |
+| − (2) Giro beredar: BG-0453 | (1.150.000) | + (7) Koreksi pembayaran listrik (1.830.000 − 1.380.000) | 450.000 |
+| + (8) Kesalahan bank | 500.000 | − (5) Biaya administrasi | (30.000) |
+| | | − (6) Giro CV Sejuk ditolak | (1.200.000) |
+| **Saldo disesuaikan** | **52.260.000** | **Saldo disesuaikan** | **52.260.000** |
+
+Kedua sisi sama: **Rp52.260.000**. Inilah saldo kas di bank yang sebenarnya per 30 September.
+
+### Jurnal dari rekonsiliasi
+
+**Hanya pos di sisi buku yang dijurnal.** Pos sisi bank akan beres sendiri (setoran dan giro muncul di rekening koran Oktober) atau dikoreksi bank (kesalahan bank).
+
+<Jurnal date="30 Sep" title="(3) Transfer masuk dari pelanggan" rows={[["Kas di Bank", 3000000, 0], ["Piutang Usaha (PT Karya)", 0, 3000000]]} />
+
+<Jurnal date="30 Sep" title="(4) Jasa giro dan pajaknya" rows={[["Kas di Bank", 50000, 0], ["Beban Pajak Final", 12500, 0], ["Pendapatan Jasa Giro", 0, 62500]]} total note="Pendapatan dicatat bruto; PPh final 20% atas jasa giro dipotong langsung oleh bank." />
+
+<Jurnal date="30 Sep" title="(7) Koreksi kesalahan pencatatan listrik" rows={[["Kas di Bank", 450000, 0], ["Beban Listrik", 0, 450000]]} />
+
+<Jurnal date="30 Sep" title="(5) Biaya administrasi bank" rows={[["Beban Administrasi Bank", 30000, 0], ["Kas di Bank", 0, 30000]]} />
+
+<Jurnal date="30 Sep" title="(6) Giro pelanggan ditolak" rows={[["Piutang Usaha (CV Sejuk)", 1200000, 0], ["Kas di Bank", 0, 1200000]]} note="CV Sejuk kembali berutang. Perusahaan menagih ulang, mungkin meminta pembayaran tunai atau transfer." />
+
+Setelah semua jurnal diposting, saldo buku Kas di Bank = 49.990.000 + 3.000.000 + 50.000 + 450.000 − 30.000 − 1.200.000 = **Rp52.260.000**, sama dengan saldo disesuaikan. ✓
+
+Untuk **kesalahan bank** (8), akuntan menghubungi bank dengan bukti rekening koran dan meminta koreksi. Pada rekonsiliasi bulan berikutnya, pastikan koreksi itu benar-benar muncul.
+
+<Recall q="Kenapa setoran dalam perjalanan Rp4,2 juta tidak dijurnal, padahal angkanya ada di rekonsiliasi?">
+Karena perusahaan **sudah mencatatnya** saat menyetor (D Kas di Bank / K Kas atau Pendapatan). Buku perusahaan sudah benar. Yang belum mencatat adalah **bank**, dan bank akan membukukannya 1 Oktober. Jika dijurnal lagi, kas akan tercatat dua kali.
+</Recall>
+
+## Langkah kerja yang sistematis
+
+1. **Mulai dari rekonsiliasi bulan lalu.** Setoran dalam perjalanan dan cek beredar bulan lalu harus muncul di rekening koran bulan ini. Jika belum, cari tahu kenapa. Setoran yang tak kunjung masuk bank adalah tanda bahaya.
+2. **Cocokkan penerimaan.** Bandingkan setiap setoran di buku dengan kredit di rekening koran. Yang ada di buku tetapi tidak di bank: setoran dalam perjalanan. Yang ada di bank tetapi tidak di buku: penerimaan yang belum dicatat.
+3. **Cocokkan pengeluaran.** Bandingkan setiap cek, giro, dan transfer di buku dengan debit di rekening koran. Yang ada di buku tetapi tidak di bank: beredar. Yang ada di bank tetapi tidak di buku: biaya, autodebet, giro ditolak.
+4. **Periksa jumlahnya, bukan hanya keberadaannya.** Kesalahan transposisi (1.380.000 vs 1.830.000) hanya terlihat jika angka dibandingkan dengan teliti.
+5. **Susun rekonsiliasi**, pastikan kedua sisi sama.
+6. **Buat jurnal** untuk pos sisi buku; **laporkan** kesalahan bank.
+7. **Dokumentasikan dan tanda tangani**: siapa yang menyusun, siapa yang mereview, tanggal berapa.
+
+## Rekonsiliasi sebagai alat deteksi kecurangan
+
+Rekonsiliasi bank adalah **verifikasi independen** yang sangat kuat, karena rekening koran dibuat oleh pihak luar yang tidak bisa dipengaruhi karyawan. Tetapi kekuatannya hilang jika rekonsiliasi dibuat oleh orang yang juga memegang kas.
+
+Beberapa pola yang perlu diwaspadai:
+
+| Pola | Kemungkinan kecurangan |
+|---|---|
+| **Setoran dalam perjalanan** yang besar dan tidak muncul di rekening koran awal bulan berikutnya | Uang tidak pernah disetor; "setoran dalam perjalanan" dikarang untuk menutupi kekurangan |
+| **Cek beredar** yang menggantung berbulan-bulan, atau jumlahnya tidak cocok dengan register | "Cek beredar" fiktif untuk menyamarkan pengambilan; atau cek kedaluwarsa yang perlu dibatalkan |
+| **Penjumlahan rekonsiliasi yang keliru** tetapi "kebetulan" seimbang | Selisih disembunyikan dengan salah jumlah yang disengaja |
+| **Transfer ke rekening yang tidak dikenal** di rekening koran | Pembayaran ke pemasok fiktif atau rekening pribadi |
+| **Kiting**: setoran antar-rekening sendiri di akhir bulan yang tercatat di satu bank tetapi belum terpotong di bank lain | Menggelembungkan saldo kas sementara |
+
+Auditor memperkuat pengujian ini dengan meminta **konfirmasi saldo langsung dari bank**, memeriksa **rekening koran bulan berikutnya** (*cut-off bank statement*), dan kadang menyusun ***proof of cash*** (rekonsiliasi empat kolom) yang merekonsiliasi saldo awal, penerimaan, pengeluaran, dan saldo akhir sekaligus, sehingga manipulasi di tengah bulan pun terdeteksi.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Rekonsiliasi bank adalah tugas wajib setiap tutup buku bulanan**, sering untuk puluhan rekening sekaligus (rupiah, valuta asing, rekening penampungan, dompet digital, rekening marketplace). Banyak perusahaan menargetkan seluruh rekonsiliasi selesai dalam 3–5 hari kerja pertama bulan berikutnya.
+- **Software akuntansi modern** mengimpor mutasi rekening secara otomatis (lewat file CSV atau koneksi API ke bank) dan mencocokkan transaksi berdasarkan jumlah, tanggal, dan keterangan. Akuntan menangani **pengecualian**: transaksi yang tidak cocok.
+- **Transfer masuk tanpa keterangan** adalah masalah sehari-hari di Indonesia. Pelanggan sering mentransfer tanpa nomor invoice. Perusahaan mengatasinya dengan **virtual account** per pelanggan atau per invoice, sehingga setiap pembayaran langsung teridentifikasi.
+- Di bisnis *e-commerce*, rekonsiliasi meluas menjadi **rekonsiliasi settlement**: mencocokkan penjualan di sistem dengan dana yang dicairkan marketplace atau payment gateway, setelah dipotong komisi, biaya layanan, dan pengembalian dana.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menjurnal pos sisi bank** (setoran dalam perjalanan, cek beredar). Itu menyebabkan pencatatan ganda.
+- **Salah sisi.** Selalu tanyakan: *siapa yang belum mencatat?*
+- **Mencatat jasa giro neto tanpa mencatat pajaknya**, sehingga pendapatan kurang saji.
+- **Lupa membawa pos beredar bulan lalu** yang belum juga muncul di rekening koran bulan ini.
+- **Memaksa rekonsiliasi seimbang** dengan baris "selisih tidak diketahui". Selisih sekecil apa pun harus dijelaskan.
+- **Menunda rekonsiliasi** berbulan-bulan. Semakin lama, semakin sulit menelusuri, dan semakin lama kecurangan bisa berlangsung.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan setiap pos (sisi bank atau buku, tambah atau kurang), dan tentukan apakah perlu dijurnal:
+
+1. Autodebet angsuran pinjaman bank Rp2.500.000 (pokok 2.000.000, bunga 500.000) belum dicatat.
+2. Transfer ke pemasok Rp7.000.000 pada 31 Maret yang baru diproses bank 1 April.
+3. Bank salah mengkreditkan setoran nasabah lain Rp1.000.000 ke rekening perusahaan.
+4. Perusahaan mencatat setoran Rp850.000 sebagai Rp580.000.
+
+<Toggle title="Pembahasan tingkat 1">
+1. **Buku −** 2.500.000. **Dijurnal:** D Utang Bank 2.000.000, D Beban Bunga 500.000 / K Kas di Bank 2.500.000.
+2. **Bank −** 7.000.000 (transfer beredar). Tidak dijurnal.
+3. **Bank −** 1.000.000 (bank mencatat terlalu besar). Tidak dijurnal; lapor ke bank.
+4. **Buku +** 270.000. **Dijurnal:** D Kas di Bank 270.000 / K (akun yang dikredit semula, misalnya Pendapatan atau Piutang) 270.000.
+</Toggle>
+
+**Tingkat 2.** Data Bengkel Laras per 31 Oktober 2026: saldo buku Rp23.480.000; saldo rekening koran Rp27.180.000. Informasi: (a) setoran 31 Oktober Rp2.750.000 belum tercatat bank; (b) transfer beredar Rp4.320.000; (c) transfer masuk dari pelanggan Rp1.500.000 belum dicatat; (d) biaya administrasi Rp35.000; (e) jasa giro Rp43.750 dikurangi pajak 20%; (f) pembelian suku cadang Rp1.290.000 tercatat di buku Rp1.920.000. Susun rekonsiliasi dan jurnal yang diperlukan.
+
+<Toggle title="Pembahasan tingkat 2">
+| **Sisi bank** | Rp | **Sisi buku** | Rp |
+|---|---|---|---|
+| Saldo rekening koran | 27.180.000 | Saldo buku | 23.480.000 |
+| + Setoran dalam perjalanan | 2.750.000 | + Transfer pelanggan | 1.500.000 |
+| − Transfer beredar | (4.320.000) | + Jasa giro neto (43.750 − 8.750) | 35.000 |
+| | | + Koreksi suku cadang (1.920.000 − 1.290.000) | 630.000 |
+| | | − Biaya administrasi | (35.000) |
+| **Saldo disesuaikan** | **25.610.000** | **Saldo disesuaikan** | **25.610.000** |
+
+Perhatikan pos (f): buku mencatat pengeluaran **1.920.000**, padahal seharusnya **1.290.000**. Buku kelebihan mengurangi kas 630.000, sehingga kas buku perlu **ditambah** 630.000. Selisih 630.000 habis dibagi 9, khas kesalahan transposisi.
+
+**Jurnal:**
+- D Kas di Bank 1.500.000 / K Piutang Usaha 1.500.000
+- D Kas di Bank 35.000, D Beban Pajak Final 8.750 / K Pendapatan Jasa Giro 43.750
+- D Kas di Bank 630.000 / K Persediaan Suku Cadang 630.000
+- D Beban Administrasi Bank 35.000 / K Kas di Bank 35.000
+
+Saldo buku setelah jurnal: 23.480.000 + 1.500.000 + 35.000 + 630.000 − 35.000 = **25.610.000** ✓.
+
+Jika rekonsiliasimu **tidak** seimbang, jangan menutup selisih dengan akun "lain-lain". Jumlahkan ulang (kesalahan penjumlahan di rekonsiliasi itu sendiri sangat sering terjadi), lalu telusuri ulang mutasi rekening dan buku besar.
+</Toggle>
+
+**Tingkat 3: detektif.** Staf keuangan sebuah toko, yang memegang kas sekaligus membuat rekonsiliasi bank, menyerahkan rekonsiliasi per 31 Desember berikut kepada pemilik:
+
+| Sisi bank | Rp |
+|---|---|
+| Saldo rekening koran | 18.400.000 |
+| + Setoran dalam perjalanan | 6.500.000 |
+| − Cek beredar: No. 112 | (1.200.000) |
+| − Cek beredar: No. 121 | (2.100.000) |
+| **Saldo disesuaikan** | **21.600.000** |
+
+Saldo buku Rp21.600.000, jadi "cocok". Pemilik memeriksa rekening koran Januari dan register cek, lalu menemukan: (1) setoran yang masuk bank pada 2–5 Januari hanya **Rp2.000.000**; (2) cek No. 112 dan 121 memang cair di Januari; (3) register cek mencatat **cek No. 125 Rp1.300.000** yang ditulis 28 Desember untuk pemasok dan cair 6 Januari, tetapi tidak dicantumkan di rekonsiliasi. Apa yang terjadi, dan berapa uang yang kemungkinan diambil?
+
+<Toggle title="Pembahasan tingkat 3">
+**Temuan 1: setoran dalam perjalanan digelembungkan.** Rekonsiliasi mengklaim Rp6.500.000, tetapi yang benar-benar masuk bank hanya Rp2.000.000. Selisih **Rp4.500.000** tidak pernah disetor.
+
+**Temuan 2: cek beredar sengaja dihilangkan.** Cek No. 125 sudah dicatat di buku (mengurangi saldo buku), tetapi belum cair per 31 Desember, sehingga seharusnya **dikurangkan** dari saldo bank. Menghilangkannya membuat saldo bank disesuaikan **lebih besar** Rp1.300.000, yang membantu menutupi kekurangan.
+
+**Rekonsiliasi yang benar:**
+18.400.000 + 2.000.000 − 1.200.000 − 2.100.000 − 1.300.000 = **15.800.000**.
+
+Saldo buku 21.600.000 vs kas sebenarnya 15.800.000 → **kekurangan Rp5.800.000** (= 4.500.000 + 1.300.000).
+
+Kedua manipulasi bergerak ke arah yang sama: **menaikkan** saldo bank disesuaikan agar "cocok" dengan saldo buku, padahal kas yang sebenarnya jauh lebih kecil. Inilah dua teknik klasik menyembunyikan pencurian kas lewat rekonsiliasi.
+
+**Pelajaran pengendalian:** rekonsiliasi harus disusun atau setidaknya **direview oleh orang yang tidak memegang kas**, dengan memeriksa **rekening koran bulan berikutnya** dan **register cek/transfer** untuk memastikan setoran dalam perjalanan benar-benar masuk dan semua pengeluaran yang belum cair tercantum. Prinsip ini dibahas di [[pengendalian-internal-dan-kas-kecil]].
+</Toggle>
+
+## Benang merah
+
+Kas sudah terkendali dan tercocokkan. Sekarang saatnya beralih ke jenis usaha yang paling banyak ditemui di sekitar kita: usaha yang **membeli barang untuk dijual kembali**. Di sana, satu akun baru akan menjadi pusat perhatian: persediaan. Lanjutkan ke [[perusahaan-dagang]].

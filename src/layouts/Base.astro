@@ -92,11 +92,16 @@ const nav = [
                           {m.title}
                         </summary>
                         <div class="indent">
-                          {mNotes.map((n) => (
-                            <a class="side-link" href={`/catatan/${n.id}`} aria-current={path === `/catatan/${n.id}` ? 'page' : undefined}>
-                              <span class="ico">{n.data.icon}</span>
-                              <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{n.data.title}</span>
-                            </a>
+                          {mNotes.map((n, i) => (
+                            <Fragment>
+                              {m.parts && n.data.part && n.data.part !== mNotes[i - 1]?.data.part && (
+                                <div class="side-part">{m.parts.find((p) => p.id === n.data.part)?.title}</div>
+                              )}
+                              <a class="side-link" href={`/catatan/${n.id}`} aria-current={path === `/catatan/${n.id}` ? 'page' : undefined}>
+                                <span class="ico">{n.data.icon}</span>
+                                <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{n.data.title}</span>
+                              </a>
+                            </Fragment>
                           ))}
                         </div>
                       </details>

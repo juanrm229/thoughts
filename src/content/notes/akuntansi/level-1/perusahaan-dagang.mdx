@@ -1,0 +1,311 @@
+---
+title: Akuntansi Perusahaan Dagang
+icon: 🏪
+subject: akuntansi
+module: akt-1
+order: 21
+part: c
+summary: Perusahaan dagang membeli barang lalu menjualnya kembali tanpa mengubah bentuknya. Muncul akun-akun baru (persediaan, harga pokok penjualan, retur, potongan), siklus operasi yang lebih panjang, laporan laba rugi bertahap dengan laba kotor, perbedaan markup dan margin, serta PPN. Catatan ini adalah peta besar sebelum masuk ke jurnal-jurnalnya.
+tags: [fondasi, perusahaan dagang, persediaan, harga pokok penjualan, laba kotor, markup, PPN, siklus operasi]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1494, label: 'Pacioli mengajarkan akun barang dagangan per jenis barang (conto di mercantia) untuk menghitung laba setiap barang' }
+  - { year: 1852, label: 'Le Bon Marché di Paris menjadi salah satu department store modern pertama, dengan harga tetap dan perputaran barang cepat' }
+  - { year: 1966, label: 'Sarinah dibuka di Jakarta sebagai pusat perbelanjaan modern pertama di Indonesia' }
+  - { year: 1988, label: 'Gerai Indomaret pertama dibuka; era minimarket waralaba di Indonesia dimulai' }
+  - { year: 2022, label: 'UU Harmonisasi Peraturan Perpajakan menaikkan tarif PPN dari 10% menjadi 11% mulai 1 April 2022' }
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Bab akuntansi perusahaan dagang.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 5: accounting for merchandising operations.' }
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB', note: 'Definisi persediaan, biaya perolehan, pengakuan sebagai beban.' }
+  - { title: 'UU No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan dan PMK 131 Tahun 2024', author: 'Republik Indonesia', note: 'Tarif PPN dan dasar pengenaan pajak.' }
+  - { title: 'The Ladies'' Paradise (Au Bonheur des Dames)', author: 'Émile Zola', year: 1883, note: 'Novel tentang lahirnya department store, terinspirasi Le Bon Marché.' }
+cards:
+  - q: Apa ciri utama perusahaan dagang dibanding perusahaan jasa?
+    a: 'Perusahaan dagang **membeli barang jadi lalu menjualnya kembali** tanpa mengubah bentuknya. Akibatnya muncul aset **persediaan barang dagang** dan beban **harga pokok penjualan (HPP)**, serta subtotal **laba kotor** di laporan laba rugi.'
+  - q: Tuliskan rumus penjualan bersih, laba kotor, dan HPP (sistem periodik).
+    a: '**Penjualan bersih** = Penjualan − Retur & pengurangan harga penjualan − Potongan penjualan. **Laba kotor** = Penjualan bersih − HPP. **HPP** = Persediaan awal + Pembelian bersih − Persediaan akhir, dengan Pembelian bersih = Pembelian + Beban angkut pembelian − Retur pembelian − Potongan pembelian.'
+  - q: Apa beda markup dan margin laba kotor? Konversikan markup 25% menjadi margin.
+    a: '**Markup** dihitung dari **harga pokok**: (Harga jual − HPP) ÷ HPP. **Margin** dihitung dari **harga jual**: (Harga jual − HPP) ÷ Harga jual. Barang HPP 100 dijual 125: markup 25/100 = **25%**, margin 25/125 = **20%**. Rumus: margin = markup ÷ (1 + markup).'
+  - q: Gambarkan siklus operasi perusahaan dagang.
+    a: '**Kas → membeli persediaan (sering secara kredit, menjadi utang) → menjual persediaan (tunai atau kredit, menjadi piutang) → menagih piutang → kas.** Lamanya diukur dengan siklus konversi kas = umur persediaan (DIO) + umur piutang (DSO) − umur utang (DPO).'
+  - q: Apa itu PPN masukan dan PPN keluaran?
+    a: '**PPN masukan**: PPN yang **dibayar** PKP saat membeli barang/jasa kena pajak (aset, bisa dikreditkan). **PPN keluaran**: PPN yang **dipungut** PKP dari pembeli saat menjual (liabilitas kepada negara). Setiap masa pajak: jika keluaran > masukan, selisihnya **disetor**; jika masukan > keluaran, menjadi **lebih bayar** yang dikompensasikan.'
+  - q: Kenapa PPN yang dipungut dari pembeli bukan pendapatan perusahaan?
+    a: 'Karena perusahaan hanya **memungut atas nama negara** dan wajib menyetorkannya. PPN keluaran adalah **liabilitas**, bukan bagian dari penjualan. Pendapatan dicatat sebesar harga jual **sebelum PPN** (dasar pengenaan pajak).'
+  - q: Sebutkan perbedaan utama sistem perpetual dan periodik.
+    a: '**Perpetual**: setiap pembelian dan penjualan langsung memperbarui akun Persediaan, dan HPP dicatat **setiap kali** barang terjual; saldo persediaan selalu tersedia. **Periodik**: pembelian dicatat di akun **Pembelian**, HPP baru dihitung **di akhir periode** berdasarkan hitung fisik persediaan akhir.'
+feynman: Jelaskan kepada pemilik toko alat seduh kopi kenapa "laba" yang ia hitung dengan cara harga jual dikurangi harga beli setiap barang belum sama dengan laba bersih tokonya, dan apa saja yang masih harus dikurangkan.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan ciri perusahaan dagang dan **siklus operasinya**.
+- Mengenali akun-akun khas perusahaan dagang dan saldo normalnya.
+- Menyusun **laporan laba rugi bertahap** perusahaan dagang, termasuk penjualan bersih, HPP, dan laba kotor.
+- Membedakan **markup** dan **margin**, dan menghitung harga jual.
+- Menjelaskan dasar-dasar **PPN** bagi perusahaan dagang.
+- Membedakan **sistem perpetual dan periodik** secara konsep.
+- Menghitung rasio khas perusahaan dagang: **perputaran persediaan** dan **siklus konversi kas**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Toko membeli dripper seharga Rp100.000 dan menjualnya Rp150.000. Berapa persen keuntungannya?
+2. Saat menjual barang Rp1.000.000 ditambah PPN, toko menerima Rp1.110.000. Berapa pendapatan toko?
+3. Apakah ongkos kirim barang dari pemasok ke gudang toko termasuk beban usaha?
+</Callout>
+
+## 📜 Asal-usul: dari akun per barang ke minimarket di setiap gang
+
+Bagi pedagang Venesia, setiap barang adalah sebuah petualangan. Dalam *Summa* (1494), Pacioli mengajarkan agar setiap jenis barang, misalnya lada, kain wol, atau jahe, punya **akun barang dagangan sendiri** (*conto di mercantia*). Pembelian dicatat di sisi debit, penjualan di sisi kredit, dan ketika barangnya habis terjual, selisih kedua sisi adalah **laba atau rugi atas barang itu**, yang dipindahkan ke akun laba rugi. Ini adalah nenek moyang perhitungan **laba kotor**.
+
+Cara itu berhasil untuk pedagang dengan beberapa jenis barang. Ketika toko menjual ribuan jenis barang, pencatatan per barang menjadi mustahil secara manual. Abad ke-19 melahirkan solusi praktis: catat semua pembelian dalam satu akun, hitung barang yang tersisa di akhir tahun, lalu **simpulkan** harga pokok barang yang terjual. Inilah **sistem periodik**.
+
+Pada **1852**, Aristide Boucicaut mengubah tokonya di Paris, **Le Bon Marché**, menjadi salah satu *department store* modern pertama: harga ditempel dan tidak bisa ditawar, barang bisa dikembalikan, dan laba diperoleh dari **perputaran cepat** dengan margin tipis, bukan margin besar dengan perputaran lambat. Revolusi ritel ini menjadi latar novel Émile Zola *Au Bonheur des Dames* (1883). Model bisnis "margin tipis, perputaran cepat" inilah yang kini dijalankan jaringan minimarket di setiap sudut kota Indonesia, dimulai dari **Sarinah** (dibuka 1966) sebagai pusat perbelanjaan modern pertama, lalu **Indomaret** (1988) dan **Alfamart** (1999).
+
+Hari ini, ritel modern hampir semuanya memakai **sistem perpetual** dengan *barcode* dan POS: setiap barang yang dipindai di kasir langsung mengurangi persediaan dan mencatat harga pokoknya. Pacioli akan tersenyum: kita kembali menghitung laba per barang, hanya kali ini dikerjakan komputer.
+
+## Siklus operasi: lebih panjang dari usaha jasa
+
+Usaha jasa seperti Rana Studio memberikan jasa, menagih, lalu menerima kas. Perusahaan dagang punya satu tahap tambahan di depan: **membeli dan menyimpan barang**.
+
+| Tahap | Kas berubah menjadi… | Akun |
+|---|---|---|
+| 1. Membeli barang dari pemasok | Persediaan (dan utang, jika kredit) | Persediaan Barang Dagang, Utang Usaha |
+| 2. Menyimpan barang sampai terjual | — | Persediaan Barang Dagang |
+| 3. Menjual barang | Piutang (jika kredit) atau kas; persediaan keluar menjadi HPP | Penjualan, Piutang, HPP |
+| 4. Menagih piutang | Kembali menjadi kas | Kas, Piutang Usaha |
+
+Konsekuensinya: perusahaan dagang **butuh modal kerja** untuk membiayai barang yang menunggu di rak dan piutang yang menunggu ditagih. Banyak toko yang labanya bagus justru bangkrut karena kehabisan kas: uangnya "terjebak" di persediaan dan piutang.
+
+## Akun-akun khas perusahaan dagang
+
+| Akun | Kelompok | Saldo normal | Keterangan |
+|---|---|---|---|
+| **Persediaan Barang Dagang** | Aset lancar | Debit | Barang milik perusahaan yang siap dijual |
+| **Penjualan** | Pendapatan | Kredit | Harga jual barang (tidak termasuk PPN) |
+| **Retur dan Pengurangan Harga Penjualan** | Kontra pendapatan | Debit | Barang dikembalikan pelanggan, atau potongan harga karena cacat |
+| **Potongan Penjualan** | Kontra pendapatan | Debit | Diskon pembayaran cepat yang diberikan kepada pelanggan |
+| **Harga Pokok Penjualan** (HPP) | Beban | Debit | Biaya barang yang terjual |
+| **Beban Angkut Penjualan** | Beban usaha (penjualan) | Debit | Ongkos kirim barang **ke pelanggan** yang ditanggung penjual |
+| **PPN Masukan** | Aset lancar | Debit | PPN yang dibayar saat membeli |
+| **PPN Keluaran** | Liabilitas jangka pendek | Kredit | PPN yang dipungut saat menjual |
+
+Pada **sistem periodik**, ditambah akun-akun sementara: **Pembelian**, **Retur dan Pengurangan Harga Pembelian**, **Potongan Pembelian**, dan **Beban Angkut Pembelian**. Semuanya dijelaskan di [[sistem-periodik-dan-hpp]].
+
+> 💡 **Kenapa retur dan potongan penjualan memakai akun kontra**, bukan langsung mengurangi akun Penjualan? Agar manajemen bisa melihat **berapa banyak** barang yang dikembalikan dan diskon yang diberikan. Jika retur melonjak dari 1% menjadi 8% penjualan, ada masalah kualitas barang atau kecurangan yang perlu diselidiki. Informasi itu akan hilang jika retur langsung mengurangi penjualan.
+
+## Laporan laba rugi perusahaan dagang
+
+Contoh: **Senja Supply**, toko biji kopi dan alat seduh milik Ratna Wulandari (pemilik Kedai Kopi Senja), untuk tahun 2026.
+
+| **Senja Supply · Laporan Laba Rugi · Tahun yang berakhir 31 Desember 2026** | Rp | Rp |
+|---|---|---|
+| Penjualan | | 820.000.000 |
+| Dikurangi: Retur dan pengurangan harga penjualan | 12.000.000 | |
+| Potongan penjualan | 8.000.000 | (20.000.000) |
+| **Penjualan bersih** | | **800.000.000** |
+| Harga pokok penjualan | | (500.000.000) |
+| **Laba kotor** | | **300.000.000** |
+| *Beban usaha* | | |
+| Beban penjualan: gaji pramuniaga, iklan, angkut penjualan, komisi marketplace | 120.000.000 | |
+| Beban administrasi dan umum: gaji admin, sewa kantor, utilitas, penyusutan | 95.000.000 | |
+| **Jumlah beban usaha** | | **(215.000.000)** |
+| **Laba usaha** | | **85.000.000** |
+| Pendapatan lain-lain: jasa giro | | 1.500.000 |
+| Beban lain-lain: bunga pinjaman | | (6.500.000) |
+| **Laba bersih** | | **80.000.000** |
+
+Bandingkan dengan laporan Rana Studio. Ada tiga perbedaan:
+
+1. **Penjualan bersih**: pendapatan disajikan setelah dikurangi akun-akun kontra.
+2. **HPP dan laba kotor**: biaya barang dipisahkan dari beban lainnya, karena besarnya dan karena informasinya penting.
+3. **Beban usaha dikelompokkan menurut fungsi**: penjualan dan administrasi (lihat [[neraca-klasifikasian-dan-rasio]]).
+
+Sebagai catatan, laporan di atas tidak mencantumkan pajak penghasilan karena usaha perseorangan bukan wajib pajak badan. Pajak dikenakan kepada Ratna sebagai orang pribadi.
+
+<Recall q="Penjualan Rp500 juta, retur penjualan Rp15 juta, potongan penjualan Rp5 juta, HPP Rp300 juta, beban usaha Rp120 juta. Hitung penjualan bersih, laba kotor, margin laba kotor, dan laba usaha.">
+Penjualan bersih = 500 − 15 − 5 = **480 jt**. Laba kotor = 480 − 300 = **180 jt**. Margin laba kotor = 180 ÷ 480 = **37,5%**. Laba usaha = 180 − 120 = **60 jt**.
+</Recall>
+
+## Harga pokok penjualan: apa saja yang termasuk?
+
+Menurut **PSAK 202 / IAS 2**, biaya perolehan persediaan mencakup **semua biaya pembelian dan biaya lain yang timbul untuk membawa persediaan ke lokasi dan kondisi siap dijual**:
+
+| Masuk biaya persediaan | Tidak masuk (langsung beban) |
+|---|---|
+| Harga beli (setelah diskon dagang dan potongan) | Beban penyimpanan setelah barang siap dijual (kecuali diperlukan dalam proses) |
+| Bea masuk dan pajak yang **tidak** dapat dikreditkan | PPN masukan yang **dapat** dikreditkan (dicatat sebagai aset terpisah) |
+| **Ongkos angkut pembelian** (dari pemasok ke gudang) | **Ongkos angkut penjualan** (dari gudang ke pelanggan): beban penjualan |
+| Biaya penanganan yang langsung terkait | Biaya administrasi umum, biaya penjualan |
+| | Pemborosan dalam jumlah tidak normal |
+
+Inilah jawaban soal "Tebak dulu" nomor 3: ongkos kirim dari pemasok ke gudang **bukan beban usaha**, melainkan bagian dari **biaya persediaan**, yang akhirnya menjadi HPP saat barang terjual.
+
+Saat barang terjual, biaya persediaannya dipindahkan menjadi **HPP**. Pada sistem periodik, HPP dihitung dengan rumus:
+
+| | Rp |
+|---|---|
+| Persediaan awal | 60.000.000 |
+| + Pembelian bersih (pembelian + angkut pembelian − retur − potongan) | 520.000.000 |
+| **= Barang tersedia untuk dijual** | **580.000.000** |
+| − Persediaan akhir (hasil hitung fisik) | (80.000.000) |
+| **= Harga pokok penjualan** | **500.000.000** |
+
+## Markup, margin, dan menentukan harga jual
+
+Pedagang sering bicara "untung 50%". Pertanyaannya: 50% dari apa?
+
+- **Markup** (*mark-up on cost*) = (Harga jual − Harga pokok) ÷ **Harga pokok**
+- **Margin laba kotor** (*gross margin*) = (Harga jual − Harga pokok) ÷ **Harga jual**
+
+Dripper seharga pokok Rp100.000 yang dijual Rp150.000:
+
+- Markup = 50.000 ÷ 100.000 = **50%**
+- Margin = 50.000 ÷ 150.000 = **33,3%**
+
+Keduanya benar, tetapi mengukur hal yang berbeda. Inilah jawaban soal "Tebak dulu" nomor 1. Rumus konversinya:
+
+> **Margin = Markup ÷ (1 + Markup)** dan **Markup = Margin ÷ (1 − Margin)**
+
+| Markup | 20% | 25% | 50% | 100% |
+|---|---|---|---|---|
+| **Margin** | 16,7% | 20% | 33,3% | 50% |
+
+Kesalahan yang sering terjadi: pemilik menargetkan margin 30%, lalu menetapkan harga dengan markup 30%. Hasilnya, margin sebenarnya hanya 23%.
+
+**Menentukan harga jual dari target margin:** Harga jual = Harga pokok ÷ (1 − margin). Untuk margin 30% atas barang Rp70.000: 70.000 ÷ 0,7 = **Rp100.000**.
+
+<Recall q="Senja Supply ingin margin laba kotor 40% untuk grinder manual yang harga pokoknya Rp240.000. Berapa harga jual? Berapa markup-nya?">
+Harga jual = 240.000 ÷ (1 − 0,4) = **Rp400.000**. Markup = 160.000 ÷ 240.000 = **66,7%**. Cek: margin = 160.000 ÷ 400.000 = 40% ✓.
+</Recall>
+
+## PPN: pajak yang hanya "lewat"
+
+**Pajak Pertambahan Nilai** (PPN) dikenakan atas penyerahan barang dan jasa kena pajak. Perusahaan yang dikukuhkan sebagai **Pengusaha Kena Pajak (PKP)** wajib **memungut** PPN dari pembeli dan **menyetorkannya** ke negara. Pengusaha kecil dengan peredaran bruto sampai **Rp4,8 miliar** setahun tidak wajib dikukuhkan sebagai PKP, tetapi boleh memilih menjadi PKP.
+
+**Tarif.** UU Harmonisasi Peraturan Perpajakan menaikkan tarif PPN dari 10% menjadi **11% mulai 1 April 2022**, dan **12% mulai 1 Januari 2025**. Namun melalui **PMK 131/2024**, untuk sebagian besar barang dan jasa, PPN 12% itu dihitung dari **dasar pengenaan pajak (DPP) nilai lain sebesar 11/12 dari harga jual**, sehingga beban efektifnya tetap **11%**. Tarif efektif 12% atas harga jual hanya berlaku untuk barang yang tergolong mewah. Contoh-contoh di kebun ini memakai **11% dari harga jual** sebagai tarif efektif.
+
+**Mekanismenya:** PPN dipungut di setiap mata rantai, tetapi setiap PKP hanya menyetor PPN atas **nilai tambah** yang ia ciptakan.
+
+| | Pemasok → Senja Supply | Senja Supply → Pelanggan |
+|---|---|---|
+| Harga (DPP efektif) | 100.000 | 150.000 |
+| PPN 11% | 11.000 (**PPN Masukan** bagi Senja Supply) | 16.500 (**PPN Keluaran** bagi Senja Supply) |
+| Dibayar/diterima | Bayar 111.000 | Terima 166.500 |
+| PPN yang disetor Senja Supply | | 16.500 − 11.000 = **5.500** (= 11% × nilai tambah 50.000) |
+
+**Pencatatan** (sistem perpetual):
+
+<Jurnal title="Membeli barang Rp100.000 + PPN" rows={[["Persediaan Barang Dagang", 100000, 0], ["PPN Masukan", 11000, 0], ["Utang Usaha", 0, 111000]]} total />
+
+<Jurnal title="Menjual barang Rp150.000 + PPN" rows={[["Piutang Usaha", 166500, 0], ["Penjualan", 0, 150000], ["PPN Keluaran", 0, 16500]]} total note="Ditambah jurnal HPP: D HPP 100.000 / K Persediaan 100.000 (dibahas di catatan berikutnya)." />
+
+<Jurnal title="Akhir masa pajak: kompensasi dan setor" rows={[["PPN Keluaran", 16500, 0], ["PPN Masukan", 0, 11000], ["Utang PPN", 0, 5500]]} total note="Utang PPN disetor paling lambat akhir bulan berikutnya, lalu dilaporkan dalam SPT Masa PPN." />
+
+Perhatikan: **penjualan dicatat Rp150.000, bukan Rp166.500**. PPN yang dipungut adalah utang kepada negara, bukan pendapatan. Inilah jawaban soal "Tebak dulu" nomor 2: pendapatan toko Rp1.000.000, sedangkan Rp110.000 adalah PPN keluaran.
+
+Untuk pembeli yang bukan PKP, atau PPN masukan yang tidak dapat dikreditkan, PPN menjadi bagian dari **biaya perolehan** barang. Detail perpajakan (faktur pajak, Coretax, SPT Masa, pengkreditan) dibahas di Level 3.
+
+## Sistem perpetual vs periodik: peta singkat
+
+| | **Perpetual** | **Periodik** |
+|---|---|---|
+| Saat membeli | D **Persediaan** | D **Pembelian** |
+| Saat menjual | Dua jurnal: (1) D Piutang/Kas, K Penjualan; (2) D **HPP**, K **Persediaan** | Satu jurnal: D Piutang/Kas, K Penjualan |
+| Saldo persediaan di buku | **Selalu terkini** | Hanya benar setelah hitung fisik |
+| HPP | Tercatat setiap penjualan | Dihitung di akhir periode |
+| Hitung fisik | Tetap perlu, untuk mendeteksi **susut** (hilang, rusak, dicuri) | **Wajib**, untuk menghitung HPP |
+| Cocok untuk | Ritel dengan POS dan barcode, barang bernilai tinggi, hampir semua usaha dengan software | Usaha kecil tanpa sistem, barang sangat banyak dan murah |
+
+Kedua sistem dibahas tuntas di [[pembelian-dan-penjualan-barang]] (perpetual) dan [[sistem-periodik-dan-hpp]] (periodik).
+
+## Rasio khas perusahaan dagang
+
+| Rasio | Rumus | Senja Supply 2026 | Arti |
+|---|---|---|---|
+| **Margin laba kotor** | Laba kotor ÷ Penjualan bersih | 300 ÷ 800 = **37,5%** | |
+| **Perputaran persediaan** | HPP ÷ Rata-rata persediaan | 500 ÷ ((60 + 80) ÷ 2) = **7,1×** | Persediaan "berganti" 7 kali setahun |
+| **Umur persediaan** (DIO) | 365 ÷ Perputaran persediaan | **51 hari** | Rata-rata barang di rak 51 hari sebelum terjual |
+| **Umur piutang** (DSO) | 365 ÷ (Penjualan kredit ÷ Rata-rata piutang) | misalkan **20 hari** | |
+| **Umur utang** (DPO) | 365 ÷ (Pembelian ÷ Rata-rata utang usaha) | misalkan **30 hari** | |
+| **Siklus konversi kas** | DIO + DSO − DPO | 51 + 20 − 30 = **41 hari** | Selama 41 hari, setiap rupiah yang dibayarkan ke pemasok "terkunci" sebelum kembali sebagai kas |
+
+Perbandingan yang menarik: minimarket besar bisa memiliki siklus konversi kas **negatif**. Barang terjual tunai dalam hitungan hari, sedangkan pemasok dibayar 30–60 hari kemudian. Artinya pemasok "membiayai" operasional minimarket. Inilah salah satu rahasia model bisnis ritel modern.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Akuntan di perusahaan ritel dan distribusi** menghabiskan banyak waktu pada persediaan: memantau selisih hitung fisik (*stock opname*), menganalisis barang lambat laku, dan menyesuaikan nilai persediaan yang rusak atau kedaluwarsa.
+- **Margin per kategori dan per SKU** dianalisis setiap bulan oleh tim keuangan dan *category manager*. Keputusan menambah atau menghapus produk dari rak didasarkan pada margin dan perputaran.
+- **Penjual di marketplace** menghadapi tantangan khas: komisi platform, biaya layanan, ongkos kirim bersubsidi, voucher, dan retur. Akuntan harus memisahkan penjualan bruto, potongan, dan beban dengan benar agar margin tidak terlihat lebih tinggi dari kenyataan.
+- **PPN** adalah pekerjaan bulanan rutin bagi PKP: mencocokkan faktur pajak masukan dengan pembelian, menerbitkan faktur pajak keluaran, dan melaporkan SPT Masa PPN. Kesalahan PPN bisa berujung sanksi.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Mencatat PPN keluaran sebagai bagian dari penjualan.** PPN adalah utang kepada negara.
+- **Menyamakan markup dengan margin.**
+- **Mencatat ongkos angkut pembelian sebagai beban usaha.** Ongkos itu bagian dari biaya persediaan.
+- **Mengurangkan retur penjualan langsung dari akun Penjualan.** Gunakan akun kontra agar informasinya terlihat.
+- **Menganggap laba kotor sebagai laba.** Masih ada beban penjualan, administrasi, bunga, dan pajak.
+- **Mengabaikan hitung fisik di sistem perpetual.** Buku bisa menunjukkan 100 unit, padahal di rak hanya 92.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Dari data berikut (dalam ribuan), susun laporan laba rugi bertahap Toko Alat Tulis Cerah: Penjualan 450.000; Retur penjualan 9.000; Potongan penjualan 6.000; HPP 270.000; Beban gaji pramuniaga 40.000; Beban iklan 8.000; Beban angkut penjualan 5.000; Beban gaji administrasi 30.000; Beban sewa toko 24.000; Beban penyusutan 6.000; Pendapatan bunga 1.000; Beban bunga 3.000.
+
+<Toggle title="Pembahasan tingkat 1">
+| | Rp ribu | Rp ribu |
+|---|---|---|
+| Penjualan | | 450.000 |
+| Retur penjualan | 9.000 | |
+| Potongan penjualan | 6.000 | (15.000) |
+| **Penjualan bersih** | | **435.000** |
+| HPP | | (270.000) |
+| **Laba kotor** | | **165.000** |
+| Beban penjualan (gaji pramuniaga 40.000 + iklan 8.000 + angkut penjualan 5.000) | 53.000 | |
+| Beban administrasi dan umum (gaji admin 30.000 + sewa 24.000 + penyusutan 6.000) | 60.000 | (113.000) |
+| **Laba usaha** | | **52.000** |
+| Pendapatan bunga | | 1.000 |
+| Beban bunga | | (3.000) |
+| **Laba bersih** | | **50.000** |
+
+(Sewa toko bisa juga diklasifikasikan sebagai beban penjualan jika toko adalah tempat berjualan; yang penting konsisten.)
+</Toggle>
+
+**Tingkat 2.** Senja Supply membeli 50 kemasan biji kopi @ Rp80.000 ditambah PPN 11% secara kredit, lalu menjual 40 kemasan @ Rp125.000 ditambah PPN 11% secara kredit kepada sebuah kafe (PKP). (a) Buat jurnal pembelian dan penjualan (sistem perpetual). (b) Berapa PPN yang harus disetor untuk transaksi ini? (c) Berapa laba kotor dan margin laba kotornya?
+
+<Toggle title="Pembahasan tingkat 2">
+**(a)** Pembelian: D Persediaan 4.000.000, D PPN Masukan 440.000 / K Utang Usaha 4.440.000.
+Penjualan: D Piutang Usaha 5.550.000 / K Penjualan 5.000.000, K PPN Keluaran 550.000.
+HPP: D HPP 3.200.000 / K Persediaan 3.200.000 (40 × 80.000).
+
+**(b)** PPN keluaran 550.000 − PPN masukan 440.000 = **Rp110.000**. (PPN masukan dapat dikreditkan seluruhnya pada masa perolehan, meskipun 10 kemasan belum terjual.)
+
+**(c)** Laba kotor = 5.000.000 − 3.200.000 = **Rp1.800.000**. Margin = 1.800.000 ÷ 5.000.000 = **36%**. (Markup = 45.000 ÷ 80.000 = 56,25%.)
+</Toggle>
+
+**Tingkat 3.** Dua toko alat seduh memiliki data tahunan berikut (dalam juta rupiah). Hitung margin laba kotor, perputaran persediaan, dan DIO. Toko mana yang model bisnisnya lebih mirip butik, mana yang lebih mirip minimarket? Mana yang menghasilkan laba kotor rupiah lebih besar per rupiah persediaan rata-rata?
+
+| | Toko A | Toko B |
+|---|---|---|
+| Penjualan bersih | 600 | 600 |
+| HPP | 300 | 480 |
+| Persediaan awal | 140 | 30 |
+| Persediaan akhir | 160 | 50 |
+
+<Toggle title="Pembahasan tingkat 3">
+| | Toko A | Toko B |
+|---|---|---|
+| Laba kotor | 300 | 120 |
+| Margin laba kotor | **50%** | **20%** |
+| Rata-rata persediaan | 150 | 40 |
+| Perputaran persediaan | 300 ÷ 150 = **2,0×** | 480 ÷ 40 = **12,0×** |
+| DIO | **183 hari** | **30 hari** |
+| Laba kotor per rupiah persediaan rata-rata (GMROI) | 300 ÷ 150 = **2,0** | 120 ÷ 40 = **3,0** |
+
+**Toko A** seperti **butik**: margin tinggi, perputaran lambat, barang menunggu setengah tahun di rak. **Toko B** seperti **minimarket**: margin tipis, perputaran cepat. Meskipun laba kotor Toko A dua setengah kali lebih besar, **Toko B lebih efisien memakai modal yang tertanam di persediaan**: setiap Rp1 persediaan menghasilkan Rp3 laba kotor setahun, dibanding Rp2 di Toko A. Ukuran ini disebut ***gross margin return on inventory* (GMROI)** dan banyak dipakai di industri ritel.
+</Toggle>
+
+## Benang merah
+
+Peta besarnya sudah jelas. Sekarang saatnya mencatat: bagaimana menjurnal pembelian dengan diskon, retur, ongkos kirim dengan syarat FOB, dan penjualan dengan HPP-nya, setiap hari, dalam sistem perpetual. Lanjutkan ke [[pembelian-dan-penjualan-barang]].

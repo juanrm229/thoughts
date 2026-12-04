@@ -1,0 +1,318 @@
+---
+title: Kertas Kerja (Neraca Lajur)
+icon: 🗂️
+subject: akuntansi
+module: akt-1
+order: 13
+part: b
+summary: Satu lembar besar dengan sepuluh kolom yang memuat seluruh akhir siklus akuntansi, dari neraca saldo, penyesuaian, neraca saldo disesuaikan, sampai laba rugi dan neraca. Kita menyusunnya baris demi baris untuk Rana Studio, membahas cara mendeteksi kesalahan dengannya, dan melihat bagaimana kertas kerja menjadi nenek moyang spreadsheet.
+tags: [fondasi, kertas kerja, neraca lajur, worksheet, spreadsheet, Excel]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1961, label: 'Richard Mattessich merancang model anggaran berbasis spreadsheet di komputer, perintis spreadsheet elektronik' }
+  - { year: 1979, label: 'Dan Bricklin dan Bob Frankston meluncurkan VisiCalc, spreadsheet elektronik pertama untuk komputer pribadi' }
+  - { year: 1983, label: 'Lotus 1-2-3 dirilis dan menjadi alat wajib akuntan di era IBM PC' }
+  - { year: 1985, label: 'Microsoft Excel versi pertama dirilis untuk Macintosh' }
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Bab 4: menyelesaikan siklus akuntansi, kertas kerja akhir periode.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 4: the worksheet.' }
+  - { title: 'Akuntansi Dasar', author: 'Soemarso S.R.', note: 'Neraca lajur dalam tradisi pengajaran akuntansi Indonesia.' }
+  - { title: 'Spreadsheets: The Ghost in the Machine (dan sejarah VisiCalc)', author: 'Dan Bricklin (bricklin.com)', note: 'Kisah asal-usul VisiCalc dari tabel di papan tulis Harvard Business School.' }
+cards:
+  - q: Sebutkan pasangan kolom dalam kertas kerja 10 kolom secara berurutan.
+    a: '(1) **Neraca Saldo** D/K → (2) **Penyesuaian** D/K → (3) **Neraca Saldo Disesuaikan** D/K → (4) **Laba Rugi** D/K → (5) **Neraca** (posisi keuangan) D/K. Setiap pasangan terdiri dari kolom debit dan kredit.'
+  - q: Ke kolom mana saldo setiap kelompok akun dipindahkan dari neraca saldo disesuaikan?
+    a: '**Aset, liabilitas, modal, dan prive** → kolom **Neraca**. **Pendapatan dan beban** → kolom **Laba Rugi**. Saldo debit tetap di kolom debit, saldo kredit tetap di kolom kredit. Akun kontra (akumulasi penyusutan) ikut ke Neraca di sisi kredit.'
+  - q: Bagaimana laba atau rugi ditentukan di kertas kerja?
+    a: 'Jumlahkan kolom Laba Rugi. Jika **kredit > debit**, selisihnya **laba**: ditulis di **debit Laba Rugi** dan **kredit Neraca**. Jika **debit > kredit**, selisihnya **rugi**: ditulis di **kredit Laba Rugi** dan **debit Neraca**. Setelah itu kedua pasangan kolom harus seimbang.'
+  - q: Kenapa laba ditulis di kolom kredit Neraca?
+    a: 'Karena kolom Neraca memuat saldo **modal awal** (bukan modal akhir). Laba menambah modal, dan modal bersaldo normal kredit. Dengan menambahkan laba di sisi kredit, kolom Neraca mencerminkan persamaan Aset = Liabilitas + Modal awal − Prive + Laba.'
+  - q: Apakah kertas kerja termasuk laporan keuangan? Apakah ia menggantikan jurnal penyesuaian?
+    a: '**Bukan** laporan keuangan; ia alat bantu internal akuntan. **Tidak** menggantikan jurnal: penyesuaian yang dirancang di kertas kerja tetap harus **dijurnal dan diposting** ke buku besar, demikian juga jurnal penutup.'
+  - q: Jika laba di kolom Laba Rugi tidak sama dengan selisih kolom Neraca, apa kemungkinan penyebabnya?
+    a: 'Ada saldo yang **dipindahkan ke kolom yang salah**: misalnya beban masuk kolom Neraca, aset masuk kolom Laba Rugi, atau saldo debit masuk kolom kredit. Bisa juga **salah jumlah** atau saldo tidak dipindahkan sama sekali. Selisih yang tepat **dua kali** suatu saldo menunjukkan saldo itu masuk sisi yang salah.'
+  - q: Akun apa yang biasanya perlu ditambahkan di bawah daftar neraca saldo dalam kertas kerja?
+    a: 'Akun yang **baru muncul karena penyesuaian** dan saldonya nol sebelumnya, misalnya Piutang (pendapatan akrual), Utang Gaji, Utang Bunga, Beban Penyusutan, Akumulasi Penyusutan (jika baru), Beban Perlengkapan.'
+feynman: Jelaskan kepada siswa SMK yang baru belajar akuntansi bagaimana kertas kerja menghemat waktu dan mencegah kesalahan, lalu jelaskan kenapa di kantor modern kertas kerja jarang dibuat dalam bentuk aslinya, tetapi gagasannya tetap hidup.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan fungsi kertas kerja dan posisinya dalam siklus akuntansi.
+- Menyusun **kertas kerja 10 kolom** langkah demi langkah.
+- Menentukan **laba atau rugi** dari kertas kerja dan menyeimbangkannya.
+- Menyusun **laporan keuangan langsung dari kertas kerja**.
+- Mendeteksi kesalahan pemindahan saldo.
+- Membangun kertas kerja di **Excel** dengan rumus.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Akun Prive bersaldo debit. Di kertas kerja, apakah ia dipindahkan ke kolom Laba Rugi atau ke kolom Neraca?
+2. Laba ditulis di kolom debit Laba Rugi. Apakah itu berarti laba adalah beban?
+3. Kenapa program spreadsheet disebut *spreadsheet* ("lembar yang dibentangkan")?
+</Callout>
+
+## 📜 Asal-usul: dari lembar kertas lebar ke VisiCalc
+
+Bayangkan akhir tahun di kantor akuntan tahun 1950-an. Buku besar berisi ratusan akun yang ditulis tangan. Penyesuaian harus dirancang, diperiksa, dan dipastikan seimbang **sebelum** dijurnal, karena membetulkan buku besar yang sudah ditulis dengan tinta itu merepotkan. Laporan keuangan juga harus segera dikirim ke pemilik dan bank, padahal penjurnalan dan posting penyesuaian bisa memakan waktu berhari-hari.
+
+Solusinya adalah **kertas kerja** (*worksheet*, dalam tradisi pengajaran Indonesia sering disebut **neraca lajur**): selembar kertas berkolom banyak tempat seluruh perhitungan akhir periode dilakukan dalam satu pandangan. Kertas ini dijual dalam bentuk blok kertas lebar bergaris, yang di Amerika disebut ***columnar pad*** atau ***analysis paper***. Kertasnya sering begitu lebar sehingga dibentangkan melintasi dua halaman, dan dari sinilah istilah ***spread sheet*** berasal.
+
+Pada 1961, profesor akuntansi **Richard Mattessich** merancang model anggaran berbasis "spreadsheet" yang dijalankan di komputer mainframe. Namun revolusi yang sebenarnya datang pada **1978**. **Dan Bricklin**, mahasiswa MBA di Harvard Business School, memperhatikan dosennya menulis tabel keuangan di papan tulis. Setiap kali satu asumsi diubah, dosen itu harus menghapus dan menghitung ulang belasan sel secara manual. Bricklin membayangkan "papan tulis ajaib" yang menghitung ulang sendiri. Bersama **Bob Frankston**, ia menciptakan **VisiCalc** (1979) untuk komputer Apple II.
+
+VisiCalc menjadi ***killer application*** pertama dalam sejarah komputer pribadi: banyak akuntan dan analis membeli Apple II yang mahal hanya untuk memakai VisiCalc. Disusul **Lotus 1-2-3** (1983) dan **Microsoft Excel** (1985), spreadsheet mengubah profesi akuntansi selamanya. Pekerjaan yang dulu butuh berhari-hari dengan kertas kerja kini selesai dalam hitungan menit. Ironisnya, logika kolom-kolom Excel yang dipakai akuntan setiap hari adalah logika kertas kerja sepuluh kolom yang sudah berumur ratusan tahun.
+
+## Di mana posisi kertas kerja dalam siklus?
+
+Ingat siklus akuntansi di [[siklus-akuntansi]]. Kertas kerja menggabungkan langkah ④ sampai ⑦ ke dalam satu lembar:
+
+| Langkah siklus | Di kertas kerja |
+|---|---|
+| ④ Neraca saldo | Kolom 1–2: **Neraca Saldo** |
+| ⑤ Jurnal penyesuaian | Kolom 3–4: **Penyesuaian** |
+| ⑥ Neraca saldo setelah penyesuaian | Kolom 5–6: **Neraca Saldo Disesuaikan** |
+| ⑦ Laporan keuangan | Kolom 7–8: **Laba Rugi**; kolom 9–10: **Neraca** |
+
+Kertas kerja bersifat **opsional**. Ia bukan laporan keuangan, bukan bagian dari buku resmi, dan **tidak menggantikan** jurnal. Setelah kertas kerja selesai, akuntan tetap harus menjurnal dan memposting penyesuaian dan penutupan.
+
+## Menyusun kertas kerja: Rana Studio, 31 Maret 2026
+
+Kita memakai data Rana Studio dari catatan-catatan sebelumnya. Neraca saldo per 31 Maret (sudah termasuk DP paket foto keluarga Rp3 juta yang diterima 20 Maret) dan lima penyesuaian dari [[basis-akrual-dan-penyesuaian]]:
+
+- **(a)** 1 dari 3 sesi paket keluarga sudah dikerjakan: Rp1.000.000.
+- **(b)** Jasa acara kantor sudah diberikan, belum ditagih: Rp2.000.000.
+- **(c1)** Tagihan listrik dan internet Maret belum dibayar: Rp400.000.
+- **(c2)** Upah asisten 2 hari terakhir Maret belum dibayar: Rp300.000.
+- **(d)** Hitung fisik perlengkapan Rp900.000 (saldo buku Rp1.500.000): terpakai Rp600.000.
+- **(e)** Penyusutan kamera: Rp500.000.
+
+### Langkah 1: isi kolom Neraca Saldo
+
+Salin semua akun beserta saldonya dari buku besar. Jumlahkan dan pastikan seimbang.
+
+### Langkah 2: isi kolom Penyesuaian
+
+Tulis setiap penyesuaian dengan **kode huruf** yang sama di sisi debit dan kredit, agar mudah ditelusuri. Akun yang belum ada di neraca saldo ditambahkan di **bawah** daftar. Jumlahkan kedua kolom; totalnya harus sama.
+
+### Langkah 3: hitung Neraca Saldo Disesuaikan
+
+Untuk setiap baris: **saldo neraca saldo ± penyesuaian**. Jika saldo dan penyesuaian berada di sisi yang sama, jumlahkan. Jika berlawanan, kurangkan, dan hasilnya mengikuti sisi yang lebih besar.
+
+### Langkah 4: pindahkan ke kolom Laba Rugi atau Neraca
+
+- **Pendapatan dan beban** → kolom **Laba Rugi**.
+- **Aset, akun kontra aset, liabilitas, modal, prive** → kolom **Neraca**.
+- Saldo debit tetap debit, saldo kredit tetap kredit.
+
+### Langkah 5: hitung laba dan seimbangkan
+
+Jumlahkan kolom Laba Rugi dan kolom Neraca. Selisih kolom Laba Rugi adalah **laba** (atau rugi). Selisih yang **sama persis** harus muncul di kolom Neraca. Tulis laba di **debit Laba Rugi** dan **kredit Neraca**, lalu jumlahkan ulang.
+
+### Hasilnya (dalam ribuan rupiah)
+
+| Akun | NS D | NS K | Peny. D | Peny. K | NSD D | NSD K | L/R D | L/R K | Neraca D | Neraca K |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kas | 25.500 | | | | 25.500 | | | | 25.500 | |
+| Perlengkapan | 1.500 | | | (d) 600 | 900 | | | | 900 | |
+| Peralatan Fotografi | 18.000 | | | | 18.000 | | | | 18.000 | |
+| Utang Usaha | | 7.500 | | | | 7.500 | | | | 7.500 |
+| Pendapatan Diterima di Muka | | 3.000 | (a) 1.000 | | | 2.000 | | | | 2.000 |
+| Modal Rana | | 30.000 | | | | 30.000 | | | | 30.000 |
+| Prive Rana | 1.000 | | | | 1.000 | | | | 1.000 | |
+| Pendapatan Jasa Foto | | 10.000 | | (a) 1.000 (b) 2.000 | | 13.000 | | 13.000 | | |
+| Beban Gaji | 2.000 | | (c2) 300 | | 2.300 | | 2.300 | | | |
+| Beban Sewa | 2.500 | | | | 2.500 | | 2.500 | | | |
+| **Jumlah** | **50.500** | **50.500** | | | | | | | | |
+| Piutang Usaha | | | (b) 2.000 | | 2.000 | | | | 2.000 | |
+| Beban Listrik & Internet | | | (c1) 400 | | 400 | | 400 | | | |
+| Utang Beban | | | | (c1) 400 | | 400 | | | | 400 |
+| Utang Gaji | | | | (c2) 300 | | 300 | | | | 300 |
+| Beban Perlengkapan | | | (d) 600 | | 600 | | 600 | | | |
+| Beban Penyusutan | | | (e) 500 | | 500 | | 500 | | | |
+| Akumulasi Penyusutan Peralatan | | | | (e) 500 | | 500 | | | | 500 |
+| **Jumlah** | | | **4.800** | **4.800** | **53.700** | **53.700** | **6.300** | **13.000** | **47.400** | **40.700** |
+| **Laba bersih** | | | | | | | **6.700** | | | **6.700** |
+| **Total** | | | | | | | **13.000** | **13.000** | **47.400** | **47.400** |
+
+Periksa angka kunci:
+
+- Kolom Laba Rugi: 13.000 − 6.300 = **6.700** (laba).
+- Kolom Neraca: 47.400 − 40.700 = **6.700**. Sama. ✓
+- Angka ini cocok dengan laba Rana Studio di [[laporan-keuangan]].
+
+<Recall q="Kenapa selisih kolom Neraca harus sama persis dengan laba di kolom Laba Rugi?">
+Karena kolom Neraca berisi **modal awal** (30.000), bukan modal akhir. Sisi debitnya memuat aset dan prive (47.400); sisi kreditnya memuat akun kontra aset, liabilitas, dan modal awal (40.700). Persamaan akuntansi mengatakan: Aset − Akun kontra = Liabilitas + Modal awal − Prive + **Laba**. Pindahkan semuanya ke satu sisi, dan kamu mendapat: (Aset + Prive) − (Akun kontra + Liabilitas + Modal awal) = **Laba**. Satu-satunya unsur yang belum ada di kolom Neraca adalah laba, yang masih "tersimpan" di akun pendapatan dan beban di kolom Laba Rugi. Maka selisih kolom Neraca **pasti** sama dengan laba, kecuali ada kesalahan pemindahan.
+</Recall>
+
+## Jika rugi
+
+Jika total debit kolom Laba Rugi lebih besar dari kreditnya, perusahaan **rugi**. Rugi ditulis di **kredit Laba Rugi** dan **debit Neraca**: kebalikan dari laba. Contoh: kolom Laba Rugi D 15.000 / K 12.000 → rugi 3.000, ditulis di K Laba Rugi dan D Neraca.
+
+## Menyusun laporan keuangan dari kertas kerja
+
+Setelah kertas kerja seimbang, laporan keuangan bisa langsung disusun:
+
+1. **Laporan laba rugi** dari kolom Laba Rugi: pendapatan dari sisi kredit, beban dari sisi debit.
+2. **Laporan perubahan ekuitas** dari kolom Neraca: modal awal (atau setoran), ditambah laba, dikurangi prive.
+3. **Laporan posisi keuangan** dari kolom Neraca: aset dari sisi debit (dikurangi akun kontra dari sisi kredit), liabilitas dari sisi kredit, dan **modal akhir** dari laporan perubahan ekuitas, **bukan** modal awal di kertas kerja.
+
+Hasilnya persis sama dengan laporan di [[laporan-keuangan]]: laba Rp6,7 juta, modal akhir Rp35,7 juta, total aset Rp45,9 juta.
+
+## Setelah kertas kerja: jangan lupa menjurnal
+
+Kertas kerja hanyalah perancangan. Setelahnya:
+
+1. **Jurnal penyesuaian** dibuat dari kolom Penyesuaian (a, b, c1, c2, d, e), lalu diposting ke buku besar.
+2. **Jurnal penutup** dibuat dari kolom Laba Rugi (semua pendapatan dan beban) dan akun Prive di kolom Neraca. Lihat [[jurnal-penutup]].
+
+Kertas kerja membuat penyusunan jurnal penutup sangat mudah: semua akun yang harus ditutup sudah terkumpul di kolom Laba Rugi.
+
+## Variasi kertas kerja
+
+| Variasi | Kolom | Kapan dipakai |
+|---|---|---|
+| **6 kolom** | Neraca Saldo, Laba Rugi, Neraca | Usaha sangat sederhana tanpa penyesuaian |
+| **8 kolom** | Neraca Saldo, Penyesuaian, Laba Rugi, Neraca | Langsung memindahkan tanpa kolom NSD |
+| **10 kolom** | Lengkap seperti di atas | Paling umum diajarkan dan paling aman |
+| **12 kolom** | Ditambah kolom Perubahan Ekuitas | Sebagian buku teks dan soal ujian |
+| **Perusahaan dagang** | Ditambah perlakuan persediaan awal dan akhir (sistem periodik) | Lihat [[sistem-periodik-dan-hpp]] |
+
+## Mendeteksi kesalahan dengan kertas kerja
+
+Kertas kerja punya beberapa titik pemeriksaan otomatis:
+
+1. **Neraca Saldo seimbang?** Jika tidak, kesalahan ada di buku besar atau penyalinan.
+2. **Penyesuaian seimbang?** Jika tidak, ada penyesuaian yang hanya ditulis satu sisi.
+3. **NSD seimbang?** Jika tidak, ada salah hitung saat menambah atau mengurangi.
+4. **Laba di Laba Rugi = selisih Neraca?** Jika tidak, ada saldo yang **dipindahkan ke kolom yang salah**.
+
+Untuk titik keempat, perhatikan pola selisihnya:
+
+| Kesalahan pemindahan | Dampak |
+|---|---|
+| Beban dipindahkan ke **debit Neraca** (bukan debit Laba Rugi) | Laba di Laba Rugi terlalu besar, kolom Neraca selisihnya juga berubah. Keduanya tetap cocok! Kesalahan ini **tidak terdeteksi** oleh pemeriksaan keempat, tetapi laba salah |
+| Saldo debit dipindahkan ke **kolom kredit** | Selisih sebesar **dua kali** saldo itu |
+| Saldo tidak dipindahkan sama sekali | Selisih sebesar saldo itu |
+
+Pelajarannya sama dengan neraca saldo: seimbang belum tentu benar. Selalu periksa apakah setiap akun berada di kolom yang sesuai dengan kelompoknya.
+
+<Recall q="Seorang mahasiswa memindahkan Akumulasi Penyusutan (saldo kredit 500) ke kolom kredit Laba Rugi. Apa dampaknya pada laba di kertas kerja, dan apakah kertas kerjanya tetap 'seimbang'?">
+Kolom kredit Laba Rugi bertambah 500, sehingga **laba terlihat 7.200** (lebih saji 500). Kolom kredit Neraca berkurang 500, sehingga selisih Neraca juga menjadi **7.200**. Keduanya **tetap cocok**, sehingga kesalahan tidak terdeteksi oleh pemeriksaan keseimbangan. Akumulasi penyusutan adalah akun **kontra aset**, tempatnya di kolom **Neraca**.
+</Recall>
+
+## Kertas kerja di Excel
+
+Di kantor modern, kertas kerja dalam bentuk aslinya jarang dibuat, karena software akuntansi langsung menghasilkan neraca saldo setelah penyesuaian dan laporan keuangan. Tetapi akuntan sering membangun **kertas kerja versi Excel** untuk merancang dan memeriksa penyesuaian, atau untuk klien kecil yang belum memakai software.
+
+Struktur kolom yang praktis:
+
+| Kolom | Isi | Rumus (baris 5) |
+|---|---|---|
+| A | Kode akun | — |
+| B | Nama akun | — |
+| C | Kelompok (A/L/E/P/B) | — |
+| D | Saldo neraca saldo, **bertanda** (debit positif, kredit negatif) | input |
+| E | Penyesuaian, bertanda | `=SUMIFS(Jurnal!D:D, Jurnal!A:A, A5)` |
+| F | Saldo disesuaikan | `=D5+E5` |
+| G | Laba rugi | `=IF(OR(C5="P",C5="B"),F5,0)` |
+| H | Neraca | `=IF(OR(C5="P",C5="B"),0,F5)` |
+
+Dengan saldo bertanda, setiap kolom harus berjumlah **nol** jika seimbang (`=SUM(D:D)` = 0), dan **laba = −SUM(G:G)**. Cara ini lebih ringkas dari sepuluh kolom, lebih sulit salah sisi, dan mudah diperiksa. Teknik saldo bertanda juga dipakai saat mengolah data hasil ekspor dari software akuntansi.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Auditor** menyusun lembar kerja yang mirip kertas kerja, disebut ***trial balance working paper*** atau *lead schedule*: neraca saldo klien, ditambah kolom **penyesuaian audit** (*audit adjustments*) yang diusulkan, lalu saldo akhir yang diaudit. Konsepnya sama persis dengan kolom penyesuaian di kertas kerja.
+- **Konsultan pajak** memakai pola serupa untuk **rekonsiliasi fiskal**: laba komersial di satu kolom, koreksi fiskal positif dan negatif di kolom berikutnya, lalu laba fiskal.
+- Dalam **konsolidasi** laporan grup (Level 4), akuntan menyusun ***consolidation worksheet***: kolom induk, kolom anak, kolom eliminasi, dan kolom konsolidasi. Ini adalah kertas kerja dalam skala besar.
+- Keterampilan Excel (SUMIFS, pivot table, XLOOKUP) hampir selalu diuji dalam rekrutmen staf akuntansi. Memahami logika kertas kerja membuat rumus-rumus itu jauh lebih masuk akal.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Lupa menambahkan akun baru** hasil penyesuaian di bawah neraca saldo.
+- **Memindahkan Prive ke kolom Laba Rugi.** Prive bukan beban; tempatnya di kolom Neraca (debit).
+- **Memindahkan akun kontra ke kolom yang salah.** Akumulasi penyusutan ke Neraca sisi kredit.
+- **Menyalin modal awal ke laporan posisi keuangan.** Modal di neraca harus modal **akhir**.
+- **Menganggap pekerjaan selesai setelah kertas kerja seimbang**, lalu lupa menjurnal dan memposting penyesuaian.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Untuk setiap akun berikut, tentukan kolom tujuannya di kertas kerja (Laba Rugi atau Neraca) dan sisinya (D atau K): Piutang Usaha, Pendapatan Bunga, Utang Gaji, Prive, Akumulasi Penyusutan, Beban Asuransi, Asuransi Dibayar di Muka, Pendapatan Diterima di Muka, Modal.
+
+<Toggle title="Pembahasan tingkat 1">
+| Akun | Kolom | Sisi |
+|---|---|---|
+| Piutang Usaha | Neraca | D |
+| Pendapatan Bunga | Laba Rugi | K |
+| Utang Gaji | Neraca | K |
+| Prive | Neraca | D |
+| Akumulasi Penyusutan | Neraca | K |
+| Beban Asuransi | Laba Rugi | D |
+| Asuransi Dibayar di Muka | Neraca | D |
+| Pendapatan Diterima di Muka | Neraca | K |
+| Modal | Neraca | K |
+</Toggle>
+
+**Tingkat 2.** Neraca saldo Jasa Kebersihan Bening per 31 Desember 2026 (dalam ribuan):
+
+| Akun | D | K |
+|---|---|---|
+| Kas | 12.400 | |
+| Piutang Usaha | 5.600 | |
+| Perlengkapan Kebersihan | 3.200 | |
+| Asuransi Dibayar di Muka | 2.400 | |
+| Peralatan | 30.000 | |
+| Akumulasi Penyusutan Peralatan | | 6.000 |
+| Utang Usaha | | 4.100 |
+| Modal Wulan | | 35.000 |
+| Prive Wulan | 4.800 | |
+| Pendapatan Jasa | | 48.500 |
+| Beban Gaji | 28.000 | |
+| Beban Sewa | 6.000 | |
+| Beban Lain-lain | 1.200 | |
+| **Jumlah** | **93.600** | **93.600** |
+
+Penyesuaian: (a) perlengkapan tersisa 900; (b) asuransi yang terpakai 1.600; (c) penyusutan peralatan 6.000; (d) gaji terutang 1.400; (e) jasa sudah dikerjakan belum ditagih 2.300.
+
+Susun kertas kerja 10 kolom dan tentukan laba bersih.
+
+<Toggle title="Pembahasan tingkat 2">
+| Akun | NS D | NS K | Peny. D | Peny. K | NSD D | NSD K | L/R D | L/R K | Neraca D | Neraca K |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kas | 12.400 | | | | 12.400 | | | | 12.400 | |
+| Piutang Usaha | 5.600 | | (e) 2.300 | | 7.900 | | | | 7.900 | |
+| Perlengkapan | 3.200 | | | (a) 2.300 | 900 | | | | 900 | |
+| Asuransi Dibayar di Muka | 2.400 | | | (b) 1.600 | 800 | | | | 800 | |
+| Peralatan | 30.000 | | | | 30.000 | | | | 30.000 | |
+| Akum. Penyusutan | | 6.000 | | (c) 6.000 | | 12.000 | | | | 12.000 |
+| Utang Usaha | | 4.100 | | | | 4.100 | | | | 4.100 |
+| Modal Wulan | | 35.000 | | | | 35.000 | | | | 35.000 |
+| Prive Wulan | 4.800 | | | | 4.800 | | | | 4.800 | |
+| Pendapatan Jasa | | 48.500 | | (e) 2.300 | | 50.800 | | 50.800 | | |
+| Beban Gaji | 28.000 | | (d) 1.400 | | 29.400 | | 29.400 | | | |
+| Beban Sewa | 6.000 | | | | 6.000 | | 6.000 | | | |
+| Beban Lain-lain | 1.200 | | | | 1.200 | | 1.200 | | | |
+| Beban Perlengkapan | | | (a) 2.300 | | 2.300 | | 2.300 | | | |
+| Beban Asuransi | | | (b) 1.600 | | 1.600 | | 1.600 | | | |
+| Beban Penyusutan | | | (c) 6.000 | | 6.000 | | 6.000 | | | |
+| Utang Gaji | | | | (d) 1.400 | | 1.400 | | | | 1.400 |
+| **Jumlah** | **93.600** | **93.600** | **13.600** | **13.600** | **103.300** | **103.300** | **46.500** | **50.800** | **56.800** | **52.500** |
+| **Laba bersih** | | | | | | | **4.300** | | | **4.300** |
+| **Total** | | | | | | | **50.800** | **50.800** | **56.800** | **56.800** |
+
+**Laba bersih Rp4.300.000.** Modal akhir = 35.000 + 4.300 − 4.800 = **Rp34.500.000**. Perhatikan bahwa prive lebih besar dari laba, sehingga modal pemilik **turun** dibanding awal tahun, sebuah sinyal yang patut didiskusikan dengan pemilik.
+</Toggle>
+
+**Tingkat 3: menemukan kesalahan.** Seorang staf menyusun kertas kerja dan mendapatkan laba di kolom Laba Rugi **Rp12.800.000**, tetapi selisih kolom Neraca **Rp9.200.000** (kredit lebih kecil dari debit sebesar itu). Selisih antara keduanya Rp3.600.000. Ia yakin neraca saldo dan penyesuaian sudah benar. Apa dua kemungkinan penyebab yang paling mungkin, dan bagaimana cara memeriksanya?
+
+<Toggle title="Pembahasan tingkat 3">
+Neraca saldo disesuaikan sudah seimbang, sehingga masalahnya pasti di **pemindahan** ke kolom Laba Rugi dan Neraca. Selisih Rp3.600.000:
+
+1. **Satu saldo Rp3.600.000 tidak dipindahkan** sama sekali. Jika itu saldo kredit akun neraca (misalnya utang) yang terlupa, kredit Neraca kurang 3.600.000 dan selisih Neraca membesar; jika saldo debit beban yang terlupa, laba di Laba Rugi terlalu besar 3.600.000. Pola "laba 12,8 jt vs selisih Neraca 9,2 jt" cocok dengan **beban 3,6 jt yang tidak dipindahkan ke kolom Laba Rugi**: laba yang benar 9,2 jt.
+2. **Satu saldo Rp1.800.000 dipindahkan ke sisi yang salah** (efek dua kali lipat: 2 × 1,8 jt = 3,6 jt). Misalnya beban 1,8 jt ditulis di kolom kredit Laba Rugi alih-alih debit: laba lebih besar 3,6 jt.
+
+**Cara memeriksa:** cari di kolom NSD saldo sebesar **3.600.000** dan **1.800.000**, lalu pastikan masing-masing muncul di kolom tujuan dan sisi yang benar. Kemudian jumlahkan ulang setiap kolom. Setelah diperbaiki, laba di kolom Laba Rugi dan selisih kolom Neraca harus sama.
+</Toggle>
+
+## Benang merah
+
+Dari kertas kerja lahir laporan keuangan. Tetapi laporan yang baru disusun dari kertas kerja masih sangat sederhana. Pembaca profesional seperti bank dan investor membutuhkan neraca yang **diklasifikasikan** dan laporan laba rugi **bertahap**, serta alat untuk membacanya. Lanjutkan ke [[laporan-keuangan]], lalu [[neraca-klasifikasian-dan-rasio]].

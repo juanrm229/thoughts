@@ -7,6 +7,8 @@ export type Module = {
   title: string;
   description: string;
   planned?: string[];
+  // Bagian di dalam modul (opsional). Catatan memilih bagian lewat frontmatter `part`.
+  parts?: { id: string; title: string }[];
 };
 
 export type Subject = {
@@ -43,7 +45,12 @@ export const subjects: Subject[] = [
         level: 'Level 1',
         title: 'Fondasi',
         description:
-          'Persamaan akuntansi, debit-kredit, siklus akuntansi lengkap, sampai menyusun laporan keuangan sendiri.',
+          'Setara Pengantar Akuntansi 1 & 2 di perguruan tinggi: bahasa dan kerangka akuntansi, siklus akuntansi perusahaan jasa dari dokumen sampai jurnal pembalik, lalu sistem pencatatan, pengendalian kas, dan siklus perusahaan dagang. Ditutup dua studi kasus siklus penuh.',
+        parts: [
+          { id: 'a', title: 'A · Bahasa & kerangka' },
+          { id: 'b', title: 'B · Siklus perusahaan jasa' },
+          { id: 'c', title: 'C · Sistem, kas & perusahaan dagang' },
+        ],
       },
       {
         id: 'akt-2',
@@ -52,7 +59,7 @@ export const subjects: Subject[] = [
         description: 'Pos demi pos laporan keuangan, dibahas dengan standar PSAK dan IFRS.',
         planned: [
           'Kerangka Konseptual Pelaporan Keuangan',
-          'Kas, setara kas & rekonsiliasi bank',
+          'Kas & setara kas: penyajian, pembatasan, dan valuta asing',
           'Piutang & kerugian kredit ekspektasian (PSAK 109 / IFRS 9)',
           'Persediaan: FIFO, rata-rata, NRV (PSAK 202 / IAS 2)',
           'Aset tetap & penyusutan (PSAK 216 / IAS 16)',

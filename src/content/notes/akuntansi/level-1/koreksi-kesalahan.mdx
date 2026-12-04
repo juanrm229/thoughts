@@ -1,0 +1,306 @@
+---
+title: Menemukan & Mengoreksi Kesalahan
+icon: 🩹
+subject: akuntansi
+module: akt-1
+order: 10
+part: b
+summary: Akuntan tidak pernah menghapus. Catatan ini mengajarkan cara mengoreksi kesalahan dengan jurnal koreksi, menganalisis dampak kesalahan pada laporan keuangan (lebih saji atau kurang saji), memahami kesalahan yang "membetulkan dirinya sendiri" di periode berikutnya, memakai akun sementara, dan menangani kesalahan yang baru ditemukan setelah buku ditutup.
+tags: [fondasi, kesalahan, jurnal koreksi, cut-off, jejak audit, lebih saji, kurang saji]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1494, label: 'Pacioli menasihati agar kesalahan di buku tidak dihapus, melainkan dibetulkan dengan pencatatan baru yang dirujuk silang' }
+  - { year: 2002, label: 'Sarbanes-Oxley Act di AS mewajibkan pengendalian internal atas pelaporan keuangan, termasuk jejak audit atas jurnal manual' }
+sources:
+  - { title: 'Summa de arithmetica, De computis et scripturis', author: 'Luca Pacioli', year: 1494, note: 'Bab tentang membetulkan kesalahan di jurnal dan buku besar.' }
+  - { title: 'Frank Wood''s Business Accounting 1', author: 'Frank Wood & Alan Sangster', note: 'Bab tentang koreksi kesalahan dan suspense account, salah satu pembahasan paling lengkap untuk tingkat pengantar.' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Analisis kesalahan dan kesalahan yang saling mengimbangi (counterbalancing errors).' }
+  - { title: 'PSAK 208 / IAS 8: Kebijakan Akuntansi, Perubahan Estimasi, dan Kesalahan', author: 'DSAK IAI / IASB' }
+cards:
+  - q: Kenapa akuntan tidak boleh menghapus atau mengubah jurnal yang salah, dan apa yang dilakukan sebagai gantinya?
+    a: 'Karena catatan akuntansi harus meninggalkan **jejak audit**: siapa pun harus bisa melihat apa yang dicatat semula, kapan dikoreksi, dan oleh siapa. Menghapus membuka peluang kecurangan. Kesalahan dibetulkan dengan **jurnal koreksi** yang diberi tanggal hari koreksi dan keterangan yang merujuk jurnal asal.'
+  - q: Apa dua cara membuat jurnal koreksi?
+    a: '(1) **Batalkan lalu catat ulang**: buat jurnal kebalikan dari jurnal salah (membatalkan seluruhnya), lalu catat jurnal yang benar. Jelas dan mudah diaudit, tetapi dua jurnal. (2) **Satu jurnal koreksi langsung**: bandingkan jurnal salah dengan yang seharusnya, lalu jurnal hanya selisihnya. Lebih ringkas, tetapi butuh analisis teliti.'
+  - q: Pembayaran utang usaha Rp5 juta dicatat D Beban Lain-lain / K Kas. Buat jurnal koreksinya dengan satu jurnal.
+    a: 'Seharusnya D Utang Usaha / K Kas. Kas sudah benar. Jadi pindahkan debit dari beban ke utang: **D Utang Usaha 5 jt / K Beban Lain-lain 5 jt**.'
+  - q: Apa yang dimaksud kesalahan yang saling mengimbangi (counterbalancing error)? Beri contoh.
+    a: 'Kesalahan yang dampaknya pada laba **otomatis terbalik di periode berikutnya**, sehingga total laba dua periode benar. Contoh: lupa mencatat gaji terutang Rp2 juta pada 31 Desember 2025. Laba 2025 lebih saji 2 jt, lalu saat gaji dibayar Januari 2026 seluruhnya dibebankan, sehingga laba 2026 kurang saji 2 jt. Pada akhir 2026, saldo laba sudah benar lagi.'
+  - q: Lupa membuat penyesuaian penyusutan Rp1 juta. Apa dampaknya terhadap beban, laba, aset, liabilitas, dan ekuitas?
+    a: '**Beban kurang saji** 1 jt → **laba lebih saji** 1 jt → **ekuitas lebih saji** 1 jt. Akumulasi penyusutan kurang saji → **aset lebih saji** 1 jt. **Liabilitas tidak terpengaruh.** Kesalahan ini tidak membetulkan dirinya sendiri: tetap salah sampai dikoreksi.'
+  - q: Apa itu akun sementara (suspense account) dan kapan dipakai?
+    a: 'Akun penampung sementara untuk **selisih neraca saldo yang belum ditemukan penyebabnya** atau penerimaan/pengeluaran yang belum jelas peruntukannya, agar pekerjaan bisa dilanjutkan. Saldonya harus **diselidiki dan dinolkan** sesegera mungkin. Akun sementara yang dibiarkan bersaldo adalah tanda bahaya bagi auditor.'
+  - q: Bagaimana mengoreksi kesalahan periode lalu yang baru ditemukan setelah buku ditutup?
+    a: 'Akun pendapatan dan beban periode lalu sudah ditutup ke modal/saldo laba, jadi koreksi dampak labanya diarahkan ke **Modal** (perseorangan) atau **Saldo Laba** (PT), bukan ke pendapatan/beban periode berjalan. Jika material, PSAK 208 / IAS 8 mewajibkan **penyajian kembali retrospektif** angka komparatif dan pengungkapan.'
+  - q: Apa itu kesalahan pisah batas (cut-off error)?
+    a: 'Transaksi dicatat di **periode yang salah**, biasanya di sekitar tanggal tutup buku. Contoh: barang dikirim ke pelanggan 31 Desember, tetapi fakturnya dicatat 3 Januari. Pendapatan tahun ini kurang saji, tahun depan lebih saji. Cut-off adalah area yang selalu diuji auditor.'
+feynman: Jelaskan kepada staf baru kenapa di kantor kalian jurnal yang salah tidak boleh di-edit atau di-delete di software, padahal tombolnya tersedia, dan bagaimana cara yang benar membetulkannya.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan kenapa akuntan **tidak pernah menghapus** dan apa itu **jejak audit**.
+- Membuat **jurnal koreksi** dengan dua cara: batalkan-lalu-catat-ulang dan koreksi langsung.
+- Menganalisis dampak kesalahan pada laporan: **lebih saji** (*overstated*) atau **kurang saji** (*understated*).
+- Membedakan kesalahan yang **saling mengimbangi** antarperiode dan yang **tidak**.
+- Memakai **akun sementara** dan menutupnya kembali.
+- Mengoreksi kesalahan yang ditemukan **setelah buku ditutup**.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Kamu salah mengetik Rp5.000.000 menjadi Rp500.000 di jurnal minggu lalu. Cara paling cepat adalah membuka jurnal itu dan mengganti angkanya. Apa salahnya?
+2. Akuntan lupa mencatat gaji karyawan yang terutang per 31 Desember. Kalau tidak pernah dikoreksi, apakah saldo laba perusahaan akan salah selamanya?
+3. Kesalahan di laporan tahun lalu baru ketahuan bulan ini. Koreksinya masuk ke laba tahun ini?
+</Callout>
+
+## 📜 Asal-usul: tinta, satu garis coretan, dan larangan menghapus
+
+Buku besar abad pertengahan ditulis dengan **tinta di atas kertas berjilid**, dan halamannya diberi nomor. Ini bukan kebetulan. Buku yang dijilid dan bernomor tidak bisa disisipi atau dicabut halamannya tanpa ketahuan. Di beberapa kota Italia, buku pedagang bahkan dibawa ke pejabat kota untuk dicap dan dicatat jumlah halamannya sebelum dipakai, sehingga bisa dijadikan **alat bukti di pengadilan**.
+
+Dalam *Summa* (1494), Pacioli memberi nasihat yang terdengar sangat modern: kesalahan di buku **tidak boleh dikerok atau dihapus**. Jika salah mencatat, buatlah pencatatan baru yang membetulkannya, dan tandai keduanya agar pembaca memahami apa yang terjadi. Buku yang penuh bekas kerokan akan membuat pedagang dicurigai menyembunyikan sesuatu.
+
+Tradisi ini bertahan berabad-abad. Akuntan generasi lama di Indonesia masih diajari: **jangan pernah memakai penghapus atau cairan koreksi di buku**. Jika salah tulis, coret dengan **satu garis lurus** sehingga angka lama tetap terbaca, tulis angka yang benar di atasnya, lalu **paraf**.
+
+Di era digital, prinsipnya tetap sama, hanya alatnya yang berubah. Software akuntansi yang baik **mengunci** periode yang sudah ditutup, mencatat **log** setiap perubahan (siapa, kapan, apa), dan membatalkan jurnal dengan *reversal* alih-alih menghapusnya. Setelah skandal Enron dan WorldCom, **Sarbanes-Oxley Act** (2002) di AS mewajibkan perusahaan publik memiliki pengendalian internal atas pelaporan keuangan, termasuk kendali ketat atas jurnal manual. Di WorldCom, kecurangan sekitar US$3,8 miliar (kemudian membengkak menjadi sekitar US$11 miliar) dilakukan terutama lewat **jurnal manual** yang memindahkan beban ke akun aset.
+
+## Prinsip dasar: koreksi, jangan hapus
+
+| Jangan | Lakukan |
+|---|---|
+| Mengubah angka di jurnal lama | Buat **jurnal koreksi** baru dengan tanggal hari ini |
+| Menghapus jurnal di software | **Batalkan** (*reverse/void*) dengan jurnal kebalikan, sehingga keduanya tetap terlihat |
+| Membuat jurnal koreksi tanpa keterangan | Tulis **keterangan dan rujukan**: "Koreksi atas JU-0312 tanggal 12 Maret, salah akun" |
+| Mengoreksi periode yang sudah ditutup secara diam-diam | Koreksi di periode berjalan ke akun yang tepat (lihat bagian akhir) |
+
+Ada satu pengecualian praktis: kesalahan yang ditemukan **sebelum jurnal diposting** (masih berupa draf di software, atau masih di kertas kerja sebelum disetujui) boleh langsung dibetulkan, karena belum menjadi catatan resmi.
+
+## Dua cara membuat jurnal koreksi
+
+Contoh kasus: pada 12 Maret, Rana Studio membeli perlengkapan studio (*backdrop*, lampu kecil) seharga Rp1.500.000 secara tunai. Akuntan mencatat:
+
+<Jurnal date="12 Mar" title="Jurnal yang SALAH" rows={[["Peralatan Fotografi", 1500000, 0], ["Kas", 0, 1500000]]} note="Salah akun: seharusnya Perlengkapan, bukan Peralatan." />
+
+Kesalahan baru ditemukan 25 Maret.
+
+### Cara 1: batalkan lalu catat ulang
+
+<Jurnal date="25 Mar" title="(a) Membatalkan jurnal 12 Mar" rows={[["Kas", 1500000, 0], ["Peralatan Fotografi", 0, 1500000]]} note="Kebalikan persis dari jurnal salah. Saldo kembali seperti sebelum 12 Maret." />
+
+<Jurnal date="25 Mar" title="(b) Mencatat yang benar" rows={[["Perlengkapan", 1500000, 0], ["Kas", 0, 1500000]]} note="Pembelian perlengkapan 12 Maret, nota TK-0098." />
+
+**Kelebihan:** sangat jelas, mudah diaudit, dan cocok untuk kesalahan yang rumit. **Kekurangan:** akun yang sebenarnya benar (Kas) ikut bergerak dua kali.
+
+### Cara 2: satu jurnal koreksi langsung
+
+Bandingkan yang tercatat dengan yang seharusnya:
+
+| Akun | Tercatat | Seharusnya | Koreksi |
+|---|---|---|---|
+| Peralatan Fotografi | D 1.500.000 | — | **K 1.500.000** |
+| Perlengkapan | — | D 1.500.000 | **D 1.500.000** |
+| Kas | K 1.500.000 | K 1.500.000 | tidak ada |
+
+<Jurnal date="25 Mar" title="Jurnal Koreksi" rows={[["Perlengkapan", 1500000, 0], ["Peralatan Fotografi", 0, 1500000]]} note="Koreksi atas JU 12 Mar: salah akun." />
+
+**Kelebihan:** ringkas dan hanya menyentuh akun yang salah. **Kekurangan:** butuh analisis yang teliti, dan untuk kesalahan rumit mudah keliru.
+
+> 💡 **Teknik tabel tiga kolom** (tercatat, seharusnya, koreksi) adalah cara paling aman membuat jurnal koreksi langsung. Selalu gunakan untuk kesalahan yang melibatkan lebih dari dua akun.
+
+<Recall q="Penerimaan pelunasan piutang Rp4.000.000 dicatat D Kas 4.000.000 / K Pendapatan Jasa 4.000.000. Buat jurnal koreksinya dengan satu jurnal.">
+Seharusnya D Kas / K **Piutang Usaha**. Kas sudah benar. Pendapatan terlanjur dikredit, padahal seharusnya piutang. Koreksi: **D Pendapatan Jasa 4.000.000 / K Piutang Usaha 4.000.000**. Tanpa koreksi, pendapatan tercatat **dua kali** (saat jasa ditagih dan saat pelunasan), dan piutang tetap terlihat belum dibayar.
+</Recall>
+
+## Katalog kesalahan dan koreksinya
+
+| # | Yang terjadi | Jurnal salah | Jurnal koreksi |
+|---|---|---|---|
+| 1 | Salah jumlah di kedua sisi: beban listrik Rp850.000 dicatat Rp580.000 | D Beban Listrik 580 / K Kas 580 | D Beban Listrik 270.000 / K Kas 270.000 |
+| 2 | Kebalikannya: Rp580.000 dicatat Rp850.000 | D Beban Listrik 850 / K Kas 850 | D Kas 270.000 / K Beban Listrik 270.000 |
+| 3 | Sisi terbalik: penjualan tunai Rp2 jt dicatat D Pendapatan / K Kas | D Pendapatan 2 jt / K Kas 2 jt | D Kas **4 jt** / K Pendapatan **4 jt** (dua kali lipat: membatalkan yang salah dan mencatat yang benar) |
+| 4 | Pencatatan ganda: faktur pemasok Rp3 jt dicatat dua kali | 2 × (D Persediaan / K Utang) | D Utang Usaha 3 jt / K Persediaan 3 jt |
+| 5 | Kelalaian: jasa Rp1,2 jt sudah ditagih tetapi tidak dicatat | — | D Piutang Usaha 1,2 jt / K Pendapatan 1,2 jt (dengan tanggal asli jika periode masih terbuka) |
+| 6 | Kesalahan prinsip: laptop Rp12 jt dicatat sebagai beban | D Beban Perlengkapan Kantor / K Kas | D Peralatan Kantor 12 jt / K Beban Perlengkapan Kantor 12 jt (lalu hitung penyusutannya) |
+| 7 | Prive dicatat sebagai beban: belanja dapur pemilik Rp800 rb | D Beban Lain-lain / K Kas | D Prive 800 rb / K Beban Lain-lain 800 rb |
+| 8 | Uang muka pelanggan dicatat pendapatan: DP Rp2 jt | D Kas / K Pendapatan | D Pendapatan 2 jt / K Pendapatan Diterima di Muka 2 jt |
+
+<Recall q="Perhatikan kasus nomor 3. Kenapa koreksinya Rp4 juta, bukan Rp2 juta?">
+Jurnal salah membuat Kas **berkurang** 2 jt dan Pendapatan **berkurang** 2 jt, padahal seharusnya Kas **bertambah** 2 jt dan Pendapatan **bertambah** 2 jt. Jarak dari "−2 jt" ke "+2 jt" adalah **4 jt**. Rp2 juta pertama membatalkan kesalahan, Rp2 juta kedua mencatat yang benar.
+</Recall>
+
+## Analisis kesalahan: lebih saji atau kurang saji?
+
+Keterampilan yang paling dicari dari akuntan dan auditor bukan sekadar membuat jurnal koreksi, melainkan menjawab cepat: ***kesalahan ini membuat laporan salah ke arah mana, dan sebesar apa?***
+
+Istilahnya:
+
+- **Lebih saji** (*overstated*): angka di laporan **lebih besar** dari seharusnya.
+- **Kurang saji** (*understated*): angka di laporan **lebih kecil** dari seharusnya.
+
+Caranya: tulis jurnal yang **dibuat**, tulis jurnal yang **seharusnya**, lalu bandingkan dampaknya pada setiap elemen. Ingat rantai sebab-akibatnya: **beban → laba → ekuitas**, dan **pendapatan → laba → ekuitas**.
+
+| Kesalahan | Pendapatan | Beban | Laba | Aset | Liabilitas | Ekuitas |
+|---|---|---|---|---|---|---|
+| Lupa mencatat penyusutan Rp1 jt | — | Kurang 1 jt | **Lebih** 1 jt | **Lebih** 1 jt | — | **Lebih** 1 jt |
+| Lupa mencatat gaji terutang Rp2 jt | — | Kurang 2 jt | **Lebih** 2 jt | — | **Kurang** 2 jt | **Lebih** 2 jt |
+| Lupa mencatat pendapatan akrual Rp3 jt | Kurang 3 jt | — | **Kurang** 3 jt | **Kurang** 3 jt | — | **Kurang** 3 jt |
+| Uang muka pelanggan Rp5 jt dicatat pendapatan | Lebih 5 jt | — | **Lebih** 5 jt | — | **Kurang** 5 jt | **Lebih** 5 jt |
+| Pembelian peralatan Rp10 jt dicatat beban (abaikan penyusutan) | — | Lebih 10 jt | **Kurang** 10 jt | **Kurang** 10 jt | — | **Kurang** 10 jt |
+| Lupa menyesuaikan sewa dibayar di muka yang terpakai Rp3 jt | — | Kurang 3 jt | **Lebih** 3 jt | **Lebih** 3 jt | — | **Lebih** 3 jt |
+| Prive Rp1 jt dicatat beban | — | Lebih 1 jt | **Kurang** 1 jt | — | — | **Tidak berubah**: laba kurang 1 jt, tetapi prive juga kurang 1 jt |
+
+Perhatikan baris terakhir: laba salah, tetapi **ekuitas akhir benar**, karena kesalahannya hanya memindahkan pengurang ekuitas dari "prive" ke "beban". Persamaan akuntansi tetap seimbang di semua kasus. Itulah sebabnya kesalahan seperti ini tidak terlihat di neraca saldo.
+
+<Recall q="Tanpa melihat tabel: akuntan lupa membuat penyesuaian 'pendapatan diterima di muka yang sudah dikerjakan' sebesar Rp1,5 juta. Arah kesalahan pada pendapatan, laba, liabilitas, dan ekuitas?">
+Seharusnya D Pendapatan Diterima di Muka / K Pendapatan 1,5 jt. Karena tidak dicatat: **pendapatan kurang saji** 1,5 jt → **laba kurang saji** → **ekuitas kurang saji** 1,5 jt. **Liabilitas lebih saji** 1,5 jt (perusahaan terlihat masih berutang jasa yang sebenarnya sudah dikerjakan). Aset tidak terpengaruh.
+</Recall>
+
+## Kesalahan yang saling mengimbangi antarperiode
+
+Beberapa kesalahan **membetulkan dirinya sendiri** setelah dua periode, asalkan transaksinya tuntas di periode berikutnya. Kesalahan ini disebut ***counterbalancing errors***.
+
+**Contoh:** pada 31 Desember 2025, akuntan lupa mencatat gaji terutang Rp2 juta. Gaji itu dibayar 5 Januari 2026 dan dicatat D Beban Gaji / K Kas (seluruhnya sebagai beban 2026).
+
+| | Laba 2025 | Laba 2026 | Saldo laba / modal akhir 2025 | Saldo laba / modal akhir 2026 |
+|---|---|---|---|---|
+| Dampak | **Lebih** 2 jt | **Kurang** 2 jt | **Lebih** 2 jt | **Benar** ✓ |
+
+Total laba dua tahun benar, dan ekuitas akhir 2026 benar. **Tetapi laporan tiap tahunnya salah.** Investor yang menilai tren laba akan melihat laba 2025 terlalu tinggi dan laba 2026 terlalu rendah. Jika ditemukan saat 2026 belum ditutup, kesalahan tetap harus dikoreksi.
+
+Kesalahan yang **tidak** saling mengimbangi tetap salah sampai dikoreksi, misalnya lupa mencatat penyusutan, atau mencatat pembelian aset tetap sebagai beban. Dampaknya terbawa di neraca tahun demi tahun.
+
+| Saling mengimbangi (dalam 2 periode) | Tidak saling mengimbangi |
+|---|---|
+| Beban akrual tidak dicatat (gaji, bunga, listrik) | Penyusutan tidak dicatat |
+| Pendapatan akrual tidak dicatat | Aset tetap dibebankan |
+| Beban dibayar di muka seluruhnya dibebankan (jika habis periode berikutnya) | Aset tetap yang dijual tidak dihapus dari buku |
+| Persediaan akhir salah hitung (dibahas di [[sistem-periodik-dan-hpp]]) | Pendapatan fiktif yang tidak pernah tertagih |
+
+## Kesalahan pisah batas (*cut-off*)
+
+Sebagian besar kesalahan yang saling mengimbangi berawal dari **pisah batas**: transaksi di sekitar tanggal tutup buku dicatat di periode yang salah.
+
+- Barang dikirim ke pelanggan **31 Desember**, tetapi fakturnya baru dibuat dan dicatat **3 Januari**. Pendapatan 2025 kurang saji.
+- Tagihan listrik **Desember** datang **10 Januari** dan dicatat sebagai beban Januari. Beban 2025 kurang saji.
+- Sebaliknya, untuk mengejar target, tim penjualan mencatat faktur untuk barang yang baru dikirim **2 Januari** dengan tanggal **31 Desember**. Pendapatan 2025 lebih saji. Ini bukan kesalahan lagi, melainkan **manipulasi**.
+
+Karena itu, prosedur tutup buku selalu mencakup **pemeriksaan pisah batas**: dokumen pengiriman beberapa hari sebelum dan sesudah tanggal tutup dicocokkan dengan tanggal faktur dan jurnalnya.
+
+## Akun sementara (*suspense account*)
+
+Kadang neraca saldo tidak seimbang dan penyebabnya belum ditemukan, sementara laporan harus segera dibuat. Atau ada uang masuk ke rekening tanpa keterangan dari siapa dan untuk apa. Untuk situasi ini akuntan memakai **akun sementara**.
+
+**Contoh:** neraca saldo Rana Studio per 31 Maret menunjukkan total debit Rp47.590.000 dan kredit Rp47.500.000. Selisih Rp90.000 belum ditemukan.
+
+| Neraca saldo | Debit | Kredit |
+|---|---|---|
+| Total sebelum penyesuaian | 47.590.000 | 47.500.000 |
+| **Akun Sementara** | | **90.000** |
+| **Total** | **47.590.000** | **47.590.000** |
+
+Selisih Rp90.000 habis dibagi 9, sehingga kemungkinan besar ada **transposisi** (teknik ini dibahas di [[buku-besar-dan-neraca-saldo]]). Setelah buku besar Perlengkapan ditelusuri baris demi baris, ternyata satu nota perlengkapan senilai **Rp120.000** diposting sebagai **Rp210.000** (digit 1 dan 2 bertukar: 210 − 120 = 90). Saldo Perlengkapan di neraca saldo tertulis Rp1.590.000, padahal seharusnya Rp1.500.000. Koreksi:
+
+<Jurnal date="2 Apr" title="Jurnal Koreksi" rows={[["Akun Sementara", 90000, 0], ["Perlengkapan", 0, 90000]]} note="Koreksi posting nota perlengkapan (tertulis 210.000, seharusnya 120.000). Akun Sementara kini nol." />
+
+Aturan akun sementara:
+
+1. **Hanya untuk sementara.** Saldonya harus diselidiki dan dinolkan secepat mungkin.
+2. **Setiap entri harus dapat dijelaskan.** Buat daftar rincian saldo akun sementara beserta status penyelidikannya.
+3. **Tidak boleh ada di laporan keuangan akhir** kecuali sangat tidak material, dan auditor akan mempertanyakannya.
+
+> ⚠️ Perhatikan bahwa koreksi akun sementara **hanya** memperbaiki kesalahan yang membuat neraca saldo tidak seimbang. Kesalahan yang seimbang (salah akun, kelalaian) tidak pernah masuk akun sementara.
+
+## Kesalahan yang ditemukan setelah buku ditutup
+
+Misalkan pada Februari 2026 ditemukan bahwa pendapatan jasa Desember 2025 sebesar Rp5 juta tidak pernah dicatat, padahal sudah ditagih dan belum dibayar pelanggan. Buku 2025 sudah ditutup: akun pendapatan 2025 sudah nol dan labanya sudah masuk ke modal.
+
+Kalau koreksinya dicatat ke **Pendapatan 2026**, laba 2026 akan lebih saji Rp5 juta dan laba 2025 tetap kurang saji. Yang benar adalah mengarahkan dampak laba periode lalu **langsung ke ekuitas**:
+
+<Jurnal date="Feb 2026" title="Jurnal Koreksi Kesalahan Periode Lalu" rows={[["Piutang Usaha", 5000000, 0], ["Modal Rana (koreksi laba 2025)", 0, 5000000]]} note="Untuk PT, akun kreditnya adalah Saldo Laba. Pendapatan 2025 yang terlewat menambah ekuitas awal 2026." />
+
+Untuk entitas yang menerapkan SAK Indonesia, **PSAK 208 / IAS 8** mengatur bahwa **kesalahan periode lalu yang material** dikoreksi secara **retrospektif**: angka komparatif tahun lalu di laporan tahun ini **disajikan kembali** (*restated*) seolah kesalahan tidak pernah terjadi, saldo awal ekuitas disesuaikan, dan sifat kesalahannya diungkapkan dalam catatan. Kesalahan yang tidak material cukup dikoreksi di periode berjalan.
+
+Penyajian kembali laporan keuangan adalah peristiwa besar bagi perusahaan publik. Pasar sering bereaksi negatif, karena penyajian kembali menandakan bahwa laporan yang selama ini dipercaya ternyata salah. Kasus **Garuda Indonesia** 2019 adalah contoh di Indonesia: laporan keuangan 2018 diminta OJK untuk disajikan kembali setelah pengakuan pendapatan yang dipersoalkan, dan laba yang semula dilaporkan berubah menjadi rugi.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Software akuntansi modern tidak mengizinkan edit jurnal yang sudah diposting** di periode tertutup. Yang tersedia adalah fitur *reverse*, *void*, atau *credit note*. Di beberapa software, pengguna dengan hak tertentu masih bisa mengedit, dan log perubahannya justru menjadi bahan pemeriksaan auditor.
+- **Jurnal manual** (*manual journal entries*) adalah area berisiko tinggi. Perusahaan menetapkan aturan: setiap jurnal manual di atas batas tertentu harus disetujui atasan, memiliki dokumen pendukung, dan direview setelah posting. Auditor menguji jurnal manual yang dibuat di akhir periode, oleh pengguna yang jarang membuat jurnal, atau dengan angka bulat.
+- **Akun sementara dan akun selisih** (misalnya "Selisih Kas", "Suspense", "Clearing") direkonsiliasi setiap bulan. Saldo yang menggantung berbulan-bulan adalah temuan audit klasik.
+- **Kesalahan pisah batas** dicegah dengan prosedur tutup buku: penerimaan barang tanpa faktur diakrualkan, pengiriman dicocokkan dengan faktur, dan transaksi beberapa hari setelah tanggal tutup ditelusuri untuk memastikan tidak ada yang milik periode lalu.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Mengedit angka langsung** di jurnal lama atau di buku besar.
+- **Lupa bahwa kesalahan sisi terbalik butuh koreksi dua kali lipat.**
+- **Mengoreksi kesalahan tahun lalu lewat pendapatan atau beban tahun ini**, sehingga laba dua tahun sama-sama salah.
+- **Menganggap kesalahan yang saling mengimbangi tidak perlu dikoreksi.** Laporan setiap periode tetap salah.
+- **Membiarkan saldo di akun sementara** sampai akhir tahun.
+- **Membuat jurnal koreksi tanpa rujukan** ke jurnal asal. Enam bulan kemudian, tidak ada yang mengerti kenapa jurnal itu dibuat.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1: jurnal koreksi.** Buat jurnal koreksi (satu jurnal) untuk setiap kesalahan yang ditemukan sebelum tutup buku:
+
+1. Pembelian perlengkapan secara kredit Rp750.000 dicatat D Perlengkapan / K Kas.
+2. Pembayaran sewa bulan ini Rp2.500.000 dicatat D Beban Sewa Rp5.200.000 / K Kas Rp5.200.000.
+3. Setoran modal tambahan pemilik Rp10 juta dicatat D Kas / K Pendapatan Jasa.
+4. Penerimaan pinjaman bank Rp20 juta dicatat D Kas / K Pendapatan Lain-lain.
+
+<Toggle title="Pembahasan tingkat 1">
+1. Seharusnya K Utang Usaha. Kas terlanjur dikredit. **D Kas 750.000 / K Utang Usaha 750.000.**
+2. Lebih catat Rp2.700.000. **D Kas 2.700.000 / K Beban Sewa 2.700.000.** (Selisih 2.700.000 habis dibagi 9: transposisi 2.500.000 → 5.200.000.)
+3. Setoran pemilik bukan pendapatan. **D Pendapatan Jasa 10 jt / K Modal 10 jt.**
+4. Pinjaman adalah liabilitas. **D Pendapatan Lain-lain 20 jt / K Utang Bank 20 jt.**
+</Toggle>
+
+**Tingkat 2: analisis dampak.** Untuk setiap kesalahan, tentukan apakah pendapatan, beban, laba, aset, liabilitas, dan ekuitas **lebih saji (L)**, **kurang saji (K)**, atau **tidak terpengaruh (—)**, beserta jumlahnya.
+
+1. Lupa menyesuaikan asuransi dibayar di muka yang sudah terpakai Rp600.000.
+2. Lupa mencatat bunga pinjaman bank yang terutang Rp400.000.
+3. Pembelian kamera Rp9 juta dicatat sebagai Beban Perlengkapan. Kamera dibeli awal bulan, umur 3 tahun, tanpa nilai sisa, dan laporan disusun untuk satu bulan.
+4. Pembayaran utang usaha Rp2 juta dicatat dua kali.
+
+<Toggle title="Pembahasan tingkat 2">
+1. Beban **K** 600 rb, laba **L** 600 rb, aset **L** 600 rb, ekuitas **L** 600 rb. Pendapatan dan liabilitas —.
+2. Beban **K** 400 rb, laba **L** 400 rb, liabilitas **K** 400 rb, ekuitas **L** 400 rb. Pendapatan dan aset —.
+3. Yang dicatat: beban 9 jt. Seharusnya: aset 9 jt dan beban penyusutan 9 jt ÷ 36 = 250 rb. Beban **L** 8.750.000, laba **K** 8.750.000, aset **K** 8.750.000 (kamera 9 jt dikurangi akumulasi 250 rb tidak tercatat), ekuitas **K** 8.750.000. Pendapatan dan liabilitas —.
+4. Jurnal D Utang / K Kas tercatat dua kali. Kas (aset) **K** 2 jt, utang (liabilitas) **K** 2 jt. Pendapatan, beban, laba, ekuitas —. Kesalahan ini akan terungkap lewat **rekonsiliasi bank** (saldo kas buku lebih kecil dari bank) dan **konfirmasi saldo pemasok**.
+</Toggle>
+
+**Tingkat 3: dua periode.** CV Mitra melaporkan laba **Rp80 juta** untuk 2025 dan **Rp95 juta** untuk 2026. Saat audit 2026 (buku 2026 belum ditutup), auditor menemukan:
+
+- (a) Gaji terutang 31 Desember 2025 sebesar Rp6 juta tidak dicatat; gaji dibayar Januari 2026 dan seluruhnya dibebankan pada 2026.
+- (b) Pendapatan jasa yang sudah dikerjakan Desember 2026 sebesar Rp10 juta belum ditagih dan belum dicatat.
+- (c) Pembelian mesin Rp24 juta pada 1 Januari 2025 dicatat sebagai beban 2025. Umur mesin 4 tahun, tanpa nilai sisa.
+
+Hitung laba 2025 dan 2026 yang benar, lalu buat jurnal koreksi per 31 Desember 2026.
+
+<Toggle title="Pembahasan tingkat 3">
+| | Laba 2025 | Laba 2026 |
+|---|---|---|
+| Dilaporkan | 80.000.000 | 95.000.000 |
+| (a) Gaji akrual 2025 | −6.000.000 | +6.000.000 |
+| (b) Pendapatan akrual 2026 | — | +10.000.000 |
+| (c) Mesin: batalkan beban 24 jt, akui penyusutan 6 jt/tahun | +24.000.000 − 6.000.000 = +18.000.000 | −6.000.000 |
+| **Laba yang benar** | **92.000.000** | **105.000.000** |
+
+**Jurnal koreksi per 31 Desember 2026** (buku 2025 sudah ditutup, buku 2026 belum):
+
+(a) Kesalahan 2025 sudah saling mengimbangi pada akhir 2026 (ekuitas akhir 2026 benar), tetapi laba 2026 lebih kecil 6 jt karena memuat beban gaji 2025. Pindahkan dampaknya ke ekuitas awal: **D Modal (koreksi laba 2025) 6.000.000 / K Beban Gaji 6.000.000.**
+
+(b) **D Piutang Usaha 10.000.000 / K Pendapatan Jasa 10.000.000.**
+
+(c) Catat mesin beserta akumulasi penyusutannya. Dampak 2025 (beban 24 jt dibatalkan, penyusutan 2025 sebesar 6 jt diakui, neto +18 jt) masuk ke modal. Penyusutan 2026 masuk beban 2026:
+
+- **D Mesin 24.000.000 / K Akumulasi Penyusutan Mesin 6.000.000 / K Modal (koreksi laba 2025) 18.000.000**
+- **D Beban Penyusutan 6.000.000 / K Akumulasi Penyusutan Mesin 6.000.000**
+
+Cek saldo akhir: akumulasi penyusutan per 31 Desember 2026 = 6 + 6 = **12 jt** (2 tahun × 6 jt) ✓. Nilai buku mesin 12 jt ✓.
+
+Total koreksi modal (ekuitas awal 2026): −6 jt + 18 jt = **+12 jt**, sama dengan selisih laba 2025 (92 − 80). ✓
+
+Pelajaran: setelah membuat jurnal koreksi, selalu cocokkan **saldo akhir** setiap akun dengan saldo yang seharusnya. Kebiasaan ini menangkap kesalahan di dalam koreksi itu sendiri.
+</Toggle>
+
+## Benang merah
+
+Sekarang kamu bisa memastikan catatan selama periode berjalan benar dan rapi. Tetapi ada jenis "kesalahan" yang bukan karena salah catat: saldo yang benar pada saat dicatat, namun tidak lagi benar di akhir periode karena waktu berlalu. Itulah wilayah [[basis-akrual-dan-penyesuaian]].

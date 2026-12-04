@@ -1,0 +1,468 @@
+---
+title: 'Studi Kasus: Satu Siklus Penuh Bimbel Cendekia'
+icon: 🧪
+subject: akuntansi
+module: akt-1
+order: 18
+part: b
+summary: Ujian komprehensif Bagian B dalam bentuk pembelajaran berbasis masalah. Kamu menjadi akuntan pertama sebuah bimbingan belajar yang baru dibuka, menerima 19 dokumen selama sebulan, lalu mengerjakan seluruh siklus akuntansi sendiri, dari analisis transaksi, jurnal, buku besar, neraca saldo, penyesuaian, kertas kerja, laporan keuangan klasifikasian, arus kas, jurnal penutup, sampai jurnal pembalik. Pembahasan lengkap tersedia di setiap tahap.
+tags: [fondasi, studi kasus, problem-based learning, siklus akuntansi, latihan komprehensif, perusahaan jasa]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Format soal komprehensif siklus akuntansi perusahaan jasa (comprehensive problem).' }
+  - { title: 'Problem-Based Learning: An Approach to Medical Education', author: 'Howard S. Barrows & Robyn Tamblyn', year: 1980, note: 'Dasar metode pembelajaran berbasis masalah.' }
+  - { title: 'Make It Stick: The Science of Successful Learning', author: 'Brown, Roediger & McDaniel', year: 2014, note: 'Retrieval practice dan interleaving: kenapa mengerjakan soal campuran lebih efektif daripada membaca ulang.' }
+cards:
+  - q: Dalam studi kasus Bimbel Cendekia, kenapa uang SPP semester Rp60 juta yang diterima 8 Juli tidak dicatat sebagai pendapatan Juli?
+    a: 'Karena jasanya (mengajar Juli–Desember) **belum diberikan**. Saat diterima dicatat sebagai **Pendapatan Diterima di Muka** (liabilitas). Setiap akhir bulan, 1/6 (Rp10 juta) dipindahkan ke pendapatan.'
+  - q: Laras menyerahkan laptop pribadinya (nilai wajar Rp7,2 juta) untuk dipakai bimbel. Bagaimana mencatatnya?
+    a: 'Sebagai **setoran modal nonkas**: D Peralatan 7,2 jt / K Modal Laras 7,2 jt. Laptop menjadi aset entitas, diukur sebesar nilai wajar saat diserahkan, lalu disusutkan. Di laporan arus kas, transaksi ini tidak muncul karena tidak melibatkan kas, tetapi diungkapkan sebagai transaksi nonkas.'
+  - q: Bimbel menerima pinjaman bank Rp30 juta yang dicicil Rp1,25 juta per bulan selama 24 bulan. Bagaimana penyajiannya di neraca akhir bulan pertama?
+    a: 'Cicilan pokok 12 bulan ke depan (12 × 1,25 jt = **Rp15 juta**) disajikan sebagai **bagian lancar utang bank** (liabilitas jangka pendek). Sisanya **Rp15 juta** sebagai liabilitas jangka panjang.'
+  - q: Kenapa kas besar di neraca sebuah bimbel pada awal semester tidak berarti bimbel itu "kaya"?
+    a: 'Karena sebagian besar kas berasal dari **SPP yang dibayar di muka**. Kas itu disertai **kewajiban** mengajar selama berbulan-bulan (pendapatan diterima di muka). Analisis likuiditas harus melihat liabilitas ini; jika uang SPP dihabiskan sekarang, bimbel bisa kekurangan kas untuk menggaji tutor di bulan-bulan berikutnya.'
+feynman: Ceritakan perjalanan satu rupiah uang SPP dari saat dibayar orang tua siswa sampai muncul di laporan laba rugi, laporan posisi keuangan, dan laporan arus kas Bimbel Cendekia.
+---
+
+<Callout icon="🎯" color="blue" title="Tujuan studi kasus">
+Membuktikan bahwa kamu bisa menjalankan **seluruh siklus akuntansi perusahaan jasa** secara mandiri, termasuk mengenali transaksi yang **tidak** perlu dijurnal, memilih pendekatan pencatatan, menyusun penyesuaian, laporan klasifikasian, arus kas, penutupan, dan pembalikan.
+
+**Cara memakai halaman ini:** kerjakan setiap tugas di kertas atau spreadsheet **sebelum** membuka pembahasannya. Riset tentang *retrieval practice* menunjukkan bahwa berjuang mencari jawaban sendiri, bahkan jika salah, menghasilkan ingatan yang jauh lebih kuat daripada membaca pembahasan. Perkiraan waktu: 3–5 jam, boleh dibagi beberapa hari.
+</Callout>
+
+## Latar cerita
+
+**Laras Pratiwi**, mantan guru matematika SMA, membuka **Bimbel Cendekia** di sebuah ruko di Yogyakarta pada **1 Juli 2026**. Bentuk usahanya **perseorangan**. Laras menyewa kamu sebagai akuntan paruh waktu. Ia ingin laporan keuangan bulanan yang rapi karena berencana mengajukan kredit pengembangan ke bank tahun depan.
+
+Kebijakan akuntansi yang disepakati:
+
+- Standar: **SAK EMKM**, dengan tambahan laporan arus kas atas permintaan Laras.
+- Pembayaran di muka untuk **sewa** dicatat sebagai **aset**. Pembayaran **asuransi** dicatat sebagai **beban** (kebiasaan Laras dari usaha sebelumnya).
+- Penerimaan SPP di muka dicatat sebagai **liabilitas**.
+- Penyusutan garis lurus, tanpa nilai sisa, pembulatan ke bulan terdekat (aset yang diperoleh setelah tanggal 15 mulai disusutkan bulan berikutnya).
+- Bunga dihitung dengan tahun 360 hari.
+
+### Bagan akun
+
+| Kode | Akun | Kode | Akun |
+|---|---|---|---|
+| 1-110 | Kas | 3-110 | Modal Laras |
+| 1-120 | Piutang Usaha | 3-120 | Prive Laras |
+| 1-130 | Perlengkapan | 3-130 | Ikhtisar Laba Rugi |
+| 1-140 | Sewa Dibayar di Muka | 4-110 | Pendapatan Jasa Pendidikan |
+| 1-150 | Asuransi Dibayar di Muka | 5-110 | Beban Gaji |
+| 1-210 | Peralatan | 5-120 | Beban Sewa |
+| 1-219 | Akumulasi Penyusutan Peralatan | 5-130 | Beban Iklan |
+| 2-110 | Utang Usaha | 5-140 | Beban Utilitas |
+| 2-120 | Utang Gaji | 5-150 | Beban Asuransi |
+| 2-130 | Utang Bunga | 5-160 | Beban Perlengkapan |
+| 2-140 | Pendapatan Diterima di Muka | 5-170 | Beban Penyusutan |
+| 2-210 | Utang Bank | 5-180 | Beban Bunga |
+
+### Dokumen bulan Juli 2026
+
+| # | Tanggal | Dokumen | Isi |
+|---|---|---|---|
+| 1 | 1 Jul | Mutasi bank + surat pernyataan pemilik | Laras menyetor Rp60.000.000 ke rekening usaha dan menyerahkan laptop pribadi untuk dipakai bimbel. Nilai wajar laptop Rp7.200.000. |
+| 2 | 1 Jul | Kuitansi sewa | Sewa ruko 6 bulan (Juli–Desember) Rp18.000.000, dibayar transfer. |
+| 3 | 3 Jul | Faktur Toko Mebel Sinar | Meja, kursi, papan tulis, dan proyektor Rp24.000.000. Dibayar Rp9.000.000, sisanya tempo 60 hari. |
+| 4 | 4 Jul | Faktur Toko ATK Pelangi | Perlengkapan (spidol, kertas, stok fotokopi) Rp2.400.000, tempo 30 hari. |
+| 5 | 5 Jul | Polis + bukti transfer | Asuransi kebakaran ruko, masa pertanggungan 1 Juli 2026 – 30 Juni 2027, premi Rp3.600.000. |
+| 6 | 8 Jul | Rekap pendaftaran + mutasi bank | 20 siswa membayar paket semester Juli–Desember @ Rp3.000.000 = Rp60.000.000. |
+| 7 | 10 Jul | Kontrak | PT Mitra Data memesan pelatihan Excel untuk karyawannya, Rp9.000.000, dilaksanakan 15–25 Juli, ditagih setelah selesai. |
+| 8 | 15 Jul | Rekap honor | Honor 3 tutor periode 1–15 Juli Rp6.000.000, dibayar transfer. |
+| 9 | 18 Jul | Rekap kasir | Pendapatan les harian (bayar per pertemuan) 1–18 Juli, tunai Rp4.500.000. |
+| 10 | 20 Jul | Bukti kas keluar | Laras mengambil Rp2.500.000 untuk keperluan rumah tangga. |
+| 11 | 25 Jul | Invoice INV-001 | Pelatihan PT Mitra Data selesai; ditagih Rp9.000.000, tempo 30 hari. |
+| 12 | 26 Jul | Bukti transfer | Pelunasan faktur Toko ATK Pelangi Rp2.400.000. |
+| 13 | 27 Jul | Invoice + bukti bayar | Iklan Instagram bulan Juli Rp1.200.000, dibayar tunai. |
+| 14 | 28 Jul | Perjanjian kredit + mutasi | Pinjaman bank Rp30.000.000, bunga 12% per tahun, 24 bulan. Cicilan pokok Rp1.250.000 per bulan ditambah bunga, mulai 28 Agustus 2026. |
+| 15 | 29 Jul | Nota | Pembelian AC Rp6.000.000 tunai. |
+| 16 | 30 Jul | Mutasi bank | PT Mitra Data membayar sebagian invoice INV-001, Rp4.000.000. |
+| 17 | 31 Jul | Tagihan + bukti bayar | Listrik, air, dan internet Juli Rp1.100.000, dibayar. |
+| 18 | 31 Jul | Rekap kasir | Pendapatan les harian 19–31 Juli, tunai Rp3.800.000. |
+| 19 | 31 Jul | Formulir pendaftaran | Satu siswa mendaftar paket semester mulai Agustus; pembayaran dijanjikan 5 Agustus. |
+
+### Informasi untuk penyesuaian per 31 Juli 2026
+
+- **(a)** Sewa ruko untuk Juli sudah terpakai.
+- **(b)** Asuransi untuk Juli sudah terpakai (polis 12 bulan sejak 1 Juli).
+- **(c)** SPP semester: satu dari enam bulan sudah dijalani.
+- **(d)** Hitung fisik perlengkapan: Rp1.500.000.
+- **(e)** Umur manfaat: laptop 4 tahun; mebel dan proyektor 5 tahun; AC 5 tahun.
+- **(f)** Honor tutor 16–31 Juli Rp6.000.000 akan dibayar 1 Agustus.
+- **(g)** Bunga pinjaman bank sejak 28 Juli.
+- **(h)** Les privat untuk 3 siswa sudah dilaksanakan 28–31 Juli senilai Rp750.000, akan ditagih bersama SPP Agustus.
+
+## Tugas 1. Analisis dokumen dan jurnal umum
+
+Untuk setiap dokumen, tentukan apakah perlu dijurnal. Jika ya, buat jurnalnya. Perhatikan dokumen yang menjebak.
+
+<Toggle title="Pembahasan tugas 1: jurnal umum Juli 2026">
+| # | Tanggal | Akun | Debit | Kredit |
+|---|---|---|---|---|
+| 1 | 1 Jul | Kas | 60.000.000 | |
+| | | Peralatan | 7.200.000 | |
+| | | Modal Laras | | 67.200.000 |
+| 2 | 1 Jul | Sewa Dibayar di Muka | 18.000.000 | |
+| | | Kas | | 18.000.000 |
+| 3 | 3 Jul | Peralatan | 24.000.000 | |
+| | | Kas | | 9.000.000 |
+| | | Utang Usaha | | 15.000.000 |
+| 4 | 4 Jul | Perlengkapan | 2.400.000 | |
+| | | Utang Usaha | | 2.400.000 |
+| 5 | 5 Jul | Beban Asuransi | 3.600.000 | |
+| | | Kas | | 3.600.000 |
+| 6 | 8 Jul | Kas | 60.000.000 | |
+| | | Pendapatan Diterima di Muka | | 60.000.000 |
+| 7 | 10 Jul | **Tidak dijurnal.** Kontrak belum dilaksanakan kedua pihak: belum ada aset maupun liabilitas. | | |
+| 8 | 15 Jul | Beban Gaji | 6.000.000 | |
+| | | Kas | | 6.000.000 |
+| 9 | 18 Jul | Kas | 4.500.000 | |
+| | | Pendapatan Jasa Pendidikan | | 4.500.000 |
+| 10 | 20 Jul | Prive Laras | 2.500.000 | |
+| | | Kas | | 2.500.000 |
+| 11 | 25 Jul | Piutang Usaha | 9.000.000 | |
+| | | Pendapatan Jasa Pendidikan | | 9.000.000 |
+| 12 | 26 Jul | Utang Usaha | 2.400.000 | |
+| | | Kas | | 2.400.000 |
+| 13 | 27 Jul | Beban Iklan | 1.200.000 | |
+| | | Kas | | 1.200.000 |
+| 14 | 28 Jul | Kas | 30.000.000 | |
+| | | Utang Bank | | 30.000.000 |
+| 15 | 29 Jul | Peralatan | 6.000.000 | |
+| | | Kas | | 6.000.000 |
+| 16 | 30 Jul | Kas | 4.000.000 | |
+| | | Piutang Usaha | | 4.000.000 |
+| 17 | 31 Jul | Beban Utilitas | 1.100.000 | |
+| | | Kas | | 1.100.000 |
+| 18 | 31 Jul | Kas | 3.800.000 | |
+| | | Pendapatan Jasa Pendidikan | | 3.800.000 |
+| 19 | 31 Jul | **Tidak dijurnal.** Belum ada jasa yang diberikan dan belum ada pembayaran. Pendaftaran tanpa pembayaran tidak menciptakan piutang, karena bimbel belum memenuhi kewajibannya. | | |
+
+**Jebakan yang perlu diperhatikan:**
+- **Dokumen 1**: laptop adalah setoran modal **nonkas**, dicatat sebesar nilai wajar.
+- **Dokumen 5**: sesuai kebijakan, asuransi dicatat sebagai **beban** dulu, meskipun manfaatnya 12 bulan. Penyesuaiannya nanti memakai pendekatan laba rugi.
+- **Dokumen 6**: SPP adalah **liabilitas**, bukan pendapatan.
+- **Dokumen 7 dan 19**: tidak dijurnal.
+- **Dokumen 14**: pinjaman bukan pendapatan; bunga belum dibayar.
+</Toggle>
+
+## Tugas 2. Buku besar dan neraca saldo
+
+Posting jurnal ke buku besar (cukup akun-T atau saldo akhir), lalu susun neraca saldo per 31 Juli 2026.
+
+**Angka kunci untuk memeriksa diri:** saldo kas akhir **Rp112.500.000**; total neraca saldo **Rp189.500.000**.
+
+<Toggle title="Pembahasan tugas 2">
+**Buku besar Kas** (format saldo berjalan):
+
+| Tanggal | Keterangan | Debit | Kredit | Saldo |
+|---|---|---|---|---|
+| 1 Jul | Setoran modal | 60.000.000 | | 60.000.000 |
+| 1 Jul | Sewa 6 bulan | | 18.000.000 | 42.000.000 |
+| 3 Jul | DP mebel | | 9.000.000 | 33.000.000 |
+| 5 Jul | Premi asuransi | | 3.600.000 | 29.400.000 |
+| 8 Jul | SPP 20 siswa | 60.000.000 | | 89.400.000 |
+| 15 Jul | Honor tutor | | 6.000.000 | 83.400.000 |
+| 18 Jul | Les harian | 4.500.000 | | 87.900.000 |
+| 20 Jul | Prive | | 2.500.000 | 85.400.000 |
+| 26 Jul | Bayar ATK | | 2.400.000 | 83.000.000 |
+| 27 Jul | Iklan | | 1.200.000 | 81.800.000 |
+| 28 Jul | Pinjaman bank | 30.000.000 | | 111.800.000 |
+| 29 Jul | AC | | 6.000.000 | 105.800.000 |
+| 30 Jul | Pelunasan sebagian INV-001 | 4.000.000 | | 109.800.000 |
+| 31 Jul | Utilitas | | 1.100.000 | 108.700.000 |
+| 31 Jul | Les harian | 3.800.000 | | **112.500.000** |
+
+**Neraca saldo per 31 Juli 2026**
+
+| Kode | Akun | Debit | Kredit |
+|---|---|---|---|
+| 1-110 | Kas | 112.500.000 | |
+| 1-120 | Piutang Usaha | 5.000.000 | |
+| 1-130 | Perlengkapan | 2.400.000 | |
+| 1-140 | Sewa Dibayar di Muka | 18.000.000 | |
+| 1-210 | Peralatan | 37.200.000 | |
+| 2-110 | Utang Usaha | | 15.000.000 |
+| 2-140 | Pendapatan Diterima di Muka | | 60.000.000 |
+| 2-210 | Utang Bank | | 30.000.000 |
+| 3-110 | Modal Laras | | 67.200.000 |
+| 3-120 | Prive Laras | 2.500.000 | |
+| 4-110 | Pendapatan Jasa Pendidikan | | 17.300.000 |
+| 5-110 | Beban Gaji | 6.000.000 | |
+| 5-130 | Beban Iklan | 1.200.000 | |
+| 5-140 | Beban Utilitas | 1.100.000 | |
+| 5-150 | Beban Asuransi | 3.600.000 | |
+| | **Total** | **189.500.000** | **189.500.000** |
+
+Peralatan = laptop 7,2 jt + mebel & proyektor 24 jt + AC 6 jt = 37,2 jt. Utang usaha = 15 + 2,4 − 2,4 = 15 jt. Piutang = 9 − 4 = 5 jt. Pendapatan = 4,5 + 9 + 3,8 = 17,3 jt.
+</Toggle>
+
+## Tugas 3. Jurnal penyesuaian
+
+Buat jurnal penyesuaian (a) sampai (h). Hati-hati dengan pendekatan pencatatan asuransi dan dengan tanggal pembelian AC.
+
+**Angka kunci:** total penyesuaian **Rp24.530.000**; laba bersih Juli **Rp8.970.000**.
+
+<Toggle title="Pembahasan tugas 3">
+| Kode | Akun | Debit | Kredit | Perhitungan |
+|---|---|---|---|---|
+| (a) | Beban Sewa | 3.000.000 | | 18 jt ÷ 6 bulan |
+| | Sewa Dibayar di Muka | | 3.000.000 | |
+| (b) | Asuransi Dibayar di Muka | 3.300.000 | | Pendekatan **beban**: yang **belum** terpakai 11/12 × 3,6 jt |
+| | Beban Asuransi | | 3.300.000 | |
+| (c) | Pendapatan Diterima di Muka | 10.000.000 | | 60 jt ÷ 6 bulan |
+| | Pendapatan Jasa Pendidikan | | 10.000.000 | |
+| (d) | Beban Perlengkapan | 900.000 | | 2,4 jt − 1,5 jt |
+| | Perlengkapan | | 900.000 | |
+| (e) | Beban Penyusutan | 550.000 | | Laptop 7,2 jt ÷ 48 = 150 rb; mebel & proyektor 24 jt ÷ 60 = 400 rb; AC dibeli 29 Juli → mulai Agustus = 0 |
+| | Akumulasi Penyusutan Peralatan | | 550.000 | |
+| (f) | Beban Gaji | 6.000.000 | | Honor 16–31 Juli |
+| | Utang Gaji | | 6.000.000 | |
+| (g) | Beban Bunga | 30.000 | | 30 jt × 12% × 3/360 |
+| | Utang Bunga | | 30.000 | |
+| (h) | Piutang Usaha | 750.000 | | Jasa sudah diberikan, belum ditagih |
+| | Pendapatan Jasa Pendidikan | | 750.000 | |
+| | **Total** | **24.530.000** | **24.530.000** | |
+
+**Tentang hari bunga (g):** pinjaman diterima 28 Juli. Dengan konvensi yang umum (hari penerimaan tidak dihitung, hari terakhir dihitung), bunga berjalan 29, 30, dan 31 Juli = 3 hari.
+
+**Dampak penyesuaian terhadap laba:** pendapatan +10.750.000; beban: +3.000.000 (sewa) −3.300.000 (asuransi) +900.000 +550.000 +6.000.000 +30.000 = +7.180.000. Laba naik 3.570.000, dari 5.400.000 (sebelum penyesuaian: 17,3 jt − 11,9 jt) menjadi **8.970.000**.
+</Toggle>
+
+## Tugas 4. Kertas kerja
+
+Susun kertas kerja 10 kolom. Pastikan laba di kolom Laba Rugi sama dengan selisih kolom Neraca.
+
+<Toggle title="Pembahasan tugas 4 (dalam ribuan rupiah)">
+| Akun | NS D | NS K | Peny. D | Peny. K | NSD D | NSD K | L/R D | L/R K | Neraca D | Neraca K |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kas | 112.500 | | | | 112.500 | | | | 112.500 | |
+| Piutang Usaha | 5.000 | | (h) 750 | | 5.750 | | | | 5.750 | |
+| Perlengkapan | 2.400 | | | (d) 900 | 1.500 | | | | 1.500 | |
+| Sewa Dibayar di Muka | 18.000 | | | (a) 3.000 | 15.000 | | | | 15.000 | |
+| Peralatan | 37.200 | | | | 37.200 | | | | 37.200 | |
+| Utang Usaha | | 15.000 | | | | 15.000 | | | | 15.000 |
+| Pendapatan Diterima di Muka | | 60.000 | (c) 10.000 | | | 50.000 | | | | 50.000 |
+| Utang Bank | | 30.000 | | | | 30.000 | | | | 30.000 |
+| Modal Laras | | 67.200 | | | | 67.200 | | | | 67.200 |
+| Prive Laras | 2.500 | | | | 2.500 | | | | 2.500 | |
+| Pendapatan Jasa Pendidikan | | 17.300 | | (c) 10.000 (h) 750 | | 28.050 | | 28.050 | | |
+| Beban Gaji | 6.000 | | (f) 6.000 | | 12.000 | | 12.000 | | | |
+| Beban Iklan | 1.200 | | | | 1.200 | | 1.200 | | | |
+| Beban Utilitas | 1.100 | | | | 1.100 | | 1.100 | | | |
+| Beban Asuransi | 3.600 | | | (b) 3.300 | 300 | | 300 | | | |
+| **Jumlah** | **189.500** | **189.500** | | | | | | | | |
+| Beban Sewa | | | (a) 3.000 | | 3.000 | | 3.000 | | | |
+| Asuransi Dibayar di Muka | | | (b) 3.300 | | 3.300 | | | | 3.300 | |
+| Beban Perlengkapan | | | (d) 900 | | 900 | | 900 | | | |
+| Beban Penyusutan | | | (e) 550 | | 550 | | 550 | | | |
+| Akum. Penyusutan Peralatan | | | | (e) 550 | | 550 | | | | 550 |
+| Utang Gaji | | | | (f) 6.000 | | 6.000 | | | | 6.000 |
+| Beban Bunga | | | (g) 30 | | 30 | | 30 | | | |
+| Utang Bunga | | | | (g) 30 | | 30 | | | | 30 |
+| **Jumlah** | | | **24.530** | **24.530** | **196.830** | **196.830** | **19.080** | **28.050** | **177.750** | **168.780** |
+| **Laba bersih** | | | | | | | **8.970** | | | **8.970** |
+| **Total** | | | | | | | **28.050** | **28.050** | **177.750** | **177.750** |
+</Toggle>
+
+## Tugas 5. Laporan keuangan
+
+Susun (1) laporan laba rugi bertahap, (2) laporan perubahan ekuitas, (3) laporan posisi keuangan **klasifikasian**, dan (4) laporan arus kas **metode langsung** untuk bulan Juli 2026. Ingat cicilan pinjaman bank.
+
+**Angka kunci:** total aset **Rp174.700.000**; kas neto dari aktivitas operasi **Rp40.000.000**.
+
+<Toggle title="Pembahasan tugas 5">
+**Bimbel Cendekia · Laporan Laba Rugi · Bulan yang berakhir 31 Juli 2026**
+
+| | Rp |
+|---|---|
+| **Pendapatan jasa pendidikan** | **28.050.000** |
+| Beban gaji | (12.000.000) |
+| Beban sewa | (3.000.000) |
+| Beban iklan | (1.200.000) |
+| Beban utilitas | (1.100.000) |
+| Beban perlengkapan | (900.000) |
+| Beban penyusutan | (550.000) |
+| Beban asuransi | (300.000) |
+| **Jumlah beban usaha** | **(19.050.000)** |
+| **Laba usaha** | **9.000.000** |
+| Beban bunga | (30.000) |
+| **Laba bersih** | **8.970.000** |
+
+**Laporan Perubahan Ekuitas**
+
+| | Rp |
+|---|---|
+| Modal Laras, 1 Juli 2026 | 0 |
+| Setoran modal (kas 60.000.000 + laptop 7.200.000) | 67.200.000 |
+| Laba bersih | 8.970.000 |
+| Prive | (2.500.000) |
+| **Modal Laras, 31 Juli 2026** | **73.670.000** |
+
+**Laporan Posisi Keuangan · 31 Juli 2026**
+
+| | Rp |
+|---|---|
+| **ASET** | |
+| *Aset lancar* | |
+| Kas | 112.500.000 |
+| Piutang usaha | 5.750.000 |
+| Perlengkapan | 1.500.000 |
+| Sewa dibayar di muka | 15.000.000 |
+| Asuransi dibayar di muka | 3.300.000 |
+| **Jumlah aset lancar** | **138.050.000** |
+| *Aset tidak lancar* | |
+| Peralatan | 37.200.000 |
+| Akumulasi penyusutan | (550.000) |
+| **Jumlah aset tidak lancar** | **36.650.000** |
+| **JUMLAH ASET** | **174.700.000** |
+| **LIABILITAS DAN EKUITAS** | |
+| *Liabilitas jangka pendek* | |
+| Utang usaha | 15.000.000 |
+| Utang gaji | 6.000.000 |
+| Utang bunga | 30.000 |
+| Pendapatan diterima di muka | 50.000.000 |
+| Bagian lancar utang bank (12 × 1.250.000) | 15.000.000 |
+| **Jumlah liabilitas jangka pendek** | **86.030.000** |
+| *Liabilitas jangka panjang* | |
+| Utang bank, dikurangi bagian lancar | 15.000.000 |
+| **Jumlah liabilitas** | **101.030.000** |
+| *Ekuitas* | |
+| Modal Laras | 73.670.000 |
+| **JUMLAH LIABILITAS DAN EKUITAS** | **174.700.000** |
+
+**Laporan Arus Kas (metode langsung)**
+
+| | Rp |
+|---|---|
+| **Arus kas dari aktivitas operasi** | |
+| Penerimaan dari siswa dan pelanggan (60 + 4,5 + 3,8 + 4 jt) | 72.300.000 |
+| Pembayaran sewa | (18.000.000) |
+| Pembayaran premi asuransi | (3.600.000) |
+| Pembayaran honor tutor | (6.000.000) |
+| Pembayaran kepada pemasok perlengkapan | (2.400.000) |
+| Pembayaran iklan | (1.200.000) |
+| Pembayaran utilitas | (1.100.000) |
+| **Kas neto dari aktivitas operasi** | **40.000.000** |
+| **Arus kas dari aktivitas investasi** | |
+| Pembelian peralatan (DP mebel 9 jt + AC 6 jt) | (15.000.000) |
+| **Kas neto untuk aktivitas investasi** | **(15.000.000)** |
+| **Arus kas dari aktivitas pendanaan** | |
+| Setoran modal pemilik (kas) | 60.000.000 |
+| Penerimaan pinjaman bank | 30.000.000 |
+| Prive | (2.500.000) |
+| **Kas neto dari aktivitas pendanaan** | **87.500.000** |
+| **Kenaikan kas neto** | **112.500.000** |
+| Kas awal | 0 |
+| **Kas akhir** | **112.500.000** ✓ |
+
+*Transaksi nonkas yang diungkapkan:* setoran laptop sebagai modal Rp7.200.000; pembelian mebel dengan utang Rp15.000.000.
+
+**Rekonsiliasi metode tidak langsung (pemeriksaan):** laba 8.970.000 + penyusutan 550.000 − kenaikan piutang 5.750.000 − kenaikan perlengkapan 1.500.000 − kenaikan sewa dibayar di muka 15.000.000 − kenaikan asuransi dibayar di muka 3.300.000 + kenaikan utang gaji 6.000.000 + kenaikan utang bunga 30.000 + kenaikan pendapatan diterima di muka 50.000.000 = **40.000.000** ✓. (Utang usaha mebel 15 jt tidak dimasukkan karena terkait aktivitas investasi; utang usaha perlengkapan naik lalu dilunasi, neto nol.)
+</Toggle>
+
+## Tugas 6. Jurnal penutup dan neraca saldo setelah penutupan
+
+<Toggle title="Pembahasan tugas 6">
+| # | Akun | Debit | Kredit |
+|---|---|---|---|
+| 1 | Pendapatan Jasa Pendidikan | 28.050.000 | |
+| | Ikhtisar Laba Rugi | | 28.050.000 |
+| 2 | Ikhtisar Laba Rugi | 19.080.000 | |
+| | Beban Gaji | | 12.000.000 |
+| | Beban Sewa | | 3.000.000 |
+| | Beban Iklan | | 1.200.000 |
+| | Beban Utilitas | | 1.100.000 |
+| | Beban Perlengkapan | | 900.000 |
+| | Beban Penyusutan | | 550.000 |
+| | Beban Asuransi | | 300.000 |
+| | Beban Bunga | | 30.000 |
+| 3 | Ikhtisar Laba Rugi | 8.970.000 | |
+| | Modal Laras | | 8.970.000 |
+| 4 | Modal Laras | 2.500.000 | |
+| | Prive Laras | | 2.500.000 |
+
+**Neraca saldo setelah penutupan, 31 Juli 2026**
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas | 112.500.000 | |
+| Piutang Usaha | 5.750.000 | |
+| Perlengkapan | 1.500.000 | |
+| Sewa Dibayar di Muka | 15.000.000 | |
+| Asuransi Dibayar di Muka | 3.300.000 | |
+| Peralatan | 37.200.000 | |
+| Akumulasi Penyusutan Peralatan | | 550.000 |
+| Utang Usaha | | 15.000.000 |
+| Utang Gaji | | 6.000.000 |
+| Utang Bunga | | 30.000 |
+| Pendapatan Diterima di Muka | | 50.000.000 |
+| Utang Bank | | 30.000.000 |
+| Modal Laras | | 73.670.000 |
+| **Total** | **175.250.000** | **175.250.000** |
+
+Hanya akun riil yang tersisa, dan Modal Laras sama dengan modal akhir di laporan perubahan ekuitas. (Dalam praktik, usaha yang membuat laporan bulanan biasanya baru menutup buku secara formal di akhir tahun; latihan ini menutup per bulan agar seluruh siklus terlatih.)
+</Toggle>
+
+## Tugas 7. Jurnal pembalik per 1 Agustus 2026
+
+Tentukan penyesuaian mana yang dibalik, lalu buat jurnalnya.
+
+<Toggle title="Pembahasan tugas 7">
+| Penyesuaian | Dibalik? | Jurnal pembalik 1 Agustus |
+|---|---|---|
+| (a) Sewa, pendekatan neraca | ❌ | — |
+| (b) Asuransi, pendekatan **beban** | ✅ | D Beban Asuransi 3.300.000 / K Asuransi Dibayar di Muka 3.300.000 |
+| (c) SPP, pendekatan neraca | ❌ | — |
+| (d) Perlengkapan | ❌ | — |
+| (e) Penyusutan | ❌ | — |
+| (f) Utang gaji | ✅ | D Utang Gaji 6.000.000 / K Beban Gaji 6.000.000 |
+| (g) Utang bunga | ✅ | D Utang Bunga 30.000 / K Beban Bunga 30.000 |
+| (h) Pendapatan akrual | ✅ | D Pendapatan Jasa Pendidikan 750.000 / K Piutang Usaha 750.000 |
+
+**Catatan untuk (b):** setelah dibalik, seluruh sisa premi 3,3 jt kembali ke Beban Asuransi. Karena kebijakannya mencatat asuransi sebagai beban, setiap akhir bulan berikutnya akuntan membuat penyesuaian ulang untuk sisa yang belum terpakai (Agustus: 10/12 × 3,6 jt = 3 jt).
+
+**Catatan untuk (h):** saat SPP Agustus beserta les privat ditagih, staf cukup mencatat seluruh tagihan sebagai pendapatan seperti biasa.
+</Toggle>
+
+## Tugas 8. Analisis untuk pemilik
+
+Laras melihat saldo kas Rp112,5 juta dan berkata, "Bulan pertama sudah untung besar! Saya mau ambil Rp40 juta untuk renovasi rumah." Siapkan jawaban profesional dengan data dari laporanmu.
+
+<Toggle title="Pembahasan tugas 8">
+**1. Kas besar bukan berarti laba besar.** Laba Juli Rp8,97 juta, sedangkan kas naik Rp112,5 juta. Sebagian besar kas berasal dari **setoran modal** (60 jt), **pinjaman bank** (30 jt), dan **SPP di muka** (60 jt).
+
+**2. Sebagian besar kas sudah "dijanjikan".** Bimbel masih berutang jasa mengajar senilai **Rp50 juta** kepada 20 siswa untuk Agustus–Desember. Ditambah utang usaha mebel 15 jt (jatuh tempo awal September), honor tutor 6 jt (besok), cicilan dan bunga bank mulai Agustus. Liabilitas jangka pendek totalnya **Rp86 juta**.
+
+**3. Rasio yang relevan:**
+- Rasio lancar = 138,05 ÷ 86,03 = **1,60×**. Jika Laras mengambil 40 jt, aset lancar menjadi 98,05 jt dan rasio lancar turun ke **1,14×**.
+- Margin laba bersih = 8,97 ÷ 28,05 = **32%**, sangat sehat untuk bulan pertama.
+- Arus kas operasi Rp40 juta terlihat besar, tetapi **Rp60 juta di antaranya adalah SPP untuk enam bulan**. Dalam bulan-bulan berikutnya, tanpa pendaftaran baru, arus kas operasi bisa **negatif**: honor tutor 12 jt per bulan tetap harus dibayar, sedangkan penerimaan SPP baru masuk lagi Januari.
+
+**4. Dampak pada rencana kredit bank.** Bank akan melihat prive besar di bulan-bulan awal sebagai tanda risiko. Pengambilan 40 jt akan menurunkan modal menjadi sekitar 33,7 jt, sementara liabilitas 101 jt, sehingga DER naik dari 1,37× menjadi sekitar 3,0×.
+
+**Rekomendasi:** tunda pengambilan besar. Susun **proyeksi arus kas** Agustus–Desember terlebih dahulu. Jika Laras butuh dana, ambil prive secara terjadwal yang tidak melebihi laba bulanan, dan sisihkan kas sebesar kewajiban SPP yang belum dijalani dalam rekening terpisah.
+
+Inilah inti pekerjaan akuntan: bukan sekadar menyusun laporan, tetapi **menerjemahkan laporan menjadi keputusan yang bijak**.
+</Toggle>
+
+## Refleksi: periksa penguasaanmu
+
+Setelah selesai, nilai dirimu dengan jujur. Untuk setiap tugas yang banyak salah, kembali ke catatannya:
+
+| Jika kamu salah di… | Kembali ke |
+|---|---|
+| Tugas 1 (mengenali transaksi, jurnal) | [[apa-itu-akuntansi]], [[jurnal-umum]], [[asumsi-dan-prinsip-akuntansi]] |
+| Tugas 2 (posting, neraca saldo) | [[buku-besar-dan-neraca-saldo]], [[koreksi-kesalahan]] |
+| Tugas 3 (penyesuaian) | [[basis-akrual-dan-penyesuaian]], [[ragam-penyesuaian]] |
+| Tugas 4 (kertas kerja) | [[kertas-kerja]] |
+| Tugas 5 (laporan) | [[laporan-keuangan]], [[neraca-klasifikasian-dan-rasio]] |
+| Tugas 6–7 (penutupan, pembalikan) | [[jurnal-penutup]], [[jurnal-pembalik]] |
+| Tugas 8 (analisis) | [[neraca-klasifikasian-dan-rasio]] |
+
+## Benang merah
+
+Siklus perusahaan jasa sudah kamu kuasai dari ujung ke ujung. Bagian C membawamu ke dunia yang lebih rumit: uang tunai yang harus dijaga dari kecurangan, ribuan transaksi yang butuh sistem, dan perusahaan yang menjual barang. Mulai dari [[pengendalian-internal-dan-kas-kecil]].

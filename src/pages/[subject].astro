@@ -46,12 +46,17 @@ const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0
             <p class="muted" style="margin:-6px 0 14px;font-size:15.5px">{m.description}</p>
             <div class="db">
               <div class="db-row head"><span>Catatan</span><span>Penguasaan</span><span class="num">Baca</span></div>
-              {mNotes.map((n) => (
+              {mNotes.map((n, i) => (
+                <Fragment>
+                {m.parts && n.data.part && n.data.part !== mNotes[i - 1]?.data.part && (
+                  <div class="db-part">{m.parts.find((p) => p.id === n.data.part)?.title}</div>
+                )}
                 <a class="db-row" href={`/catatan/${n.id}`}>
                   <span class="db-title"><span>{n.data.icon}</span><span>{n.data.title}</span></span>
                   <span><MasteryBadge client:idle noteId={n.id} cardIds={n.data.cards.map((c) => cardId(n.id, c.q))} /></span>
                   <span class="num">{readingMinutes(n)} mnt</span>
                 </a>
+                </Fragment>
               ))}
               {(m.planned ?? []).map((p) => (
                 <div class="db-row planned">

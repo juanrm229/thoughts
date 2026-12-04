@@ -1,0 +1,211 @@
+---
+title: Jurnal Pembalik
+icon: 🔄
+subject: akuntansi
+module: akt-1
+order: 17
+part: b
+summary: Langkah opsional terakhir dalam siklus akuntansi. Jurnal pembalik membatalkan penyesuaian tertentu di awal periode baru agar transaksi berikutnya bisa dicatat secara rutin tanpa harus mengingat akrual periode lalu. Catatan ini membahas kapan jurnal pembalik dipakai, kapan tidak boleh, perbandingan dengan dan tanpa pembalik, serta praktiknya di ERP modern.
+tags: [fondasi, jurnal pembalik, reversing entries, akrual, siklus akuntansi, ERP]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Lampiran Bab 4: jurnal pembalik.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Lampiran 4B: reversing entries.' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Lampiran 3B: using reversing entries.' }
+cards:
+  - q: Apa tujuan jurnal pembalik?
+    a: 'Menyederhanakan pencatatan transaksi rutin di periode baru. Dengan membalik penyesuaian akrual pada hari pertama periode baru, transaksi berikutnya (pembayaran gaji, penerimaan bunga) bisa dicatat **seperti biasa** tanpa harus memisahkan bagian yang sudah diakrualkan periode lalu. Jurnal pembalik bersifat **opsional** dan tidak mengubah hasil akhir.'
+  - q: Penyesuaian mana yang biasanya dibalik?
+    a: '(1) **Beban akrual** (gaji, bunga, utilitas terutang) dan (2) **pendapatan akrual** (piutang jasa, piutang bunga), serta (3) penangguhan yang semula dicatat dengan **pendekatan laba rugi** (pembayaran di muka dicatat sebagai beban, penerimaan di muka dicatat sebagai pendapatan). Ciri umumnya: penyesuaian yang **menciptakan akun aset atau liabilitas baru**.'
+  - q: Penyesuaian mana yang tidak boleh dibalik?
+    a: '**Penyusutan** dan **amortisasi**, **cadangan kerugian piutang**, **perlengkapan terpakai**, dan penangguhan yang dicatat dengan **pendekatan neraca** (pemindahan dari aset dibayar di muka ke beban, atau dari pendapatan diterima di muka ke pendapatan). Membaliknya akan mengembalikan beban atau pendapatan yang memang sudah terjadi.'
+  - q: Utang gaji Rp2,8 juta diakrualkan 31 Desember. Gaji Rp4,2 juta dibayar 2 Januari. Tulis jurnal pembalik dan jurnal pembayarannya.
+    a: '**1 Januari (pembalik):** D Utang Gaji 2,8 jt / K Beban Gaji 2,8 jt. **2 Januari:** D Beban Gaji 4,2 jt / K Kas 4,2 jt. Beban Gaji Januari = 4,2 − 2,8 = **1,4 jt**, dan Utang Gaji = 0. Sama dengan tanpa pembalik.'
+  - q: Kenapa setelah jurnal pembalik akun beban bisa bersaldo kredit untuk sementara?
+    a: 'Karena pembalik mengkredit akun beban sebesar akrual periode lalu, padahal akun beban baru saja ditutup (nol). Saldo kredit sementara itu akan **terhapus otomatis** saat pembayaran penuh dicatat sebagai beban. Ini normal dan bukan kesalahan.'
+feynman: Jelaskan kepada kepala bagian keuangan kenapa jurnal pembalik bisa mengurangi kesalahan staf kasir, padahal tidak mengubah satu angka pun di laporan keuangan.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan tujuan jurnal pembalik dan kedudukannya sebagai langkah **opsional** dalam siklus akuntansi.
+- Menentukan penyesuaian mana yang **boleh** dan **tidak boleh** dibalik.
+- Mencatat transaksi lanjutan **dengan dan tanpa** jurnal pembalik dan membuktikan hasilnya sama.
+- Menjelaskan praktik **pembalikan otomatis** di software akuntansi.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Jurnal pembalik dibuat pada tanggal berapa?
+2. Apakah penyusutan bulan Desember perlu dibalik pada 1 Januari?
+3. Jika jurnal pembalik tidak mengubah hasil akhir, kenapa banyak perusahaan memakainya?
+</Callout>
+
+## 📜 Asal-usul: memisahkan pekerjaan akuntan dari pekerjaan juru tulis
+
+Di kantor besar era manual, pekerjaan dibagi tegas. **Juru tulis** atau staf pembukuan mencatat transaksi harian dari dokumen: setiap kuitansi gaji dicatat D Beban Gaji / K Kas, setiap kali, tanpa berpikir panjang. **Akuntan senior** membuat penyesuaian di akhir periode.
+
+Masalahnya, penyesuaian akhir periode menciptakan "pengecualian". Gaji yang dibayar 2 Januari, misalnya, sebagian sudah diakui sebagai beban tahun lalu. Juru tulis harus **diberi tahu** dan **ingat** untuk memecah jurnalnya. Dengan ratusan akrual dan puluhan juru tulis, kesalahan hampir tak terhindarkan: beban tercatat dua kali, atau utang gaji tidak pernah hilang dari buku.
+
+Jurnal pembalik adalah solusi elegan: akuntan senior membatalkan sendiri akrual-akrual itu di hari pertama periode baru, sehingga **juru tulis tidak perlu tahu apa pun** tentang penyesuaian periode lalu. Pekerjaan rutin tetap rutin. Hari ini, logika yang sama dipakai software ERP dengan fitur **auto-reverse**.
+
+## Cara kerja: satu contoh lengkap
+
+Dari [[ragam-penyesuaian]]: Kedai Kopi Senja membayar upah barista Rp4.200.000 per minggu (Senin–Sabtu), setiap Sabtu. 31 Desember jatuh pada Kamis, sehingga 4 hari upah (Rp2.800.000) diakrualkan.
+
+<Jurnal date="31 Des" title="Penyesuaian" rows={[["Beban Gaji", 2800000, 0], ["Utang Gaji", 0, 2800000]]} />
+
+Lalu Beban Gaji ditutup ke Ikhtisar Laba Rugi bersama beban lainnya. Pada 1 Januari, **Beban Gaji = 0** dan **Utang Gaji = 2.800.000 (kredit)**.
+
+Pada Sabtu, 2 Januari, upah seminggu penuh Rp4.200.000 dibayar.
+
+### Tanpa jurnal pembalik
+
+Staf harus memecah pembayaran: bagian yang sudah diakrualkan melunasi utang, sisanya menjadi beban tahun baru.
+
+<Jurnal date="2 Jan" title="Pembayaran" rows={[["Utang Gaji", 2800000, 0], ["Beban Gaji", 1400000, 0], ["Kas", 0, 4200000]]} total />
+
+### Dengan jurnal pembalik
+
+**Langkah 1, 1 Januari:** balik penyesuaian, persis kebalikannya.
+
+<Jurnal date="1 Jan" title="Jurnal Pembalik" rows={[["Utang Gaji", 2800000, 0], ["Beban Gaji", 0, 2800000]]} />
+
+**Langkah 2, 2 Januari:** catat pembayaran **seperti biasa**, seperti minggu-minggu lainnya.
+
+<Jurnal date="2 Jan" title="Pembayaran" rows={[["Beban Gaji", 4200000, 0], ["Kas", 0, 4200000]]} />
+
+### Bandingkan hasilnya
+
+<TAkunGrid>
+  <TAkun name="Beban Gaji (dengan pembalik)" debit={[["2 Jan bayar", 4200000]]} credit={[["1 Jan pembalik", 2800000]]} />
+  <TAkun name="Utang Gaji (dengan pembalik)" normal="K" debit={[["1 Jan pembalik", 2800000]]} credit={[["31 Des akrual", 2800000]]} />
+</TAkunGrid>
+
+| Saldo per 2 Januari | Tanpa pembalik | Dengan pembalik |
+|---|---|---|
+| Beban Gaji | 1.400.000 | 4.200.000 − 2.800.000 = **1.400.000** |
+| Utang Gaji | 2.800.000 − 2.800.000 = **0** | 2.800.000 − 2.800.000 = **0** |
+| Kas | berkurang 4.200.000 | berkurang 4.200.000 |
+
+**Identik.** Perbedaannya hanya pada **siapa yang harus berpikir**: tanpa pembalik, staf kasir harus ingat ada akrual; dengan pembalik, akuntan yang membuat akrual sekaligus membereskannya.
+
+Perhatikan bahwa antara 1 dan 2 Januari, akun Beban Gaji **bersaldo kredit** 2.800.000. Ini terlihat aneh, tetapi normal dan akan hilang sendiri setelah pembayaran dicatat.
+
+<Recall q="Tanpa melihat ke atas: bunga pinjaman Rp1.200.000 diakrualkan 31 Desember. Pada 1 Februari dibayar bunga 3 bulan Rp1.800.000. Tulis jurnal pembalik dan jurnal 1 Februari, lalu hitung beban bunga tahun baru.">
+**1 Januari:** D Utang Bunga 1.200.000 / K Beban Bunga 1.200.000. **1 Februari:** D Beban Bunga 1.800.000 / K Kas 1.800.000. Beban bunga tahun baru = 1.800.000 − 1.200.000 = **600.000** (bunga Januari). Utang bunga = 0.
+</Recall>
+
+## Pendapatan akrual juga bisa dibalik
+
+Rana Studio mengakrualkan jasa acara kantor Rp2.000.000 per 31 Maret (D Piutang Usaha / K Pendapatan Jasa). Invoice dikirim 2 April, dan pelanggan membayar 10 April.
+
+| Tanggal | Tanpa pembalik | Dengan pembalik |
+|---|---|---|
+| 1 Apr | — | D Pendapatan Jasa 2 jt / K Piutang Usaha 2 jt |
+| 10 Apr (terima pembayaran) | D Kas 2 jt / K **Piutang Usaha** 2 jt (staf harus tahu ini sudah diakrualkan) | D Kas 2 jt / K **Pendapatan Jasa** 2 jt (dicatat seperti penjualan biasa) |
+| Pendapatan April dari transaksi ini | 0 | 2 jt − 2 jt = **0** ✓ |
+
+> ⚠️ Di sistem yang mencatat **faktur** sebagai dasar piutang (D Piutang / K Pendapatan saat invoice dibuat), pembalik pendapatan akrual menjadi sangat penting. Tanpa pembalik, invoice 2 April akan mengakui pendapatan **kedua kalinya**, karena sistem tidak tahu bahwa jasa itu sudah diakrualkan Maret.
+
+## Kapan boleh dan tidak boleh dibalik?
+
+Kaidahnya sederhana: **balik penyesuaian yang menciptakan akun aset atau liabilitas yang akan "dilunasi" oleh transaksi kas rutin di periode berikutnya.**
+
+| Penyesuaian | Contoh | Dibalik? | Alasan |
+|---|---|---|---|
+| **Beban akrual** | Utang gaji, utang bunga, utang listrik | ✅ Ya | Pembayaran berikutnya bisa dicatat sebagai beban biasa |
+| **Pendapatan akrual** | Piutang jasa belum ditagih, piutang bunga | ✅ Ya | Penagihan/penerimaan berikutnya bisa dicatat sebagai pendapatan biasa |
+| **Beban dibayar di muka, pendekatan laba rugi** | Penyesuaian D Sewa Dibayar di Muka / K Beban Sewa | ✅ Ya | Mengembalikan sisa ke beban, sesuai kebiasaan mencatat pembayaran sebagai beban |
+| **Pendapatan diterima di muka, pendekatan laba rugi** | Penyesuaian D Pendapatan / K Pendapatan Diterima di Muka | ✅ Ya | Mengembalikan sisa ke pendapatan |
+| **Beban dibayar di muka, pendekatan neraca** | D Beban Sewa / K Sewa Dibayar di Muka | ❌ Tidak | Beban sudah benar-benar terjadi; membaliknya akan menghidupkan kembali aset yang sudah terpakai |
+| **Pendapatan diterima di muka, pendekatan neraca** | D Pendapatan Diterima di Muka / K Pendapatan | ❌ Tidak | Pendapatan sudah diperoleh |
+| **Penyusutan dan amortisasi** | D Beban Penyusutan / K Akumulasi | ❌ Tidak | Tidak ada transaksi kas berikutnya yang "melunasinya"; akumulasi harus terus bertambah |
+| **Perlengkapan terpakai** | D Beban Perlengkapan / K Perlengkapan | ❌ Tidak | Perlengkapan sudah habis dipakai |
+| **Cadangan kerugian piutang** | D Beban Kerugian Piutang / K Cadangan | ❌ Tidak | Estimasi yang terus diperbarui, bukan akrual yang dilunasi |
+
+<Recall q="Pada 31 Desember dibuat penyesuaian: D Asuransi Dibayar di Muka 3 jt / K Beban Asuransi 3 jt (pembayaran polis dicatat sebagai beban). Bolehkah dibalik 1 Januari? Apa dampaknya?">
+**Boleh.** Ini penangguhan dengan pendekatan laba rugi. Pembalik 1 Januari: D Beban Asuransi 3 jt / K Asuransi Dibayar di Muka 3 jt. Sisa polis langsung kembali menjadi **beban tahun baru**, yang memang akan terpakai seluruhnya dalam periode berikutnya. Dengan begitu, akun Asuransi Dibayar di Muka kembali nol, sesuai kebiasaan perusahaan yang mencatat pembayaran asuransi sebagai beban.
+</Recall>
+
+## Posisi dalam siklus akuntansi
+
+Jurnal pembalik adalah langkah **⑩**, yang terakhir dan opsional, dari [[siklus-akuntansi]]:
+
+| # | Langkah | Waktu |
+|---|---|---|
+| ⑤ | Jurnal penyesuaian | Akhir periode (31 Desember) |
+| ⑧ | Jurnal penutup | Akhir periode (31 Desember) |
+| ⑨ | Neraca saldo setelah penutupan | Akhir periode |
+| ⑩ | **Jurnal pembalik** | **Awal periode baru (1 Januari)** |
+
+Jurnal pembalik dibuat **setelah** penutupan dan diberi tanggal **hari pertama** periode baru.
+
+## Di software akuntansi modern
+
+Hampir semua ERP dan software akuntansi menyediakan fitur ***auto-reverse*** atau ***reversing journal***:
+
+- Saat membuat jurnal akrual, akuntan mencentang "balik otomatis" dan memilih tanggal pembalikan (biasanya tanggal 1 bulan berikutnya).
+- Sistem membuat jurnal kebalikannya secara otomatis, lengkap dengan rujukan ke jurnal asal.
+
+Praktik yang umum di kantor:
+
+1. **Akrual beban atas barang/jasa yang fakturnya belum datang** (*accrued expenses*) diakrualkan di akhir bulan dengan pembalikan otomatis. Saat faktur pemasok datang dan dicatat lewat modul utang usaha seperti biasa, akrualnya sudah terhapus. Jika faktur belum datang juga, akuntan membuat akrual baru di akhir bulan berikutnya.
+2. **Penyusutan, amortisasi, dan cadangan** dijalankan oleh modulnya masing-masing, tanpa pembalik.
+3. Setiap akhir bulan, akuntan memeriksa **akun akrual** di neraca. Saldo yang menggantung lebih dari dua atau tiga bulan menandakan akrual yang lupa dibalik, atau faktur yang tidak pernah datang dan perlu diselidiki.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Pada perusahaan dengan tutup buku **bulanan**, jurnal pembalik dipakai setiap bulan, bukan hanya setahun sekali.
+- Kesalahan klasik di kantor: akrual dibuat **tanpa** centang pembalikan otomatis, lalu faktur datang dan dicatat lagi sebagai beban. Akibatnya beban tercatat **dua kali** dan saldo akrual terus membengkak. Auditor sering menemukannya saat memeriksa akun "Beban Akrual" yang saldonya terus naik dari bulan ke bulan.
+- Kebalikannya juga terjadi: akrual **dibalik dua kali** (sekali otomatis oleh sistem, sekali lagi manual oleh staf yang tidak tahu), sehingga beban bulan berjalan menjadi terlalu kecil.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Membalik penyusutan.** Akumulasi penyusutan akan kembali ke angka awal tahun.
+- **Membalik penangguhan pendekatan neraca.** Aset yang sudah terpakai akan muncul lagi.
+- **Membuat pembalik, lalu tetap memecah jurnal pembayaran** seperti tanpa pembalik. Beban periode baru menjadi terlalu kecil.
+- **Memberi tanggal pembalik 31 Desember.** Pembalik di periode lama akan menghapus penyesuaian yang baru dibuat, sehingga laporan tahun itu salah.
+- **Panik melihat akun beban bersaldo kredit** setelah pembalik. Itu sementara.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan apakah penyesuaian berikut sebaiknya dibalik:
+
+1. D Beban Listrik 600 rb / K Utang Listrik 600 rb.
+2. D Beban Penyusutan 1,5 jt / K Akumulasi Penyusutan 1,5 jt.
+3. D Piutang Bunga 75 rb / K Pendapatan Bunga 75 rb.
+4. D Beban Sewa 3 jt / K Sewa Dibayar di Muka 3 jt.
+5. D Pendapatan Jasa 4 jt / K Pendapatan Diterima di Muka 4 jt.
+
+<Toggle title="Pembahasan tingkat 1">
+1. **Ya** (beban akrual). 2. **Tidak** (penyusutan). 3. **Ya** (pendapatan akrual). 4. **Tidak** (penangguhan pendekatan neraca). 5. **Ya** (penangguhan pendekatan laba rugi).
+</Toggle>
+
+**Tingkat 2.** Bengkel Laras membuat dua akrual per 31 Desember: utang gaji Rp2.400.000 dan utang bunga Rp2.250.000 (dari [[ragam-penyesuaian]]). Pada 2 Januari dibayar upah seminggu Rp3.000.000; pada 1 Februari dibayar bunga 6 bulan Rp2.700.000. Catat transaksi Januari–Februari (a) tanpa pembalik, (b) dengan pembalik. Tunjukkan bahwa beban gaji dan beban bunga tahun baru sama.
+
+<Toggle title="Pembahasan tingkat 2">
+**(a) Tanpa pembalik**
+- 2 Jan: D Utang Gaji 2.400.000, D Beban Gaji 600.000 / K Kas 3.000.000.
+- 1 Feb: D Utang Bunga 2.250.000, D Beban Bunga 450.000 / K Kas 2.700.000.
+
+**(b) Dengan pembalik**
+- 1 Jan: D Utang Gaji 2.400.000 / K Beban Gaji 2.400.000; D Utang Bunga 2.250.000 / K Beban Bunga 2.250.000.
+- 2 Jan: D Beban Gaji 3.000.000 / K Kas 3.000.000.
+- 1 Feb: D Beban Bunga 2.700.000 / K Kas 2.700.000.
+
+**Beban tahun baru:** gaji 3.000.000 − 2.400.000 = **600.000** (sisa 1 hari kerja minggu itu yang jatuh di tahun baru); bunga 2.700.000 − 2.250.000 = **450.000** (bunga Januari: 50 jt × 10,8% × 1/12). Sama di kedua cara. ✓
+</Toggle>
+
+**Tingkat 3.** Seorang staf membuat akrual beban jasa kebersihan Rp1.500.000 per 31 Januari dengan pembalikan otomatis 1 Februari. Faktur pemasok untuk jasa Januari baru datang 20 Maret, dan dicatat saat itu: D Beban Kebersihan / K Utang Usaha 1.500.000. Staf tidak membuat akrual baru per 28 Februari. Apa dampaknya pada beban Januari, Februari, dan Maret? Apa yang seharusnya dilakukan?
+
+<Toggle title="Pembahasan tingkat 3">
+- **Januari:** akrual 1,5 jt diakui. Beban Januari **benar**.
+- **Februari:** pembalik 1 Februari mengkredit beban 1,5 jt, dan faktur belum dicatat. Beban kebersihan Februari **kurang 1,5 jt** (bahkan bisa bersaldo kredit jika tidak ada transaksi kebersihan lain), dan per 28 Februari tidak ada liabilitas, padahal utang untuk jasa Januari masih ada. Laba Februari **lebih saji** 1,5 jt, liabilitas **kurang saji** 1,5 jt.
+- **Maret:** faktur dicatat sebagai beban 1,5 jt. Beban Maret **lebih saji** 1,5 jt (memuat beban Januari).
+
+Total beban tiga bulan benar (kesalahan saling mengimbangi), tetapi laporan Februari dan Maret salah. **Seharusnya:** karena faktur belum datang per 28 Februari, akuntan membuat **akrual ulang** per 28 Februari (D Beban Kebersihan / K Beban Akrual 1,5 jt, dengan pembalikan otomatis 1 Maret). Lebih baik lagi, akuntan menyimpan **daftar akrual** dan memeriksa setiap bulan apakah faktur sudah diterima. Itulah fungsi rekonsiliasi akun akrual.
+</Toggle>
+
+## Benang merah
+
+Dengan jurnal pembalik, seluruh siklus akuntansi perusahaan jasa sudah kamu kuasai: dari dokumen sumber sampai buku siap untuk periode baru. Saatnya membuktikannya. Kerjakan satu siklus penuh dari nol di [[studi-kasus-siklus-jasa]].

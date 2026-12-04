@@ -1,0 +1,383 @@
+---
+title: Jurnal Khusus & Buku Pembantu
+icon: 🗂️
+subject: akuntansi
+module: akt-1
+order: 24
+part: c
+summary: "Saat transaksi sejenis terjadi ratusan kali sebulan, jurnal umum menjadi lambat dan rawan salah. Jurnal khusus (penjualan, pembelian, penerimaan kas, pengeluaran kas) mengelompokkan transaksi sejenis dan memposting totalnya sekali sebulan; buku pembantu piutang dan utang mencatat saldo per pelanggan dan pemasok di bawah akun kontrol. Dikerjakan lengkap untuk satu bulan Senja Supply, lalu dihubungkan dengan modul ERP modern."
+tags: [fondasi, sistem informasi akuntansi, jurnal khusus, buku pembantu, akun kontrol, piutang, utang, ERP]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1800, label: 'Pedagang Inggris memecah jurnal menjadi day books: buku penjualan, buku pembelian, dan buku kas' }
+  - { year: 1890, label: 'Mesin tabulasi kartu berlubang Herman Hollerith dipakai untuk sensus AS; kelak menjadi IBM dan merambah pembukuan perusahaan' }
+  - { year: 1951, label: 'LEO I (Lyons Electronic Office) di Inggris menjadi komputer pertama yang menjalankan pekerjaan bisnis rutin: penilaian produksi roti dan penggajian' }
+  - { year: 1972, label: 'Lima mantan insinyur IBM mendirikan SAP di Jerman; sistem mereka mencatat transaksi langsung ke modul-modul yang terintegrasi' }
+  - { year: 1992, label: 'SAP R/3 dirilis; konsep subledger (piutang, utang, aset) yang terhubung otomatis ke buku besar menjadi standar ERP' }
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Bab sistem informasi akuntansi: jurnal khusus dan buku besar pembantu.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 7: accounting information systems.' }
+  - { title: 'Accounting Information Systems', author: 'Marshall B. Romney & Paul J. Steinbart', note: 'Siklus pendapatan dan pengeluaran, kontrol aplikasi.' }
+  - { title: 'LEO: The Incredible Story of the World''s First Business Computer', author: 'David Caminer, dkk.', year: 1998 }
+  - { title: 'SAP: Inside the Secret Software Power', author: 'Gerd Meissner', year: 2000, note: 'Sejarah SAP dan gagasan sistem terintegrasi.' }
+cards:
+  - q: Sebutkan empat jurnal khusus dan transaksi yang dicatat di masing-masing (sistem perpetual).
+    a: '**Jurnal penjualan**: penjualan barang **secara kredit**. **Jurnal pembelian**: pembelian **secara kredit** (barang dagang dan aset/jasa lain). **Jurnal penerimaan kas**: **semua** penerimaan kas. **Jurnal pengeluaran kas**: **semua** pengeluaran kas. Transaksi lain (retur, penyesuaian, penutup, koreksi) dicatat di **jurnal umum**.'
+  - q: Apa itu akun kontrol dan buku pembantu?
+    a: '**Akun kontrol** adalah akun di buku besar yang saldonya merupakan total dari sekelompok akun rinci, misalnya **Piutang Usaha**. **Buku pembantu** (*subsidiary ledger*) memuat akun rinci itu, misalnya satu kartu piutang **per pelanggan**. Total saldo buku pembantu harus **sama** dengan saldo akun kontrol.'
+  - q: Bagaimana aturan posting dari jurnal khusus?
+    a: '(1) Ke **buku pembantu**: setiap baris diposting **segera** (harian), agar saldo per pelanggan/pemasok selalu terkini. (2) Kolom **berjudul akun tertentu**: **totalnya** diposting ke buku besar **sekali di akhir bulan**. (3) Kolom **Lain-lain**: setiap baris diposting **satu per satu** ke akun masing-masing; totalnya tidak diposting.'
+  - q: Apa itu cross-footing dalam jurnal khusus?
+    a: 'Pengujian bahwa **jumlah total kolom debit sama dengan jumlah total kolom kredit** sebelum total diposting. Misalnya di jurnal penerimaan kas: Kas + Potongan Penjualan = Piutang Usaha + Penjualan + Lain-lain.'
+  - q: Retur penjualan kredit dicatat di jurnal mana jika perusahaan hanya memakai empat jurnal khusus? Bagaimana memostingnya?
+    a: 'Di **jurnal umum**. Karena menyentuh akun kontrol Piutang Usaha, kreditnya diposting **dua kali**: ke akun kontrol di buku besar **dan** ke kartu pelanggan di buku pembantu. Ref dicatat ganda, misalnya "1-130/✓".'
+  - q: Apa manfaat jurnal khusus selain menghemat waktu?
+    a: '**Pembagian tugas** (orang berbeda mengerjakan jurnal yang berbeda, mendukung pengendalian internal), **posting lebih sedikit** sehingga lebih sedikit kesalahan, **informasi per jenis transaksi** (total penjualan kredit bulan ini langsung terlihat), dan **dasar desain modul** dalam software akuntansi.'
+  - q: Apa padanan jurnal khusus dan buku pembantu dalam ERP?
+    a: 'Modul **Account Receivable** (penjualan kredit, penerimaan, buku pembantu per pelanggan, *aging*), **Account Payable** (faktur pemasok, pembayaran, buku pembantu per pemasok), **Cash/Bank Management**, dan **Inventory**. Setiap dokumen membentuk jurnal otomatis yang mengalir ke **General Ledger**, sering sebagai ringkasan per periode.'
+feynman: Jelaskan kepada pemilik toko kenapa setiap bulan akuntannya selalu mencocokkan "daftar piutang per pelanggan" dengan "saldo piutang di neraca", dan apa yang mungkin terjadi jika keduanya tidak sama.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjelaskan kenapa perusahaan memakai **jurnal khusus** dan **buku pembantu**.
+- Mencatat transaksi ke **jurnal penjualan, pembelian, penerimaan kas, dan pengeluaran kas**, serta jurnal umum.
+- Melakukan **posting** dari jurnal khusus ke buku besar dan buku pembantu sesuai aturannya.
+- Menyusun **daftar saldo buku pembantu** dan mencocokkannya dengan **akun kontrol**.
+- Menghubungkan konsep ini dengan **modul ERP** modern.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Toko menjual secara kredit 400 kali sebulan. Dengan jurnal umum, berapa kali akun Penjualan harus diposting? Bisakah cukup sekali?
+2. Akun Piutang Usaha di neraca Rp150 juta. Bagaimana toko tahu siapa saja yang berutang dan berapa masing-masing?
+3. Pembelian perlengkapan kantor secara kredit dicatat di jurnal mana?
+</Callout>
+
+## 📜 Asal-usul: memecah buku, membagi pekerjaan
+
+Pacioli mengajarkan tiga buku: **memoriale** (catatan kasar), **giornale** (jurnal), dan **quaderno** (buku besar). Semua transaksi masuk ke jurnal yang sama. Itu cukup untuk pedagang Venesia dengan beberapa puluh transaksi sebulan.
+
+Revolusi Industri mengubah skala. Pedagang dan pabrik Inggris abad ke-18 dan ke-19 punya ratusan pelanggan dan pemasok. Jurnal tunggal menjadi hambatan, karena hanya satu juru buku yang bisa menulis di dalamnya pada satu waktu. Solusinya: **memecah jurnal** menjadi beberapa *day books*, yaitu buku penjualan, buku pembelian, dan **buku kas** (*cash book*). Setiap buku dipegang juru buku yang berbeda. Buku-buku besar juga dipecah: **buku besar penjualan** (*sales ledger*) berisi akun setiap pelanggan, dan **buku besar pembelian** (*bought ledger*) berisi akun setiap pemasok. Akhir abad ke-19, akuntan Inggris mengembangkan ***self-balancing ledgers***: setiap buku besar pembantu diringkas dalam satu **akun kontrol** di buku besar utama, sehingga kesalahan bisa dilacak ke bagian tertentu. Itulah cikal bakal sistem yang kita pelajari di sini.
+
+Lalu datang mesin. Kartu berlubang **Herman Hollerith** dipakai untuk mengolah sensus Amerika 1890, dan perusahaannya kelak menjadi bagian dari **IBM**. Pada 1920-an dan 1930-an, mesin tabulasi kartu berlubang sudah dipakai perusahaan besar untuk menagih pelanggan dan menyusun buku pembantu. Pada **1951**, perusahaan katering Inggris J. Lyons & Co. menjalankan **LEO I**, komputer pertama di dunia yang dipakai untuk pekerjaan bisnis rutin.
+
+Pada **1972**, lima mantan insinyur IBM di Jerman mendirikan **SAP** dengan gagasan bahwa setiap transaksi cukup dicatat **sekali**, lalu mengalir otomatis ke semua bagian yang membutuhkannya. Dalam **SAP R/3** (1992) dan ERP lain, jurnal khusus berubah menjadi **modul** (penjualan, pembelian, kas, persediaan), dan buku pembantu menjadi ***subledger*** yang terhubung otomatis ke buku besar. Software akuntansi yang banyak dipakai UMKM Indonesia mengikuti logika yang sama. Memahami jurnal khusus berarti memahami cara kerja software akuntansi apa pun.
+
+## Kenapa jurnal khusus?
+
+Jawaban "Tebak dulu" nomor 1: dengan jurnal umum, 400 penjualan kredit berarti **400 kali posting** ke Piutang Usaha, 400 kali ke Penjualan, dan dalam sistem perpetual 800 kali lagi ke HPP dan Persediaan. Dengan jurnal penjualan, penjualan dicatat satu baris per faktur, lalu **total kolomnya diposting sekali** di akhir bulan.
+
+| Manfaat | Penjelasan |
+|---|---|
+| **Efisiensi** | Satu baris per transaksi, nama akun tidak ditulis berulang, posting total sekali sebulan |
+| **Pembagian tugas** | Bagian penjualan, pembelian, dan kasir mengerjakan jurnal masing-masing. Ini mendukung pemisahan fungsi dalam [[pengendalian-internal-dan-kas-kecil]] |
+| **Lebih sedikit kesalahan posting** | Ribuan posting menjadi puluhan |
+| **Informasi siap pakai** | Total penjualan kredit, total pembelian kredit, total kas masuk, dan kas keluar bulan ini langsung terlihat |
+
+## Peta: transaksi apa masuk jurnal apa?
+
+| Jurnal | Isi | Contoh |
+|---|---|---|
+| **Jurnal penjualan** | Penjualan barang **secara kredit** | Faktur penjualan ke kafe dengan termin 2/10, n/30 |
+| **Jurnal pembelian** | Semua pembelian **secara kredit**: barang dagang, perlengkapan, peralatan, jasa | Faktur dari pemasok biji kopi; perlengkapan kantor dibeli kredit |
+| **Jurnal penerimaan kas** | **Semua** kas masuk | Penjualan tunai, pelunasan piutang, setoran modal, pinjaman bank |
+| **Jurnal pengeluaran kas** | **Semua** kas keluar | Pelunasan utang, gaji, sewa, prive |
+| **Jurnal umum** | Semua yang **tidak cocok** di atas | Retur, pengurangan harga, penyesuaian, penutup, pembalik, koreksi |
+
+Jawaban "Tebak dulu" nomor 3: pembelian perlengkapan secara kredit masuk **jurnal pembelian**, di kolom Lain-lain. Yang menentukan jurnal adalah **cara bayar** (kredit atau kas) dan **jenis transaksi**, bukan jenis barangnya.
+
+Penjualan **tunai** tidak masuk jurnal penjualan, karena melibatkan kas. Ia masuk jurnal penerimaan kas. Pembelian **tunai** masuk jurnal pengeluaran kas.
+
+## Akun kontrol dan buku pembantu
+
+Jawaban "Tebak dulu" nomor 2: akun **Piutang Usaha** di buku besar hanya menunjukkan total. Rinciannya ada di **buku pembantu piutang**, yaitu satu kartu untuk setiap pelanggan. Hal yang sama berlaku untuk **Utang Usaha** dengan **buku pembantu utang** per pemasok.
+
+```
+                 BUKU BESAR                         BUKU PEMBANTU PIUTANG
+   ┌────────────────────────────────┐        ┌──────────────────────────────┐
+   │ Piutang Usaha (akun kontrol)   │        │ Kafe Lembayung     9.000.000 │
+   │ Saldo            14.500.000 ◄──┼── = ───┤ Kedai Tepi         5.500.000 │
+   └────────────────────────────────┘        │ Total             14.500.000 │
+                                             └──────────────────────────────┘
+```
+
+Akun kontrol lain yang lazim: **Persediaan** (buku pembantu: kartu stok per barang), **Aset Tetap** (buku pembantu: daftar aset per unit), **Utang Gaji** (per karyawan).
+
+## Contoh lengkap: Senja Supply, April 2026
+
+Senja Supply memakai sistem perpetual. Untuk penyederhanaan, contoh ini tanpa PPN. Kode akun yang dipakai:
+
+| Kode | Akun | Kode | Akun |
+|---|---|---|---|
+| 1-110 | Kas | 3-110 | Modal Ratna |
+| 1-130 | Piutang Usaha | 3-120 | Prive Ratna |
+| 1-135 | Persediaan Barang Dagang | 4-110 | Penjualan |
+| 1-140 | Perlengkapan | 4-120 | Retur dan Pengurangan Harga Penjualan |
+| 2-110 | Utang Usaha | 4-130 | Potongan Penjualan |
+| 5-110 | Harga Pokok Penjualan | 6-110 / 6-120 | Beban Gaji / Beban Sewa |
+
+**Saldo awal 1 April:** Kas 30.000.000; Persediaan 25.016.000; Piutang Usaha 8.000.000 (Kafe Lembayung 5.000.000, Kedai Tepi 3.000.000); Utang Usaha 12.000.000 (PT Biji Nusantara 12.000.000).
+
+**Transaksi April** (termin penjualan dan pembelian 2/10, n/30 kecuali disebutkan lain):
+
+| Tgl | Transaksi |
+|---|---|
+| 1 | Bayar sewa toko April Rp4.000.000 |
+| 2 | Beli biji kopi kredit dari PT Biji Nusantara Rp20.000.000; bayar ongkos angkut Rp300.000 tunai |
+| 3 | Jual kredit ke Kafe Lembayung Rp12.000.000, faktur F-101 (harga pokok 7.500.000) |
+| 5 | Terima pelunasan saldo awal dari Kedai Tepi Rp3.000.000 (sudah lewat periode potongan) |
+| 6 | Beli grinder untuk dijual dari CV Alat Seduh Rp8.000.000, n/30 |
+| 8 | Jual kredit ke Kedai Tepi Rp6.000.000, F-102 (harga pokok 3.800.000) |
+| 9 | Retur grinder cacat ke CV Alat Seduh Rp1.000.000 |
+| 10 | Bayar saldo awal utang ke PT Biji Nusantara Rp12.000.000 |
+| 12 | Bayar faktur 2 April ke PT Biji Nusantara dengan potongan 2% |
+| 13 | Terima pelunasan F-101 dari Kafe Lembayung dengan potongan 2% |
+| 15 | Penjualan tunai 1–15 April (rekap POS) Rp15.000.000 (harga pokok 9.000.000) |
+| 18 | Ratna menyetor tambahan modal Rp10.000.000 |
+| 20 | Beli perlengkapan kantor kredit dari Toko Sinar Rp1.200.000, n/30 |
+| 22 | Kedai Tepi meretur barang dari F-102 Rp500.000 (harga pokok 320.000, layak jual) |
+| 24 | Jual kredit ke Kafe Lembayung Rp9.000.000, F-103 (harga pokok 5.600.000) |
+| 25 | Bayar gaji April Rp7.000.000 |
+| 28 | Terima pelunasan saldo awal dari Kafe Lembayung Rp5.000.000 |
+| 29 | Ratna mengambil Rp2.000.000 untuk keperluan pribadi |
+| 30 | Penjualan tunai 16–30 April (rekap POS) Rp17.000.000 (harga pokok 10.200.000) |
+
+### 1 · Jurnal Penjualan (JP)
+
+| Tgl | No. faktur | Pelanggan | Ref | Piutang Usaha (D) / Penjualan (K) | HPP (D) / Persediaan (K) |
+|---|---|---|---|---|---|
+| 3 | F-101 | Kafe Lembayung | ✓ | 12.000.000 | 7.500.000 |
+| 8 | F-102 | Kedai Tepi | ✓ | 6.000.000 | 3.800.000 |
+| 24 | F-103 | Kafe Lembayung | ✓ | 9.000.000 | 5.600.000 |
+| 30 | | **Total** | | **27.000.000** | **16.900.000** |
+| | | | | (1-130) / (4-110) | (5-110) / (1-135) |
+
+Satu kolom mewakili dua akun, karena jumlah debit Piutang selalu sama dengan kredit Penjualan. Tanda **✓** berarti baris itu sudah diposting ke buku pembantu piutang. Kode akun di bawah total menunjukkan total sudah diposting ke buku besar. Dalam sistem periodik, kolom HPP/Persediaan tidak ada.
+
+### 2 · Jurnal Pembelian (JB)
+
+| Tgl | Pemasok | Ref | Utang Usaha (K) | Persediaan (D) | Lain-lain (D): akun | Ref | Jumlah |
+|---|---|---|---|---|---|---|---|
+| 2 | PT Biji Nusantara | ✓ | 20.000.000 | 20.000.000 | | | |
+| 6 | CV Alat Seduh | ✓ | 8.000.000 | 8.000.000 | | | |
+| 20 | Toko Sinar | ✓ | 1.200.000 | | Perlengkapan | 1-140 | 1.200.000 |
+| 30 | **Total** | | **29.200.000** | **28.000.000** | | | **1.200.000** |
+| | | | (2-110) | (1-135) | | | (—) |
+
+Cross-footing: debit 28.000.000 + 1.200.000 = kredit **29.200.000** ✓. Total kolom Lain-lain diberi tanda **(—)** karena **tidak diposting sebagai total**: setiap barisnya sudah diposting satu per satu ke akunnya.
+
+### 3 · Jurnal Penerimaan Kas (JKM)
+
+| Tgl | Keterangan | Ref | Kas (D) | Potongan Penjualan (D) | Piutang Usaha (K) | Penjualan (K) | Lain-lain (K) | HPP (D) / Persediaan (K) |
+|---|---|---|---|---|---|---|---|---|
+| 5 | Kedai Tepi | ✓ | 3.000.000 | | 3.000.000 | | | |
+| 13 | Kafe Lembayung, F-101 | ✓ | 11.760.000 | 240.000 | 12.000.000 | | | |
+| 15 | Penjualan tunai | | 15.000.000 | | | 15.000.000 | | 9.000.000 |
+| 18 | Modal Ratna | 3-110 | 10.000.000 | | | | 10.000.000 | |
+| 28 | Kafe Lembayung | ✓ | 5.000.000 | | 5.000.000 | | | |
+| 30 | Penjualan tunai | | 17.000.000 | | | 17.000.000 | | 10.200.000 |
+| 30 | **Total** | | **61.760.000** | **240.000** | **20.000.000** | **32.000.000** | **10.000.000** | **19.200.000** |
+| | | | (1-110) | (4-130) | (1-130) | (4-110) | (—) | (5-110) / (1-135) |
+
+Cross-footing: debit 61.760.000 + 240.000 = **62.000.000**; kredit 20.000.000 + 32.000.000 + 10.000.000 = **62.000.000** ✓.
+
+### 4 · Jurnal Pengeluaran Kas (JKK)
+
+| Tgl | Keterangan | Ref | Utang Usaha (D) | Lain-lain (D): akun | Ref | Jumlah | Persediaan (K) | Kas (K) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Sewa April | | | Beban Sewa | 6-120 | 4.000.000 | | 4.000.000 |
+| 2 | Ongkos angkut pembelian | | | Persediaan | 1-135 | 300.000 | | 300.000 |
+| 10 | PT Biji Nusantara, saldo awal | ✓ | 12.000.000 | | | | | 12.000.000 |
+| 12 | PT Biji Nusantara, faktur 2 Apr | ✓ | 20.000.000 | | | | 400.000 | 19.600.000 |
+| 25 | Gaji April | | | Beban Gaji | 6-110 | 7.000.000 | | 7.000.000 |
+| 29 | Prive Ratna | | | Prive Ratna | 3-120 | 2.000.000 | | 2.000.000 |
+| 30 | **Total** | | **32.000.000** | | | **13.300.000** | **400.000** | **44.900.000** |
+| | | | (2-110) | | | (—) | (1-135) | (1-110) |
+
+Cross-footing: debit 32.000.000 + 13.300.000 = **45.300.000**; kredit 400.000 + 44.900.000 = **45.300.000** ✓. Kolom Persediaan (K) menampung **potongan pembelian**, karena dalam sistem perpetual potongan mengurangi Persediaan. Dalam sistem periodik, kolom ini bernama Potongan Pembelian.
+
+### 5 · Jurnal Umum (JU)
+
+| Tgl | Akun | Ref | Debit | Kredit |
+|---|---|---|---|---|
+| 9 | Utang Usaha (CV Alat Seduh) | 2-110/✓ | 1.000.000 | |
+| | Persediaan Barang Dagang | 1-135 | | 1.000.000 |
+| 22 | Retur dan Pengurangan Harga Penjualan | 4-120 | 500.000 | |
+| | Piutang Usaha (Kedai Tepi) | 1-130/✓ | | 500.000 |
+| 22 | Persediaan Barang Dagang | 1-135 | 320.000 | |
+| | Harga Pokok Penjualan | 5-110 | | 320.000 |
+
+Perhatikan **ref ganda** "2-110/✓" dan "1-130/✓": akun kontrol harus diposting **dua kali**, ke buku besar dan ke buku pembantu. Inilah sumber kesalahan yang paling sering: memposting ke satu tempat saja.
+
+Beberapa perusahaan dengan banyak retur membuat jurnal khusus tambahan: **jurnal retur penjualan** dan **jurnal retur pembelian**.
+
+<Recall q="Ke jurnal mana masing-masing transaksi ini dicatat? (a) Menjual barang tunai. (b) Membeli peralatan toko secara kredit. (c) Membayar tagihan listrik. (d) Mencatat penyusutan akhir bulan. (e) Menerima pinjaman bank.">
+(a) **Penerimaan kas**. (b) **Pembelian**, kolom Lain-lain. (c) **Pengeluaran kas**. (d) **Jurnal umum** (penyesuaian). (e) **Penerimaan kas**, kolom Lain-lain.
+</Recall>
+
+## Posting: tiga aturan
+
+| Apa | Ke mana | Kapan |
+|---|---|---|
+| Setiap baris yang menyangkut pelanggan/pemasok | **Buku pembantu** | **Segera / harian**, agar saldo per pelanggan selalu terkini untuk penagihan dan pembayaran |
+| Setiap baris kolom **Lain-lain** | **Buku besar**, akun masing-masing | Harian atau berkala |
+| **Total** kolom berjudul akun tertentu | **Buku besar** | **Akhir bulan**, setelah *cross-footing* |
+
+Di buku besar, kolom Ref mencatat sumbernya, misalnya **JP-4** (jurnal penjualan halaman 4), **JKM-4**, **JKK-4**, **JB-4**, **JU-4**.
+
+### Buku besar: dua akun kontrol
+
+<TAkunGrid>
+  <TAkun name="Piutang Usaha (1-130)" debit={[["1 Apr saldo awal", 8000000], ["30 Apr JP-4", 27000000]]} credit={[["22 Apr JU-4", 500000], ["30 Apr JKM-4", 20000000]]} />
+  <TAkun name="Utang Usaha (2-110)" normal="K" debit={[["9 Apr JU-4", 1000000], ["30 Apr JKK-4", 32000000]]} credit={[["1 Apr saldo awal", 12000000], ["30 Apr JB-4", 29200000]]} />
+</TAkunGrid>
+
+Akun lain diposting dengan cara yang sama. Contohnya Kas: 30.000.000 + 61.760.000 (JKM) − 44.900.000 (JKK) = **46.860.000**. Persediaan menerima posting dari **lima** jurnal: JB, JP, JKM, JKK (ongkos angkut dan potongan), dan JU (retur), dengan saldo akhir 16.136.000.
+
+### Buku pembantu piutang
+
+| **Kafe Lembayung** | Ref | Debit | Kredit | Saldo |
+|---|---|---|---|---|
+| 1 Apr Saldo awal | | | | 5.000.000 |
+| 3 Apr F-101 | JP-4 | 12.000.000 | | 17.000.000 |
+| 13 Apr Pelunasan F-101 | JKM-4 | | 12.000.000 | 5.000.000 |
+| 24 Apr F-103 | JP-4 | 9.000.000 | | 14.000.000 |
+| 28 Apr Pelunasan saldo awal | JKM-4 | | 5.000.000 | **9.000.000** |
+
+| **Kedai Tepi** | Ref | Debit | Kredit | Saldo |
+|---|---|---|---|---|
+| 1 Apr Saldo awal | | | | 3.000.000 |
+| 5 Apr Pelunasan | JKM-4 | | 3.000.000 | 0 |
+| 8 Apr F-102 | JP-4 | 6.000.000 | | 6.000.000 |
+| 22 Apr Retur | JU-4 | | 500.000 | **5.500.000** |
+
+Pelunasan F-101 mengurangi piutang **Rp12.000.000**, bukan Rp11.760.000. Pelanggan melunasi seluruh faktur; selisihnya adalah potongan yang diberikan Senja Supply.
+
+### Buku pembantu utang
+
+| Pemasok | Saldo awal | + Faktur (JB) | − Retur (JU) | − Pembayaran (JKK) | **Saldo akhir** |
+|---|---|---|---|---|---|
+| PT Biji Nusantara | 12.000.000 | 20.000.000 | | 32.000.000 | **0** |
+| CV Alat Seduh | | 8.000.000 | 1.000.000 | | **7.000.000** |
+| Toko Sinar | | 1.200.000 | | | **1.200.000** |
+| **Total** | 12.000.000 | 29.200.000 | 1.000.000 | 32.000.000 | **8.200.000** |
+
+### Mencocokkan dengan akun kontrol
+
+| **Daftar saldo piutang, 30 April 2026** | Rp |
+|---|---|
+| Kafe Lembayung | 9.000.000 |
+| Kedai Tepi | 5.500.000 |
+| **Total buku pembantu** | **14.500.000** |
+| **Saldo akun kontrol Piutang Usaha** (8.000.000 + 27.000.000 − 500.000 − 20.000.000) | **14.500.000** ✓ |
+
+| **Daftar saldo utang, 30 April 2026** | Rp |
+|---|---|
+| **Total buku pembantu** | **8.200.000** |
+| **Saldo akun kontrol Utang Usaha** (12.000.000 + 29.200.000 − 1.000.000 − 32.000.000) | **8.200.000** ✓ |
+
+Jika tidak cocok, penyebab yang umum adalah: transaksi diposting ke buku besar tetapi lupa ke buku pembantu (atau sebaliknya), posting ke pelanggan yang salah (total tetap cocok, tetapi pelanggan salah ditagih!), salah jumlah di salah satu tempat, atau penjumlahan kolom jurnal yang salah.
+
+<Recall q="Total buku pembantu piutang Rp42.300.000, sedangkan akun kontrol Rp43.200.000. Selisihnya Rp900.000. Apa dugaan pertamamu?">
+Selisih **habis dibagi 9** (900.000 ÷ 9 = 100.000), petunjuk klasik **transposisi angka**: misalnya faktur Rp2.300.000 tertulis Rp3.200.000 di salah satu tempat. Periksa posting dan total kolom yang angkanya mirip. Ingat juga: kecocokan total tidak menjamin setiap pelanggan benar; posting ke pelanggan yang salah tidak terdeteksi dengan pencocokan ini.
+</Recall>
+
+## Dari buku ke ERP
+
+| Konsep manual | Padanan di software / ERP |
+|---|---|
+| Jurnal penjualan | Modul **Penjualan / Account Receivable**: faktur penjualan |
+| Jurnal pembelian | Modul **Pembelian / Account Payable**: faktur pemasok (*vendor invoice*) |
+| Jurnal penerimaan kas | **Penerimaan pelanggan**, mutasi bank masuk |
+| Jurnal pengeluaran kas | **Pembayaran pemasok**, mutasi bank keluar |
+| Buku pembantu piutang/utang | **Subledger**: kartu pelanggan/pemasok, *customer/vendor master* |
+| Mencocokkan buku pembantu dengan akun kontrol | **Rekonsiliasi subledger ke GL**, biasanya otomatis; akun kontrol diblokir dari jurnal manual |
+| Posting total akhir bulan | Posting **real-time** atau ringkasan harian ke GL |
+| Daftar saldo piutang | **Laporan umur piutang** (*aging report*) |
+
+Satu hal penting dalam ERP: **akun kontrol biasanya dikunci** sehingga tidak bisa dijurnal manual dari jurnal umum. Semua perubahan piutang harus lewat modul piutang, agar buku pembantu dan buku besar tidak pernah berbeda. Ini adalah pengendalian internal yang dibangun ke dalam sistem.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **Staf AR (*account receivable*)** mengelola penagihan, mencocokkan pembayaran yang masuk dengan faktur yang tepat (sering sulit jika pelanggan membayar beberapa faktur sekaligus tanpa keterangan), dan menyusun *aging*. **Staf AP (*account payable*)** memverifikasi faktur pemasok dengan PO dan penerimaan barang (*three-way match*), lalu menjadwalkan pembayaran.
+- **Rekonsiliasi subledger ke GL** adalah salah satu tugas wajib dalam penutupan buku bulanan (*month-end close*). Selisih sering muncul dari jurnal manual yang salah akun atau migrasi data.
+- **Saat implementasi atau migrasi software**, saldo awal buku pembantu harus dimasukkan per pelanggan dan per faktur, dan totalnya harus sama dengan akun kontrol. Kesalahan di tahap ini menghantui selama bertahun-tahun.
+- **Auditor** mengirim **konfirmasi** kepada pelanggan dan pemasok terpilih berdasarkan buku pembantu, untuk memastikan saldo per pihak benar-benar ada.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Mencatat penjualan tunai di jurnal penjualan.** Jurnal penjualan hanya untuk penjualan kredit.
+- **Memposting total kolom Lain-lain.** Baris-barisnya sudah diposting satu per satu.
+- **Lupa memposting retur atau pengurangan harga ke buku pembantu** karena dicatat di jurnal umum.
+- **Mengurangi piutang sebesar kas yang diterima**, bukan sebesar faktur yang dilunasi, saat ada potongan.
+- **Mengira akun kontrol yang cocok berarti semua benar.** Posting ke pelanggan yang salah tidak terdeteksi.
+- **Lupa *cross-footing*** sebelum memposting total.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan jurnal yang tepat (JP, JB, JKM, JKK, JU) untuk setiap transaksi perusahaan dagang berikut:
+1. Membeli barang dagang secara kredit.
+2. Membeli barang dagang secara tunai.
+3. Menerima pelunasan piutang dengan potongan.
+4. Pelanggan mengembalikan barang yang dibeli secara kredit.
+5. Membeli truk dengan menerbitkan wesel bayar (tanpa uang muka).
+6. Membayar gaji.
+7. Menjual barang secara kredit.
+8. Mencatat beban perlengkapan di akhir bulan.
+9. Pemilik menyetor tambahan modal berupa mobil.
+10. Menjual peralatan bekas secara tunai.
+
+<Toggle title="Pembahasan tingkat 1">
+1. **JB**. 2. **JKK**. 3. **JKM** (kolom Kas, Potongan Penjualan, Piutang). 4. **JU** (ref ganda ke buku pembantu). 5. **JU**: bukan pembelian kredit "biasa" dari pemasok (yang menimbulkan utang usaha), melainkan menimbulkan wesel bayar. Sebagian perusahaan mencatatnya di JB kolom Lain-lain jika kolom kreditnya fleksibel, tetapi dengan format JB di atas (kredit hanya Utang Usaha), JU lebih tepat. 6. **JKK**. 7. **JP**. 8. **JU** (penyesuaian). 9. **JU** (tidak ada kas). 10. **JKM**, kolom Lain-lain (kredit Peralatan dan, jika ada, laba penjualan aset).
+</Toggle>
+
+**Tingkat 2.** Toko Sepatu Langkah (perpetual) mencatat transaksi Mei: 
+- 3 Mei: Jual kredit ke Toko Riang Rp5.000.000 (harga pokok 3.000.000), F-201. 
+- 7 Mei: Jual kredit ke Toko Ceria Rp8.000.000 (harga pokok 4.800.000), F-202. 
+- 10 Mei: Toko Riang melunasi F-201 dengan potongan 2%. 
+- 15 Mei: Toko Ceria meretur barang Rp1.000.000 (harga pokok 600.000). 
+- 20 Mei: Jual kredit ke Toko Riang Rp4.000.000 (harga pokok 2.400.000), F-203. 
+- 28 Mei: Toko Ceria membayar sisa F-202 (sudah lewat periode potongan). 
+
+Saldo awal piutang: Toko Riang 2.000.000, Toko Ceria 0. Susun jurnal penjualan, catat penerimaan kas dan retur, lalu buat buku pembantu dan cocokkan dengan akun kontrol.
+
+<Toggle title="Pembahasan tingkat 2">
+**Jurnal penjualan**: F-201 Toko Riang 5.000.000 | 3.000.000; F-202 Toko Ceria 8.000.000 | 4.800.000; F-203 Toko Riang 4.000.000 | 2.400.000. **Total 17.000.000 | 10.200.000**.
+
+**Jurnal penerimaan kas**: 10 Mei Toko Riang: Kas 4.900.000, Potongan Penjualan 100.000, Piutang 5.000.000. 28 Mei Toko Ceria: Kas 7.000.000, Piutang 7.000.000. **Total Kas 11.900.000; Potongan 100.000; Piutang 12.000.000**.
+
+**Jurnal umum** 15 Mei: D Retur Penjualan 1.000.000 / K Piutang (Toko Ceria) 1.000.000; D Persediaan 600.000 / K HPP 600.000.
+
+**Buku pembantu**: Toko Riang = 2.000.000 + 5.000.000 − 5.000.000 + 4.000.000 = **6.000.000**. Toko Ceria = 8.000.000 − 1.000.000 − 7.000.000 = **0**. Total **6.000.000**.
+
+**Akun kontrol**: 2.000.000 + 17.000.000 − 1.000.000 − 12.000.000 = **6.000.000** ✓.
+</Toggle>
+
+**Tingkat 3.** Di akhir Juni, staf akuntansi Toko Sepatu Langkah melaporkan: total buku pembantu piutang Rp31.450.000, saldo akun kontrol Rp34.250.000. Setelah ditelusuri, ditemukan:
+- (a) Penjualan kredit ke Toko Ceria Rp1.200.000 dicatat di jurnal penjualan dan diposting ke buku pembantu **Toko Riang**.
+- (b) Total kolom Piutang Usaha di jurnal penerimaan kas dijumlah **Rp900.000 terlalu rendah**.
+- (c) Retur dari Toko Riang Rp400.000 dicatat di jurnal umum dan diposting ke akun kontrol, tetapi **tidak** ke buku pembantu.
+- (d) Penjualan kredit Rp2.300.000 ke Toko Bahagia tercatat benar di jurnal penjualan, tetapi **lupa** diposting ke buku pembantu.
+
+Hitung saldo yang benar untuk akun kontrol dan buku pembantu. Apakah keduanya cocok setelah dikoreksi? Kesalahan mana yang tidak akan terdeteksi oleh pencocokan total?
+
+<Toggle title="Pembahasan tingkat 3">
+| | Buku pembantu | Akun kontrol |
+|---|---|---|
+| Saldo sebelum koreksi | 31.450.000 | 34.250.000 |
+| (a) Salah pelanggan: Riang −1.200.000, Ceria +1.200.000 | 0 | 0 |
+| (b) Total kredit Piutang di JKM kurang 900.000 → akun kontrol terlalu tinggi | 0 | (900.000) |
+| (c) Retur belum masuk buku pembantu | (400.000) | 0 |
+| (d) Penjualan belum masuk buku pembantu | 2.300.000 | 0 |
+| **Saldo yang benar** | **33.350.000** | **33.350.000** ✓ |
+
+Setelah koreksi (b), (c), dan (d), keduanya cocok. Koreksi (a) tetap wajib dilakukan meskipun tidak mengubah angka apa pun di tabel ini.
+
+Pelajaran penting:
+- Kesalahan **(a)** tidak memengaruhi total sama sekali. Pencocokan total **tidak mendeteksinya**. Ia hanya ketahuan jika Toko Riang mengeluh ditagih untuk barang yang tidak dibelinya, atau jika Toko Ceria membayar faktur yang "tidak ada" di kartunya. Inilah sebabnya auditor mengirim **konfirmasi saldo** kepada pelanggan.
+- Kesalahan bisa ada di **kedua sisi** sekaligus: (b) ada di akun kontrol, (c) dan (d) di buku pembantu. Rekonsiliasi baru selesai saat selisihnya **nol**, bukan saat beberapa kesalahan sudah ditemukan.
+</Toggle>
+
+## Benang merah
+
+Semua bagian Level 1 sudah lengkap: persamaan akuntansi, debit-kredit, siklus usaha jasa, pengendalian kas, perusahaan dagang dengan dua sistem persediaan, dan sistem jurnal khusus. Saatnya menyatukan semuanya dalam satu kasus besar perusahaan dagang, dari dokumen sumber sampai laporan keuangan. Lanjutkan ke [[studi-kasus-siklus-dagang]].

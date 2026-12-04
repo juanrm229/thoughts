@@ -1,0 +1,361 @@
+---
+title: Pembelian & Penjualan Barang (Sistem Perpetual)
+icon: 📦
+subject: akuntansi
+module: akt-1
+order: 22
+part: c
+summary: "Jurnal harian perusahaan dagang dengan sistem perpetual: pembelian tunai dan kredit, diskon dagang, potongan pembelian (2/10, n/30), retur, ongkos angkut dengan syarat FOB, penjualan berikut HPP-nya, retur dan potongan penjualan, susut persediaan, PPN, dan jurnal penutup. Dilengkapi satu bulan transaksi Senja Supply yang ditelusuri sampai laba kotor."
+tags: [fondasi, perusahaan dagang, sistem perpetual, potongan, retur, FOB, ongkos angkut, PPN, susut persediaan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1861, label: 'John Wanamaker membuka toko di Philadelphia; kelak dikenal dengan label harga tetap dan jaminan uang kembali, cikal bakal kebijakan retur modern' }
+  - { year: 1936, label: 'Kamar Dagang Internasional (ICC) menerbitkan Incoterms pertama, termasuk FOB (Free On Board)' }
+  - { year: 1952, label: 'Uniform Commercial Code Amerika dirumuskan; istilah FOB shipping point dan FOB destination yang dipakai buku teks akuntansi berasal dari sini' }
+  - { year: 1974, label: 'Barang pertama dipindai barcode di kasir supermarket di Ohio; sistem perpetual otomatis menjadi mungkin di ritel' }
+  - { year: 2020, label: 'Incoterms 2020: FOB hanya untuk angkutan laut; untuk angkutan lain dianjurkan FCA' }
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Bab akuntansi perusahaan dagang: sistem perpetual.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Bab 5: recording purchases and sales under a perpetual system.' }
+  - { title: 'PSAK 202 / IAS 2: Persediaan', author: 'DSAK IAI / IASB', note: 'Biaya perolehan persediaan termasuk biaya angkut; diskon dan potongan mengurangi biaya.' }
+  - { title: 'PSAK 115 / IFRS 15: Pendapatan dari Kontrak dengan Pelanggan', author: 'DSAK IAI / IASB', note: 'Pengalihan pengendalian, imbalan variabel, hak retur.' }
+  - { title: 'Incoterms 2020', author: 'International Chamber of Commerce', year: 2019 }
+cards:
+  - q: Apa arti syarat "2/10, n/30"?
+    a: 'Pembeli mendapat **potongan 2%** jika membayar dalam **10 hari** sejak tanggal faktur; jika tidak, seluruh tagihan (**neto**) jatuh tempo dalam **30 hari**.'
+  - q: Berapa "bunga" yang sebenarnya dibayar pembeli yang melewatkan potongan 2/10, n/30?
+    a: 'Dengan tidak mengambil potongan, pembeli "meminjam" 98% dari tagihan selama 20 hari dengan biaya 2%. Bunga setahun ≈ 2/98 × 365/20 ≈ **37%**. Karena itu hampir selalu lebih murah meminjam dari bank untuk mengambil potongan.'
+  - q: Jurnal pembelian kredit, retur, dan pelunasan dengan potongan dalam sistem perpetual?
+    a: 'Beli: **D Persediaan / K Utang Usaha**. Retur: **D Utang Usaha / K Persediaan**. Bayar dalam periode potongan: **D Utang Usaha (sisa) / K Kas, K Persediaan (potongan)**. Potongan mengurangi biaya persediaan.'
+  - q: Siapa menanggung ongkos angkut dalam FOB shipping point dan FOB destination? Bagaimana mencatatnya?
+    a: '**FOB shipping point**: kepemilikan berpindah saat barang dikirim, **pembeli** menanggung ongkos angkut dan mencatatnya sebagai bagian **Persediaan**. **FOB destination**: kepemilikan berpindah saat barang tiba, **penjual** menanggung ongkos dan mencatatnya sebagai **Beban Angkut Penjualan** (beban penjualan).'
+  - q: Kenapa penjualan dalam sistem perpetual butuh dua jurnal?
+    a: 'Jurnal pertama mencatat **pendapatan** (D Piutang/Kas, K Penjualan) sebesar harga jual. Jurnal kedua mencatat **biaya barang yang keluar** (D HPP, K Persediaan) sebesar harga pokok. Keduanya diperlukan agar persediaan dan HPP selalu terkini.'
+  - q: Jurnal retur penjualan atas barang yang masih layak jual?
+    a: '(1) **D Retur dan Pengurangan Harga Penjualan / K Piutang Usaha (atau Kas)** sebesar harga jual; (2) **D Persediaan / K HPP** sebesar harga pokok barang yang kembali. Untuk pengurangan harga tanpa pengembalian barang, hanya jurnal (1).'
+  - q: Apa itu susut persediaan dan bagaimana mencatatnya?
+    a: '**Susut** (*shrinkage*) adalah selisih kurang antara persediaan menurut buku dan hasil hitung fisik akibat hilang, dicuri, rusak, atau salah catat. Dicatat **D HPP / K Persediaan** (jika jumlahnya normal). Susut yang tidak normal bisa disajikan sebagai beban tersendiri.'
+  - q: Apa beda diskon dagang dan potongan tunai?
+    a: '**Diskon dagang** (*trade discount*) adalah pengurangan dari harga daftar sebelum transaksi; **tidak dicatat**, transaksi langsung dicatat sebesar harga setelah diskon. **Potongan tunai** (*cash discount*) diberikan untuk pembayaran cepat setelah transaksi terjadi; dicatat saat pembayaran.'
+feynman: Jelaskan kepada staf gudang baru kenapa barang yang dikirim pemasok tanggal 30 Desember dan baru tiba tanggal 3 Januari bisa saja harus ikut dihitung sebagai persediaan perusahaan per 31 Desember.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Menjurnal pembelian tunai dan kredit, **diskon dagang**, **potongan pembelian**, **retur pembelian**, dan **ongkos angkut**.
+- Menerapkan syarat **FOB shipping point** dan **FOB destination** pada pencatatan dan pada penentuan kepemilikan persediaan.
+- Menjurnal penjualan beserta **HPP**-nya, **retur dan pengurangan harga penjualan**, dan **potongan penjualan**.
+- Mencatat **susut persediaan** dari hasil hitung fisik.
+- Menjurnal transaksi dagang dengan **PPN**.
+- Menyusun jurnal penutup perusahaan dagang (perpetual).
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. Harga daftar Rp1.000.000 dengan diskon bertingkat 20% + 10%. Berapa yang dibayar?
+2. Pemasok memberi syarat 2/10, n/30 atas tagihan Rp50 juta. Kas sedang tipis. Mana yang lebih masuk akal: menunda pembayaran sampai hari ke-30, atau meminjam dari bank berbunga 12% setahun untuk membayar di hari ke-10?
+3. Kafe pelanggan mengembalikan biji kopi yang salah varian. Apakah HPP ikut berubah?
+</Callout>
+
+## 📜 Asal-usul: kredit, potongan, dan "di atas kapal"
+
+Perdagangan selalu bergantung pada kredit. Pedagang grosir abad ke-19 terbiasa memberi pengecer tenggat pembayaran berbulan-bulan. Untuk mempercepat arus kas, mereka menawarkan imbalan bagi yang membayar cepat: potongan beberapa persen. Kebiasaan ini lama-lama mengeras menjadi kode singkat yang masih kita pakai, seperti **"2/10, n/30"**.
+
+Istilah **FOB** (*Free On Board*) lebih tua lagi dan lahir di pelabuhan. Dalam perdagangan laut, penjual "membebaskan" barang di atas kapal: biaya dan risiko menjadi tanggungan pembeli begitu barang melewati pagar kapal. Kamar Dagang Internasional menstandarkan istilah-istilah ini dalam **Incoterms** pertama (1936), yang direvisi beberapa kali hingga **Incoterms 2020**. Buku teks akuntansi memakai versi Amerika dari *Uniform Commercial Code* (1952): **FOB shipping point** (kepemilikan berpindah di titik pengiriman) dan **FOB destination** (kepemilikan berpindah di tujuan). Logika yang sama berlaku: **siapa pemilik barang selama perjalanan, dialah yang menanggung ongkos dan risikonya**.
+
+Retur juga punya sejarah. Toko-toko besar abad ke-19 seperti Le Bon Marché di Paris dan **Wanamaker's** di Philadelphia (dibuka 1861) memperkenalkan hal yang revolusioner: harga tetap dan **jaminan uang kembali**. Pelanggan jadi berani membeli, tetapi toko perlu mencatat pengembalian barang. Lahirlah akun **Retur Penjualan**.
+
+Lalu pada **26 Juni 1974**, sebungkus permen karet menjadi barang pertama yang dipindai *barcode* di kasir supermarket di Ohio. Sejak itu setiap penjualan bisa langsung mengurangi persediaan dan mencatat HPP. **Sistem perpetual**, yang dulu hanya praktis untuk barang mahal seperti mobil dan perhiasan, menjadi standar ritel.
+
+## Bagian 1 · Pembelian
+
+### Diskon dagang: tidak dicatat
+
+Pemasok sering mencantumkan **harga daftar** (*list price*) di katalog, lalu memberi **diskon dagang** kepada pembeli tertentu, misalnya pedagang grosir atau pembeli dalam jumlah besar. Diskon dagang **tidak dicatat**: transaksi dicatat sebesar harga setelah diskon, karena itulah harga sebenarnya.
+
+Diskon bertingkat dihitung **berurutan**, bukan dijumlahkan: Rp1.000.000 dengan diskon 20% + 10% = 1.000.000 × 0,8 × 0,9 = **Rp720.000**, bukan Rp700.000. (Jawaban "Tebak dulu" nomor 1.)
+
+### Pembelian tunai dan kredit
+
+Dalam sistem perpetual, semua yang menambah biaya barang didebit ke **Persediaan Barang Dagang**.
+
+<Jurnal date="3 Mar" title="Membeli 200 kg biji kopi @ Rp150.000 dari PT Biji Nusantara; termin 2/10, n/30; FOB shipping point" rows={[["Persediaan Barang Dagang", 30000000, 0], ["Utang Usaha (PT Biji Nusantara)", 0, 30000000]]} />
+
+### Ongkos angkut dan syarat FOB
+
+Karena syaratnya **FOB shipping point**, barang menjadi milik Senja Supply sejak diserahkan ke ekspedisi, dan Senja Supply menanggung ongkos angkutnya. Ongkos itu adalah **biaya untuk membawa persediaan ke lokasi siap dijual**, sehingga menambah Persediaan (PSAK 202).
+
+<Jurnal date="3 Mar" title="Membayar ongkos angkut ke ekspedisi" rows={[["Persediaan Barang Dagang", 950000, 0], ["Kas", 0, 950000]]} />
+
+| Syarat | Kepemilikan berpindah | Menanggung ongkos | Pencatatan oleh penanggung |
+|---|---|---|---|
+| **FOB shipping point** | Saat barang **dikirim** | **Pembeli** | Pembeli: D **Persediaan** |
+| **FOB destination** | Saat barang **tiba** | **Penjual** | Penjual: D **Beban Angkut Penjualan** |
+
+Kadang penjual membayarkan ongkos angkut yang sebenarnya tanggungan pembeli, lalu menambahkannya ke faktur. Pembeli tetap mencatat D Persediaan, hanya kreditnya ke Utang Usaha, bukan Kas.
+
+### Retur dan pengurangan harga pembelian
+
+<Jurnal date="5 Mar" title="Mengembalikan 10 kg biji kopi cacat; menerbitkan nota debit" rows={[["Utang Usaha (PT Biji Nusantara)", 1500000, 0], ["Persediaan Barang Dagang", 0, 1500000]]} note="Disebut nota debit karena pembeli mendebit (mengurangi) utangnya kepada pemasok. Jika barang tidak dikembalikan tetapi pemasok memberi pengurangan harga, jurnalnya sama." />
+
+### Potongan pembelian
+
+Batas waktu potongan: 10 hari dari 3 Maret, yaitu **13 Maret**. Potongan dihitung dari tagihan **setelah retur**, bukan dari tagihan awal.
+
+| | Rp |
+|---|---|
+| Tagihan awal | 30.000.000 |
+| Retur | (1.500.000) |
+| Sisa utang | 28.500.000 |
+| Potongan 2% | (570.000) |
+| **Kas yang dibayar** | **27.930.000** |
+
+<Jurnal date="12 Mar" title="Melunasi utang dalam periode potongan" rows={[["Utang Usaha (PT Biji Nusantara)", 28500000, 0], ["Kas", 0, 27930000], ["Persediaan Barang Dagang", 0, 570000]]} total note="Potongan mengurangi biaya persediaan, karena barang itu ternyata diperoleh lebih murah." />
+
+Jika Senja Supply baru membayar tanggal 1 April, jurnalnya D Utang Usaha 28.500.000 / K Kas 28.500.000, tanpa potongan.
+
+**Biaya pokok per kg** setelah semua penyesuaian:
+
+| | Rp |
+|---|---|
+| Harga beli 200 kg | 30.000.000 |
+| + Ongkos angkut | 950.000 |
+| − Retur 10 kg | (1.500.000) |
+| − Potongan | (570.000) |
+| **Biaya 190 kg** | **28.880.000** |
+| **Per kg** | **152.000** |
+
+<Recall q="Menurut hitungan di atas, apa yang terjadi pada biaya per kg jika Senja Supply melewatkan potongan? Dan jika syaratnya FOB destination?">
+Melewatkan potongan: biaya 190 kg = 29.450.000, atau **Rp155.000/kg**. FOB destination: ongkos angkut ditanggung pemasok, jadi biaya 190 kg = 27.930.000, atau **Rp147.000/kg**. Syarat pembelian dan disiplin membayar langsung memengaruhi harga pokok dan margin.
+</Recall>
+
+### Kenapa potongan hampir selalu harus diambil
+
+Melewatkan potongan 2/10, n/30 berarti membayar 2% untuk "meminjam" uang selama 20 hari tambahan (hari ke-10 sampai hari ke-30).
+
+> Bunga efektif setahun ≈ **2 ÷ 98 × 365 ÷ 20 ≈ 37,2%**
+
+Jawaban "Tebak dulu" nomor 2: meminjam dari bank berbunga 12% untuk mengambil potongan jauh lebih murah. Bunga bank 20 hari atas Rp49 juta hanya sekitar Rp322.000, sedangkan potongannya Rp1.000.000.
+
+<Toggle title="Pendalaman: metode bruto vs metode neto">
+Contoh di atas memakai **metode bruto** (*gross method*): pembelian dicatat sebesar harga penuh, potongan dicatat saat diambil.
+
+**Metode neto** (*net method*) mencatat pembelian sebesar harga **setelah potongan**, karena perusahaan yang dikelola baik pasti mengambilnya. Jika potongan terlewat, selisihnya dicatat sebagai **Potongan Pembelian yang Hilang** (*purchase discounts lost*), yaitu beban keuangan.
+
+Untuk pembelian 3 Maret (setelah retur): Persediaan dicatat 27.930.000 / Utang Usaha 27.930.000. Jika dibayar terlambat: D Utang Usaha 27.930.000, D Potongan Pembelian yang Hilang 570.000 / K Kas 28.500.000.
+
+Kelebihan metode neto: **inefisiensi terlihat** di laporan laba rugi. Pada metode bruto, potongan yang terlewat "tersembunyi" di dalam biaya persediaan yang lebih tinggi.
+</Toggle>
+
+## Bagian 2 · Penjualan
+
+### Penjualan: dua jurnal sekaligus
+
+<Jurnal date="15 Mar" title="(a) Menjual 120 kg ke Kafe Lembayung @ Rp240.000; termin 2/10, n/30; FOB destination" rows={[["Piutang Usaha (Kafe Lembayung)", 28800000, 0], ["Penjualan", 0, 28800000]]} />
+
+<Jurnal date="15 Mar" title="(b) Mencatat harga pokok barang yang keluar: 120 kg × Rp152.000" rows={[["Harga Pokok Penjualan", 18240000, 0], ["Persediaan Barang Dagang", 0, 18240000]]} />
+
+Karena syaratnya **FOB destination**, Senja Supply menanggung ongkos kirim ke kafe:
+
+<Jurnal date="15 Mar" title="Membayar ongkos kirim ke pelanggan" rows={[["Beban Angkut Penjualan", 400000, 0], ["Kas", 0, 400000]]} note="Beban penjualan, bukan bagian HPP: ongkos ini tidak membawa barang ke kondisi siap dijual, tetapi menyerahkannya ke pelanggan." />
+
+Kapan pendapatan diakui? Menurut **PSAK 115 / IFRS 15**, saat **pengendalian** atas barang berpindah ke pelanggan. Dengan FOB destination, secara umum itu terjadi saat barang tiba di kafe. Jika barang dikirim 31 Maret dan tiba 2 April, penjualannya milik bulan April.
+
+### Retur dan pengurangan harga penjualan
+
+Kafe Lembayung mengembalikan 5 kg yang salah varian. Barangnya masih utuh dan bisa dijual lagi.
+
+<Jurnal date="18 Mar" title="(a) Retur 5 kg @ Rp240.000; menerbitkan nota kredit" rows={[["Retur dan Pengurangan Harga Penjualan", 1200000, 0], ["Piutang Usaha (Kafe Lembayung)", 0, 1200000]]} />
+
+<Jurnal date="18 Mar" title="(b) Barang kembali ke gudang: 5 kg × Rp152.000" rows={[["Persediaan Barang Dagang", 760000, 0], ["Harga Pokok Penjualan", 0, 760000]]} />
+
+Jawaban "Tebak dulu" nomor 3: **ya, HPP berkurang**, karena barang itu ternyata tidak terjual.
+
+Variasi yang perlu dikenali:
+
+| Situasi | Jurnal (a) pendapatan | Jurnal (b) persediaan |
+|---|---|---|
+| Barang dikembalikan, **layak jual** | D Retur Penjualan / K Piutang | D Persediaan / K HPP sebesar harga pokok |
+| Barang dikembalikan, **rusak total** | D Retur Penjualan / K Piutang | Tidak ada; atau jika ada nilai sisa, D Persediaan sebesar nilai realisasi neto / K HPP |
+| **Pengurangan harga**, barang tidak dikembalikan (cacat ringan, terlambat) | D Retur dan Pengurangan Harga Penjualan / K Piutang | Tidak ada |
+
+### Potongan penjualan
+
+Kafe Lembayung membayar 25 Maret, masih dalam periode potongan (batas 25 Maret).
+
+<Jurnal date="25 Mar" title="Menerima pelunasan dari Kafe Lembayung" rows={[["Kas", 27048000, 0], ["Potongan Penjualan", 552000, 0], ["Piutang Usaha (Kafe Lembayung)", 0, 27600000]]} total note="Piutang setelah retur: 28.800.000 − 1.200.000 = 27.600.000. Potongan 2% = 552.000." />
+
+### Penjualan tunai di toko
+
+<Jurnal date="28 Mar" title="Penjualan tunai eceran 40 kg @ Rp240.000 (rekap POS)" rows={[["Kas", 9600000, 0], ["Penjualan", 0, 9600000], ["Harga Pokok Penjualan", 6080000, 0], ["Persediaan Barang Dagang", 0, 6080000]]} note="Dalam POS, kedua jurnal terbentuk otomatis setiap barang dipindai." />
+
+## Bagian 3 · Akhir periode
+
+### Susut persediaan
+
+Sistem perpetual memberi saldo persediaan **menurut buku**. Hitung fisik (*stock opname*) tetap wajib, karena barang bisa hilang, dicuri, rusak, atau salah catat.
+
+<TAkunGrid>
+  <TAkun name="Persediaan Barang Dagang (Maret)" debit={[["1 Mar saldo awal", 20000000], ["3 Mar beli", 30000000], ["3 Mar ongkos angkut", 950000], ["18 Mar retur penjualan", 760000]]} credit={[["5 Mar retur pembelian", 1500000], ["12 Mar potongan", 570000], ["15 Mar HPP", 18240000], ["28 Mar HPP", 6080000]]} />
+</TAkunGrid>
+
+Saldo buku **Rp25.320.000**. Hasil hitung fisik 31 Maret: **Rp25.016.000**. Selisih Rp304.000 (2 kg biji kopi) tidak dapat dijelaskan.
+
+<Jurnal date="31 Mar" title="Penyesuaian susut persediaan" rows={[["Harga Pokok Penjualan", 304000, 0], ["Persediaan Barang Dagang", 0, 304000]]} note="Susut yang normal diperlakukan sebagai bagian dari HPP. Susut besar atau tidak wajar (misalnya pencurian besar) bisa disajikan sebagai beban tersendiri dan perlu diselidiki." />
+
+Di ritel modern, susut adalah angka yang dipantau ketat. Biasanya dinyatakan sebagai **persentase penjualan**, dan untuk ritel umumnya berada di kisaran 1–2%. Kenaikan tajam bisa menandakan pencurian oleh pelanggan, kecurangan karyawan, atau kesalahan penerimaan barang.
+
+### Hasil bulan Maret
+
+| **Senja Supply · Laba kotor dari transaksi Maret** | Rp | Rp |
+|---|---|---|
+| Penjualan (28.800.000 + 9.600.000) | | 38.400.000 |
+| Retur dan pengurangan harga penjualan | 1.200.000 | |
+| Potongan penjualan | 552.000 | (1.752.000) |
+| **Penjualan bersih** | | **36.648.000** |
+| HPP (18.240.000 − 760.000 + 6.080.000 + 304.000) | | (23.864.000) |
+| **Laba kotor** | | **12.784.000** |
+| Beban angkut penjualan (masuk beban penjualan) | | (400.000) |
+
+Margin laba kotor = 12.784.000 ÷ 36.648.000 ≈ **34,9%**. Margin per kg sebelum retur, potongan, dan susut adalah (240.000 − 152.000) ÷ 240.000 ≈ 36,7%. Selisihnya adalah "kebocoran kecil" yang dalam setahun bisa bernilai puluhan juta.
+
+### Jurnal penutup (perpetual)
+
+Akun-akun perusahaan dagang ditutup dengan pola yang sama seperti di [[jurnal-penutup]]. Akun kontra pendapatan (saldo debit) ditutup bersama beban.
+
+<Jurnal title="(1) Menutup akun bersaldo kredit" rows={[["Penjualan", 38400000, 0], ["Ikhtisar Laba Rugi", 0, 38400000]]} />
+
+<Jurnal title="(2) Menutup akun bersaldo debit (hanya akun dari contoh ini)" rows={[["Ikhtisar Laba Rugi", 26016000, 0], ["Retur dan Pengurangan Harga Penjualan", 0, 1200000], ["Potongan Penjualan", 0, 552000], ["Harga Pokok Penjualan", 0, 23864000], ["Beban Angkut Penjualan", 0, 400000]]} total note="Lalu, seperti biasa: (3) saldo Ikhtisar Laba Rugi ke Modal, (4) Prive ke Modal. Persediaan adalah akun riil dan tidak ditutup." />
+
+<Recall q="Toko membeli barang Rp10 juta (2/10, n/30, FOB shipping point), membayar ongkos angkut Rp200 ribu, meretur Rp1 juta, lalu melunasi dalam periode potongan. Berapa biaya persediaan yang tercatat?">
+10.000.000 + 200.000 − 1.000.000 − potongan 2% × 9.000.000 (180.000) = **Rp9.020.000**.
+</Recall>
+
+## Bagian 4 · Dengan PPN
+
+Jika Senja Supply adalah PKP, setiap transaksi di atas membawa PPN. Contoh dengan tarif efektif 11%:
+
+<Jurnal date="3 Mar" title="Pembelian dengan PPN" rows={[["Persediaan Barang Dagang", 30000000, 0], ["PPN Masukan", 3300000, 0], ["Utang Usaha", 0, 33300000]]} total />
+
+<Jurnal date="5 Mar" title="Retur pembelian dengan nota retur" rows={[["Utang Usaha", 1665000, 0], ["Persediaan Barang Dagang", 0, 1500000], ["PPN Masukan", 0, 165000]]} total note="Retur atas barang kena pajak didokumentasikan dengan nota retur, dan PPN masukan berkurang." />
+
+<Jurnal date="15 Mar" title="Penjualan kredit dengan PPN" rows={[["Piutang Usaha", 31968000, 0], ["Penjualan", 0, 28800000], ["PPN Keluaran", 0, 3168000]]} total note="Ditambah jurnal HPP seperti biasa. HPP dan persediaan tidak terpengaruh PPN." />
+
+<Jurnal date="18 Mar" title="Retur penjualan dengan PPN" rows={[["Retur dan Pengurangan Harga Penjualan", 1200000, 0], ["PPN Keluaran", 132000, 0], ["Piutang Usaha", 0, 1332000]]} total />
+
+Untuk potongan tunai, contoh di kebun ini menghitung potongan dari harga **sebelum PPN**. Perlakuan PPN atas potongan yang diberikan setelah faktur pajak terbit mengikuti ketentuan perpajakan, dan dibahas di Level 3 bersama faktur pajak dan SPT Masa PPN.
+
+## Siapa pemilik barang? Masalah *cut-off*
+
+Di akhir periode, persediaan yang dilaporkan harus mencakup **semua barang milik perusahaan**, di mana pun lokasinya, dan **tidak mencakup** barang milik pihak lain meskipun ada di gudang.
+
+| Situasi per 31 Desember | Masuk persediaan siapa? |
+|---|---|
+| Barang dikirim pemasok 30 Des, **FOB shipping point**, tiba 3 Jan | **Pembeli** (sudah miliknya sejak dikirim). Pembelian dan utangnya juga harus dicatat di Desember |
+| Barang dikirim pemasok 30 Des, **FOB destination**, tiba 3 Jan | **Penjual** (masih miliknya selama perjalanan) |
+| Barang titipan (**konsinyasi**) dari pihak lain yang dipajang di toko | **Pemilik barang** (*consignor*), bukan toko yang menjualkan |
+| Barang yang sudah dijual dan dibayar, tetapi pelanggan minta disimpan dulu (*bill-and-hold*) | Umumnya **pelanggan**, jika syarat pengalihan pengendalian terpenuhi |
+
+Kesalahan *cut-off* adalah salah satu cara paling umum laporan keuangan menjadi salah saji, baik karena lalai maupun sengaja: penjualan bulan Januari "ditarik" ke Desember agar target tercapai. Kaitannya dengan analisis kesalahan dibahas di [[koreksi-kesalahan]] dan [[sistem-periodik-dan-hpp]].
+
+<Toggle title="Pendalaman: retur yang bisa diperkirakan (PSAK 115)">
+Jika pelanggan berhak mengembalikan barang dan tingkat retur bisa diperkirakan (misalnya toko daring dengan retur historis 5%), PSAK 115 / IFRS 15 meminta penjual **tidak mengakui pendapatan untuk barang yang diperkirakan akan dikembalikan**. Penjual mencatat **liabilitas pengembalian dana** (*refund liability*) dan **aset hak atas barang yang dikembalikan**. Ini termasuk konsep **imbalan variabel**, yang dibahas di Level 2. Di Level 1, retur dicatat saat terjadi.
+</Toggle>
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- **ERP mencatat semuanya dari dokumen**: *purchase order* → *goods receipt* (menambah persediaan) → *vendor invoice* (mengakui utang) → *payment*. Di sisi penjualan: *sales order* → *delivery* (mengurangi persediaan, mencatat HPP) → *billing* (mengakui piutang dan pendapatan). Akuntan jarang membuat jurnal pembelian manual, tetapi harus paham jurnal di balik setiap dokumen untuk menelusuri selisih.
+- **Akun "barang diterima belum ditagih"** (*GR/IR clearing*) di ERP menampung barang yang sudah diterima tetapi fakturnya belum datang. Merapikan akun ini setiap bulan adalah pekerjaan rutin.
+- **Stock opname** dilakukan bulanan, triwulanan, atau dengan *cycle count* (menghitung sebagian barang setiap hari secara bergiliran). Auditor eksternal selalu menghadiri hitung fisik akhir tahun.
+- **Tim *treasury*** memutuskan potongan mana yang diambil berdasarkan posisi kas, memakai perhitungan bunga efektif seperti di atas.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menghitung potongan dari tagihan sebelum retur.** Potongan berlaku atas sisa tagihan.
+- **Lupa jurnal HPP** saat menjual atau jurnal persediaan saat menerima retur penjualan.
+- **Menukar akun ongkos angkut**: angkut pembelian masuk Persediaan; angkut penjualan masuk beban penjualan.
+- **Menjumlahkan diskon bertingkat.** 20% + 10% bukan 30%.
+- **Mencatat retur pembelian di akun Retur Penjualan**, atau sebaliknya. Di sistem perpetual, retur pembelian langsung mengurangi Persediaan.
+- **Mengabaikan barang dalam perjalanan** saat menghitung persediaan akhir.
+- **Mencatat potongan penjualan sebagai beban usaha.** Potongan penjualan adalah pengurang pendapatan.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Toko Peralatan Dapur Sendok Emas (sistem perpetual) melakukan transaksi berikut. Buat jurnalnya.
+- 2 Jun: Membeli barang Rp40.000.000 (harga daftar Rp50.000.000, diskon dagang 20%), termin 2/10, n/30, FOB shipping point.
+- 2 Jun: Membayar ongkos angkut Rp500.000.
+- 4 Jun: Mengembalikan barang cacat Rp2.000.000.
+- 11 Jun: Melunasi utang.
+- 14 Jun: Menjual barang secara kredit Rp30.000.000, harga pokok Rp18.000.000, termin 1/10, n/30, FOB destination. Ongkos kirim Rp350.000 dibayar tunai.
+- 16 Jun: Pelanggan mendapat pengurangan harga Rp1.000.000 karena kemasan penyok (barang tidak dikembalikan).
+- 24 Jun: Pelanggan melunasi.
+
+<Toggle title="Pembahasan tingkat 1">
+| Tanggal | Akun | Debit | Kredit |
+|---|---|---|---|
+| 2 Jun | Persediaan | 40.000.000 | |
+| | Utang Usaha | | 40.000.000 |
+| 2 Jun | Persediaan | 500.000 | |
+| | Kas | | 500.000 |
+| 4 Jun | Utang Usaha | 2.000.000 | |
+| | Persediaan | | 2.000.000 |
+| 11 Jun | Utang Usaha | 38.000.000 | |
+| | Kas | | 37.240.000 |
+| | Persediaan (2% × 38.000.000) | | 760.000 |
+| 14 Jun | Piutang Usaha | 30.000.000 | |
+| | Penjualan | | 30.000.000 |
+| | HPP | 18.000.000 | |
+| | Persediaan | | 18.000.000 |
+| 14 Jun | Beban Angkut Penjualan | 350.000 | |
+| | Kas | | 350.000 |
+| 16 Jun | Retur dan Pengurangan Harga Penjualan | 1.000.000 | |
+| | Piutang Usaha | | 1.000.000 |
+| 24 Jun | Kas | 28.710.000 | |
+| | Potongan Penjualan (1% × 29.000.000) | 290.000 | |
+| | Piutang Usaha | | 29.000.000 |
+
+Diskon dagang tidak dicatat. Pengurangan harga tanpa pengembalian barang tidak menyentuh HPP. 24 Juni masih dalam periode potongan (batas 24 Juni).
+</Toggle>
+
+**Tingkat 2.** Dari Tingkat 1, hitung (a) saldo persediaan akhir Juni jika saldo awal Rp15.000.000; (b) penjualan bersih, laba kotor, dan margin laba kotor. (c) Hitung fisik akhir Juni menunjukkan persediaan Rp34.500.000. Buat jurnal penyesuaiannya dan hitung ulang laba kotor.
+
+<Toggle title="Pembahasan tingkat 2">
+**(a)** 15.000.000 + 40.000.000 + 500.000 − 2.000.000 − 760.000 − 18.000.000 = **Rp34.740.000**.
+
+**(b)** Penjualan bersih = 30.000.000 − 1.000.000 − 290.000 = **28.710.000**. Laba kotor = 28.710.000 − 18.000.000 = **10.710.000**. Margin = 10.710.000 ÷ 28.710.000 ≈ **37,3%**.
+
+**(c)** Susut = 34.740.000 − 34.500.000 = **240.000**: D HPP 240.000 / K Persediaan 240.000. HPP menjadi 18.240.000; laba kotor **10.470.000**; margin ≈ **36,5%**.
+</Toggle>
+
+**Tingkat 3.** Gudang Senja Supply mencatat persediaan hasil hitung fisik per 31 Desember 2026 sebesar Rp92.000.000. Auditor menemukan:
+1. Barang Rp6.000.000 dibeli dengan **FOB shipping point**, dikirim pemasok 29 Desember, tiba 2 Januari. Belum dihitung, dan pembeliannya belum dicatat.
+2. Barang Rp4.000.000 dibeli dengan **FOB destination**, dikirim 30 Desember, tiba 3 Januari. Belum dihitung; faktur sudah dicatat sebagai pembelian Desember.
+3. Barang konsinyasi milik roaster lokal senilai Rp3.500.000 terpajang di toko dan **ikut dihitung**.
+4. Barang dengan harga pokok Rp2.500.000 dijual dengan **FOB shipping point** dan dikirim 31 Desember, masih di truk saat hitung fisik. Penjualan sudah dicatat dan barang tidak ikut dihitung.
+5. Barang dengan harga pokok Rp1.800.000 dijual dengan **FOB destination**, dikirim 30 Desember, tiba di pelanggan 2 Januari. Penjualan Rp2.700.000 sudah dicatat Desember, dan barang tidak ikut dihitung.
+
+Berapa persediaan yang benar? Jurnal koreksi apa yang diperlukan di buku 2026?
+
+<Toggle title="Pembahasan tingkat 3">
+| | Rp |
+|---|---|
+| Hitung fisik | 92.000.000 |
+| (1) Milik Senja Supply sejak dikirim: **tambah** | 6.000.000 |
+| (2) Masih milik pemasok: **tidak ditambah** | 0 |
+| (3) Bukan milik Senja Supply: **kurangi** | (3.500.000) |
+| (4) Sudah milik pembeli sejak dikirim: **tidak ditambah** | 0 |
+| (5) Masih milik Senja Supply sampai tiba: **tambah** | 1.800.000 |
+| **Persediaan yang benar** | **96.300.000** |
+
+Jurnal koreksi:
+- **(1)** Pembelian belum dicatat: D Persediaan 6.000.000 / K Utang Usaha 6.000.000.
+- **(2)** Pembelian dicatat terlalu dini (barang belum milik Senja Supply): balik jurnalnya, D Utang Usaha 4.000.000 / K Persediaan 4.000.000. Jika tidak dibalik, persediaan buku memuat barang yang tidak dihitung dan tidak dimiliki.
+- **(3)** Tidak ada jurnal; cukup dikeluarkan dari hasil hitung. Konsinyasi tidak pernah dicatat sebagai pembelian.
+- **(4)** Tidak ada koreksi: penjualan dan HPP sudah benar di Desember.
+- **(5)** Penjualan dicatat terlalu dini: balik penjualan D Penjualan 2.700.000 / K Piutang Usaha 2.700.000, dan balik HPP D Persediaan 1.800.000 / K HPP 1.800.000. Pendapatan dan HPP baru diakui Januari.
+
+Dampak pada laba 2026 dari butir (5) saja: laba kotor turun **Rp900.000**. Kasus seperti (5) adalah pola klasik manipulasi *cut-off* untuk mengejar target akhir tahun.
+</Toggle>
+
+## Benang merah
+
+Sistem perpetual mencatat HPP setiap kali barang terjual. Namun banyak usaha kecil, dan banyak soal ujian, memakai cara lama: akun Pembelian, lalu HPP dihitung dari hitung fisik di akhir periode. Lanjutkan ke [[sistem-periodik-dan-hpp]].

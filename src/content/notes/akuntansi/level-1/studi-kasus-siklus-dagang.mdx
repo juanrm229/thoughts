@@ -1,0 +1,604 @@
+---
+title: 'Studi Kasus: Bulan Pertama UD Seduh Rasa'
+icon: 🧪
+subject: akuntansi
+module: akt-1
+order: 25
+part: c
+summary: "Ujian komprehensif Level 1. Kamu menjadi akuntan toko alat seduh kopi yang baru dibuka, menerima 30 dokumen selama Oktober 2026, lalu mengerjakan semuanya: jurnal khusus, buku pembantu, kas kecil, rekonsiliasi bank, neraca saldo, penyesuaian termasuk susut persediaan, laporan laba rugi bertahap, neraca klasifikasian, arus kas, penutupan, uji silang HPP dengan sistem periodik, dan analisis untuk pemilik. Semua pembahasan tersedia di balik toggle."
+tags: [fondasi, studi kasus, problem-based learning, perusahaan dagang, jurnal khusus, rekonsiliasi bank, laporan keuangan, latihan komprehensif]
+status: growing
+updated: 2026-12-04
+sources:
+  - { title: 'Pengantar Akuntansi (Adaptasi Indonesia)', author: 'Warren, Reeve, Duchac, dkk.', note: 'Format comprehensive problem perusahaan dagang.' }
+  - { title: 'Accounting Principles', author: 'Weygandt, Kimmel & Kieso', year: 2018, note: 'Comprehensive problem bab 5–8.' }
+  - { title: 'Problem-Based Learning: An Approach to Medical Education', author: 'Howard S. Barrows & Robyn Tamblyn', year: 1980 }
+  - { title: 'Make It Stick: The Science of Successful Learning', author: 'Brown, Roediger & McDaniel', year: 2014, note: 'Retrieval practice dan interleaving.' }
+cards:
+  - q: Dalam kasus UD Seduh Rasa, kenapa arus kas operasi Oktober negatif (−Rp13,9 juta) padahal laba bersih Rp25,2 juta?
+    a: 'Karena kas **tertanam** di aset operasi: sewa dibayar di muka 6 bulan (Rp36 juta, baru Rp6 juta menjadi beban), persediaan akhir Rp29,3 juta, dan piutang Rp20 juta. Sebagian diimbangi utang usaha Rp27,9 juta, pendapatan diterima di muka, dan beban yang masih terutang. Toko baru hampir selalu begini: **laba tidak sama dengan kas**.'
+  - q: Ongkos kirim Rp300.000 untuk penjualan FOB destination dibayar dari kas kecil tanggal 10 Oktober. Kapan dan bagaimana dijurnal?
+    a: 'Tidak dijurnal pada 10 Oktober. Dicatat saat **pengisian kembali kas kecil** (31 Oktober) di jurnal pengeluaran kas: D Beban Angkut Penjualan 300.000 (bersama bukti lain) / K Kas di Bank.'
+  - q: Pemasok menambahkan ongkos angkut Rp500.000 ke faktur Rp25 juta dengan syarat 2/10, n/30. Berapa potongan jika dibayar dalam 10 hari?
+    a: '**2% × Rp25.000.000 = Rp500.000**. Potongan tidak berlaku atas ongkos angkut. Kas yang dibayar = 25.500.000 − 500.000 = Rp25.000.000.'
+  - q: Bagaimana memastikan HPP dari sistem perpetual dalam kasus ini benar?
+    a: 'Uji silang dengan rumus periodik: Persediaan awal (0) + Pembelian bersih (95.000.000 + 1.300.000 angkut − 2.000.000 retur − 1.360.000 potongan = 92.940.000) − Persediaan akhir fisik (29.290.000) = **63.650.000**, sama dengan saldo HPP setelah penyesuaian susut.'
+feynman: Ceritakan perjalanan satu kemasan biji kopi dari faktur pemasok sampai muncul di laporan laba rugi, neraca, dan laporan arus kas UD Seduh Rasa, termasuk jika kemasan itu ternyata hilang dari rak.
+---
+
+<Callout icon="🎯" color="blue" title="Tujuan studi kasus">
+Membuktikan bahwa kamu bisa menjalankan **seluruh siklus akuntansi perusahaan dagang** secara mandiri, memakai semua alat dari Level 1: jurnal khusus dan buku pembantu, sistem perpetual, kas kecil, rekonsiliasi bank, penyesuaian, laporan klasifikasian, arus kas, penutupan, dan analisis.
+
+**Cara belajar yang disarankan:** kerjakan setiap tugas di kertas atau spreadsheet **sebelum** membuka pembahasan. Jika macet, buka catatan yang ditautkan di bagian refleksi, bukan pembahasannya. Ini membutuhkan beberapa jam, dan memang seharusnya begitu.
+</Callout>
+
+## Latar cerita
+
+**Dimas Prasetyo** bekerja lima tahun sebagai barista dan *roaster*. Pada 1 Oktober 2026, ia membuka **UD Seduh Rasa**, toko biji kopi dan alat seduh di sebuah ruko, sebagai usaha perseorangan. Pelanggannya ada dua jenis: pembeli eceran yang membayar tunai atau QRIS di kasir, dan kafe/hotel yang membeli secara kredit. Selain berjualan, Dimas mengadakan **kelas seduh** berbayar di akhir pekan.
+
+Peredaran usahanya masih jauh di bawah Rp4,8 miliar setahun, dan Dimas **belum memilih dikukuhkan sebagai PKP**, sehingga **tidak ada PPN** dalam kasus ini.
+
+Dimas merekrutmu sebagai akuntan paruh waktu. Kebijakan yang ia tetapkan bersamamu:
+- **Sistem perpetual**; HPP setiap penjualan diambil dari kartu stok di aplikasi kasir.
+- **Jurnal khusus**: penjualan (JP), pembelian (JB), penerimaan kas (JKM), pengeluaran kas (JKK), dan jurnal umum (JU).
+- Pembelian dan penjualan dicatat dengan **metode bruto**.
+- **Kas kecil** dengan sistem imprest Rp1.000.000.
+- Pembayaran sewa di muka dan perlengkapan dicatat sebagai **aset** (pendekatan neraca); penerimaan di muka dicatat sebagai **liabilitas**.
+
+### Bagan akun
+
+| Kode | Akun | Kode | Akun |
+|---|---|---|---|
+| 1-110 | Kas di Bank | 4-110 | Penjualan |
+| 1-115 | Kas Kecil | 4-120 | Retur dan Pengurangan Harga Penjualan |
+| 1-130 | Piutang Usaha | 4-130 | Potongan Penjualan |
+| 1-135 | Persediaan Barang Dagang | 4-210 | Pendapatan Kelas Seduh |
+| 1-140 | Perlengkapan | 5-110 | Harga Pokok Penjualan |
+| 1-150 | Sewa Dibayar di Muka | 6-110 | Beban Gaji |
+| 1-210 | Peralatan Toko | 6-120 | Beban Sewa |
+| 1-215 | Akumulasi Penyusutan Peralatan Toko | 6-130 | Beban Iklan |
+| 2-110 | Utang Usaha | 6-140 | Beban Angkut Penjualan |
+| 2-120 | Utang Gaji | 6-150 | Beban Perlengkapan |
+| 2-130 | Utang Bunga | 6-160 | Beban Penyusutan |
+| 2-140 | Pendapatan Diterima di Muka | 6-170 | Beban Listrik dan Internet |
+| 2-210 | Utang Bank | 6-180 | Beban Administrasi Bank |
+| 3-110 | Modal Dimas | 6-190 | Beban Lain-lain |
+| 3-120 | Prive Dimas | 7-110 | Pendapatan Jasa Giro |
+| 3-130 | Ikhtisar Laba Rugi | 7-210 / 7-220 | Beban Bunga / Beban Pajak Final |
+
+### Dokumen bulan Oktober 2026
+
+| No. | Tgl | Dokumen |
+|---|---|---|
+| 1 | 1 | Bukti setoran: Dimas menyetor modal Rp150.000.000 ke rekening usaha |
+| 2 | 1 | Perjanjian kredit dan bukti pencairan: pinjaman bank Rp60.000.000, bunga 12% setahun. Pokok dicicil Rp2.500.000 per bulan selama 24 bulan mulai 1 November 2026; bunga bulan berjalan dibayar setiap tanggal 1 bulan berikutnya |
+| 3 | 1 | Kuitansi sewa ruko Oktober 2026–Maret 2027, Rp36.000.000, dibayar transfer |
+| 4 | 2 | Faktur dan bukti transfer: peralatan toko (rak, mesin kasir, grinder demo) Rp48.000.000. Umur manfaat 5 tahun, tanpa nilai residu; disusutkan sebulan penuh untuk Oktober |
+| 5 | 2 | Bukti transfer pembentukan dana kas kecil Rp1.000.000 |
+| 6 | 3 | Faktur PT Biji Nusantara: biji kopi Rp40.000.000, 2/10, n/30, FOB shipping point |
+| 7 | 3 | Kuitansi ekspedisi: ongkos angkut atas dokumen 6 Rp800.000, dibayar transfer |
+| 8 | 4 | Faktur CV Alat Seduh: dripper, kettle, timbangan Rp30.000.000, 2/10, n/30, FOB destination |
+| 9 | 5 | Faktur Toko Sinar: kemasan, label, kertas struk Rp2.400.000, n/30 |
+| 10 | 6 | Nota debit: retur kettle cacat ke CV Alat Seduh Rp2.000.000 |
+| 11 | 8 | Faktur penjualan F-001 ke Kafe Lembayung Rp18.000.000 (harga pokok 11.000.000), 2/10, n/30, FOB shipping point |
+| 12 | 10 | Faktur penjualan F-002 ke Kedai Tepi Rp12.000.000 (harga pokok 7.200.000), 2/10, n/30, FOB destination. Ongkos kirim Rp300.000 dibayar dari **kas kecil** |
+| 13 | 12 | Bukti transfer pelunasan dokumen 6 ke PT Biji Nusantara |
+| 14 | 13 | Rekap pendaftaran kelas seduh: 20 peserta × Rp750.000, dibayar transfer. Kelas 4 pertemuan: 24 dan 31 Oktober, 7 dan 14 November |
+| 15 | 14 | Bukti transfer pelunasan dokumen 8 ke CV Alat Seduh (setelah retur) |
+| 16 | 15 | Daftar gaji 1–15 Oktober Rp4.500.000, dibayar transfer. (Gaji tiga karyawan total Rp9.000.000 per bulan, dibayar tanggal 15 untuk paruh pertama dan tanggal 1 bulan berikutnya untuk paruh kedua) |
+| 17 | 15 | Rekap POS penjualan tunai dan QRIS 1–15 Oktober Rp26.000.000 (harga pokok 15.600.000), seluruhnya sudah masuk rekening |
+| 18 | 17 | Nota kredit: Kafe Lembayung meretur barang salah varian Rp1.000.000 (harga pokok 600.000, layak jual) |
+| 19 | 18 | Transfer masuk dari Kafe Lembayung melunasi F-001 |
+| 20 | 20 | Nota kredit: pengurangan harga Rp400.000 untuk Kedai Tepi karena kemasan penyok (barang tidak dikembalikan) |
+| 21 | 22 | Faktur PT Biji Nusantara: biji kopi Rp25.000.000 ditambah ongkos angkut Rp500.000 yang dibayarkan pemasok, total Rp25.500.000; 2/10, n/30, FOB shipping point |
+| 22 | 24 | Cek No. 004 untuk agensi iklan media sosial Rp3.000.000 |
+| 23 | 26 | Faktur penjualan F-003 ke Hotel Samudra Rp20.000.000 (harga pokok 12.000.000), 1/10, n/30 |
+| 24 | 27 | Tagihan listrik dan internet Oktober Rp1.500.000, dibayar transfer |
+| 25 | 28 | Bukti transfer Rp4.000.000 ke rekening pribadi Dimas |
+| 26 | 29 | Struk: Dimas membeli kamera Rp9.000.000 untuk keperluan pribadi dengan kartu kredit pribadinya |
+| 27 | 30 | Transfer masuk dari Kedai Tepi Rp11.600.000 |
+| 28 | 31 | Rekap POS 16–31 Oktober Rp30.000.000 (harga pokok 18.000.000). Dari jumlah itu, transaksi kartu tanggal 31 sebesar Rp4.000.000 baru masuk rekening 1 November |
+| 29 | 31 | Pengisian kembali kas kecil. Bukti: perlengkapan (lakban, tinta) Rp250.000; ongkos kirim dokumen 12 Rp300.000; konsumsi kelas seduh Rp180.000. Uang di kotak kas kecil Rp250.000 |
+| 30 | 31 | *Purchase order* ke PT Biji Nusantara Rp15.000.000; barang akan dikirim 3 November |
+
+### Informasi akhir bulan, 31 Oktober 2026
+
+- **Rekening koran** bank per 31 Oktober menunjukkan saldo **Rp142.075.000**. Di dalamnya ada biaya administrasi Rp75.000 dan jasa giro Rp100.000 yang dipotong pajak final 20%. Semua transaksi lain di rekening koran cocok dengan buku, kecuali yang disebut di dokumen-dokumen di atas.
+- **Hitung fisik perlengkapan**: Rp1.150.000.
+- **Hitung fisik persediaan barang dagang**: Rp29.290.000.
+- **Bunga pinjaman** Oktober belum dibayar.
+- **Gaji** 16–31 Oktober belum dibayar.
+- **Kelas seduh**: dua dari empat pertemuan sudah dilaksanakan.
+- **Sewa** dan **penyusutan** Oktober belum dicatat.
+
+## Tugas 1. Jurnal khusus dan jurnal umum
+
+Catat dokumen 1–30 ke jurnal yang tepat. Tentukan dulu dokumen mana yang **tidak** perlu dijurnal, dan kenapa. Lakukan *cross-footing* untuk setiap jurnal khusus.
+
+<Toggle title="Pembahasan tugas 1">
+**Dokumen yang tidak dijurnal:**
+- **No. 12 (ongkos kirim dari kas kecil)**: tidak dijurnal saat dibayar. Pengeluaran kas kecil baru dicatat saat **pengisian kembali** (dokumen 29). Faktur penjualannya tetap masuk JP.
+- **No. 26 (kamera pribadi)**: transaksi pribadi Dimas dengan uang pribadi. **Konsep entitas**: bukan transaksi UD Seduh Rasa.
+- **No. 30 (PO)**: belum ada pertukaran apa pun. Barang baru dikirim November.
+- **Informasi rekening koran**: dicatat setelah rekonsiliasi bank (Tugas 3).
+
+**Jurnal Penjualan (JP)**
+
+| Tgl | Faktur | Pelanggan | Piutang Usaha (D) / Penjualan (K) | HPP (D) / Persediaan (K) |
+|---|---|---|---|---|
+| 8 | F-001 | Kafe Lembayung | 18.000.000 | 11.000.000 |
+| 10 | F-002 | Kedai Tepi | 12.000.000 | 7.200.000 |
+| 26 | F-003 | Hotel Samudra | 20.000.000 | 12.000.000 |
+| | | **Total** | **50.000.000** | **30.200.000** |
+
+**Jurnal Pembelian (JB)**
+
+| Tgl | Pemasok | Utang Usaha (K) | Persediaan (D) | Lain-lain (D) |
+|---|---|---|---|---|
+| 3 | PT Biji Nusantara | 40.000.000 | 40.000.000 | |
+| 4 | CV Alat Seduh | 30.000.000 | 30.000.000 | |
+| 5 | Toko Sinar | 2.400.000 | | Perlengkapan 2.400.000 |
+| 22 | PT Biji Nusantara | 25.500.000 | 25.500.000 | |
+| | **Total** | **97.900.000** | **95.500.000** | **2.400.000** |
+
+Cross-footing: 95.500.000 + 2.400.000 = 97.900.000 ✓. Ongkos angkut Rp500.000 yang ditambahkan pemasok (dokumen 21) masuk Persediaan karena syaratnya FOB shipping point.
+
+**Jurnal Penerimaan Kas (JKM)**
+
+| Tgl | Keterangan | Kas di Bank (D) | Potongan Penjualan (D) | Piutang Usaha (K) | Penjualan (K) | Lain-lain (K) | HPP (D) / Persediaan (K) |
+|---|---|---|---|---|---|---|---|
+| 1 | Setoran modal | 150.000.000 | | | | Modal Dimas 150.000.000 | |
+| 1 | Pinjaman bank | 60.000.000 | | | | Utang Bank 60.000.000 | |
+| 13 | Kelas seduh | 15.000.000 | | | | Pendapatan Diterima di Muka 15.000.000 | |
+| 15 | Penjualan tunai 1–15 | 26.000.000 | | | 26.000.000 | | 15.600.000 |
+| 18 | Kafe Lembayung, F-001 | 16.660.000 | 340.000 | 17.000.000 | | | |
+| 30 | Kedai Tepi, F-002 | 11.600.000 | | 11.600.000 | | | |
+| 31 | Penjualan tunai 16–31 | 30.000.000 | | | 30.000.000 | | 18.000.000 |
+| | **Total** | **309.260.000** | **340.000** | **28.600.000** | **56.000.000** | **225.000.000** | **33.600.000** |
+
+Cross-footing: 309.260.000 + 340.000 = 309.600.000 = 28.600.000 + 56.000.000 + 225.000.000 ✓.
+
+Catatan:
+- F-001 setelah retur: 18.000.000 − 1.000.000 = 17.000.000; dibayar 18 Oktober, tepat di hari terakhir periode potongan; potongan 2% = 340.000.
+- F-002 setelah pengurangan harga: 12.000.000 − 400.000 = 11.600.000; dibayar 30 Oktober, sudah lewat batas 20 Oktober, jadi **tanpa potongan**.
+- Rp4.000.000 dari penjualan 31 Oktober yang belum masuk rekening tetap dicatat di Kas di Bank. Ia akan muncul sebagai **setoran dalam perjalanan** di rekonsiliasi bank.
+
+**Jurnal Pengeluaran Kas (JKK)**
+
+| Tgl | Keterangan | Utang Usaha (D) | Lain-lain (D) | Persediaan (K) | Kas di Bank (K) |
+|---|---|---|---|---|---|
+| 1 | Sewa 6 bulan | | Sewa Dibayar di Muka 36.000.000 | | 36.000.000 |
+| 2 | Peralatan toko | | Peralatan Toko 48.000.000 | | 48.000.000 |
+| 2 | Dana kas kecil | | Kas Kecil 1.000.000 | | 1.000.000 |
+| 3 | Ongkos angkut pembelian | | Persediaan 800.000 | | 800.000 |
+| 12 | PT Biji Nusantara | 40.000.000 | | 800.000 | 39.200.000 |
+| 14 | CV Alat Seduh | 28.000.000 | | 560.000 | 27.440.000 |
+| 15 | Gaji 1–15 Oktober | | Beban Gaji 4.500.000 | | 4.500.000 |
+| 24 | Iklan, cek No. 004 | | Beban Iklan 3.000.000 | | 3.000.000 |
+| 27 | Listrik dan internet | | Beban Listrik dan Internet 1.500.000 | | 1.500.000 |
+| 28 | Prive | | Prive Dimas 4.000.000 | | 4.000.000 |
+| 31 | Pengisian kas kecil | | Perlengkapan 250.000; Beban Angkut Penjualan 300.000; Beban Lain-lain 200.000 | | 750.000 |
+| | **Total** | **68.000.000** | **99.550.000** | **1.360.000** | **166.190.000** |
+
+Cross-footing: 68.000.000 + 99.550.000 = 167.550.000 = 1.360.000 + 166.190.000 ✓.
+
+Catatan:
+- Pelunasan CV Alat Seduh: 30.000.000 − 2.000.000 retur = 28.000.000; potongan 2% = 560.000. Dibayar 14 Oktober, hari terakhir periode potongan.
+- Kas kecil: bukti 730.000 + uang tersisa 250.000 = 980.000, jadi **kurang Rp20.000**. Pengisian = 1.000.000 − 250.000 = 750.000. Beban Lain-lain 200.000 = konsumsi 180.000 + selisih kurang 20.000. (Lihat [[pengendalian-internal-dan-kas-kecil]].)
+
+**Jurnal Umum (JU)**
+
+| Tgl | Akun | Debit | Kredit |
+|---|---|---|---|
+| 6 | Utang Usaha (CV Alat Seduh) | 2.000.000 | |
+| | Persediaan Barang Dagang | | 2.000.000 |
+| 17 | Retur dan Pengurangan Harga Penjualan | 1.000.000 | |
+| | Piutang Usaha (Kafe Lembayung) | | 1.000.000 |
+| 17 | Persediaan Barang Dagang | 600.000 | |
+| | Harga Pokok Penjualan | | 600.000 |
+| 20 | Retur dan Pengurangan Harga Penjualan | 400.000 | |
+| | Piutang Usaha (Kedai Tepi) | | 400.000 |
+</Toggle>
+
+## Tugas 2. Buku pembantu dan akun kontrol
+
+Susun buku pembantu piutang dan utang, lalu cocokkan totalnya dengan akun kontrol Piutang Usaha dan Utang Usaha.
+
+<Toggle title="Pembahasan tugas 2">
+**Buku pembantu piutang**
+
+| Pelanggan | + Faktur (JP) | − Retur/pengurangan (JU) | − Pelunasan (JKM) | **Saldo 31 Okt** |
+|---|---|---|---|---|
+| Kafe Lembayung | 18.000.000 | 1.000.000 | 17.000.000 | **0** |
+| Kedai Tepi | 12.000.000 | 400.000 | 11.600.000 | **0** |
+| Hotel Samudra | 20.000.000 | | | **20.000.000** |
+| **Total** | 50.000.000 | 1.400.000 | 28.600.000 | **20.000.000** |
+
+Akun kontrol Piutang Usaha: 0 + 50.000.000 (JP) − 1.400.000 (JU) − 28.600.000 (JKM) = **20.000.000** ✓.
+
+Perhatikan: pelunasan Kafe Lembayung mengurangi piutang **Rp17.000.000** (kas 16.660.000 + potongan 340.000).
+
+**Buku pembantu utang**
+
+| Pemasok | + Faktur (JB) | − Retur (JU) | − Pembayaran (JKK) | **Saldo 31 Okt** |
+|---|---|---|---|---|
+| PT Biji Nusantara | 65.500.000 | | 40.000.000 | **25.500.000** |
+| CV Alat Seduh | 30.000.000 | 2.000.000 | 28.000.000 | **0** |
+| Toko Sinar | 2.400.000 | | | **2.400.000** |
+| **Total** | 97.900.000 | 2.000.000 | 68.000.000 | **27.900.000** |
+
+Akun kontrol Utang Usaha: 97.900.000 − 2.000.000 − 68.000.000 = **27.900.000** ✓.
+
+Saldo PT Biji Nusantara Rp25.500.000 adalah faktur 22 Oktober, yang periode potongannya berakhir 1 November.
+</Toggle>
+
+## Tugas 3. Rekonsiliasi bank
+
+Hitung saldo Kas di Bank menurut buku, susun rekonsiliasi bank per 31 Oktober, dan buat jurnal yang diperlukan.
+
+<Toggle title="Pembahasan tugas 3">
+Saldo buku = JKM 309.260.000 − JKK 166.190.000 = **Rp143.070.000**.
+
+| **UD Seduh Rasa · Rekonsiliasi Bank · 31 Oktober 2026** | Rp |
+|---|---|
+| Saldo menurut rekening koran | 142.075.000 |
+| + Setoran dalam perjalanan (transaksi kartu 31 Oktober) | 4.000.000 |
+| − Cek beredar (No. 004) | (3.000.000) |
+| **Saldo bank yang disesuaikan** | **143.075.000** |
+| | |
+| Saldo menurut buku | 143.070.000 |
+| + Jasa giro neto (100.000 − pajak 20.000) | 80.000 |
+| − Biaya administrasi bank | (75.000) |
+| **Saldo buku yang disesuaikan** | **143.075.000** ✓ |
+
+Jurnal (hanya untuk pos di sisi buku), dicatat di jurnal umum:
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas di Bank | 80.000 | |
+| Beban Pajak Final | 20.000 | |
+| Pendapatan Jasa Giro | | 100.000 |
+| Beban Administrasi Bank | 75.000 | |
+| Kas di Bank | | 75.000 |
+
+Pos sisi bank (setoran dalam perjalanan dan cek beredar) tidak dijurnal, karena buku sudah benar. Lihat [[rekonsiliasi-bank]].
+</Toggle>
+
+## Tugas 4. Neraca saldo dan jurnal penyesuaian
+
+(a) Posting ke buku besar, lalu susun neraca saldo per 31 Oktober **sebelum** jurnal rekonsiliasi bank dan penyesuaian. (b) Buat jurnal penyesuaian. (c) Susun neraca saldo setelah penyesuaian.
+
+<Toggle title="Pembahasan tugas 4">
+**(a) Neraca saldo sebelum penyesuaian**
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas di Bank | 143.070.000 | |
+| Kas Kecil | 1.000.000 | |
+| Piutang Usaha | 20.000.000 | |
+| Persediaan Barang Dagang | 29.740.000 | |
+| Perlengkapan | 2.650.000 | |
+| Sewa Dibayar di Muka | 36.000.000 | |
+| Peralatan Toko | 48.000.000 | |
+| Utang Usaha | | 27.900.000 |
+| Pendapatan Diterima di Muka | | 15.000.000 |
+| Utang Bank | | 60.000.000 |
+| Modal Dimas | | 150.000.000 |
+| Prive Dimas | 4.000.000 | |
+| Penjualan | | 106.000.000 |
+| Retur dan Pengurangan Harga Penjualan | 1.400.000 | |
+| Potongan Penjualan | 340.000 | |
+| Harga Pokok Penjualan | 63.200.000 | |
+| Beban Gaji | 4.500.000 | |
+| Beban Iklan | 3.000.000 | |
+| Beban Angkut Penjualan | 300.000 | |
+| Beban Listrik dan Internet | 1.500.000 | |
+| Beban Lain-lain | 200.000 | |
+| **Total** | **358.900.000** | **358.900.000** |
+
+Saldo Persediaan: 95.500.000 (JB) + 800.000 (JKK) + 600.000 (JU retur penjualan) − 1.360.000 (JKK potongan) − 2.000.000 (JU retur pembelian) − 30.200.000 (JP) − 33.600.000 (JKM) = **29.740.000**. HPP: 30.200.000 + 33.600.000 − 600.000 = **63.200.000**.
+
+**(b) Jurnal penyesuaian**
+
+| | Akun | Debit | Kredit | Dasar |
+|---|---|---|---|---|
+| a | Beban Sewa | 6.000.000 | | 36.000.000 ÷ 6 |
+| | Sewa Dibayar di Muka | | 6.000.000 | |
+| b | Beban Penyusutan | 800.000 | | 48.000.000 ÷ 60 bulan |
+| | Akumulasi Penyusutan Peralatan Toko | | 800.000 | |
+| c | Beban Perlengkapan | 1.500.000 | | 2.650.000 − 1.150.000 |
+| | Perlengkapan | | 1.500.000 | |
+| d | Beban Gaji | 4.500.000 | | Gaji 16–31 Oktober |
+| | Utang Gaji | | 4.500.000 | |
+| e | Beban Bunga | 600.000 | | 60.000.000 × 12% × 1/12 |
+| | Utang Bunga | | 600.000 | |
+| f | Pendapatan Diterima di Muka | 7.500.000 | | 2/4 × 15.000.000 |
+| | Pendapatan Kelas Seduh | | 7.500.000 | |
+| g | Harga Pokok Penjualan | 450.000 | | Susut: 29.740.000 − 29.290.000 |
+| | Persediaan Barang Dagang | | 450.000 | |
+
+Susut Rp450.000 setara 0,42% dari penjualan, masih wajar untuk ritel, tetapi Dimas perlu tahu barang apa yang hilang. Aplikasi kasir bisa membandingkan kartu stok dengan hitung fisik per SKU.
+
+**(c) Neraca saldo setelah penyesuaian** (termasuk jurnal rekonsiliasi bank)
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas di Bank | 143.075.000 | |
+| Kas Kecil | 1.000.000 | |
+| Piutang Usaha | 20.000.000 | |
+| Persediaan Barang Dagang | 29.290.000 | |
+| Perlengkapan | 1.150.000 | |
+| Sewa Dibayar di Muka | 30.000.000 | |
+| Peralatan Toko | 48.000.000 | |
+| Akumulasi Penyusutan Peralatan Toko | | 800.000 |
+| Utang Usaha | | 27.900.000 |
+| Utang Gaji | | 4.500.000 |
+| Utang Bunga | | 600.000 |
+| Pendapatan Diterima di Muka | | 7.500.000 |
+| Utang Bank | | 60.000.000 |
+| Modal Dimas | | 150.000.000 |
+| Prive Dimas | 4.000.000 | |
+| Penjualan | | 106.000.000 |
+| Retur dan Pengurangan Harga Penjualan | 1.400.000 | |
+| Potongan Penjualan | 340.000 | |
+| Pendapatan Kelas Seduh | | 7.500.000 |
+| Harga Pokok Penjualan | 63.650.000 | |
+| Beban Gaji | 9.000.000 | |
+| Beban Sewa | 6.000.000 | |
+| Beban Iklan | 3.000.000 | |
+| Beban Angkut Penjualan | 300.000 | |
+| Beban Perlengkapan | 1.500.000 | |
+| Beban Penyusutan | 800.000 | |
+| Beban Listrik dan Internet | 1.500.000 | |
+| Beban Administrasi Bank | 75.000 | |
+| Beban Lain-lain | 200.000 | |
+| Pendapatan Jasa Giro | | 100.000 |
+| Beban Bunga | 600.000 | |
+| Beban Pajak Final | 20.000 | |
+| **Total** | **364.900.000** | **364.900.000** |
+</Toggle>
+
+## Tugas 5. Laporan keuangan
+
+Susun (a) laporan laba rugi bertahap, (b) laporan perubahan modal, (c) laporan posisi keuangan klasifikasian, dan (d) laporan arus kas metode langsung untuk Oktober 2026.
+
+<Toggle title="Pembahasan tugas 5">
+**(a) Laporan laba rugi**
+
+| **UD Seduh Rasa · Laporan Laba Rugi · Oktober 2026** | Rp | Rp |
+|---|---|---|
+| Penjualan | | 106.000.000 |
+| Retur dan pengurangan harga penjualan | 1.400.000 | |
+| Potongan penjualan | 340.000 | (1.740.000) |
+| **Penjualan bersih** | | **104.260.000** |
+| Harga pokok penjualan | | (63.650.000) |
+| **Laba kotor** | | **40.610.000** |
+| Pendapatan kelas seduh | | 7.500.000 |
+| | | 48.110.000 |
+| *Beban penjualan* | | |
+| Iklan | 3.000.000 | |
+| Angkut penjualan | 300.000 | 3.300.000 |
+| *Beban administrasi dan umum* | | |
+| Gaji | 9.000.000 | |
+| Sewa | 6.000.000 | |
+| Perlengkapan | 1.500.000 | |
+| Listrik dan internet | 1.500.000 | |
+| Penyusutan | 800.000 | |
+| Lain-lain | 200.000 | |
+| Administrasi bank | 75.000 | 19.075.000 |
+| **Jumlah beban usaha** | | **(22.375.000)** |
+| **Laba usaha** | | **25.735.000** |
+| Pendapatan jasa giro | | 100.000 |
+| Beban bunga | | (600.000) |
+| Beban pajak final atas jasa giro | | (20.000) |
+| **Laba bersih** | | **25.215.000** |
+
+Gaji bisa dipecah antara beban penjualan (pramuniaga) dan administrasi jika datanya tersedia; dalam kasus ini satu akun, jadi disajikan di administrasi dan umum.
+
+**(b) Laporan perubahan modal**
+
+| | Rp |
+|---|---|
+| Modal Dimas, 1 Oktober | 0 |
+| Setoran modal | 150.000.000 |
+| Laba bersih | 25.215.000 |
+| Prive | (4.000.000) |
+| **Modal Dimas, 31 Oktober** | **171.215.000** |
+
+**(c) Laporan posisi keuangan**
+
+| **UD Seduh Rasa · Laporan Posisi Keuangan · 31 Oktober 2026** | Rp | Rp |
+|---|---|---|
+| **Aset lancar** | | |
+| Kas dan setara kas (143.075.000 + 1.000.000) | 144.075.000 | |
+| Piutang usaha | 20.000.000 | |
+| Persediaan barang dagang | 29.290.000 | |
+| Perlengkapan | 1.150.000 | |
+| Sewa dibayar di muka | 30.000.000 | |
+| **Jumlah aset lancar** | | **224.515.000** |
+| **Aset tidak lancar** | | |
+| Peralatan toko | 48.000.000 | |
+| Akumulasi penyusutan | (800.000) | **47.200.000** |
+| **JUMLAH ASET** | | **271.715.000** |
+| **Liabilitas jangka pendek** | | |
+| Utang usaha | 27.900.000 | |
+| Utang gaji | 4.500.000 | |
+| Utang bunga | 600.000 | |
+| Pendapatan diterima di muka | 7.500.000 | |
+| Bagian lancar utang bank (12 × 2.500.000) | 30.000.000 | |
+| **Jumlah liabilitas jangka pendek** | | **70.500.000** |
+| **Liabilitas jangka panjang** | | |
+| Utang bank, dikurangi bagian lancar | | **30.000.000** |
+| **Jumlah liabilitas** | | **100.500.000** |
+| **Ekuitas**: Modal Dimas | | **171.215.000** |
+| **JUMLAH LIABILITAS DAN EKUITAS** | | **271.715.000** ✓ |
+
+Sewa dibayar di muka Rp30.000.000 seluruhnya lancar, karena akan habis dalam 5 bulan ke depan.
+
+**(d) Laporan arus kas (metode langsung)**
+
+| **UD Seduh Rasa · Laporan Arus Kas · Oktober 2026** | Rp | Rp |
+|---|---|---|
+| **Arus kas dari aktivitas operasi** | | |
+| Penerimaan dari pelanggan (tunai 56.000.000 + pelunasan piutang 28.260.000) | 84.260.000 | |
+| Penerimaan dari peserta kelas seduh | 15.000.000 | |
+| Penerimaan jasa giro neto | 80.000 | |
+| Pembayaran kepada pemasok barang dagang (800.000 + 39.200.000 + 27.440.000) | (67.440.000) | |
+| Pembayaran sewa | (36.000.000) | |
+| Pembayaran gaji | (4.500.000) | |
+| Pembayaran beban lain (iklan 3.000.000, listrik 1.500.000, administrasi bank 75.000, kas kecil 750.000) | (5.325.000) | |
+| **Kas neto dari aktivitas operasi** | | **(13.925.000)** |
+| **Arus kas dari aktivitas investasi** | | |
+| Pembelian peralatan toko | | **(48.000.000)** |
+| **Arus kas dari aktivitas pendanaan** | | |
+| Setoran modal | 150.000.000 | |
+| Penerimaan pinjaman bank | 60.000.000 | |
+| Prive | (4.000.000) | |
+| **Kas neto dari aktivitas pendanaan** | | **206.000.000** |
+| **Kenaikan kas dan setara kas** | | **144.075.000** |
+| Kas dan setara kas, 1 Oktober | | 0 |
+| **Kas dan setara kas, 31 Oktober** | | **144.075.000** ✓ |
+
+Pembentukan kas kecil Rp1.000.000 bukan arus kas, karena hanya memindahkan uang dari bank ke kotak kas kecil; keduanya termasuk kas.
+</Toggle>
+
+## Tugas 6. Jurnal penutup dan neraca saldo setelah penutupan
+
+<Toggle title="Pembahasan tugas 6">
+| | Akun | Debit | Kredit |
+|---|---|---|---|
+| (1) | Penjualan | 106.000.000 | |
+| | Pendapatan Kelas Seduh | 7.500.000 | |
+| | Pendapatan Jasa Giro | 100.000 | |
+| | Ikhtisar Laba Rugi | | 113.600.000 |
+| (2) | Ikhtisar Laba Rugi | 88.385.000 | |
+| | Retur dan Pengurangan Harga Penjualan | | 1.400.000 |
+| | Potongan Penjualan | | 340.000 |
+| | Harga Pokok Penjualan | | 63.650.000 |
+| | Beban Gaji | | 9.000.000 |
+| | Beban Sewa | | 6.000.000 |
+| | Beban Iklan | | 3.000.000 |
+| | Beban Angkut Penjualan | | 300.000 |
+| | Beban Perlengkapan | | 1.500.000 |
+| | Beban Penyusutan | | 800.000 |
+| | Beban Listrik dan Internet | | 1.500.000 |
+| | Beban Administrasi Bank | | 75.000 |
+| | Beban Lain-lain | | 200.000 |
+| | Beban Bunga | | 600.000 |
+| | Beban Pajak Final | | 20.000 |
+| (3) | Ikhtisar Laba Rugi | 25.215.000 | |
+| | Modal Dimas | | 25.215.000 |
+| (4) | Modal Dimas | 4.000.000 | |
+| | Prive Dimas | | 4.000.000 |
+
+**Neraca saldo setelah penutupan**: Kas di Bank 143.075.000; Kas Kecil 1.000.000; Piutang 20.000.000; Persediaan 29.290.000; Perlengkapan 1.150.000; Sewa Dibayar di Muka 30.000.000; Peralatan 48.000.000 = debit **272.515.000**. Akumulasi Penyusutan 800.000; Utang Usaha 27.900.000; Utang Gaji 4.500.000; Utang Bunga 600.000; Pendapatan Diterima di Muka 7.500.000; Utang Bank 60.000.000; Modal Dimas 171.215.000 = kredit **272.515.000** ✓.
+
+(Usaha perseorangan biasanya menutup buku tahunan. Penutupan bulanan di sini adalah latihan; dalam praktik, software menghasilkan laporan bulanan tanpa menutup akun.)
+</Toggle>
+
+## Tugas 7. Uji silang HPP dan jurnal pembalik
+
+(a) Hitung HPP Oktober dengan **rumus sistem periodik** dan bandingkan dengan saldo HPP. (b) Penyesuaian mana yang sebaiknya dibalik pada 1 November? Tunjukkan dampaknya pada pembayaran 1 November.
+
+<Toggle title="Pembahasan tugas 7">
+**(a)**
+
+| | Rp |
+|---|---|
+| Persediaan awal | 0 |
+| Pembelian (40.000.000 + 30.000.000 + 25.000.000) | 95.000.000 |
+| + Ongkos angkut pembelian (800.000 + 500.000) | 1.300.000 |
+| − Retur pembelian | (2.000.000) |
+| − Potongan pembelian (800.000 + 560.000) | (1.360.000) |
+| **Pembelian bersih** | **92.940.000** |
+| Barang tersedia untuk dijual | 92.940.000 |
+| − Persediaan akhir (hitung fisik) | (29.290.000) |
+| **HPP** | **63.650.000** ✓ |
+
+Sama dengan saldo HPP perpetual setelah susut (63.200.000 + 450.000). Jika tidak sama, ada kesalahan di kartu stok atau di jurnal. Lihat [[sistem-periodik-dan-hpp]].
+
+**(b)** Yang layak dibalik adalah **akrual yang akan dibayar**: (d) **utang gaji** dan (e) **utang bunga**.
+
+Jurnal pembalik 1 November: D Utang Gaji 4.500.000 / K Beban Gaji 4.500.000; D Utang Bunga 600.000 / K Beban Bunga 600.000.
+
+Pembayaran 1 November kemudian dicatat seperti biasa: D Beban Gaji 4.500.000 / K Kas; D Beban Bunga 600.000, D Utang Bank 2.500.000 / K Kas 3.100.000. Saldo Beban Gaji dan Beban Bunga November yang semula kredit akan menjadi nol setelah pembayaran, sehingga beban November hanya berisi beban November.
+
+Yang **tidak** dibalik: (a) sewa, (b) penyusutan, (c) perlengkapan, (g) susut, dan (f) pendapatan diterima di muka (pendekatan neraca), karena tidak ada transaksi kas lanjutan yang akan dicatat ganda. Lihat [[jurnal-pembalik]].
+</Toggle>
+
+## Tugas 8. Analisis untuk pemilik
+
+Dimas bertanya:
+1. "Untungku Rp25 juta, tapi kenapa rasanya uang di rekening berkurang dari yang kusetor dan kupinjam?"
+2. "Berapa sebenarnya margin dan markup-ku? Apakah persediaanku terlalu banyak?"
+3. "Apakah aku aman membayar kewajiban jangka pendek?"
+4. "Faktur PT Biji Nusantara Rp25,5 juta jatuh tempo potongan 1 November, tapi aku juga harus bayar gaji, bunga, dan cicilan bank hari itu. Perlukah aku mengejar potongannya?"
+5. "Ada lagi yang perlu kuperhatikan?"
+
+<Toggle title="Pembahasan tugas 8">
+**1. Laba vs kas.** Rekonsiliasi laba ke arus kas operasi (metode tidak langsung):
+
+| | Rp |
+|---|---|
+| Laba bersih | 25.215.000 |
+| + Penyusutan (beban tanpa kas) | 800.000 |
+| − Kenaikan piutang usaha | (20.000.000) |
+| − Kenaikan persediaan | (29.290.000) |
+| − Kenaikan perlengkapan | (1.150.000) |
+| − Kenaikan sewa dibayar di muka | (30.000.000) |
+| + Kenaikan utang usaha | 27.900.000 |
+| + Kenaikan utang gaji dan utang bunga | 5.100.000 |
+| + Kenaikan pendapatan diterima di muka | 7.500.000 |
+| **Arus kas operasi** | **(13.925.000)** |
+
+Penjelasan untuk Dimas: "Labamu nyata, tetapi uangnya **belum kembali ke rekening**. Rp30 juta masih 'terkunci' di sewa lima bulan ke depan, Rp29 juta di stok di rak, dan Rp20 juta di tagihan Hotel Samudra. Sebaliknya, kamu juga masih berutang Rp27,9 juta ke pemasok." Toko baru hampir selalu seperti ini. Bahayanya adalah mengambil prive berdasarkan laba, bukan berdasarkan kas.
+
+**2. Margin, markup, dan persediaan.**
+- Margin laba kotor = 40.610.000 ÷ 104.260.000 ≈ **39,0%**. Markup rata-rata = 40.610.000 ÷ 63.650.000 ≈ **63,8%**.
+- Kebocoran dari retur, potongan, dan susut: 1.740.000 + 450.000 = Rp2.190.000, atau sekitar 2% penjualan.
+- Perputaran persediaan bulan pertama ≈ HPP ÷ persediaan akhir = 63.650.000 ÷ 29.290.000 ≈ **2,2× per bulan**, artinya stok akhir cukup untuk sekitar **14 hari** penjualan. Untuk biji kopi yang kesegarannya menurun setelah beberapa minggu, ini **sehat**. Ini perhitungan kasar karena persediaan awal nol; rata-rata yang lebih adil baru bisa dihitung setelah beberapa bulan.
+- Margin laba bersih = 25.215.000 ÷ (104.260.000 + 7.500.000) ≈ **22,6%**, tinggi untuk ritel. Tetapi ingat: belum ada gaji untuk Dimas sendiri. Usaha perseorangan tidak membebankan "gaji pemilik"; pengambilan Dimas dicatat sebagai prive.
+
+**3. Likuiditas.**
+- Rasio lancar = 224.515.000 ÷ 70.500.000 ≈ **3,2**. Rasio kas = 144.075.000 ÷ 70.500.000 ≈ **2,0**. Sangat aman.
+- Namun Rp30 juta bagian lancar utang bank berarti **cicilan Rp2,5 juta + bunga setiap bulan**, dan Rp7,5 juta pendapatan diterima di muka berarti dua pertemuan kelas yang masih harus dilaksanakan.
+
+**4. Potongan PT Biji Nusantara.** Kebutuhan kas 1 November: gaji 4.500.000 + cicilan dan bunga 3.100.000 + pelunasan PT Biji Nusantara dengan potongan (25.500.000 − 2% × 25.000.000 = **25.000.000**) = Rp32,6 juta. Kas di bank Rp143 juta. **Ambil potongannya.** Potongan Rp500.000 untuk membayar 20 hari lebih cepat setara bunga sekitar 37% setahun (lihat [[pembelian-dan-penjualan-barang]]). Ingat: potongan tidak berlaku untuk ongkos angkut Rp500.000.
+
+**5. Hal lain yang perlu diperhatikan.**
+- **Termin Hotel Samudra 1/10, n/30** berbeda dari pelanggan lain. Pastikan kebijakan kredit tertulis: siapa yang boleh membeli kredit, berapa batasnya, dan termin apa.
+- **Konsentrasi piutang**: seluruh piutang akhir bulan berasal dari satu pelanggan. Pantau umur piutangnya.
+- **Susut Rp450.000 dan selisih kas kecil Rp20.000**: kecil, tetapi tanpa tindak lanjut bisa membesar. Lakukan *cycle count* mingguan untuk barang bernilai tinggi.
+- **Status PKP**: jika penjualan konsisten di atas Rp100 juta per bulan, peredaran setahun bisa melewati Rp1 miliar. Masih di bawah Rp4,8 miliar, tetapi pelanggan korporat seperti hotel sering meminta faktur pajak. Pertimbangkan dengan konsultan pajak (dibahas di Level 3).
+- **Kamera pribadi** tidak boleh dicampur dengan aset usaha. Bagus bahwa Dimas memakai kartu kredit pribadi.
+</Toggle>
+
+## Refleksi: periksa penguasaanmu
+
+| Jika kamu macet di… | Kembali ke |
+|---|---|
+| Memilih jurnal yang tepat, posting, akun kontrol | [[jurnal-khusus-dan-buku-pembantu]] |
+| Potongan, retur, FOB, jurnal HPP | [[pembelian-dan-penjualan-barang]] |
+| HPP periodik, susut, uji silang | [[sistem-periodik-dan-hpp]] |
+| Laba kotor, margin, markup | [[perusahaan-dagang]] |
+| Kas kecil dan selisih kas | [[pengendalian-internal-dan-kas-kecil]] |
+| Rekonsiliasi bank | [[rekonsiliasi-bank]] |
+| Penyesuaian akrual dan tangguhan | [[ragam-penyesuaian]] |
+| Bagian lancar utang, rasio | [[neraca-klasifikasian-dan-rasio]] |
+| Laporan arus kas | [[laporan-keuangan]] |
+| Penutupan dan pembalik | [[jurnal-penutup]] · [[jurnal-pembalik]] |
+| Transaksi yang tidak dijurnal (konsep entitas) | [[asumsi-dan-prinsip-akuntansi]] |
+
+<Callout icon="🎓" color="green" title="Level 1 selesai">
+Jika kamu bisa mengerjakan kasus Bimbel Cendekia dan UD Seduh Rasa tanpa membuka pembahasan, kamu sudah menguasai materi setara **Pengantar Akuntansi 1 dan 2**: bahasa akuntansi, kerangka konseptual, siklus lengkap perusahaan jasa dan dagang, pengendalian kas, dan dasar sistem informasi akuntansi.
+
+Kasus ini sengaja meninggalkan beberapa pertanyaan terbuka yang menjadi pintu ke **Level 2 (Akuntansi Keuangan Menengah)**:
+- HPP per kemasan dianggap sudah diketahui. Bagaimana jika harga beli berubah-ubah? → **FIFO, rata-rata tertimbang**, dan penilaian **nilai realisasi neto**.
+- Piutang Hotel Samudra dianggap pasti tertagih. Bagaimana jika tidak? → **Kerugian kredit ekspektasian** (PSAK 109).
+- Peralatan disusutkan garis lurus sebulan penuh. → **Aset tetap**: biaya perolehan, metode penyusutan, penurunan nilai.
+- Kelas seduh diakui per pertemuan. → **Pendapatan** dengan lima langkah PSAK 115.
+</Callout>
+
+## Benang merah
+
+Siklus akuntansi sudah kamu kuasai dari ujung ke ujung. Level berikutnya tidak lagi bertanya "bagaimana mencatat?", tetapi "**berapa nilai yang tepat**, dan menurut standar mana?". Kembali ke [peta Akuntansi](/akuntansi) untuk melihat modul berikutnya.
