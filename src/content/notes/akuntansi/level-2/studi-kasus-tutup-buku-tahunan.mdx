@@ -1,0 +1,356 @@
+---
+title: "Studi Kasus: Tutup Buku Tahunan PT Kopi Senja Nusantara 2029"
+icon: 🧪
+subject: akuntansi
+module: akt-2
+order: 18
+part: d
+summary: "Semua materi Level 2 dipakai bersama dalam satu proses tutup buku. Kamu bekerja di tim akuntansi PT Kopi Senja Nusantara setelah penawaran umum perdana 2029: menelaah neraca saldo sebelum penyesuaian, menyusun sebelas jurnal penyesuaian dan koreksi (kerugian kredit, NRV, penyusutan, sewa, imbalan kerja, garansi, pendapatan, akrual, provisi gugatan, biaya emisi, pajak), menilai peristiwa setelah periode pelaporan, lalu menyusun laporan laba rugi format PSAK 118, laporan posisi keuangan, dan laporan perubahan ekuitas, serta menganalisis hasilnya."
+tags: [menengah, studi kasus, tutup buku, jurnal penyesuaian, laporan keuangan, PSAK 118, laporan posisi keuangan, laporan perubahan ekuitas, peristiwa setelah periode pelaporan, simulasi]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 2027, label: 'PT Kopi Senja Nusantara memperluas pabrik roasting di Bekasi dan jaringan kedai' }
+  - { year: 2028, label: 'Sewa ruko Kemang, aplikasi Senja App diluncurkan, tanah Bekasi direvaluasi' }
+  - { year: 2029, label: 'Penawaran umum perdana di Bursa Efek Indonesia; tutup buku tahunan pertama sebagai perusahaan terbuka' }
+sources:
+  - { title: 'PSAK 201 / IAS 1 dan PSAK 118 / IFRS 18: Penyajian Laporan Keuangan', author: 'DSAK IAI / IASB' }
+  - { title: 'Seluruh catatan Level 2 di kebun ini', author: 'thoughts', note: 'Setiap penyesuaian merujuk ke catatan sumbernya.' }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab-bab penutup tentang penyajian dan analisis laporan keuangan.' }
+cards:
+  - q: Kenapa laba sebelum pajak PT KSN turun dari Rp3.250 juta (sebelum penyesuaian) menjadi Rp1.217 juta?
+    a: 'Terutama karena **penyusutan dan amortisasi** belum dicatat (1.750 + 191,70), **beban imbalan kerja** dari laporan aktuaris (575,25), **kerugian kredit** termasuk kafe mitra yang pailit (450), **provisi gugatan** (300), dan **bonus** (250). Sebagian dikompensasi koreksi **biaya emisi** yang salah dibebankan (+1.200) dan pendapatan dari liabilitas kontrak yang sudah dipenuhi (+260).'
+  - q: Di kategori mana bunga neto atas liabilitas imbalan kerja disajikan dalam laba rugi format PSAK 118?
+    a: 'Di kategori **pendanaan**, bersama beban bunga pinjaman dan bunga sewa. Biaya jasa imbalan kerja tetap di kategori **operasi**.'
+  - q: Kenapa biaya emisi saham Rp1.200 juta dikoreksi dari beban ke tambahan modal disetor?
+    a: 'Biaya yang langsung terkait penerbitan saham baru adalah **pengurang ekuitas** menurut PSAK 232, bukan beban di laba rugi.'
+  - q: Kenapa pembayaran sewa ruko Rp240 juta yang dicatat sebagai beban sewa harus dikoreksi?
+    a: 'Sewa ruko sudah diakui sebagai **liabilitas sewa** dan aset hak guna (PSAK 116). Pembayaran harus mengurangi liabilitas (pokok 170,02) dan mencatat **beban bunga** (69,98), ditambah **penyusutan** aset hak guna (191,70).'
+  - q: Banjir Februari 2030 dan kepailitan kafe mitra Januari 2030 diperlakukan berbeda. Kenapa?
+    a: 'Kepailitan kafe memberi bukti atas kondisi piutang yang **sudah ada** pada 31 Desember (memerlukan penyesuaian). Banjir adalah kondisi yang **timbul setelah** tanggal neraca (tidak memerlukan penyesuaian, cukup diungkapkan).'
+feynman: Jelaskan kepada pemegang saham baru PT Kopi Senja Nusantara kenapa laba tahun pertama setelah IPO hanya Rp947 juta, padahal kas perusahaan melonjak menjadi lebih dari Rp22 miliar.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah studi kasus ini kamu bisa">
+- Menelaah **neraca saldo sebelum penyesuaian** dan menemukan apa yang belum atau salah dicatat.
+- Menyusun **jurnal penyesuaian dan koreksi** yang memadukan PSAK 109, 115, 116, 202, 216, 219, 232, dan 237.
+- Menilai **peristiwa setelah periode pelaporan**.
+- Menyusun **laporan laba rugi dan penghasilan komprehensif lain** dengan kategori PSAK 118, **laporan posisi keuangan**, dan **laporan perubahan ekuitas**.
+- **Menganalisis** dampak penyesuaian dan membaca hasilnya seperti analis.
+</Callout>
+
+## 🏢 Latar belakang
+
+Januari 2030. PT Kopi Senja Nusantara baru menutup tahun pertamanya sebagai perusahaan terbuka. Pada Maret 2029, perusahaan menerbitkan 20 juta saham baru di Bursa Efek Indonesia dan menerima dana Rp28,8 miliar setelah biaya emisi. Dana itu sebagian besar masih berada di giro dan deposito sambil menunggu realisasi pembangunan roastery kedua.
+
+Kamu adalah staf akuntansi senior. Manajer akuntansi, **Bu Anindya**, memberikan neraca saldo sebelum penyesuaian dan daftar temuan dari tim. Laporan keuangan harus siap diaudit pada pertengahan Februari dan diotorisasi terbit pada **20 Maret 2030**. Kebijakan akuntansi perusahaan:
+- Persediaan: rata-rata tertimbang; nilai terendah antara biaya dan NRV.
+- Aset tetap: model biaya, kecuali **tanah** dengan model revaluasi.
+- Pengukuran kembali imbalan pascakerja diakui di penghasilan komprehensif lain lalu **langsung dipindahkan ke saldo laba**.
+- Laporan laba rugi disajikan dengan kategori **PSAK 118** (operasi, investasi, pendanaan).
+- Tarif PPh badan **22%**.
+
+Semua angka dalam **Rp juta**. Untuk fokus pada proses, angka kasus ini berdiri sendiri dan tidak selalu sama dengan contoh di catatan-catatan sebelumnya.
+
+## 1 · Neraca saldo sebelum penyesuaian, 31 Desember 2029
+
+| Akun | Debit | Kredit |
+|---|---|---|
+| Kas dan setara kas | 11.689,61 | |
+| Deposito berjangka 6 bulan | 11.000,00 | |
+| Piutang usaha | 3.000,00 | |
+| Cadangan kerugian kredit | | 120,00 |
+| Persediaan | 3.100,00 | |
+| Biaya dibayar di muka | 150,00 | |
+| Pajak dibayar di muka (PPh 25) | 450,00 | |
+| Tanah (nilai revaluasi) | 7.200,00 | |
+| Bangunan | 6.000,00 | |
+| Akumulasi penyusutan bangunan | | 600,00 |
+| Mesin dan peralatan | 12.000,00 | |
+| Akumulasi penyusutan mesin | | 2.400,00 |
+| Aset hak guna (ruko Kemang) | 958,52 | |
+| Akumulasi penyusutan aset hak guna | | 191,70 |
+| Aset takberwujud (Senja App) | 1.200,00 | |
+| Akumulasi amortisasi | | 350,00 |
+| Aset pajak tangguhan | 400,00 | |
+| Utang usaha | | 2.100,00 |
+| Beban akrual | | 200,00 |
+| Liabilitas kontrak | | 400,00 |
+| Utang pajak lain (PPh 21, PPN) | | 180,00 |
+| Pinjaman bank | | 2.000,00 |
+| Liabilitas sewa | | 777,53 |
+| Liabilitas imbalan kerja | | 1.473,00 |
+| Provisi garansi | | 84,00 |
+| Modal saham | | 5.000,00 |
+| Tambahan modal disetor | | 28.000,00 |
+| Surplus revaluasi | | 1.625,00 |
+| Saldo laba 1 Januari 2029 | | 8.896,90 |
+| Dividen | 500,00 | |
+| Pendapatan | | 26.000,00 |
+| Beban pokok penjualan | 15.400,00 | |
+| Beban gaji dan tunjangan | 3.900,00 | |
+| Beban sewa | 240,00 | |
+| Beban garansi | 150,00 | |
+| Beban usaha lain | 1.800,00 | |
+| Beban emisi saham | 1.200,00 | |
+| Pendapatan bunga | | 120,00 |
+| Beban bunga | 180,00 | |
+| **Total** | **80.518,13** | **80.518,13** |
+
+Laba sebelum pajak menurut neraca saldo ini: 26.000 + 120 − 15.400 − 3.900 − 240 − 150 − 1.800 − 1.200 − 180 = **3.250**. Bu Anindya tersenyum tipis: "Angka ini belum boleh dilihat direksi."
+
+<Callout icon="🤔" color="yellow" title="Sebelum lanjut, coba sendiri">
+Baca neraca saldo di atas dan catat setidaknya lima hal yang mencurigakan atau jelas belum dicatat. Petunjuk: lihat akun beban yang **tidak ada**, akun beban yang **seharusnya tidak ada**, dan akun neraca yang saldonya tidak mungkin benar setelah setahun berjalan.
+</Callout>
+
+## 2 · Temuan dan jurnal penyesuaian
+
+### A1 · Kerugian kredit ekspektasian dan kafe mitra yang pailit
+
+Piutang usaha 3.000 termasuk **Rp400 juta** dari kafe mitra yang **dinyatakan pailit pada 15 Januari 2030**; kondisinya sudah memburuk sejak kuartal IV 2029. Kurator memperkirakan pemulihan 10%. Untuk piutang lainnya (2.600), matriks provisi menghasilkan cadangan **210**.
+
+- Cadangan yang dibutuhkan = 210 + (400 × 90%) = 210 + 360 = **570**
+- Saldo cadangan = 120 → tambahan **450**
+
+Kepailitan setelah tanggal neraca adalah **peristiwa yang memerlukan penyesuaian** karena memberi bukti atas kondisi piutang per 31 Desember. Lihat [[piutang-dan-kerugian-kredit]] dan [[kebijakan-estimasi-dan-kesalahan]].
+
+<Jurnal date="31 Des 2029" title="A1 · Kerugian kredit (Rp juta)" rows={[['Beban kerugian kredit', 450, 0], ['Cadangan kerugian kredit', 0, 450]]} />
+
+### A2 · Persediaan ke NRV
+
+Analisis umur persediaan menemukan kopi sangrai yang kedaluwarsa Maret 2030 dan grinder model lama. Penurunan ke NRV per pos: **95**. Lihat [[persediaan-nrv-dan-estimasi]].
+
+<Jurnal date="31 Des 2029" title="A2 · Penurunan nilai persediaan (Rp juta)" rows={[['Beban pokok penjualan: penurunan nilai persediaan', 95, 0], ['Cadangan penurunan nilai persediaan', 0, 95]]} />
+
+### A3 · Penyusutan dan amortisasi
+
+Belum ada penyusutan sepanjang 2029. Daftar aset tetap menghasilkan: bangunan **300** (6.000 ÷ 20), mesin dan peralatan **1.150** (per komponen), amortisasi Senja App **300** (1.200 ÷ 4). Tanah tidak disusutkan. Lihat [[penyusutan-revaluasi-dan-penghentian]] dan [[aset-takberwujud-dan-goodwill]].
+
+<Jurnal date="31 Des 2029" title="A3 · Penyusutan dan amortisasi (Rp juta)" rows={[['Beban penyusutan dan amortisasi', 1750, 0], ['Akumulasi penyusutan bangunan', 0, 300], ['Akumulasi penyusutan mesin', 0, 1150], ['Akumulasi amortisasi', 0, 300]]} />
+
+### A4 · Sewa ruko yang dicatat sebagai beban sewa
+
+Pembayaran sewa ruko Kemang **240** pada 31 Desember 2029 dicatat staf sebagai **beban sewa**, padahal sewa ini sudah diakui di neraca. Menurut tabel liabilitas sewa (tahun kedua): bunga **69,98**, pokok **170,02**. Penyusutan aset hak guna tahun 2029 belum dicatat: **191,70**. Lihat [[sewa]].
+
+<Jurnal date="31 Des 2029" title="A4 · Koreksi sewa dan penyusutan aset hak guna (Rp juta)" rows={[['Liabilitas sewa', 170.02, 0], ['Beban bunga', 69.98, 0], ['Beban sewa', 0, 240], ['Beban penyusutan dan amortisasi', 191.7, 0], ['Akumulasi penyusutan aset hak guna', 0, 191.7]]} />
+
+### A5 · Laporan aktuaris imbalan kerja
+
+Iuran ke DPLK **300** sudah didebit ke liabilitas imbalan kerja. Laporan aktuaris 2029: biaya jasa kini **340**, biaya jasa lalu karena perubahan peraturan perusahaan **120**, bunga neto **115,25**, dan pengukuran kembali (keuntungan) **328,25**; liabilitas neto akhir **1.720**. Lihat [[imbalan-kerja]] (Latihan Tingkat 3).
+
+<Jurnal date="31 Des 2029" title="A5 · Imbalan pascakerja (Rp juta)" rows={[['Beban imbalan kerja: biaya jasa (340 + 120)', 460, 0], ['Beban bunga neto imbalan kerja', 115.25, 0], ['Pengukuran kembali imbalan kerja (penghasilan komprehensif lain)', 0, 328.25], ['Liabilitas imbalan kerja', 0, 247]]} note="Liabilitas: 1.473 + 247 = 1.720. Biaya jasa masuk kategori operasi; bunga neto masuk kategori pendanaan (PSAK 118)." />
+
+### A6 · Provisi garansi
+
+Klaim garansi yang dibayar selama 2029 (**150**) langsung didebit ke beban garansi. Perhitungan provisi akhir tahun untuk mesin yang masih dalam garansi: **120**. Saldo provisi 84 → tambahan **36**. Beban garansi 2029 menjadi 186. Lihat [[liabilitas-provisi-dan-kontinjensi]].
+
+<Jurnal date="31 Des 2029" title="A6 · Provisi garansi (Rp juta)" rows={[['Beban garansi', 36, 0], ['Provisi garansi', 0, 36]]} />
+
+### A7 · Liabilitas kontrak yang sudah dipenuhi
+
+Saldo liabilitas kontrak 400 terdiri atas langganan dibayar di muka, poin loyalitas, dan kartu hadiah. Data pengiriman langganan, penukaran poin, dan pemakaian kartu hadiah menunjukkan **260** sudah dipenuhi selama 2029 tetapi belum dipindahkan ke pendapatan. Lihat [[pendapatan-dari-kontrak]].
+
+<Jurnal date="31 Des 2029" title="A7 · Pengakuan pendapatan dari liabilitas kontrak (Rp juta)" rows={[['Liabilitas kontrak', 260, 0], ['Pendapatan', 0, 260]]} />
+
+### A8 · Bunga pinjaman bank Desember
+
+Pinjaman bank 2.000 berbunga 9% per tahun; bunga Desember dibayar 5 Januari 2030. Akrual: 2.000 × 9% ÷ 12 = **15**.
+
+<Jurnal date="31 Des 2029" title="A8 · Akrual bunga (Rp juta)" rows={[['Beban bunga', 15, 0], ['Beban akrual: bunga', 0, 15]]} />
+
+### A9 · Bonus manajemen
+
+Dewan komisaris menetapkan bonus manajemen atas kinerja 2029 sebesar **250** pada 25 Februari 2030, berdasarkan formula dalam kontrak kerja. Kewajiban timbul dari kinerja 2029, sehingga diakrualkan (peristiwa yang memerlukan penyesuaian).
+
+<Jurnal date="31 Des 2029" title="A9 · Akrual bonus (Rp juta)" rows={[['Beban gaji dan tunjangan: bonus', 250, 0], ['Beban akrual: bonus', 0, 250]]} />
+
+### A10 · Gugatan konsumen
+
+Seorang konsumen menggugat atas cedera akibat mesin espresso yang meledak pada Oktober 2029. Kuasa hukum menilai perusahaan **kemungkinan besar kalah** dengan estimasi terbaik ganti rugi **300**; asuransi tanggung gugat belum memberikan konfirmasi penggantian, sehingga belum ada aset penggantian yang diakui. Lihat [[liabilitas-provisi-dan-kontinjensi]].
+
+<Jurnal date="31 Des 2029" title="A10 · Provisi gugatan (Rp juta)" rows={[['Beban gugatan', 300, 0], ['Provisi gugatan', 0, 300]]} />
+
+### A11 · Biaya emisi saham
+
+Biaya emisi IPO **1.200** dicatat sebagai beban, dan tambahan modal disetor dicatat bruto 28.000. Biaya yang langsung terkait penerbitan saham baru adalah **pengurang ekuitas**. Untuk penyederhanaan, dampak pajak atas biaya emisi diabaikan. Lihat [[ekuitas]].
+
+<Jurnal date="31 Des 2029" title="A11 · Koreksi biaya emisi (Rp juta)" rows={[['Tambahan modal disetor', 1200, 0], ['Beban emisi saham', 0, 1200]]} />
+
+### Dampak penyesuaian terhadap laba sebelum pajak
+
+| Penyesuaian | Dampak |
+|---|---|
+| Laba sebelum pajak menurut neraca saldo | **3.250,00** |
+| A1 Kerugian kredit | (450,00) |
+| A2 Penurunan nilai persediaan | (95,00) |
+| A3 Penyusutan dan amortisasi | (1.750,00) |
+| A4 Sewa: −69,98 − 191,70 + 240 | (21,68) |
+| A5 Imbalan kerja: −460 − 115,25 | (575,25) |
+| A6 Garansi | (36,00) |
+| A7 Pendapatan dari liabilitas kontrak | 260,00 |
+| A8 Bunga | (15,00) |
+| A9 Bonus | (250,00) |
+| A10 Gugatan | (300,00) |
+| A11 Biaya emisi | 1.200,00 |
+| **Laba sebelum pajak setelah penyesuaian** | **1.217,07** |
+
+### A12 · Pajak penghasilan
+
+Konsultan pajak menghitung (rincian rekonsiliasi fiskal dibahas di Level 3):
+- **Pajak kini** 2029: **520**. PPh 25 yang sudah dibayar 450 → **PPh 29 kurang bayar 70**.
+- **Manfaat pajak tangguhan** atas beda temporer baru (cadangan kerugian kredit, NRV, provisi, imbalan kerja): **250**.
+- **Pajak tangguhan atas pengukuran kembali** imbalan kerja di penghasilan komprehensif lain: 22% × 328,25 = **72,22**, mengurangi aset pajak tangguhan.
+
+<Jurnal date="31 Des 2029" title="A12 · Pajak penghasilan (Rp juta)" rows={[['Beban pajak kini', 520, 0], ['Pajak dibayar di muka (PPh 25)', 0, 450], ['Utang PPh badan (PPh 29)', 0, 70], ['Aset pajak tangguhan', 250, 0], ['Manfaat pajak tangguhan', 0, 250], ['Pajak terkait penghasilan komprehensif lain', 72.22, 0], ['Aset pajak tangguhan', 0, 72.22]]} />
+
+Beban pajak di laba rugi = 520 − 250 = **270** (tarif efektif 22,2%, mendekati tarif berlaku karena beda tetap kecil).
+
+### A13 · Reklasifikasi penyajian
+
+Tidak ada jurnal, tetapi untuk penyajian:
+- Pinjaman bank 2.000: cicilan **500** jatuh tempo 2030 disajikan **lancar**; covenant rasio utang terhadap ekuitas maksimal 2,0 dipenuhi.
+- Liabilitas sewa 607,51: pokok tahun 2030 (**185,32**) disajikan lancar.
+
+## 3 · Peristiwa setelah periode pelaporan
+
+| Tanggal | Peristiwa | Perlakuan |
+|---|---|---|
+| 15 Jan 2030 | Kafe mitra pailit | **Disesuaikan** (A1) |
+| 2 Feb 2030 | Banjir merusak persediaan gudang Cakung senilai sekitar Rp350 juta; klaim asuransi sedang diproses | **Diungkapkan**, tidak disesuaikan |
+| 10 Feb 2030 | Direksi mengusulkan dividen Rp1.500 juta untuk diputuskan RUPS Mei 2030 | **Diungkapkan**; bukan liabilitas |
+| 25 Feb 2030 | Penetapan bonus manajemen 2029 | **Disesuaikan** (A9) |
+
+Selama proses ini, direktur keuangan sempat mengusulkan menurunkan estimasi tingkat penukaran poin loyalitas tanpa data pendukung agar pendapatan naik. Tim menolak dan mendokumentasikan analisis data penukaran yang menunjukkan estimasi lama masih wajar. Penolakan itu dicatat dalam memo ke komite audit.
+
+## 4 · Laporan keuangan
+
+### Laporan laba rugi dan penghasilan komprehensif lain, tahun 2029
+
+| Pos | Rp juta |
+|---|---|
+| Pendapatan | 26.260,00 |
+| Beban pokok penjualan | (15.495,00) |
+| **Laba kotor** | **10.765,00** |
+| Beban gaji dan tunjangan | (4.150,00) |
+| Beban imbalan kerja: biaya jasa | (460,00) |
+| Beban penyusutan dan amortisasi | (1.941,70) |
+| Beban kerugian kredit | (450,00) |
+| Beban garansi | (186,00) |
+| Beban gugatan | (300,00) |
+| Beban usaha lain | (1.800,00) |
+| **Laba usaha** (kategori operasi) | **1.477,30** |
+| Pendapatan bunga (kategori investasi) | 120,00 |
+| **Laba sebelum pendanaan dan pajak penghasilan** | **1.597,30** |
+| Beban bunga pinjaman dan sewa | (264,98) |
+| Bunga neto atas liabilitas imbalan kerja | (115,25) |
+| **Laba sebelum pajak penghasilan** | **1.217,07** |
+| Beban pajak penghasilan | (270,00) |
+| **Laba tahun berjalan** | **947,07** |
+| **Penghasilan komprehensif lain** (tidak direklasifikasi ke laba rugi): | |
+| Pengukuran kembali liabilitas imbalan pasti | 328,25 |
+| Pajak penghasilan terkait | (72,22) |
+| **Total penghasilan komprehensif tahun berjalan** | **1.203,10** |
+
+Beban gaji dan tunjangan, penyusutan, dan beban lain di atas disajikan **menurut sifat**. PSAK 118 mewajibkan entitas memilih penyajian beban operasi menurut sifat, fungsi, atau campuran yang paling bermanfaat, dan jika menurut fungsi, mengungkapkan rincian sifat beban tertentu di catatan.
+
+### Laporan posisi keuangan, 31 Desember 2029
+
+| **Aset** | | **Liabilitas dan ekuitas** | |
+|---|---|---|---|
+| Kas dan setara kas | 11.689,61 | Utang usaha | 2.100,00 |
+| Deposito berjangka | 11.000,00 | Beban akrual | 465,00 |
+| Piutang usaha neto (3.000 − 570) | 2.430,00 | Liabilitas kontrak | 140,00 |
+| Persediaan neto (3.100 − 95) | 3.005,00 | Utang pajak lain | 180,00 |
+| Biaya dibayar di muka | 150,00 | Utang PPh badan | 70,00 |
+| **Aset lancar** | **28.274,61** | Bagian lancar pinjaman bank | 500,00 |
+| Tanah | 7.200,00 | Bagian lancar liabilitas sewa | 185,32 |
+| Bangunan neto (6.000 − 900) | 5.100,00 | Provisi garansi | 120,00 |
+| Mesin dan peralatan neto (12.000 − 3.550) | 8.450,00 | Provisi gugatan | 300,00 |
+| Aset hak guna neto (958,52 − 383,40) | 575,12 | **Liabilitas jangka pendek** | **4.060,32** |
+| Aset takberwujud neto (1.200 − 650) | 550,00 | Pinjaman bank jangka panjang | 1.500,00 |
+| Aset pajak tangguhan (400 + 250 − 72,22) | 577,78 | Liabilitas sewa jangka panjang | 422,19 |
+| **Aset tidak lancar** | **22.452,90** | Liabilitas imbalan kerja | 1.720,00 |
+| | | **Liabilitas jangka panjang** | **3.642,19** |
+| | | **Total liabilitas** | **7.702,51** |
+| | | Modal saham | 5.000,00 |
+| | | Tambahan modal disetor | 26.800,00 |
+| | | Surplus revaluasi | 1.625,00 |
+| | | Saldo laba | 9.600,00 |
+| | | **Total ekuitas** | **43.025,00** |
+| **Total aset** | **50.727,51** | **Total liabilitas dan ekuitas** | **50.727,51** |
+
+Provisi garansi dan gugatan disajikan lancar karena diperkirakan diselesaikan dalam 12 bulan.
+
+### Laporan perubahan ekuitas, tahun 2029
+
+| | Modal saham | Tambahan modal disetor | Surplus revaluasi | Saldo laba | Total |
+|---|---|---|---|---|---|
+| Saldo 1 Jan 2029 | 3.000,00 | 0 | 1.625,00 | 8.896,90 | 13.521,90 |
+| Penawaran umum perdana, setelah biaya emisi | 2.000,00 | 26.800,00 | | | 28.800,00 |
+| Laba tahun berjalan | | | | 947,07 | 947,07 |
+| Pengukuran kembali imbalan pasti, setelah pajak (dipindahkan ke saldo laba) | | | | 256,03 | 256,03 |
+| Dividen | | | | (500,00) | (500,00) |
+| **Saldo 31 Des 2029** | **5.000,00** | **26.800,00** | **1.625,00** | **9.600,00** | **43.025,00** |
+
+Laporan arus kas disusun dengan teknik di [[laporan-arus-kas]]; sebagai latihan mandiri, coba susun bagian aktivitas pendanaannya dari informasi di atas.
+
+## 5 · Analisis
+
+| Ukuran | Perhitungan | Hasil |
+|---|---|---|
+| Margin laba kotor | 10.765 ÷ 26.260 | 41,0% |
+| Margin laba usaha | 1.477,30 ÷ 26.260 | 5,6% |
+| Margin laba bersih | 947,07 ÷ 26.260 | 3,6% |
+| Rasio lancar | 28.274,61 ÷ 4.060,32 | 6,96 |
+| Rasio utang terhadap ekuitas | 7.702,51 ÷ 43.025 | 0,18 |
+| ROE (ekuitas rata-rata (13.521,90 + 43.025) ÷ 2 = 28.273,45) | 947,07 ÷ 28.273,45 | 3,3% |
+
+Bacaan Bu Anindya untuk direksi:
+- **Margin kotor sehat** (41%), tetapi **beban usaha berat**: penyusutan dan amortisasi hampir 2 miliar, dan beban satu kali (kerugian kredit kafe mitra 360, gugatan 300, biaya jasa lalu imbalan kerja 120) menekan laba sekitar Rp780 juta.
+- **Rasio lancar 6,96 dan ROE 3,3%** bukan tanda kinerja hebat atau buruk, melainkan cerminan **dana IPO yang belum diinvestasikan**: kas dan deposito Rp22,7 miliar menghasilkan bunga, tetapi belum menghasilkan laba operasi. Investor akan menilai seberapa cepat dan seberapa baik dana itu dipakai untuk roastery kedua.
+- **Kualitas laba**: dua koreksi besar (biaya emisi dan sewa) menunjukkan pengendalian pencatatan transaksi tidak rutin perlu diperkuat, terutama setelah menjadi perusahaan terbuka.
+
+Itulah jawaban pertanyaan Feynman: kas melonjak karena **dana dari pemegang saham** (aktivitas pendanaan), bukan dari laba; laba yang rendah mencerminkan beban penyusutan ekspansi sebelumnya, beban satu kali, dan dana IPO yang belum produktif.
+
+<Callout icon="⚠️" color="red" title="Pelajaran dari tutup buku ini">
+- Neraca saldo sebelum penyesuaian hampir selalu **melebih-sajikan laba**: penyusutan, akrual, dan estimasi baru dicatat saat tutup buku.
+- **Transaksi tidak rutin** (IPO, sewa baru, kontrak besar) adalah sumber kesalahan terbesar; telaah setiap transaksi itu dengan standar yang relevan.
+- **Peristiwa setelah tanggal neraca** harus dipantau sampai tanggal otorisasi, bukan hanya sampai 31 Desember.
+- **Tekanan untuk "memperbaiki" estimasi** harus dijawab dengan data dan dokumentasi.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Staf junior bertanya kenapa A4 (koreksi sewa) hanya menurunkan laba **21,68**, padahal ada penyusutan 191,70 dan bunga 69,98 yang baru dicatat. Jelaskan.
+
+<Toggle title="Pembahasan tingkat 1">
+Beban sewa **240** yang salah dicatat **dibalik**, sehingga laba naik 240. Lalu dicatat bunga 69,98 dan penyusutan 191,70 (total 261,68). Dampak neto = 240 − 261,68 = **−21,68**. Di tahun-tahun awal sewa, beban menurut PSAK 116 lebih besar dari pembayaran sewa (*front-loading*); di tahun-tahun akhir sebaliknya.
+</Toggle>
+
+**Tingkat 2.** Setelah laporan selesai disusun, pada 12 Maret 2030 perusahaan asuransi tanggung gugat mengonfirmasi tertulis akan mengganti **Rp240 juta** dari ganti rugi gugatan konsumen jika putusan keluar. Laporan belum diotorisasi. Apa perubahannya pada laporan keuangan 2029? Hitung laba tahun berjalan yang baru (pajak 22% atas perubahan ini).
+
+<Toggle title="Pembahasan tingkat 2">
+Konfirmasi itu memberi bukti atas hak penggantian yang berkaitan dengan kejadian sebelum tanggal neraca, dan kini **hampir pasti**. Diakui **aset penggantian Rp240 juta** secara terpisah (provisi tetap **300** di sisi liabilitas, tidak disalingkan). Di laba rugi, beban gugatan boleh disajikan neto: 300 − 240 = 60.
+
+- Laba sebelum pajak naik 240 → 1.457,07.
+- Beban pajak naik 52,8 (22% × 240) → 322,80 (diasumsikan sebagai pajak tangguhan).
+- **Laba tahun berjalan = 1.134,27**.
+
+Jika konfirmasi baru datang **setelah** 20 Maret, laporan sudah terbit dan aset penggantian diakui pada 2030.
+</Toggle>
+
+**Tingkat 3.** Direktur utama meminta dua hal sebelum laporan diotorisasi: (a) A1 untuk kafe mitra dibatalkan "karena pailitnya baru Januari", dan (b) A10 diganti dengan pengungkapan saja "karena belum ada putusan". Hitung laba tahun berjalan jika kedua permintaan dituruti (pajak 22% atas perubahan), lalu susun argumen yang akan kamu sampaikan kepada direktur utama dan komite audit.
+
+<Toggle title="Pembahasan tingkat 3">
+**Angka:** membatalkan cadangan kafe mitra (360) dan provisi gugatan (300) menaikkan laba sebelum pajak sebesar 660 → 1.877,07. Pajak naik 145,2 → 415,20. **Laba tahun berjalan = 1.461,87**, naik 54% dari 947,07. Kenaikan sebesar itu jelas material.
+
+**Argumen:**
+1. **Kafe mitra:** PSAK 210 membedakan kapan peristiwa terjadi dari kondisi yang dibuktikannya. Kepailitan Januari membuktikan kondisi piutang yang **sudah memburuk** pada 31 Desember (kafe sudah bermasalah sejak kuartal IV). Bahkan tanpa kepailitan, PSAK 109 mengharuskan kerugian kredit ekspektasian memakai informasi yang wajar dan terdukung, termasuk tanda-tanda kesulitan keuangan debitur.
+2. **Gugatan:** PSAK 237 tidak mensyaratkan putusan pengadilan. Kriterianya adalah kewajiban kini dari peristiwa masa lalu (kejadian Oktober 2029), arus keluar **kemungkinan besar** (pendapat kuasa hukum), dan estimasi andal (300). Ketiganya terpenuhi.
+3. **Konsekuensi:** menuruti permintaan ini membuat laporan salah saji material. Auditor kemungkinan besar tidak akan memberikan opini wajar tanpa modifikasi; sebagai perusahaan terbuka, risiko sanksi OJK dan penyajian kembali di kemudian hari (seperti kasus-kasus yang dibahas di Level 2) jauh lebih merugikan daripada laba yang lebih rendah hari ini.
+4. **Jalan keluar yang sah:** jelaskan kepada investor bahwa sebagian besar beban bersifat **satu kali**, misalnya melalui ukuran kinerja manajemen yang diungkapkan sesuai PSAK 118, dengan rekonsiliasi ke laba usaha.
+</Toggle>
+
+## Benang merah
+
+Dengan studi kasus ini, Level 2 selesai: kamu sudah menelusuri setiap pos laporan keuangan menurut PSAK dan IFRS, dari pengakuan sampai penyajian, dan memakainya bersama dalam satu tutup buku. Level berikutnya membawa kita ke spesialisasi: akuntansi biaya dan manajerial, perpajakan Indonesia (termasuk rekonsiliasi fiskal dan pajak tangguhan yang berkali-kali kita tunda), audit, dan sistem informasi akuntansi. Kembali ke [peta Akuntansi](/akuntansi), atau latih kemampuanmu di [Kantor Simulasi](/akuntansi/simulasi).

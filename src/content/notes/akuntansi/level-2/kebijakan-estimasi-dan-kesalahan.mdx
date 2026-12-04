@@ -1,0 +1,279 @@
+---
+title: "Kebijakan Akuntansi, Estimasi, Kesalahan & Peristiwa Setelah Periode Pelaporan"
+icon: 🔁
+subject: akuntansi
+module: akt-2
+order: 17
+part: d
+summary: "Tiga jenis perubahan yang diperlakukan sangat berbeda: perubahan kebijakan akuntansi (retrospektif), perubahan estimasi (prospektif), dan koreksi kesalahan periode lalu (penyajian kembali). Catatan ini membahas hierarki pemilihan kebijakan, definisi estimasi setelah amandemen 2021, cara membedakan keduanya, penerapan retrospektif lengkap dengan pajak tangguhan, penyajian kembali dan neraca ketiga, batas ketidakpraktisan, serta PSAK 210 tentang peristiwa setelah periode pelaporan yang memerlukan dan tidak memerlukan penyesuaian."
+tags: [menengah, PSAK 208, IAS 8, kebijakan akuntansi, estimasi akuntansi, kesalahan periode lalu, retrospektif, prospektif, penyajian kembali, PSAK 210, IAS 10, peristiwa setelah periode pelaporan]
+status: growing
+updated: 2026-12-04
+timeline:
+  - { year: 1978, label: 'IAS 8 pertama diterbitkan (pos luar biasa, kesalahan fundamental, dan perubahan kebijakan)' }
+  - { year: 2003, label: 'IAS 8 direvisi: konsep "kesalahan fundamental" dihapus; semua kesalahan material periode lalu dikoreksi retrospektif' }
+  - { year: 2015, label: 'Skandal Toshiba: laba dilebih-sajikan selama bertahun-tahun, laporan disajikan kembali' }
+  - { year: 2019, label: 'Investigasi atas laporan 2017 PT Tiga Pilar Sejahtera Food menemukan dugaan penggelembungan akun; laporan disajikan kembali' }
+  - { year: 2021, label: 'Amandemen IAS 8: definisi estimasi akuntansi (berlaku 2023)' }
+  - { year: 2024, label: 'PSAK 25 menjadi PSAK 208; PSAK 8 menjadi PSAK 210' }
+sources:
+  - { title: 'PSAK 208 / IAS 8: Kebijakan Akuntansi, Perubahan Estimasi Akuntansi, dan Kesalahan', author: 'DSAK IAI / IASB' }
+  - { title: 'PSAK 210 / IAS 10: Peristiwa setelah Periode Pelaporan', author: 'DSAK IAI / IASB' }
+  - { title: 'Definition of Accounting Estimates (Amendments to IAS 8)', author: 'IASB', year: 2021 }
+  - { title: 'Investigation Report (Toshiba Corporation)', author: 'Independent Investigation Committee', year: 2015 }
+  - { title: 'Intermediate Accounting (IFRS Edition)', author: 'Kieso, Weygandt & Warfield', note: 'Bab accounting changes and error analysis.' }
+cards:
+  - q: Bagaimana perlakuan perubahan kebijakan akuntansi, perubahan estimasi, dan koreksi kesalahan?
+    a: '**Kebijakan**: **retrospektif**, seolah-olah kebijakan baru selalu diterapkan (komparatif disesuaikan, saldo laba awal periode paling awal disesuaikan). **Estimasi**: **prospektif**, periode berjalan dan masa depan. **Kesalahan** material periode lalu: **penyajian kembali** retrospektif.'
+  - q: Kapan entitas boleh mengubah kebijakan akuntansi?
+    a: 'Hanya jika (a) **diwajibkan** oleh standar, atau (b) menghasilkan informasi yang **andal dan lebih relevan**. Jika standar baru mengatur ketentuan transisi, ketentuan itu yang diikuti.'
+  - q: Apa definisi estimasi akuntansi setelah amandemen 2021?
+    a: '**Jumlah moneter** dalam laporan keuangan yang tunduk pada **ketidakpastian pengukuran**. Teknik pengukuran dan input yang dipakai untuk mengembangkan estimasi (misalnya metode penyusutan, asumsi diskonto) adalah bagian estimasi; perubahannya adalah perubahan estimasi, kecuali merupakan koreksi kesalahan.'
+  - q: Bagaimana jika tidak bisa membedakan apakah suatu perubahan adalah kebijakan atau estimasi?
+    a: 'Perubahan itu diperlakukan sebagai **perubahan estimasi akuntansi** (prospektif).'
+  - q: Apa itu kesalahan periode lalu?
+    a: 'Penghilangan atau salah saji dalam laporan keuangan periode lalu akibat **tidak digunakannya atau penyalahgunaan informasi andal** yang **tersedia** saat laporan itu diterbitkan dan semestinya diperoleh dan dipertimbangkan. Termasuk kesalahan matematis, salah penerapan kebijakan, kelalaian, salah tafsir fakta, dan **kecurangan**.'
+  - q: Kapan neraca ketiga (awal periode komparatif) wajib disajikan?
+    a: 'Jika entitas menerapkan kebijakan secara **retrospektif**, menyajikan kembali, atau mereklasifikasi pos, dan dampaknya **material** terhadap informasi di laporan posisi keuangan awal periode komparatif (PSAK 201).'
+  - q: Apa beda peristiwa setelah periode pelaporan yang memerlukan penyesuaian dan yang tidak?
+    a: '**Memerlukan penyesuaian**: memberikan bukti atas **kondisi yang sudah ada** pada akhir periode (putusan pengadilan atas kasus yang sudah ada, pelanggan bangkrut dengan piutang per akhir tahun, penjualan persediaan di bawah biaya). **Tidak memerlukan penyesuaian**: menunjukkan kondisi yang **timbul setelah** akhir periode (kebakaran Januari, penurunan nilai pasar investasi, dividen yang diumumkan); diungkapkan jika material.'
+feynman: Jelaskan kepada direktur keuangan kenapa mengganti umur mesin dari 10 menjadi 8 tahun tidak mengubah laporan tahun lalu, tetapi menemukan bahwa tahun lalu ada mesin yang salah dicatat sebagai beban perbaikan memaksa laporan tahun lalu ditulis ulang.
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Memilih kebijakan akuntansi dengan **hierarki PSAK 208** jika standar tidak mengatur.
+- Membedakan **perubahan kebijakan, perubahan estimasi, dan koreksi kesalahan**.
+- Menerapkan perubahan kebijakan **secara retrospektif**, termasuk dampak pajak tangguhan dan penyesuaian saldo laba awal.
+- Menyajikan kembali laporan untuk **koreksi kesalahan** dan memahami **neraca ketiga** dan batas **ketidakpraktisan**.
+- Mengklasifikasikan **peristiwa setelah periode pelaporan** dan memahami kaitannya dengan asumsi kelangsungan usaha.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. PT Kopi Senja Nusantara beralih dari rumus rata-rata ke FIFO untuk persediaan. Apakah laporan tahun lalu ikut diubah?
+2. Pada Februari, sebelum laporan diterbitkan, pengadilan memutus perusahaan wajib membayar ganti rugi atas gugatan yang diajukan Oktober tahun lalu. Apakah angka tahun lalu disesuaikan?
+3. Gudang terbakar pada 10 Januari. Apakah persediaan per 31 Desember diturunkan?
+</Callout>
+
+## 📜 Asal-usul: ketika laporan tahun lalu harus ditulis ulang
+
+Penyajian kembali (*restatement*) adalah salah satu peristiwa paling memalukan bagi sebuah perusahaan: pengakuan resmi bahwa angka yang sudah dipakai investor, bank, dan regulator ternyata salah.
+
+Pada **2015**, **Toshiba**, raksasa elektronik Jepang berusia lebih dari satu abad, mengakui bahwa labanya dilebih-sajikan sekitar **¥150 miliar** selama tujuh tahun. Investigasi independen menemukan budaya "*challenge*": manajemen puncak menetapkan target laba yang tidak realistis, dan unit bisnis memenuhinya dengan menunda pengakuan beban, salah memakai estimasi biaya kontrak, dan menggelembungkan laba komponen. Presiden dan beberapa mantan presidennya mundur.
+
+Di Indonesia, investigasi atas laporan keuangan **2017** PT Tiga Pilar Sejahtera Food menemukan dugaan penggelembungan akun dalam jumlah triliunan rupiah dan transaksi dengan pihak terafiliasi yang tidak diungkapkan; laporan itu kemudian **disajikan kembali**. Laporan 2018 Garuda Indonesia juga disajikan kembali setelah sanksi OJK atas pengakuan pendapatan (lihat [[pendapatan-dari-kontrak]]).
+
+Standar yang mengatur semua ini, **IAS 8**, pertama terbit **1978**. Versi lama membedakan "kesalahan fundamental" (dikoreksi retrospektif) dari kesalahan biasa (boleh dikoreksi di laba periode berjalan), celah yang sering dipakai untuk menyembunyikan koreksi di laba tahun berjalan. Revisi **2003** menghapusnya: **semua** kesalahan material periode lalu dikoreksi retrospektif. Amandemen **2021** memperjelas definisi **estimasi akuntansi**, karena dalam praktik batas antara kebijakan dan estimasi sering kabur. Di Indonesia standar ini adalah PSAK 25, kini **PSAK 208**.
+
+## Kebijakan akuntansi
+
+**Kebijakan akuntansi** adalah prinsip, dasar, konvensi, aturan, dan praktik tertentu yang diterapkan entitas dalam menyusun dan menyajikan laporan keuangan. Contoh: rumus biaya persediaan (FIFO atau rata-rata), model pengukuran aset tetap (biaya atau revaluasi), klasifikasi bunga dalam arus kas sebelum PSAK 118.
+
+**Hierarki pemilihan kebijakan** jika tidak ada standar yang secara spesifik mengatur:
+
+1. Standar dan interpretasi yang mengatur **hal serupa dan terkait**.
+2. Definisi, kriteria pengakuan, dan konsep pengukuran dalam **Kerangka Konseptual** (lihat [[kerangka-konseptual-dan-penyajian]]).
+3. Pernyataan terbaru badan penyusun standar lain yang memakai kerangka konseptual serupa, literatur akuntansi, dan praktik industri yang berterima, sejauh tidak bertentangan dengan dua sumber di atas.
+
+Kebijakan diterapkan **konsisten** untuk transaksi, peristiwa, dan kondisi yang serupa, kecuali standar mengizinkan kategori berbeda.
+
+### Kapan boleh berubah
+
+Hanya jika **diwajibkan standar** (misalnya penerapan PSAK 118 mulai 2027), atau menghasilkan informasi yang **andal dan lebih relevan**. Mengubah kebijakan untuk memperbaiki laba tahun ini bukan alasan yang sah.
+
+**Bukan** perubahan kebijakan:
+- Menerapkan kebijakan untuk transaksi yang **substansinya berbeda** dari sebelumnya.
+- Menerapkan kebijakan baru untuk transaksi yang **sebelumnya tidak ada** atau tidak material.
+- Penerapan **pertama kali model revaluasi** aset tetap atau aset takberwujud: walaupun secara teknis perubahan kebijakan, diperlakukan sebagai revaluasi menurut PSAK 216 atau 238 (prospektif), bukan retrospektif.
+
+### Penerapan retrospektif
+
+Kebijakan baru diterapkan seolah-olah **selalu** diterapkan:
+- Setiap komponen ekuitas yang terdampak disesuaikan pada **awal periode paling awal yang disajikan**.
+- Angka komparatif disajikan kembali.
+- Jika dampak periode tertentu **tidak praktis** ditentukan, kebijakan diterapkan sejak periode paling awal yang praktis (bisa periode berjalan).
+
+**Tidak praktis** berarti entitas tidak dapat menerapkannya setelah melakukan **segala upaya yang wajar**, misalnya data periode lalu tidak dikumpulkan, atau memerlukan asumsi tentang niat manajemen di masa lalu. Kesulitan atau biaya saja bukan alasan.
+
+## Contoh: rata-rata ke FIFO
+
+Pada 2029, PT Kopi Senja Nusantara beralih dari **rata-rata tertimbang** ke **FIFO** untuk persediaan biji kopi, karena sistem baru melacak lot berdasarkan tanggal kedaluwarsa dan FIFO lebih mencerminkan arus barang dan biaya kini. Laporan 2029 menyajikan komparatif 2028. Tarif pajak 22%; anggap perubahan fiskal mengikuti ketentuan pajak sehingga perbedaan menimbulkan pajak tangguhan (Rp juta):
+
+| Persediaan | Rata-rata | FIFO | Selisih |
+|---|---|---|---|
+| 31 Des 2027 | 2.400 | 2.460 | +60 |
+| 31 Des 2028 | 2.700 | 2.790 | +90 |
+
+**Dampak:**
+
+| | Sebelum pajak | Pajak 22% | Setelah pajak |
+|---|---|---|---|
+| Saldo laba **1 Jan 2028** (awal periode paling awal yang disajikan) | +60 | (13,2) | **+46,8** |
+| HPP 2028 turun (selisih akhir 90 − selisih awal 60) → laba 2028 naik | +30 | (6,6) | **+23,4** |
+| Saldo laba 31 Des 2028 | +90 | (19,8) | **+70,2** |
+
+Jawaban "Tebak dulu" nomor 1: **ya**. Laporan 2028 yang disajikan sebagai komparatif **disesuaikan**: persediaan, HPP, beban pajak, laba, dan saldo laba awal 2028. Laporan 2028 yang sudah terbit tidak "ditarik", tetapi angka komparatif dalam laporan 2029 disajikan kembali.
+
+Buku 2028 sudah ditutup, sehingga jurnalnya dibuat pada 2029 langsung ke saldo laba:
+
+<Jurnal
+  date="1 Jan 2029"
+  title="Dampak kumulatif perubahan ke FIFO (Rp juta)"
+  rows={[
+    ['Persediaan', 90, 0],
+    ['Liabilitas pajak tangguhan', 0, 19.8],
+    ['Saldo laba awal', 0, 70.2],
+  ]}
+  note="Laporan perubahan ekuitas 2029 menunjukkan penyesuaian saldo laba 1 Jan 2028 sebesar 46,8, dan laba 2028 yang disajikan kembali naik 23,4. Pengungkapan mencakup sifat perubahan, alasan kebijakan baru lebih relevan, dan dampak pada setiap pos dan laba per saham."
+/>
+
+## Estimasi akuntansi
+
+Sejak amandemen 2021, **estimasi akuntansi** adalah **jumlah moneter** dalam laporan keuangan yang tunduk pada **ketidakpastian pengukuran**. Kebijakan akuntansi bisa menuntut pos diukur dengan cara yang tidak dapat diamati langsung, sehingga entitas mengembangkan estimasi dengan **teknik pengukuran** dan **input**.
+
+Contoh estimasi: cadangan kerugian kredit, NRV persediaan, umur manfaat dan nilai residu, metode penyusutan, nilai wajar, provisi garansi, kewajiban imbalan kerja, tingkat penukaran poin loyalitas.
+
+**Perubahan estimasi** timbul dari informasi baru atau perkembangan baru, sehingga **bukan koreksi kesalahan**. Diterapkan **prospektif**: dampaknya diakui di laba rugi periode perubahan, dan periode masa depan jika berpengaruh. Contoh lengkap perubahan umur mesin ada di [[penyusutan-revaluasi-dan-penghentian]].
+
+### Membedakan kebijakan dan estimasi
+
+| Perubahan | Jenis | Perlakuan |
+|---|---|---|
+| Rumus biaya persediaan (rata-rata ke FIFO) | Kebijakan | Retrospektif |
+| Model aset tetap (biaya ke revaluasi) | Kebijakan, tetapi diperlakukan sebagai revaluasi | Prospektif (PSAK 216) |
+| Dasar pengukuran (misalnya biaya historis ke nilai wajar untuk properti investasi) | Kebijakan | Retrospektif |
+| Metode penyusutan (garis lurus ke saldo menurun) | **Estimasi** (PSAK 216 menetapkan demikian) | Prospektif |
+| Umur manfaat, nilai residu | Estimasi | Prospektif |
+| Teknik penilaian nilai wajar atau inputnya | Estimasi | Prospektif |
+| Persentase dalam matriks provisi kerugian kredit | Estimasi | Prospektif |
+| Tidak dapat dibedakan | Diperlakukan sebagai **estimasi** | Prospektif |
+
+## Kesalahan periode lalu
+
+**Kesalahan periode lalu** adalah penghilangan atau salah saji akibat tidak digunakannya atau penyalahgunaan **informasi andal yang tersedia** saat laporan diterbitkan. Termasuk kesalahan matematis, salah penerapan kebijakan, kelalaian, salah tafsir fakta, dan **kecurangan**.
+
+Kunci pembedanya dengan perubahan estimasi: **apakah informasinya sudah tersedia saat itu**. Estimasi umur mesin 10 tahun yang ternyata 8 tahun adalah perubahan estimasi; memakai umur 50 tahun untuk laptop, padahal semua informasi menunjukkan 4 tahun, adalah kesalahan. Inilah jawaban pertanyaan Feynman.
+
+**Koreksi:** kesalahan material periode lalu dikoreksi **retrospektif** pada laporan pertama yang diterbitkan setelah kesalahan ditemukan, dengan:
+- Menyajikan kembali angka komparatif periode terjadinya kesalahan; atau
+- Jika kesalahan terjadi sebelum periode paling awal yang disajikan, menyajikan kembali saldo awal aset, liabilitas, dan ekuitas periode paling awal itu.
+- Menyajikan **neraca ketiga** (awal periode komparatif) jika dampaknya material.
+- Mengungkapkan sifat kesalahan, jumlah koreksi untuk setiap pos dan laba per saham, dan koreksi pada awal periode paling awal.
+
+Kesalahan periode **berjalan** yang ditemukan sebelum laporan diterbitkan cukup dikoreksi sebelum laporan diterbitkan.
+
+### Contoh: mesin yang dicatat sebagai beban
+
+Pada Maret 2029, sebelum laporan 2029 disusun, akuntan menemukan bahwa pada **1 Juli 2028** PT KSN membeli mesin pengering **Rp200 juta** yang dicatat sebagai **beban perbaikan**. Umur mesin 5 tahun, residu nol, garis lurus. SPT 2028 juga membebankannya, dan PT KSN akan membetulkan SPT. Tarif pajak 22%.
+
+| Dampak pada laporan 2028 | Rp juta |
+|---|---|
+| Beban perbaikan terlalu tinggi | 200 |
+| Penyusutan terlalu rendah (200 ÷ 5 × 6/12) | (20) |
+| **Laba sebelum pajak terlalu rendah** | **180** |
+| Beban pajak terlalu rendah (22%) | (39,6) |
+| **Laba bersih terlalu rendah** | **140,4** |
+
+<Jurnal
+  date="Mar 2029"
+  title="Koreksi kesalahan 2028 (Rp juta)"
+  rows={[
+    ['Mesin', 200, 0],
+    ['Akumulasi penyusutan: mesin', 0, 20],
+    ['Utang pajak penghasilan', 0, 39.6],
+    ['Saldo laba awal 2029', 0, 140.4],
+  ]}
+  note="Laporan 2029 menyajikan kembali komparatif 2028: aset tetap, beban perbaikan, penyusutan, beban pajak, laba, dan saldo laba. Penyusutan 2029 sebesar 40 dicatat normal di 2029."
+/>
+
+Untuk **kesalahan persediaan** yang berbalik sendiri dalam dua tahun, lihat [[persediaan-nrv-dan-estimasi]]: walaupun saldo laba akhir tahun kedua sudah benar, laba kedua tahun tetap salah dan komparatif harus disajikan kembali jika material.
+
+<Recall q="Kenapa koreksi kesalahan periode lalu tidak boleh dicatat sebagai pos 'koreksi tahun lalu' di laba rugi tahun berjalan?">
+Karena laba tahun berjalan akan tercampur dengan kesalahan periode lain, sehingga tren laba terdistorsi dua kali: tahun lalu salah, tahun ini juga salah. Penyajian kembali membuat setiap periode menunjukkan kinerja yang benar dan dapat dibandingkan. Inilah alasan revisi IAS 8 tahun 2003 menghapus pilihan mengoreksi di laba tahun berjalan.
+</Recall>
+
+## Peristiwa setelah periode pelaporan (PSAK 210)
+
+**Peristiwa setelah periode pelaporan** adalah peristiwa, menguntungkan atau tidak, yang terjadi antara **akhir periode pelaporan** dan **tanggal laporan keuangan diotorisasi untuk terbit** (biasanya tanggal laporan auditor dan surat pernyataan direksi).
+
+| Jenis | Ciri | Contoh | Perlakuan |
+|---|---|---|---|
+| **Memerlukan penyesuaian** | Bukti atas **kondisi yang sudah ada** pada akhir periode | Putusan pengadilan atas gugatan yang sudah ada; pelanggan bangkrut (piutang per 31 Desember sudah bermasalah); persediaan terjual di bawah biaya (bukti NRV); penentuan bonus atas kinerja tahun lalu; penemuan kecurangan atau kesalahan | **Sesuaikan** angka laporan |
+| **Tidak memerlukan penyesuaian** | Kondisi **timbul setelah** akhir periode | Kebakaran atau banjir di Januari; penurunan nilai pasar investasi setelah tanggal neraca; akuisisi besar; pengumuman restrukturisasi; penerbitan saham; **dividen yang diumumkan** setelah tanggal neraca; perubahan tarif pajak yang diundangkan setelah tanggal neraca | **Ungkapkan** sifat dan estimasi dampak keuangan jika material |
+
+Jawaban "Tebak dulu" nomor 2: **ya**, putusan pengadilan memberi bukti atas kewajiban yang **sudah ada** pada 31 Desember (gugatan diajukan Oktober), sehingga provisi disesuaikan. Jawaban nomor 3: **tidak**, kebakaran 10 Januari adalah kondisi baru; persediaan per 31 Desember tidak diturunkan, tetapi kerugiannya **diungkapkan** jika material.
+
+**Kelangsungan usaha.** Jika setelah periode pelaporan manajemen bermaksud melikuidasi entitas atau menghentikan usaha, atau tidak punya alternatif realistis selain itu, laporan keuangan **tidak boleh** disusun dengan basis kelangsungan usaha. Kemerosotan kinerja dan posisi keuangan setelah tanggal neraca bisa menjadi indikasi yang perlu dievaluasi.
+
+**Tanggal otorisasi** wajib diungkapkan beserta pihak yang mengotorisasi, karena pengguna perlu tahu sampai kapan peristiwa sudah diperhitungkan.
+
+<Callout icon="🏢" color="green" title="Di dunia kerja hari ini">
+- Setiap kali standar baru berlaku (misalnya PSAK 118 pada 2027), tim akuntansi menyusun **analisis dampak**, memilih metode transisi yang diizinkan, dan menyiapkan komparatif yang disajikan kembali.
+- **Komite audit** menelaah perubahan kebijakan dan estimasi signifikan, terutama yang menaikkan laba.
+- Menjelang penerbitan laporan, akuntan dan auditor melakukan **prosedur peristiwa kemudian**: menelaah notulen rapat, pembayaran dan penerimaan setelah tanggal neraca, putusan hukum, dan laporan manajemen bulan berjalan.
+- Penyajian kembali karena kesalahan besar biasanya diikuti **investigasi**, perbaikan pengendalian internal, dan keterbukaan informasi kepada regulator pasar modal.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Jebakan umum">
+- **Menerapkan perubahan kebijakan secara prospektif**, atau perubahan estimasi secara retrospektif.
+- **Menyebut koreksi kesalahan sebagai "perubahan estimasi"** agar tidak perlu menyajikan kembali.
+- **Mengoreksi kesalahan periode lalu di laba rugi tahun berjalan.**
+- **Lupa dampak pajak** dalam penyesuaian saldo laba retrospektif.
+- **Menyesuaikan angka untuk peristiwa yang timbul setelah tanggal neraca**, atau tidak menyesuaikan untuk bukti atas kondisi yang sudah ada.
+- **Mengakui dividen** yang diumumkan setelah tanggal neraca sebagai liabilitas.
+- **Mengubah kebijakan tanpa alasan relevansi**, misalnya hanya untuk menaikkan laba.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Klasifikasikan: perubahan kebijakan, perubahan estimasi, koreksi kesalahan, atau bukan ketiganya.
+a. Tingkat penukaran poin loyalitas direvisi dari 80% menjadi 70% berdasarkan data dua tahun terakhir.
+b. Beralih dari model biaya ke model revaluasi untuk tanah.
+c. Ditemukan bahwa piutang Rp90 juta tahun lalu ternyata fiktif.
+d. Metode penyusutan truk diubah dari garis lurus ke unit produksi.
+e. Mulai tahun ini perusahaan memiliki properti investasi untuk pertama kalinya dan memakai model nilai wajar.
+f. Sewa gudang tahun lalu dicatat sebagai sewa jangka pendek padahal masa sewanya 5 tahun.
+
+<Toggle title="Pembahasan tingkat 1">
+- **a.** Perubahan estimasi (prospektif).
+- **b.** Perubahan kebijakan, tetapi diperlakukan sebagai **revaluasi** prospektif menurut PSAK 216.
+- **c.** Koreksi kesalahan (kecurangan): penyajian kembali.
+- **d.** Perubahan estimasi (PSAK 216 menetapkan metode penyusutan sebagai estimasi).
+- **e.** Bukan perubahan kebijakan: kebijakan baru untuk transaksi yang sebelumnya tidak ada.
+- **f.** Koreksi kesalahan: informasi masa sewa sudah tersedia dan seharusnya dipakai.
+</Toggle>
+
+**Tingkat 2.** Pada 2029, PT Roastery Lereng menemukan bahwa persediaan akhir **2027** dicatat terlalu tinggi **Rp50 juta** (salah hitung fisik), dan persediaan akhir **2028** dicatat terlalu rendah **Rp30 juta**. Laporan 2029 menyajikan komparatif 2028. Abaikan pajak.
+a. Hitung dampak pada laba 2027, laba 2028, saldo laba 1 Januari 2028, dan saldo laba 31 Desember 2028.
+b. Buat jurnal koreksi pada 2029 (buku 2028 sudah ditutup).
+
+<Toggle title="Pembahasan tingkat 2">
+**a.**
+- Laba 2027 **terlalu tinggi 50** (persediaan akhir terlalu tinggi → HPP terlalu rendah). Saldo laba 1 Jan 2028 terlalu tinggi 50.
+- Laba 2028: persediaan awal terlalu tinggi 50 (HPP terlalu tinggi 50) dan persediaan akhir terlalu rendah 30 (HPP terlalu tinggi 30) → laba 2028 **terlalu rendah 80**.
+- Saldo laba 31 Des 2028: +50 − 80 = **terlalu rendah 30**.
+
+Penyajian kembali: saldo laba 1 Jan 2028 dikurangi 50; laba 2028 dinaikkan 80; persediaan 31 Des 2028 dinaikkan 30.
+
+**b.** Kesalahan 2027 sudah berbalik sendiri melalui HPP 2028; yang tersisa pada awal 2029 hanya persediaan 2028 yang terlalu rendah:
+
+Debit persediaan 30; kredit saldo laba awal 30.
+</Toggle>
+
+**Tingkat 3.** Laporan keuangan PT Kopi Senja Nusantara 31 Desember 2029 akan diotorisasi terbit pada 20 Maret 2030. Tentukan perlakuan setiap peristiwa berikut:
+a. 15 Januari 2030: kafe mitra yang berutang Rp400 juta per 31 Desember dinyatakan pailit; kondisinya sudah memburuk sejak kuartal IV 2029.
+b. 2 Februari 2030: banjir merusak persediaan di gudang Cakung senilai Rp350 juta.
+c. 10 Februari 2030: direksi mengusulkan dividen Rp1.500 juta, akan diputuskan RUPS Mei 2030.
+d. 1 Maret 2030: auditor menemukan bahwa bonus manajemen atas kinerja 2029 sebesar Rp250 juta belum diakrualkan; besarnya sudah ditetapkan dewan komisaris pada 25 Februari 2030 berdasarkan formula dalam kontrak.
+e. Direktur keuangan mengusulkan menurunkan tingkat penukaran poin loyalitas dari 80% menjadi 50% "agar pendapatan 2029 naik", tanpa data pendukung. Bagaimana kamu merespons?
+
+<Toggle title="Pembahasan tingkat 3">
+- **a. Disesuaikan.** Kepailitan memberi bukti bahwa piutang per 31 Desember sudah mengalami penurunan nilai kredit; cadangan kerugian kredit dinaikkan.
+- **b. Tidak disesuaikan.** Banjir adalah kondisi baru; diungkapkan sifat dan estimasi dampaknya (Rp350 juta, dikurangi klaim asuransi jika ada).
+- **c. Tidak disesuaikan.** Dividen yang diusulkan setelah tanggal neraca bukan liabilitas; diungkapkan.
+- **d. Disesuaikan.** Kewajiban bonus timbul dari kinerja 2029 berdasarkan formula kontrak; penetapan setelah tanggal neraca hanya mengonfirmasi jumlahnya. Akrualkan Rp250 juta di 2029.
+- **e.** Tingkat penukaran adalah **estimasi** yang harus didukung bukti (data historis, tren). Perubahan tanpa dasar bukan perubahan estimasi yang sah, melainkan salah saji yang disengaja. Minta analisis data penukaran aktual; jika data tidak mendukung, pertahankan estimasi sebelumnya dan dokumentasikan. Jika tekanan berlanjut, bawa ke komite audit. Kasus Toshiba dimulai dari "penyesuaian estimasi" semacam ini.
+</Toggle>
+
+## Benang merah
+
+Semua alat sudah lengkap: kerangka konseptual, aset, liabilitas, ekuitas, pendapatan, arus kas, dan cara memperlakukan perubahan. Saatnya memakainya bersama-sama dalam satu proses tutup buku tahunan PT Kopi Senja Nusantara, dari jurnal penyesuaian sampai laporan keuangan lengkap. Lanjutkan ke [[studi-kasus-tutup-buku-tahunan]].
