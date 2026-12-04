@@ -5,7 +5,7 @@ type Item = { id: string; title: string; icon: string; summary: string; tags: st
 const PAGES = [
   { url: '/review', icon: '🔁', title: 'Review hari ini', sub: 'Kartu spaced repetition yang jatuh tempo' },
   { url: '/tangkap', icon: '📥', title: 'Tangkap', sub: 'Kotak masuk ide & pertanyaan' },
-  { url: '/simulasi', icon: '🏢', title: 'Kantor Simulasi', sub: 'Praktik akuntansi di PT Kopi Senja' },
+  { url: '/akuntansi/simulasi', icon: '🏢', title: 'Kantor Simulasi', sub: 'Akuntansi · praktik di PT Kopi Senja' },
   { url: '/graph', icon: '🕸️', title: 'Graph', sub: 'Peta hubungan antar-catatan' },
   { url: '/timeline', icon: '⏳', title: 'Timeline', sub: 'Sejarah lintas ilmu' },
   { url: '/pustaka', icon: '📚', title: 'Pustaka', sub: 'Buku & sumber rujukan' },

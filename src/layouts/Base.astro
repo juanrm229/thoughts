@@ -21,7 +21,6 @@ const nav = [
   { href: '/', icon: '🏡', label: 'Beranda' },
   { href: '/review', icon: '🔁', label: 'Review hari ini', due: true },
   { href: '/tangkap', icon: '📥', label: 'Tangkap' },
-  { href: '/simulasi', icon: '🏢', label: 'Kantor Simulasi' },
   { href: '/graph', icon: '🕸️', label: 'Graph' },
   { href: '/timeline', icon: '⏳', label: 'Timeline' },
   { href: '/pustaka', icon: '📚', label: 'Pustaka' },
@@ -81,6 +80,12 @@ const nav = [
                   <span class="count">{s.status === 'planned' ? 'segera' : sNotes.length}</span>
                 </summary>
                 <div class="indent">
+                  {s.spaces?.map((sp) => (
+                    <a class="side-link" href={sp.href} aria-current={path.startsWith(sp.href) ? 'page' : undefined}>
+                      <span class="ico">{sp.icon}</span>
+                      {sp.label}
+                    </a>
+                  ))}
                   {s.modules.map((m) => {
                     const mNotes = sNotes.filter((n) => n.data.module === m.id);
                     if (!mNotes.length) return null;

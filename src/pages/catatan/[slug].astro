@@ -73,7 +73,7 @@ const statusLabel = { draft: '✏️ Draf', growing: '🌿 Terus dirawat', everg
         </section>
       )}
 
-      <NotePractice client:visible noteId={note.id} title={d.title} cards={cards} feynman={d.feynman} simHref={d.subject === 'akuntansi' ? '/simulasi/kopi-senja-1' : undefined} />
+      <NotePractice client:visible noteId={note.id} title={d.title} cards={cards} feynman={d.feynman} simHref={d.subject === 'akuntansi' ? '/akuntansi/simulasi/kopi-senja-1' : undefined} />
 
       <section style="margin-top:56px">
         <h2 style="font-size:1.15rem;letter-spacing:-0.01em">↩ Disebut di catatan lain <span class="faint mono" style="font-size:12px">{backlinks.length}</span></h2>

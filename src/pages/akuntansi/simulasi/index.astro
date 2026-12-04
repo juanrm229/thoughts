@@ -1,7 +1,7 @@
 ---
-import Base from '../../layouts/Base.astro';
+import Base from '../../../layouts/Base.astro';
 const acts = [
-  { n: 1, title: 'Bulan Pertama', company: 'Kedai Kopi Senja (usaha perorangan)', role: 'Staf Akuntansi Junior', topics: 'Jurnal umum, buku besar, neraca saldo, penyesuaian, laporan keuangan', href: '/simulasi/kopi-senja-1', ready: true },
+  { n: 1, title: 'Bulan Pertama', company: 'Kedai Kopi Senja (usaha perorangan)', role: 'Staf Akuntansi Junior', topics: 'Jurnal umum, buku besar, neraca saldo, penyesuaian, laporan keuangan', href: '/akuntansi/simulasi/kopi-senja-1', ready: true },
   { n: 2, title: 'Menjadi PT & Buka Cabang', company: 'PT Kopi Senja Nusantara', role: 'Staf Akuntansi', topics: 'Pendirian PT & ekuitas saham, persediaan perpetual, aset tetap, payroll & PPh 21, PPN & faktur pajak, rekonsiliasi bank' },
   { n: 3, title: 'Pabrik Roasting', company: 'PT Kopi Senja Nusantara', role: 'Akuntan Senior', topics: 'Akuntansi biaya, HPP produksi, job order vs process costing, CVP, anggaran' },
   { n: 4, title: 'Ekspor ke Jepang', company: 'PT Kopi Senja Nusantara', role: 'Supervisor Akuntansi', topics: 'Transaksi valas, pinjaman bank & covenant, pajak tangguhan, sewa (PSAK 116)' },
@@ -9,7 +9,7 @@ const acts = [
   { n: 6, title: 'Menuju IPO', company: 'PT Kopi Senja Tbk', role: 'CFO', topics: 'Audit eksternal, IFRS penuh, tata kelola, prospektus, analisis & valuasi, kasus fraud' },
 ];
 ---
-<Base title="Kantor Simulasi" crumbs={[{ label: '🏢 Kantor Simulasi' }]}>
+<Base title="Kantor Simulasi" current="akuntansi" crumbs={[{ label: '📒 Akuntansi', href: '/akuntansi' }, { label: '🏢 Kantor Simulasi' }]}>
   <div class="page">
     <div class="page-col" style="max-width:860px">
       <span class="page-icon">🏢</span>

@@ -25,11 +25,24 @@ const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0
         {subject.id === 'akuntansi' && <>
           <div class="prop-key">⚖ Standar</div>
           <div class="prop-val"><span class="chip c-red">PSAK (Indonesia)</span><span class="chip c-blue">IFRS (internasional)</span></div>
-          <div class="prop-key">🏢 Praktik</div>
-          <div class="prop-val"><a class="chip c-yellow" href="/simulasi">Kantor Simulasi PT Kopi Senja</a></div>
         </>}
       </div>
       <hr class="divider" />
+
+      {!!subject.spaces?.length && (
+        <section style="margin-bottom:36px">
+          <h2 class="section-title" style="margin-top:8px">Ruang praktik</h2>
+          <div class="grid grid-2">
+            {subject.spaces.map((sp) => (
+              <a class="card" href={sp.href}>
+                <span class="card-icon">{sp.icon}</span>
+                <div class="card-title">{sp.label}</div>
+                <p class="card-text">{sp.description}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       {subject.status === 'planned' && (
         <div class="callout"><div class="callout-icon">🌰</div><div class="callout-body"><div class="callout-title">Ilmu ini sedang disiapkan.</div>Kerangkanya sudah ada di bawah. Kebun ini dirancang agar setiap ilmu baru memakai metode TANAM yang sama: sejarah sebagai pintu masuk, catatan yang saling terhubung, kartu latihan berjadwal, dan praktik.</div></div>

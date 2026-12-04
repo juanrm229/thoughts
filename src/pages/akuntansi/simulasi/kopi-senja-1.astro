@@ -1,0 +1,13 @@
+---
+import Base from '../../../layouts/Base.astro';
+import OfficeSim from '../../../components/OfficeSim';
+import { kopiSenja1 } from '../../../data/sim/kopi-senja-1';
+import '../../../styles/sim.css';
+---
+<Base title="Kopi Senja · Babak 1" current="akuntansi" crumbs={[{ label: '📒 Akuntansi', href: '/akuntansi' }, { label: '🏢 Kantor Simulasi', href: '/akuntansi/simulasi' }, { label: 'Kopi Senja · Babak 1' }]}>
+  <div class="page" style="padding-top:12px">
+    <div class="page-col" style="max-width:1180px">
+      <OfficeSim client:only="react" scenario={kopiSenja1} />
+    </div>
+  </div>
+</Base>

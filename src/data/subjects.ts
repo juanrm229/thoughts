@@ -11,6 +11,9 @@ export type Module = {
   parts?: { id: string; title: string }[];
 };
 
+// Ruang praktik milik satu ilmu (misalnya Kantor Simulasi untuk Akuntansi).
+export type Space = { href: string; icon: string; label: string; description: string };
+
 export type Subject = {
   id: string;
   name: string;
@@ -19,6 +22,7 @@ export type Subject = {
   description: string;
   status: 'active' | 'planned';
   color: string; // nama warna callout ala Notion
+  spaces?: Space[];
   modules: Module[];
 };
 
@@ -32,6 +36,14 @@ export const subjects: Subject[] = [
       'Belajar akuntansi dari akar sejarahnya sampai tingkat mahir, mengacu ke PSAK (Indonesia) dan IFRS (internasional) sekaligus. Setiap konsep langsung dipraktikkan di simulasi kantor PT Kopi Senja.',
     status: 'active',
     color: 'yellow',
+    spaces: [
+      {
+        href: '/akuntansi/simulasi',
+        icon: '🏢',
+        label: 'Kantor Simulasi',
+        description: 'Bekerja di perusahaan fiktif PT Kopi Senja: menjurnal dokumen sumber, menyusun laporan, dan naik jabatan setiap lulus penilaian kinerja.',
+      },
+    ],
     modules: [
       {
         id: 'akt-0',
