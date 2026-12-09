@@ -1,0 +1,345 @@
+---
+title: "Logika: Anatomi Sebuah Argumen"
+icon: 🧮
+subject: filsafat
+module: fil-0
+order: 4
+part: b
+summary: Alat kerja utama filsafat. Premis dan kesimpulan, deduksi, induksi, dan abduksi, validitas dan kesahihan, bentuk-bentuk argumen klasik (modus ponens, modus tollens, silogisme, dilema, reductio ad absurdum), tabel kebenaran, cara merekonstruksi argumen dari teks, serta sejarah singkat logika dari Aristoteles, kaum Stoa, Nyaya, sampai Frege dan Russell.
+tags: [logika, argumen, validitas, deduksi, induksi, abduksi, silogisme, tabel kebenaran, aristoteles, frege]
+status: growing
+updated: 2026-12-09
+timeline:
+  - { year: -350, label: "Aristoteles menyusun teori silogisme dalam Analitika Prior", display: "± 350 SM" }
+  - { year: -250, label: "Khrysippos mengembangkan logika proposisi Stoa", display: "± 250 SM" }
+  - { year: 150, label: "Nyaya Sutra, teks dasar logika dan epistemologi India, disusun (perkiraan sangat kasar)", display: "± abad ke-2" }
+  - { year: 1854, label: "George Boole menerbitkan The Laws of Thought: logika menjadi aljabar" }
+  - { year: 1879, label: "Gottlob Frege menerbitkan Begriffsschrift: lahirnya logika predikat modern" }
+  - { year: 1910, label: "Whitehead dan Russell menerbitkan jilid pertama Principia Mathematica (1910–1913)" }
+  - { year: 1931, label: "Kurt Gödel membuktikan teorema ketaklengkapan" }
+sources:
+  - { title: "A Rulebook for Arguments", author: "Anthony Weston", year: 1987, note: "Pegangan ringkas menyusun dan menilai argumen." }
+  - { title: "Introduction to Logic", author: "Irving M. Copi, Carl Cohen & Kenneth McMahon", year: 2014 }
+  - { title: "forall x: An Introduction to Formal Logic", author: "P. D. Magnus & Tim Button", note: "Buku teks logika formal yang tersedia bebas." }
+  - { title: "Analitika Prior", author: "Aristoteles" }
+  - { title: "A History of Western Philosophy, Buku Satu Bab XXII (Aristotle's Logic) dan Buku Tiga Bab XXXI", author: "Bertrand Russell", year: 1945 }
+  - { title: "Introduction to Mathematical Philosophy", author: "Bertrand Russell", year: 1919 }
+  - { title: "Logic: A Very Short Introduction", author: "Graham Priest", year: 2000 }
+  - { title: "Collected Papers, jilid 5 (tentang abduksi)", author: "Charles Sanders Peirce" }
+cards:
+  - q: "Apa itu argumen dalam pengertian filsafat?"
+    a: "Sekumpulan pernyataan di mana satu (**kesimpulan**) diklaim didukung oleh yang lain (**premis**). Bukan pertengkaran, melainkan **alasan yang diajukan untuk sebuah klaim**."
+  - q: "Apa beda argumen valid dan argumen sound (sahih)?"
+    a: "**Valid**: kalau semua premis benar, kesimpulan **pasti** benar (soal bentuk). **Sound**: valid **dan** semua premisnya memang benar. Argumen bisa valid dengan premis palsu dan kesimpulan palsu."
+  - q: "Apa itu modus ponens dan modus tollens?"
+    a: "**Modus ponens**: Jika P maka Q; P; jadi Q. **Modus tollens**: Jika P maka Q; bukan Q; jadi bukan P. Keduanya valid."
+  - q: "Apa dua kesesatan formal yang mirip modus ponens dan modus tollens?"
+    a: "**Menegaskan konsekuen**: Jika P maka Q; Q; jadi P (tidak valid). **Menyangkal anteseden**: Jika P maka Q; bukan P; jadi bukan Q (tidak valid)."
+  - q: "Apa beda deduksi, induksi, dan abduksi?"
+    a: "**Deduksi**: kesimpulan pasti mengikuti premis (valid atau tidak). **Induksi**: dari kasus-kasus teramati ke generalisasi atau prediksi; kesimpulan hanya **mungkin** (kuat atau lemah). **Abduksi** (Peirce): menyimpulkan **penjelasan terbaik** atas sebuah fakta."
+  - q: "Apa itu reductio ad absurdum?"
+    a: "Membuktikan sebuah klaim dengan menunjukkan bahwa **lawannya** mengarah ke **kontradiksi atau absurditas**. Dipakai Zeno, Sokrates, dan Euklides (bukti bahwa akar 2 irasional)."
+  - q: "Apa sumbangan Frege dan Russell bagi logika?"
+    a: "**Frege** (*Begriffsschrift*, 1879) menciptakan **logika predikat** dengan kuantor (untuk semua, ada), melampaui silogisme Aristoteles. **Russell** dan Whitehead (*Principia Mathematica*, 1910–1913) berusaha menurunkan matematika dari logika; Russell juga menemukan **paradoks Russell** dalam teori himpunan naif."
+  - q: "Apa lima unsur silogisme lima-bagian dalam logika Nyaya India?"
+    a: "1. **Pratijna** (tesis): bukit itu berapi. 2. **Hetu** (alasan): karena berasap. 3. **Udaharana** (contoh dengan kaidah umum): di mana ada asap ada api, seperti di dapur. 4. **Upanaya** (penerapan): bukit ini berasap seperti itu. 5. **Nigamana** (kesimpulan): jadi bukit itu berapi."
+feynman: "Ambil satu unggahan opini di media sosial, rekonstruksi argumennya menjadi premis bernomor dan kesimpulan, lalu jelaskan apakah ia valid, apakah premisnya benar, dan premis tersembunyi apa yang ia butuhkan."
+---
+
+<Callout icon="🎯" color="blue" title="Setelah catatan ini kamu bisa">
+- Mengenali argumen, premis, dan kesimpulan dalam teks, termasuk premis yang tersembunyi.
+- Membedakan deduksi, induksi, dan abduksi, serta menilai masing-masing dengan ukuran yang tepat.
+- Membedakan validitas dan kesahihan, dan menjelaskan kenapa keduanya berbeda.
+- Memakai bentuk-bentuk argumen klasik dan tabel kebenaran sederhana.
+- Merekonstruksi argumen filsafat dari kutipan teks.
+</Callout>
+
+<Callout icon="🤔" color="yellow" title="Tebak dulu">
+1. "Semua kucing bisa terbang. Tom adalah kucing. Jadi Tom bisa terbang." Apakah ini argumen yang valid?
+2. "Kalau hujan, jalan basah. Jalan basah. Jadi tadi hujan." Apa yang salah?
+3. Detektif Sherlock Holmes terkenal dengan "deduksi"-nya. Benarkah yang ia lakukan deduksi?
+</Callout>
+
+## 📜 Dari Aristoteles ke komputer
+
+Logika sebagai ilmu yang sistematis lahir hampir bersamaan di tiga tempat. Di **Yunani**, Aristoteles (abad ke-4 SM) menyusun teori **silogisme** dalam *Analitika Prior*, dan ia sendiri mengklaim tidak punya pendahulu dalam soal ini. Satu generasi kemudian, kaum **Stoa**, terutama Khrysippos, mengembangkan **logika proposisi**: logika tentang kalimat yang dihubungkan "jika... maka", "dan", "atau". Di **India**, aliran **Nyaya** merumuskan teori inferensi dengan silogisme lima bagian, lalu para logikawan Buddhis seperti Dignaga dan Dharmakirti mempertajamnya (lihat [[madhyamaka-dan-yogacara]]). Di **Tiongkok**, kaum Mohis dan Mazhab Nama memperdebatkan paradoks bahasa (lihat [[mozi-mazhab-nama-dan-legalisme]]).
+
+Selama dua ribu tahun, logika Aristoteles dianggap hampir sempurna. Kant (1787) bahkan menulis bahwa sejak Aristoteles logika tidak perlu mundur satu langkah pun, tapi juga tidak bisa maju satu langkah pun. Ia keliru. Pada 1854 **George Boole** menunjukkan bahwa logika bisa ditulis sebagai **aljabar**. Pada 1879 **Gottlob Frege** menerbitkan *Begriffsschrift* dan menciptakan **logika predikat** dengan kuantor, yang jauh lebih kuat dari silogisme. Lalu **Russell dan Whitehead** dalam *Principia Mathematica* (1910–1913) mencoba membangun seluruh matematika di atas logika (lihat [[frege-dan-revolusi-logika]]). Dari sana lahir teori komputasi Turing, dan setiap komputer hari ini menjalankan gerbang logika Boole jutaan kali per detik.
+
+## Apa itu argumen?
+
+Dalam bahasa sehari-hari, "berargumen" sering berarti bertengkar. Dalam filsafat, **argumen** adalah sekumpulan pernyataan di mana satu pernyataan, yaitu **kesimpulan**, diklaim **didukung** oleh pernyataan lain, yaitu **premis**.
+
+```text
+P1. Semua manusia fana.           ← premis
+P2. Sokrates adalah manusia.      ← premis
+K.  Jadi, Sokrates fana.          ← kesimpulan
+```
+
+Kata-kata penanda membantu menemukan struktur argumen dalam teks:
+
+| Penanda premis | Penanda kesimpulan |
+|---|---|
+| karena, sebab, mengingat, dengan alasan, sebagaimana terbukti dari | jadi, maka, karena itu, oleh sebab itu, dengan demikian, sehingga, berarti |
+
+Tidak setiap kalimat adalah argumen. "Aku sedih karena kucingku mati" adalah **penjelasan** (sebab dari perasaanku), bukan argumen bahwa aku sedih. Bedanya: argumen bertujuan **meyakinkan** bahwa sesuatu benar, penjelasan bertujuan menjelaskan **kenapa** sesuatu yang sudah diterima benar itu terjadi.
+
+### Premis tersembunyi
+
+Argumen sehari-hari hampir selalu **tidak lengkap**. Logika kuno menyebutnya ***entimem***. "Dia pasti kaya, dia kan dokter" mengandaikan premis tersembunyi: "semua dokter kaya". Begitu premis itu ditulis, kelemahannya langsung tampak. Menemukan premis tersembunyi adalah keterampilan filsafat yang paling berguna dalam kehidupan sehari-hari.
+
+## Tiga cara bernalar
+
+### Deduksi: kepastian dari bentuk
+
+Dalam argumen **deduktif**, kesimpulan dimaksudkan mengikuti premis **secara pasti**. Ukurannya adalah **validitas**:
+
+> Argumen **valid** jika dan hanya jika **tidak mungkin** semua premisnya benar sementara kesimpulannya salah.
+
+Perhatikan: validitas adalah soal **bentuk**, bukan isi. Argumen di "Tebak dulu" nomor 1 **valid**:
+
+```text
+P1. Semua kucing bisa terbang.   (salah)
+P2. Tom adalah kucing.           (anggap benar)
+K.  Jadi, Tom bisa terbang.      (salah)
+```
+
+Bentuknya sempurna: **kalau** semua kucing bisa terbang dan Tom kucing, **pasti** Tom bisa terbang. Masalahnya ada di premis pertama yang salah. Maka dibutuhkan ukuran kedua:
+
+> Argumen **sound** (sahih) jika ia **valid** dan **semua premisnya benar**.
+
+Argumen yang sound **menjamin** kesimpulannya benar. Inilah standar emas filsafat.
+
+| | Premis semua benar | Ada premis salah |
+|---|---|---|
+| **Valid** | **Sound**: kesimpulan pasti benar | Kesimpulan bisa benar, bisa salah |
+| **Tidak valid** | Kesimpulan bisa benar, bisa salah | Kesimpulan bisa benar, bisa salah |
+
+Satu-satunya kombinasi yang **mustahil**: argumen valid dengan premis-premis yang semuanya benar tapi kesimpulan salah.
+
+### Induksi: dari yang teramati ke yang belum
+
+Dalam argumen **induktif**, premis membuat kesimpulan **lebih mungkin**, tapi tidak pasti:
+
+```text
+P1. Setiap angsa yang pernah diamati orang Eropa berwarna putih.
+K.  Jadi, semua angsa berwarna putih.
+```
+
+Selama berabad-abad ini tampak argumen yang kuat, sampai orang Eropa tiba di Australia pada 1697 dan melihat **angsa hitam**. Argumen induktif dinilai **kuat** atau **lemah** (bukan valid atau tidak), dan kekuatannya bergantung pada ukuran sampel, keragamannya, dan ada tidaknya bukti tandingan.
+
+Masalah filsafat yang dalam di sini: **apa yang membenarkan induksi itu sendiri?** Kita yakin matahari terbit besok karena selalu terbit di masa lalu. Tapi kenapa masa lalu menjadi panduan masa depan? Menjawab "karena selama ini induksi berhasil" adalah memakai induksi untuk membenarkan induksi. David Hume mengajukan masalah ini pada abad ke-18, dan Russell membuat versi terkenalnya: **ayam** yang setiap hari diberi makan oleh peternak menyimpulkan bahwa besok pun ia akan diberi makan, sampai suatu hari peternak itu datang untuk menyembelihnya. Lihat [[masalah-induksi]].
+
+### Abduksi: penjelasan terbaik
+
+Filsuf Amerika **Charles Sanders Peirce** menamai bentuk penalaran ketiga, **abduksi**, yaitu menyimpulkan **penjelasan terbaik** atas sebuah fakta:
+
+```text
+Fakta: Rumput di halaman basah pagi ini.
+Penjelasan yang mungkin: hujan semalam; penyiram otomatis menyala; embun.
+Data tambahan: jalan dan atap juga basah; penyiram hanya menjangkau halaman.
+K. Penjelasan terbaik: semalam hujan.
+```
+
+Inilah yang sebenarnya dilakukan **Sherlock Holmes**. Ketika ia menyimpulkan Dr. Watson baru pulang dari Afganistan dari kulitnya yang terbakar matahari dan sikap militernya, itu bukan deduksi dalam arti logika (kesimpulannya tidak pasti), melainkan **abduksi**: penjelasan terbaik atas petunjuk-petunjuk itu. Sains bekerja banyak dengan abduksi: teori dipilih karena paling baik menjelaskan data, lalu diuji lagi.
+
+<Recall q="Klasifikasikan dan nilai: “Setiap kali aku makan udang, aku gatal-gatal. Jadi aku alergi udang.”">
+Ini **induktif** (dari kasus-kasus teramati ke kesimpulan umum), dengan unsur **abduktif** (alergi adalah penjelasan terbaik). Argumen ini cukup **kuat** jika kejadiannya sering dan tidak ada penjelasan lain (misalnya bumbu tertentu yang selalu ada di masakan udang). Ia bukan deduksi, jadi tidak tepat ditanya "valid atau tidak".
+</Recall>
+
+## Bentuk-bentuk argumen klasik
+
+Huruf P dan Q mewakili sembarang pernyataan.
+
+| Nama | Bentuk | Contoh | Status |
+|---|---|---|---|
+| **Modus ponens** | Jika P maka Q. P. Jadi Q. | Jika hujan, jalan basah. Hujan. Jadi jalan basah. | ✅ Valid |
+| **Modus tollens** | Jika P maka Q. Bukan Q. Jadi bukan P. | Jika hujan, jalan basah. Jalan tidak basah. Jadi tidak hujan. | ✅ Valid |
+| **Silogisme hipotetis** | Jika P maka Q. Jika Q maka R. Jadi jika P maka R. | Jika belajar, paham. Jika paham, lulus. Jadi jika belajar, lulus. | ✅ Valid |
+| **Silogisme disjungtif** | P atau Q. Bukan P. Jadi Q. | Kuncinya di tas atau di meja. Tidak di tas. Jadi di meja. | ✅ Valid |
+| **Dilema konstruktif** | P atau Q. Jika P maka R. Jika Q maka S. Jadi R atau S. | (Lihat contoh Protagoras di bawah.) | ✅ Valid |
+| **Menegaskan konsekuen** | Jika P maka Q. Q. Jadi P. | Jika hujan, jalan basah. Jalan basah. Jadi hujan. | ❌ Tidak valid |
+| **Menyangkal anteseden** | Jika P maka Q. Bukan P. Jadi bukan Q. | Jika hujan, jalan basah. Tidak hujan. Jadi jalan tidak basah. | ❌ Tidak valid |
+
+Itulah jawaban "Tebak dulu" nomor 2: jalan bisa basah karena disiram, banjir, atau pipa bocor. Kesalahan **menegaskan konsekuen** sangat sering muncul dalam berita dan diagnosis: "Kalau dia korupsi, dia pasti kaya. Dia kaya. Jadi dia korupsi."
+
+### Silogisme kategoris Aristoteles
+
+Aristoteles meneliti argumen dengan dua premis dan satu kesimpulan yang memakai empat jenis pernyataan:
+
+| Kode | Bentuk | Contoh |
+|---|---|---|
+| **A** | Semua S adalah P | Semua manusia fana |
+| **E** | Tidak ada S yang P | Tidak ada manusia yang abadi |
+| **I** | Sebagian S adalah P | Sebagian manusia filsuf |
+| **O** | Sebagian S bukan P | Sebagian manusia bukan filsuf |
+
+Para logikawan Abad Pertengahan memberi nama mnemonik untuk bentuk-bentuk yang valid, seperti **Barbara** (A-A-A: semua M adalah P; semua S adalah M; jadi semua S adalah P) dan **Celarent** (E-A-E). Vokal dalam nama itu menunjukkan jenis pernyataannya. Silogisme mudah diuji dengan **diagram Venn**: gambar tiga lingkaran yang saling beririsan, arsir daerah yang dinyatakan kosong oleh premis, lalu lihat apakah kesimpulan otomatis tergambar.
+
+Russell, dalam bab tentang logika Aristoteles, mengakui teori silogisme sebagai pencapaian besar, tapi menyebut pengaruhnya pada zaman modern sebagai **penghalang**: logika silogisme terlalu sempit untuk menangkap penalaran matematika (misalnya relasi "lebih besar dari"), dan para pengikut Aristoteles menolak kemajuan selama berabad-abad.
+
+### Reductio ad absurdum
+
+Salah satu senjata filsafat paling tua: untuk membuktikan P, **andaikan bukan P**, lalu tunjukkan bahwa andaian itu mengarah ke **kontradiksi** atau absurditas. Contoh terkenal dari matematika Yunani:
+
+```text
+Klaim: √2 tidak bisa ditulis sebagai pecahan a/b.
+Andaikan √2 = a/b, dengan a/b pecahan paling sederhana.
+  → 2 = a²/b², jadi a² = 2b², jadi a² genap, jadi a genap. Tulis a = 2k.
+  → 4k² = 2b², jadi b² = 2k², jadi b juga genap.
+  → a dan b sama-sama genap, padahal a/b disebut paling sederhana. Kontradiksi.
+Jadi andaian salah: √2 tidak bisa ditulis sebagai pecahan.
+```
+
+Zeno dari Elea memakai reductio untuk membela gurunya, Parmenides: kalau gerak itu nyata, muncul paradoks, jadi gerak tidak nyata (lihat [[parmenides-zeno-dan-mazhab-elea]]). Sokrates memakai versi yang lebih lembut, ***elenchos***: ia menunjukkan bahwa keyakinan lawan bicaranya saling bertentangan.
+
+### Dilema: kisah Protagoras dan muridnya
+
+Konon sofis **Protagoras** mengajari Euathlos ilmu hukum dengan perjanjian: Euathlos membayar setelah memenangi perkara pertamanya. Euathlos tidak pernah berperkara, jadi Protagoras menggugatnya dengan dilema:
+
+> Kalau aku menang, kamu harus membayar karena putusan pengadilan. Kalau kamu menang, kamu harus membayar karena perjanjian kita. Jadi bagaimanapun kamu harus membayar.
+
+Euathlos membalas dengan dilema yang sama persis kebalikannya: kalau aku menang, aku tidak perlu membayar karena putusan pengadilan; kalau aku kalah, aku tidak perlu membayar karena perjanjian (aku belum menang perkara). Kisah ini menunjukkan bahwa dilema yang tampak kuat sering bergantung pada **pergantian diam-diam antara dua dasar** (putusan atau perjanjian). Cara melawan dilema: **mematahkan tanduknya** (menyangkal salah satu premis jika-maka) atau **lolos di antara tanduknya** (menunjukkan ada pilihan ketiga).
+
+## Tabel kebenaran: menguji validitas secara mekanis
+
+Logika proposisi modern memakai simbol untuk kata hubung:
+
+| Simbol | Dibaca | Benar jika |
+|---|---|---|
+| ¬P | bukan P | P salah |
+| P ∧ Q | P dan Q | keduanya benar |
+| P ∨ Q | P atau Q | sekurangnya satu benar |
+| P → Q | jika P maka Q | **kecuali** P benar dan Q salah |
+| P ↔ Q | P jika dan hanya jika Q | keduanya bernilai sama |
+
+Baris paling membingungkan adalah **P → Q**. Dalam logika, "jika P maka Q" hanya salah ketika **P benar dan Q salah**. Kalau P salah, kalimat itu dianggap benar apa pun Q. Contoh: aku berjanji "jika kamu lulus, aku belikan sepeda". Janjiku hanya dilanggar kalau kamu lulus dan aku tidak membelikan. Kalau kamu tidak lulus, apa pun yang kulakukan, janjiku tidak dilanggar.
+
+Sekarang uji **menegaskan konsekuen** (P → Q, Q, jadi P):
+
+```text
+ P  Q │ P → Q │ Q │ kesimpulan P
+ B  B │   B   │ B │ B
+ B  S │   S   │ S │ B
+ S  B │   B   │ B │ S   ← kedua premis benar, kesimpulan salah: TIDAK VALID
+ S  S │   B   │ S │ S
+```
+
+Satu baris saja di mana semua premis benar dan kesimpulan salah sudah cukup untuk menunjukkan argumen **tidak valid**. Bandingkan dengan modus ponens: tidak ada satu baris pun seperti itu.
+
+## Melampaui proposisi: kuantor
+
+Argumen "Semua manusia fana; Sokrates manusia; jadi Sokrates fana" tidak bisa diuji dengan tabel kebenaran, karena kekuatannya ada di **dalam** kalimat: kata "semua". Frege menciptakan **kuantor** untuk menangani ini:
+
+- ∀x (untuk setiap x): ∀x (Manusia(x) → Fana(x)), "untuk setiap x, jika x manusia maka x fana".
+- ∃x (ada x): ∃x (Filsuf(x) ∧ Perempuan(x)), "ada sesuatu yang filsuf dan perempuan".
+
+Dengan kuantor, logika bisa menangkap kalimat yang tidak bisa ditangani silogisme, seperti "**setiap orang mencintai seseorang**" (∀x ∃y Cinta(x, y)) yang berbeda maknanya dengan "**ada seseorang yang dicintai setiap orang**" (∃y ∀x Cinta(x, y)). Urutan kuantor mengubah arti, dan banyak argumen filsafat yang keliru ternyata menukar urutan itu diam-diam. Contoh klasiknya: "setiap kejadian punya sebab, jadi ada satu sebab bagi semua kejadian".
+
+<Recall q="Kenapa “jika P maka Q” dianggap benar ketika P salah? Beri contoh sehari-hari.">
+Karena kalimat bersyarat hanya membuat klaim tentang apa yang terjadi **jika P benar**. Ia hanya dilanggar ketika P benar tapi Q salah. Contoh: janji "jika kamu lulus, aku belikan sepeda" tidak dilanggar kalau kamu tidak lulus, apa pun yang kulakukan.
+</Recall>
+
+## Logika lima bagian dari India
+
+Aliran **Nyaya** (teks dasarnya *Nyaya Sutra*, dikaitkan dengan Gautama atau Akshapada) mengembangkan bentuk inferensi (*anumana*) dengan lima langkah. Contoh klasiknya selalu tentang asap dan api di bukit:
+
+```text
+1. Pratijna  (tesis)        : Bukit itu berapi.
+2. Hetu      (alasan)       : Karena bukit itu berasap.
+3. Udaharana (contoh+kaidah): Di mana ada asap, di situ ada api, seperti di dapur.
+4. Upanaya   (penerapan)    : Bukit ini berasap, seperti itu.
+5. Nigamana  (kesimpulan)   : Jadi, bukit itu berapi.
+```
+
+Bedanya dengan Aristoteles: langkah ketiga **menggabungkan kaidah umum dengan contoh konkret**. Ini mencerminkan pandangan bahwa penalaran yang baik harus berakar pada pengalaman, sehingga deduksi dan induksi bertaut. Para logikawan Nyaya dan Buddhis juga menyusun daftar panjang **cacat alasan** (*hetvabhasa*), misalnya alasan yang tidak selalu disertai kesimpulan, yang mirip dengan teori kesesatan berpikir di Barat.
+
+## Merekonstruksi argumen dari teks
+
+Teks filsafat jarang menulis argumennya dalam bentuk P1, P2, K. Keterampilan inti seorang pembaca filsafat adalah **merekonstruksi**. Langkah-langkahnya:
+
+1. **Temukan kesimpulan utama.** Apa yang ingin diyakinkan penulis?
+2. **Temukan alasan-alasannya.** Cari penanda premis.
+3. **Tulis sebagai premis bernomor**, dengan bahasa yang jelas dan konsisten (satu istilah, satu arti).
+4. **Tambahkan premis tersembunyi** yang dibutuhkan agar argumen valid.
+5. **Periksa validitas.** Kalau tidak valid, apakah ada rekonstruksi lain yang lebih baik?
+6. **Nilai setiap premis.** Mana yang paling bisa dipersoalkan?
+7. Pakai **prinsip kemurahan hati** (*principle of charity*): pilih rekonstruksi **terkuat** yang masih setia pada teks, bukan yang paling mudah diserang.
+
+Contoh dari Epikuros (*Surat kepada Menoikeus*): "Kematian bukan apa-apa bagi kita, sebab segala yang baik dan buruk terletak pada perasaan, sedangkan kematian adalah hilangnya perasaan."
+
+```text
+P1. Sesuatu hanya baik atau buruk bagi seseorang jika ia bisa merasakannya.
+P2. Kematian adalah hilangnya semua perasaan.
+P3. (tersembunyi) Jadi orang yang mati tidak merasakan apa pun tentang kematiannya.
+K.  Jadi, kematian tidak buruk bagi orang yang mati.
+```
+
+Argumen ini valid. Perdebatannya ada di **P1**: apakah sesuatu bisa buruk bagimu tanpa kamu rasakan? Thomas Nagel (1970) menjawab ya: dikhianati diam-diam tetap buruk bagimu walaupun kamu tidak pernah tahu. Begitu juga kehilangan masa depan yang baik. Lihat [[epikuros-dan-lucretius]] dan [[makna-hidup-dan-kematian]].
+
+<Callout icon="🎩" color="purple" title="Russell dan logika">
+Logika adalah wilayah Russell sendiri. Ia menyebut logika sebagai **inti filsafat**, dan dalam bab penutup bukunya ia berharap filsafat bisa maju seperti sains dengan **analisis logis**: memecah pertanyaan besar yang kabur menjadi pertanyaan kecil yang bisa dijawab. Penemuannya yang paling terkenal adalah **paradoks Russell** (1901): himpunan semua himpunan yang tidak memuat dirinya sendiri. Apakah himpunan itu memuat dirinya sendiri? Jika ya, maka tidak; jika tidak, maka ya. Paradoks ini meruntuhkan sistem logika Frege tepat ketika jilid keduanya akan terbit, dan memaksa matematika membangun ulang fondasinya (lihat [[russell-dan-moore]] dan [[paradoks-paradoks-besar]]).
+</Callout>
+
+<Callout icon="🌍" color="green" title="Dalam hidup sehari-hari">
+- **Pemrograman** adalah logika terapan: setiap `if`, `and`, `or`, dan `not` adalah kata hubung logika proposisi.
+- **Hukum**: putusan pengadilan pada dasarnya silogisme: aturan umum (premis mayor), fakta (premis minor), putusan (kesimpulan). Pengacara yang baik menyerang premisnya.
+- **Diagnosis medis** adalah abduksi: dokter memilih penjelasan terbaik atas gejala, lalu menguji dengan pemeriksaan.
+- **Berita dan iklan** sering memakai menegaskan konsekuen ("orang sukses bangun pagi, jadi bangunlah pagi agar sukses") dan generalisasi tergesa-gesa.
+</Callout>
+
+<Callout icon="⚠️" color="red" title="Salah paham umum">
+- **"Argumen valid berarti kesimpulannya benar."** Valid hanya berarti kesimpulan **mengikuti** premis. Premis yang salah bisa menghasilkan kesimpulan yang salah dalam argumen yang valid.
+- **"Kalau kesimpulannya benar, argumennya bagus."** Argumen buruk bisa saja mendarat di kesimpulan yang benar secara kebetulan.
+- **"Deduksi = menyimpulkan dari petunjuk, ala detektif."** Yang dilakukan detektif hampir selalu abduksi.
+- **"Logika itu dingin dan anti-perasaan."** Logika hanya memeriksa hubungan antarpernyataan. Ia tidak melarang premis tentang perasaan dan nilai.
+- **"Induksi tidak berguna karena tidak pasti."** Hampir semua pengetahuan empiris kita bersifat induktif. Masalahnya adalah membenarkannya, bukan membuangnya.
+</Callout>
+
+## 🧩 Latihan bertingkat
+
+**Tingkat 1.** Tentukan bentuknya dan apakah valid: (a) Jika Budi rajin, ia lulus. Budi tidak lulus. Jadi Budi tidak rajin. (b) Jika harga BBM naik, harga pangan naik. Harga pangan naik. Jadi harga BBM naik. (c) Ani ke Bandung atau ke Bogor. Ani tidak ke Bogor. Jadi Ani ke Bandung. (d) Jika aku kaya, aku bahagia. Aku tidak kaya. Jadi aku tidak bahagia.
+
+<Toggle title="Pembahasan tingkat 1">
+(a) **Modus tollens**: valid. (b) **Menegaskan konsekuen**: tidak valid, karena harga pangan bisa naik karena gagal panen. (c) **Silogisme disjungtif**: valid (dengan asumsi pilihannya memang hanya dua). (d) **Menyangkal anteseden**: tidak valid, karena orang bisa bahagia tanpa kaya.
+</Toggle>
+
+**Tingkat 2.** Rekonstruksi argumen berikut, tambahkan premis tersembunyi, lalu nilai: "Kita tidak boleh makan daging, karena hewan bisa merasakan sakit."
+
+<Toggle title="Pembahasan tingkat 2">
+```text
+P1. Hewan (yang biasa kita makan) bisa merasakan sakit.
+P2. (tersembunyi) Salah menyebabkan rasa sakit pada makhluk yang bisa merasakannya.
+P3. (tersembunyi) Makan daging menyebabkan rasa sakit pada hewan.
+K.  Jadi, kita tidak boleh makan daging.
+```
+Argumen ini **valid** dalam rekonstruksi ini. Penilaian premis:
+- **P1** didukung kuat oleh biologi untuk mamalia dan unggas, lebih diperdebatkan untuk ikan atau kerang.
+- **P2** terlalu kuat: dokter gigi juga menyebabkan rasa sakit. Versi yang lebih masuk akal adalah: salah menyebabkan rasa sakit **yang tidak perlu**. Tapi dengan itu, P3 harus diubah menjadi "makan daging menyebabkan rasa sakit yang tidak perlu", dan itu bergantung pada apakah kita bisa hidup sehat tanpa daging dan bagaimana hewan dipelihara serta disembelih.
+- **P3** benar untuk peternakan industri yang menyakitkan, lebih diperdebatkan untuk hewan yang dipelihara dan disembelih tanpa sakit.
+
+Hasilnya: rekonstruksi menunjukkan **di mana tepatnya perdebatan berada**, yaitu pada konsep "tidak perlu" dan fakta tentang cara peternakan. Argumen ini dikembangkan Peter Singer dalam *Animal Liberation* (1975).
+</Toggle>
+
+**Tingkat 3.** Rekonstruksi argumen kosmologis berikut, tunjukkan langkah yang menukar urutan kuantor, lalu usulkan cara pendukungnya memperbaiki argumen: "Segala sesuatu punya sebab. Jadi ada satu sebab bagi segala sesuatu, yaitu Tuhan."
+
+<Toggle title="Pembahasan tingkat 3">
+```text
+P1. Untuk setiap x, ada y sehingga y menyebabkan x.   (∀x ∃y Sebab(y, x))
+K.  Ada y sehingga untuk setiap x, y menyebabkan x.   (∃y ∀x Sebab(y, x))
+```
+Langkah dari P1 ke K **tidak valid**: ia menukar urutan kuantor. Bandingkan: "setiap orang punya ibu" tidak berarti "ada satu ibu bagi setiap orang". P1 juga sejalan dengan rantai sebab tanpa ujung, atau dengan banyak sebab yang berbeda.
+
+Selain itu, kalau P1 benar tanpa kecuali, maka Tuhan pun harus punya sebab, sehingga kesimpulannya bertentangan dengan premisnya sendiri.
+
+**Perbaikan yang dipakai para pendukung** (al-Ghazali, Aquinas, Leibniz, William Lane Craig):
+1. Batasi P1: **segala sesuatu yang mulai ada** punya sebab (argumen *kalam*), lalu argumenkan bahwa alam semesta mulai ada, sehingga Tuhan yang tidak mulai ada tidak terkena P1.
+2. Atau tolak **regres tak hingga** (Aquinas): rantai sebab yang bergantung secara esensial membutuhkan sebab pertama.
+3. Atau pakai **prinsip alasan yang cukup** (Leibniz): seluruh rangkaian hal-hal yang tidak niscaya tetap butuh penjelasan di luar dirinya, yaitu sesuatu yang ada secara niscaya.
+
+Setiap perbaikan memindahkan perdebatan ke premis baru. Ini dibahas di [[tuhan-dan-masalah-kejahatan]].
+</Toggle>
+
+## Benang merah
+
+Argumen bisa gagal dengan dua cara: bentuknya salah (tidak valid), atau premisnya salah. Tapi ada juga cara gagal yang lebih licin: argumen yang **terdengar** meyakinkan karena memanfaatkan kelemahan psikologi kita, seperti menyerang orangnya, menakut-nakuti, atau menyamakan dua hal yang berbeda. Para filsuf sudah mengatalogkannya sejak Aristoteles. Lanjutkan ke [[kesesatan-berpikir]].

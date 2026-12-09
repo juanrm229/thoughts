@@ -10,7 +10,9 @@ export function getStaticPaths() {
 }
 const { subject } = Astro.props as { subject: Subject };
 const notes = (await allNotes()).filter((n) => n.data.subject === subject.id);
-const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0);
+// Topik rencana yang judulnya sudah dipakai catatan dianggap sudah ditanam.
+const todo = (m: Subject['modules'][number]) => (m.planned ?? []).filter((p) => !notes.some((n) => n.data.module === m.id && n.data.title === p));
+const planned = subject.modules.reduce((a, m) => a + todo(m).length, 0);
 ---
 <Base title={subject.name} current={subject.id} crumbs={[{ label: `${subject.icon} ${subject.name}` }]}>
   <div class="page">
@@ -55,7 +57,7 @@ const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0
           <section id={m.id} style="margin-bottom:44px">
             <h2 class="section-title" style="margin-top:28px">
               <span class="chip mono" style="font-size:12px">{m.level}</span> {m.title}
-              <small>{mNotes.length ? `${mNotes.length} catatan` : ''}{m.planned?.length ? ` · ${m.planned.length} akan ditanam` : ''}</small>
+              <small>{mNotes.length ? `${mNotes.length} catatan` : ''}{todo(m).length ? ` · ${todo(m).length} akan ditanam` : ''}</small>
             </h2>
             <p class="muted" style="margin:-6px 0 14px;font-size:15.5px">{m.description}</p>
             {(() => { const bk = banks.find((x) => x.moduleId === m.id); return bk && subject.id === 'akuntansi' ? (
@@ -75,7 +77,7 @@ const planned = subject.modules.reduce((a, m) => a + (m.planned?.length ?? 0), 0
                 </a>
                 </Fragment>
               ))}
-              {(m.planned ?? []).map((p) => (
+              {todo(m).map((p) => (
                 <div class="db-row planned">
                   <span class="db-title"><span>🌰</span><span>{p}</span></span>
                   <span style="font-size:12.5px">akan ditanam</span>
